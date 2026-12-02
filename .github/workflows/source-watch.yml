@@ -1,0 +1,45 @@
+# Theo dõi nguồn tin về Nam Ban (Chú giao 2/12/2026): cổng thông tin xã Nam Ban Lâm Hà + namban.vn.
+# Không tốn token: chỉ đọc trang danh sách, tin mới lưu vào tools/source-watch/inbox/ (không lên web).
+# Phiên Claude theo lịch đọc inbox, lọc theo CLAUDE.md rồi mới viết lên web.
+name: Theo dõi nguồn tin Nam Ban
+on:
+  schedule:
+    - cron: '17 23 * * *'   # 06:17 giờ VN (GitHub thường chạy trễ vài giờ)
+  workflow_dispatch:
+    inputs:
+      snapshot:
+        description: 'Lưu chữ trang danh sách vào tools/source-watch/snapshots/'
+        type: boolean
+        default: false
+permissions:
+  contents: write
+concurrency:
+  group: source-watch
+  cancel-in-progress: false
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Đọc nguồn
+        run: python3 tools/source-watch.py ${{ github.event.inputs.snapshot == 'true' && '--snapshot' || '' }}
+      - name: Commit nếu có thay đổi
+        run: |
+          git config user.name "source-watch-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add tools/source-watch
+          if git diff --cached --quiet; then echo "Không có gì mới."; exit 0; fi
+          n=$(git diff --cached --name-only -- tools/source-watch/inbox | wc -l)
+          git commit -q -m "nguồn: ${n} tin mới vào inbox [skip ci]"
+          for i in 1 2 3 4 5; do
+            git push -q origin HEAD:main && exit 0
+            git pull -q --rebase origin main || true
+            sleep $((i*5))
+          done
+          exit 1
