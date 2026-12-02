@@ -1,0 +1,30 @@
+{
+ "sources": {
+  "nambanvn": {
+   "errors": 0,
+   "last_ok": "2026-12-02",
+   "seen": {
+    "https://namban.vn/": "2026-12-02",
+    "https://namban.vn/benh-dich-ta-heo-chau-phi-va-giai-phap-phong-chong/": "2026-12-02",
+    "https://namban.vn/blog/": "2026-12-02",
+    "https://namban.vn/chua-linh-an-da-lat-nam-ban-lam-ha/": "2026-12-02",
+    "https://namban.vn/deo-ta-nung-da-lat/": "2026-12-02",
+    "https://namban.vn/du-lich-nam-ban-lam-ha-cam-nang-kham-pha-ngoai-o-da-lat/": "2026-12-02",
+    "https://namban.vn/gia-ca-phe-nam-ban-lam-ha/": "2026-12-02",
+    "https://namban.vn/gia-tieu-nam-ban-lam-ha/": "2026-12-02",
+    "https://namban.vn/gioi-thieu/": "2026-12-02",
+    "https://namban.vn/ky-thuat-cham-soc-heo-con-so-sinh/": "2026-12-02",
+    "https://namban.vn/ky-thuat-um-ga-con-va-cham-soc-ga-con-giai-doan-moi-no/": "2026-12-02",
+    "https://namban.vn/rubykids-cua-hang-me-va-be-nam-ban-uy-tin-gia-tot/": "2026-12-02",
+    "https://namban.vn/thac-voi/": "2026-12-02",
+    "https://namban.vn/thi-tran-nam-ban-lam-ha-lam-dong/": "2026-12-02",
+    "https://namban.vn/truong-thpt-thang-long-lam-ha/": "2026-12-02"
+   }
+  },
+  "xa": {
+   "errors": 1,
+   "last_error": "2026-12-02: https://nambanlamha.lamdong.gov.vn/: <urlopen error [Errno 101] Network is unreachable>",
+   "seen": {}
+  }
+ }
+}
