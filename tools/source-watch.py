@@ -30,6 +30,13 @@ SOURCES = [
      "host": "nambanlamha.lamdong.gov.vn",
      "pages": ["https://nambanlamha.lamdong.gov.vn/",
                "https://nambanlamha.lamdong.gov.vn/du-lich-360"]},
+    # Cổng xã (và mọi trang *.lamdong.gov.vn, IP 14.225.40.38) chặn máy ở nước ngoài — cả máy GitHub lẫn phiên
+    # Claude đều "Network is unreachable" (đo 2/12/2026). Giữ nguồn này phòng khi mở lại; tin của xã thường lên
+    # Báo Lâm Đồng nên đọc thêm nguồn dưới.
+    {"id": "baolamdong", "name": "Báo Lâm Đồng (lọc theo đường dẫn bài)", "kind": "daily",
+     "host": "baolamdong.vn", "daily": "https://baolamdong.vn/sitemap-article-{d}.xml", "days": 3,
+     "match": r"nam-ban|thac-voi|chua-linh-an|tong-doi|cau-tien-lam|lien-khuong|ta-nung|nam-ha-lam-ha|dt-?725",
+     "pages": []},
     {"id": "nambanvn", "name": "namban.vn (blog cá nhân — chỉ dùng làm radar đề tài)", "kind": "sitemap",
      "host": "namban.vn", "sitemap": "https://namban.vn/sitemap_index.xml",
      "pages": ["https://namban.vn/", "https://namban.vn/blog/"]},
@@ -166,6 +173,13 @@ def run(snapshot=False):
             if src["kind"] == "sitemap":
                 for u, lm in sitemap_urls(src["sitemap"]).items():
                     found[u] = lm
+            if src["kind"] == "daily":
+                for k in range(src["days"]):
+                    d = (now_vn() - dt.timedelta(days=k)).strftime("%Y-%m-%d")
+                    for u in sitemap_urls(src["daily"].format(d=d)):
+                        if re.search(src["match"], u, re.I):
+                            found[u] = d
+                    time.sleep(1)
             for pg in src["pages"]:
                 ph = get(pg)
                 if snapshot:
