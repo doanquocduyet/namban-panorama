@@ -110,6 +110,16 @@ bộ tự chọn bỏ qua · tin xã: đăng tin này không chặn tin khác, t
 câu mở bằng chữ thường, giá/m² ở trang không LIVE, mốc "tính tới / giá … ngày" cũ hơn 120 ngày · Threads có tựa, không cắt mất ý đã hứa ("bốn điểm")
 · câu mồi Index không đưa số "tin còn đang rao" (đang lẫn tin cũ, chờ Chú), từ kỳ 2027 dùng ảnh không in năm. Xem trước bằng `python3 tools/social_auto.py [YYYY-MM-DD]`. Luật "thêm mục `priority: 0`
 trong cùng commit" ở trên **không còn bắt buộc** (tin ≤ 14 ngày tự vào); vẫn viết tay khi muốn câu mồi riêng hoặc tin gấp (`now`).
+**THEO DÕI NGUỒN TIN LIÊN TỤC (Chú giao 2/12/2026: "cập nhật liên tục tất cả cho web theo các link này" — cổng xã, trang du lịch 360 của xã, namban.vn).**
+`tools/source-watch.py` + workflow `source-watch.yml` (mỗi ngày, không tốn token): đọc trang danh sách, tin mới lưu vào `tools/source-watch/inbox/`
+(không lên web). **Cổng xã và mọi trang `*.lamdong.gov.vn` (IP 14.225.40.38) chặn máy ở nước ngoài** — cả máy GitHub lẫn phiên Claude đều
+"Network is unreachable" (đo 2/12/2026) — nên đọc thêm Báo Lâm Đồng (sitemap bài theo ngày, lọc đường dẫn có `nam-ban`, `thac-voi`…).
+namban.vn là blog cá nhân, có lỗi dữ kiện (ghi "thác Voi Đà Lạt", có bài quảng cáo cửa hàng): chỉ là radar đề tài, KHÔNG chép, KHÔNG dẫn
+làm nguồn. Phiên Claude theo lịch **"Cập nhật tin Nam Ban từ nguồn"** (thứ Hai + thứ Năm 16:41 giờ VN, mỗi lần một phiên mới) đọc inbox, lọc
+theo luật ở đây, đưa tin vào bài nhà / `/nam-ban-co-gi-moi`, rồi `python3 tools/source-watch.py --done <file>`; đề tài chưa có nhà ghi vào
+`docs/de-tai-tu-nguon.md`, không tự viết bài mới. Tin Chú dán tay vẫn làm như cũ. Đã bỏ 2/12 theo luật "không đăng mọi tin của xã":
+ngày hội Đại đoàn kết thôn Chi Lăng 14/11, chuyến thăm của ActionAid + EAA 1/12 (chỉ là tham quan, chưa có dự án), tin tuyển dụng của
+một quán cà phê ở Gia Lâm (quảng cáo cơ sở kinh doanh, có SĐT người khác).
 **Đính chính bài ĐÃ ĐĂNG (thêm 10/10/2026, ca thật: xã sửa số thu ngân sách sau khi bài đã lên 3 kênh):** workflow
 `social-fix.yml` (bấm tay; `tools/social-fix.py`). Facebook sửa thẳng đúng một câu (`fb_find` → `fb_replace`); không
 đọc/sửa được thì trả lời dưới bài. Instagram, Threads: API không cho sửa chữ → trả lời dưới bài (`reply`). KHÔNG xoá bài,
