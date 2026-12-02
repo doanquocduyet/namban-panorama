@@ -44,7 +44,7 @@ for f in sorted(glob.glob("*.html")):
     h1 = re.search(r"<h1[^>]*>(.*?)</h1>", s, re.S)
     if not h1:
         continue
-    title = " ".join(html.unescape(re.sub(r"<[^>]+>", "", h1.group(1))).replace("\xa0", " ").split())
+    title = " ".join(html.unescape(re.sub(r"<[^>]+>", "", re.sub(r"<br\s*/?>", " ", h1.group(1)))).replace("\xa0", " ").split())
     rows.append((pub, slug, title))
 
 rows.sort(key=lambda r: (r[0], r[1]), reverse=True)

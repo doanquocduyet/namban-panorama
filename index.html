@@ -204,8 +204,10 @@
   .jn-grid .jn-card:nth-child(4){transition-delay:.27s;}
   .jn-card{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:4px;overflow:hidden;transition:box-shadow .45s cubic-bezier(.22,1,.36,1),border-color .45s cubic-bezier(.22,1,.36,1),transform .45s cubic-bezier(.22,1,.36,1);}
   @media(hover:hover){.jn-card:hover{box-shadow:0 10px 26px rgba(26,24,21,.09);border-color:var(--stone-text,#726a5c);transform:translateY(-3px);}}
-  .jn-btn,.jn-link{display:flex;flex-direction:column;min-height:172px;padding:20px 18px;text-align:left;cursor:pointer;font-family:inherit;color:var(--ink);text-decoration:none;width:100%;}
+  .jn-btn,.jn-link{display:flex;flex-direction:column;line-height:normal;min-height:172px;padding:20px 18px;text-align:left;cursor:pointer;font-family:inherit;color:var(--ink);text-decoration:none;width:100%;}
   .jn-btn{background:none;border:0;}
+  /* thẻ 04 là <a> (không bọc div có viền) — cộng 2px viền để cao bằng ba thẻ kia (3/12/2026) */
+  .jn-card.jn-link{min-height:174px;}
   .jn-num{font-family:'Fraunces',serif;font-style:italic;font-weight:300;font-size:14px;color:var(--stone-text,#726a5c);margin-bottom:10px;}
   .jn-t{font-family:'Fraunces',serif;font-size:17.5px;line-height:1.25;margin-bottom:7px;text-wrap:balance;}
   .jn-d{font-size:12.5px;color:var(--muted);line-height:1.55;margin-bottom:14px;text-wrap:pretty;}
@@ -220,7 +222,7 @@
   .jn-panel-in a:hover{color:var(--clay-text,#9a5b37);padding-left:5px;}
   .jn-panel-in .jn-all{border-bottom:0;font-size:10.5px;letter-spacing:1.5px;text-transform:uppercase;color:var(--clay-text,#9a5b37);font-weight:500;padding-top:12px;}
   .jn-panel-in .jn-all:hover{color:var(--forest);padding-left:0;}
-  @media(max-width:780px){.jn{padding:36px 0 40px;}.jn-grid{grid-template-columns:1fr 1fr;gap:10px;}.jn-btn,.jn-link{min-height:150px;padding:15px 14px;}.jn-t{font-size:15.5px;}.jn-d{font-size:11.5px;}.jn-panel-in{padding:0 14px 13px;}}
+  @media(max-width:780px){.jn{padding:36px 0 40px;}.jn-grid{grid-template-columns:1fr 1fr;gap:10px;}.jn-btn{min-height:168px;}.jn-btn,.jn-link{padding:15px 14px;}.jn-card.jn-link{min-height:170px;}.jn-t{font-size:15.5px;}.jn-d{font-size:11.5px;}.jn-panel-in{padding:0 14px 13px;}}
 
   /* Ô CHẠY CHỮ */
   /* dải chữ khớp đúng bề rộng ảnh phía trên → hai cái thành MỘT khối liền */
@@ -303,7 +305,9 @@
   .home-search{padding:0 24px 58px;background:var(--card);}
   .home-search .wrap{max-width:1080px;padding:0;}
   @media(max-width:600px){.home-search{padding:0 20px 40px;}}
-  .geo-note{display:none;font-family:'Fraunces',serif;font-style:italic;font-size:15.5px;color:var(--muted);margin:0 auto;max-width:520px;text-align:center;line-height:1.65;padding:44px 24px 0;text-wrap:pretty;}
+  .geo-note{display:none;font-family:'Fraunces',serif;font-style:italic;font-size:15.5px;color:var(--muted);margin:0;text-align:center;line-height:1.65;background:var(--card);padding:0 max(24px,calc((100% - 520px)/2)) 44px;text-wrap:balance;}
+  /* câu nhắc người đọc quen: cùng nền dải slogan + ô tìm, chừa khoảng trước ô tìm (Chú báo dính sát 3/12/2026) */
+  @media(max-width:600px){.geo-note{padding:0 24px 34px;font-size:15px;}}
   .geo-note a{color:var(--forest);text-decoration:none;border-bottom:1px solid rgba(47,64,52,.3);}
   .geo-note a:hover{border-color:var(--forest);}
   .geo-note.show{display:block;animation:geoFade .6s ease;}
@@ -324,7 +328,7 @@
 .fab-contact:hover .fab-lbl{opacity:.96;}
 @media(max-width:780px){.fab-contact{width:44px;height:44px;right:14px;bottom:14px;}.fab-contact .fab-lbl{display:none;}}
 
-@media(max-width:780px){.qopt{padding:14px 2px;font-size:13.5px;line-height:1.36;font-weight:300;letter-spacing:0;gap:12px;}}
+@media(max-width:780px){.qopt{padding:14px 2px;font-size:13.5px;line-height:1.36;font-weight:300;letter-spacing:0;gap:12px;text-wrap:balance;}}
 @media(min-width:781px) and (max-width:1080px){.wrap{max-width:880px;}}
 @media(min-width:1300px){.wrap{max-width:1200px;}.tt-frame{max-width:980px;}.quiz-wrap{max-width:560px;}section{padding:108px 0;}header h1{font-size:72px;}}
 .nav-cta{border:1px solid var(--clay);color:var(--clay-text,#9a5b37)!important;padding:4px 14px;border-radius:20px;}
@@ -386,7 +390,7 @@
   /* VIỆC 4a — ảnh đèo: cao hơn, thấy trọn đường + chữ khắc góc dưới-trái */
   .closing-photo{min-height:520px;background-position:left bottom;}
   /* VIỆC 4b — khối info chân trang căn trái */
-  .closing-dark{text-align:left;}
+  .closing-dark{text-align:left;padding-left:4.85vw;}
   .closing-sep{margin-left:0;margin-right:auto;}
 }
 
@@ -522,7 +526,7 @@ a,button{touch-action:manipulation;}
       "h1"
     ]
   },
-  "dateModified": "2026-11-20T05:57:00+07:00",
+  "dateModified": "2026-12-03T06:56:00+07:00",
   "datePublished": "2026-07-02"
 }
 </script>
@@ -726,7 +730,7 @@ var PM={get:function(k){try{return JSON.parse(localStorage.getItem('pm_'+k));}ca
             <button class="qopt" onclick="quizNext(this,'a')">Đang tìm hiểu vùng đất này, chưa có kế hoạch cụ thể</button>
             <button class="qopt" onclick="quizNext(this,'b')">Tìm chỗ trốn thành phố cuối tuần</button>
             <button class="qopt" onclick="quizNext(this,'c')">Đang cân nhắc đầu tư, muốn hiểu rõ trước khi quyết định</button>
-            <button class="qopt" onclick="quizNext(this,'d')">Xem vài tài sản cụ thể để tham khảo</button>
+            <button class="qopt" onclick="quizNext(this,'d')">Xem vài tài sản cụ&nbsp;thể để tham&nbsp;khảo</button>
           </div>
         </div>
       </div>
@@ -760,7 +764,7 @@ var PM={get:function(k){try{return JSON.parse(localStorage.getItem('pm_'+k));}ca
 
 <section class="alt" id="cong-dong" style="padding-top:46px;">
   <div class="wrap">
-    <div class="sechead"><span class="idx">02</span><span class="kicker">Cộng đồng · đang hình&nbsp;thành tự&nbsp;nhiên</span></div>
+    <div class="sechead"><span class="idx">02</span><span class="kicker">Cộng đồng · đang&nbsp;hình&nbsp;thành&nbsp;tự&nbsp;nhiên</span></div>
     <div class="c02-grid">
       <div class="c02-l">
     <h3 class="serif" style="font-weight:400;font-size:24px;letter-spacing:-.3px;margin-bottom:8px;color:var(--ink);">Những con người thật, ở một vùng đất thật</h3>
@@ -804,7 +808,7 @@ var PM={get:function(k){try{return JSON.parse(localStorage.getItem('pm_'+k));}ca
       <a href="/tam-giac-mach-nam-ban"><span><span class="kb-t">Hoa tam giác mạch Nam Ban ở đâu? Tam giác mạch Lâm Đồng ở cụm Nam Ban&nbsp;Panorama</span><br><span class="kb-s"><time datetime="2026-11-20">Đăng 20/11/2026</time></span></span><span class="kb-n">→</span></a>
       <a href="/kinh-doanh-bat-dong-san-nam-ban"><span><span class="kb-t">Kinh doanh bất động sản ở Nam Ban là làm&nbsp;gì?</span><br><span class="kb-s"><time datetime="2026-10-20">Đăng 20/10/2026</time></span></span><span class="kb-n">→</span></a>
       <a href="/50-nam-vung-kinh-te-moi-nam-ban"><span><span class="kb-t">50 năm Vùng kinh tế mới Hà Nội tại Lâm Đồng: lịch <span style="white-space:nowrap">24–25</span>/10/2026 ở Nam&nbsp;Ban</span><br><span class="kb-s"><time datetime="2026-10-17">Đăng 17/10/2026</time></span></span><span class="kb-n">→</span></a>
-      <a href="/mua-dat-nam-ban-can-kiem-tra-gi"><span><span class="kb-t">Mua đất Nam Ban cần kiểm tra gì?10 việc nên làm trước khi đặt&nbsp;cọc</span><br><span class="kb-s"><time datetime="2026-10-12">Đăng 12/10/2026</time></span></span><span class="kb-n">→</span></a>
+      <a href="/mua-dat-nam-ban-can-kiem-tra-gi"><span><span class="kb-t">Mua đất Nam Ban cần kiểm tra gì? 10 việc nên làm trước khi đặt&nbsp;cọc</span><br><span class="kb-s"><time datetime="2026-10-12">Đăng 12/10/2026</time></span></span><span class="kb-n">→</span></a>
       <a href="/tuyen-duong-dong-luc-nam-ban"><span><span class="kb-t">Tuyến đường động lực Nam Ban: đường mới ra sân bay Liên Khương đang tới&nbsp;đâu</span><br><span class="kb-s"><time datetime="2026-10-05">Đăng 5/10/2026</time></span></span><span class="kb-n">→</span></a>
       <a href="/thu-tuc-len-tho-cu-nam-ban"><span><span class="kb-t">Thủ tục lên thổ cư ở Nam Ban: hồ sơ gồm gì, nộp thế&nbsp;nào</span><br><span class="kb-s"><time datetime="2026-10-05">Đăng 5/10/2026</time></span></span><span class="kb-n">→</span></a>
     </div>
@@ -969,7 +973,7 @@ function quizResult(btn, q2ans) {
   try{
     var st=window.PM_STATE||{};
     if((st.visits||0)>=3 || (st.read||[]).length>=3){
-      note.innerHTML='B\u1ea1n \u0111\u00e3 \u0111\u1ecdc kh\u00e1 nhi\u1ec1u v\u1ec1 Nam Ban. N\u1ebfu \u0111ang xem m\u1ed9t t\u00e0i s\u1ea3n c\u1ee5 th\u1ec3 \u2014 <a href="trao-doi">trao \u0111\u1ed5i tr\u1ef1c ti\u1ebfp</a> c\u00f3 th\u1ec3 nhanh\u00a0h\u01a1n.';
+      note.innerHTML='B\u1ea1n \u0111\u00e3 \u0111\u1ecdc kh\u00e1 nhi\u1ec1u v\u1ec1 Nam Ban. N\u1ebfu \u0111ang xem m\u1ed9t t\u00e0i s\u1ea3n c\u1ee5 th\u1ec3\u00a0\u2014 <a href="trao-doi">trao \u0111\u1ed5i tr\u1ef1c ti\u1ebfp</a> c\u00f3 th\u1ec3 nhanh\u00a0h\u01a1n.';
       note.classList.add('show');
       sessionStorage.setItem('geoShown','1');
     }

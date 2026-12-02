@@ -273,7 +273,7 @@ def article_blocks(slug):
     h1 = ""
     if m:
         import html as _h
-        h1 = re.sub(r"<[^>]+>", "", _h.unescape(m.group(1))).strip()
+        h1 = " ".join(re.sub(r"<[^>]+>", "", _h.unescape(re.sub(r"<br\s*/?>", " ", m.group(1)))).split())
     if h1:
         blocks = [("h1", h1)] + [b for b in blocks if b[1] != h1]
     return blocks
