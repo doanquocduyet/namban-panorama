@@ -937,45 +937,70 @@
   }catch(e){}
 })();
 
-/* ── NHIỆT ĐỘ LÚC NÀY (Chú hỏi 3/12/2026) — chỉ chạy khi trang có [data-pm-weather]:
+/* ── NHIỆT ĐỘ LÚC NÀY (Chú hỏi 3/12/2026; Chú chốt cùng ngày: bỏ chữ "Nam Ban lúc này", bỏ chữ tả trời — chỉ biểu tượng ngày/đêm,
+   nắng/mây/mưa/dông + số độ) — chỉ chạy khi trang có [data-pm-weather]:
    "pill" = ô nhỏ góc phải hero trang chủ (đặt tuyệt đối, không xô trang) · "box" = khung dưới ô trả lời nhanh /khi-hau-nam-ban.
    Số lấy từ Open-Meteo (miễn phí, không khoá) ngay trên máy người đọc, toạ độ trung tâm xã (11.8406, 108.3356 — giống places.json),
-   lưu 20 phút trong localStorage. Lỗi mạng / quá 6 giây → ẩn, không hiện chữ "đang cập nhật". data-nosnippet để Google không đưa
-   một nhiệt độ nhất thời vào đoạn trích. Không tốn token, không tốn lượt deploy. ── */
+   lưu 20 phút trong localStorage. Lỗi mạng / quá 6 giây → ẩn. data-nosnippet để Google không đưa một nhiệt độ nhất thời vào đoạn trích.
+   Biểu tượng tự vẽ (nét 1.5, màu forest), không emoji. Chữ tả trời chỉ còn ở aria-label cho trình đọc màn hình. ── */
 (function(){
   try{
     var slots=document.querySelectorAll('[data-pm-weather]');
     if(!slots.length || !window.fetch) return;
-    var LAT=11.8406, LON=108.3356, KEY='pm-wx', TTL=20*60*1000;
-    var WMO={0:'Trời quang',1:'Ít mây',2:'Mây rải rác',3:'Nhiều mây',45:'Sương mù',48:'Sương mù',51:'Mưa phùn',53:'Mưa phùn',55:'Mưa phùn',
-      56:'Mưa phùn',57:'Mưa phùn',61:'Mưa nhẹ',63:'Mưa vừa',65:'Mưa to',66:'Mưa',67:'Mưa',80:'Mưa rào nhẹ',81:'Mưa rào',82:'Mưa rào to',
-      95:'Dông',96:'Dông',99:'Dông'};
-    var css='.pm-wx-pill{position:absolute;z-index:3;top:16px;right:max(16px,calc((100% - 1120px)/2));display:flex;align-items:baseline;gap:7px;'+
-      'padding:6px 13px;border-radius:999px;background:rgba(241,236,226,.8);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);'+
-      'border:1px solid rgba(47,64,52,.18);font-family:"Be Vietnam Pro",sans-serif;font-size:12px;letter-spacing:.2px;color:#1a1815;'+
-      'white-space:nowrap;opacity:0;transition:opacity .6s ease;pointer-events:none;}'+
-      '.pm-wx-pill.on{opacity:1;}.pm-wx-pill .l{color:#6e6759;}.pm-wx-pill b{font-family:Fraunces,serif;font-weight:400;font-size:14.5px;}'+
-      '@media(max-width:600px){.pm-wx-pill{top:12px;right:14px;font-size:11.5px;padding:5px 11px;}}'+
+    var LAT=11.8406, LON=108.3356, KEY='pm-wx2', TTL=20*60*1000;
+    var CLOUD_LO='<path d="M7 19h10.2a3.8 3.8 0 0 0 .3-7.6 5.6 5.6 0 0 0-10.8 1.3A3.2 3.2 0 0 0 7 19z"/>',
+        CLOUD_HI='<path d="M7 14.5h10.2a3.8 3.8 0 0 0 .3-7.6 5.6 5.6 0 0 0-10.8 1.3A3.2 3.2 0 0 0 7 14.5z"/>',
+        SMALL_CLOUD='<path d="M10 20h7.6a3 3 0 0 0 .2-6 4.4 4.4 0 0 0-8.5 1 2.5 2.5 0 0 0 .7 5z"/>';
+    var ICON={
+      sun:'<circle cx="12" cy="12" r="4"/><path d="M12 2.6v2.1M12 19.3v2.1M2.6 12h2.1M19.3 12h2.1M5.4 5.4l1.5 1.5M17.1 17.1l1.5 1.5M5.4 18.6l1.5-1.5M17.1 6.9l1.5-1.5"/>',
+      moon:'<path d="M19.6 14.7A7.9 7.9 0 0 1 9.3 4.4a7.9 7.9 0 1 0 10.3 10.3z"/>',
+      sunCloud:'<circle cx="8" cy="8.5" r="3"/><path d="M8 3v1.3M2.5 8.5h1.3M4.1 4.6l.9.9M11.9 4.6l-.9.9"/>'+SMALL_CLOUD,
+      moonCloud:'<path d="M12.4 10.6A4.6 4.6 0 0 1 6.4 4.6a4.6 4.6 0 1 0 6 6z"/>'+SMALL_CLOUD,
+      cloud:CLOUD_LO,
+      fog:CLOUD_HI+'<path d="M5 18h14M7.5 21h9"/>',
+      rain:CLOUD_HI+'<path d="M9 17.5l-1 2.7M13 17.5l-1 2.7M17 17.5l-1 2.7"/>',
+      storm:CLOUD_HI+'<path d="M12.6 15.6l-2.1 3.3h3l-2.1 3.3"/>'
+    };
+    function kind(code, day){
+      if(code===0||code===1) return {i: day?'sun':'moon', t: day?'trời nắng':'trời quang'};
+      if(code===2) return {i: day?'sunCloud':'moonCloud', t:'có mây'};
+      if(code===45||code===48) return {i:'fog', t:'có sương mù'};
+      if(code>=95) return {i:'storm', t:'có dông'};
+      if((code>=51&&code<=67)||(code>=80&&code<=82)) return {i:'rain', t:'có mưa'};
+      return {i:'cloud', t:'nhiều mây'};
+    }
+    function svg(name){
+      return '<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">'+ICON[name]+'</svg>';
+    }
+    var css='.pm-wx-pill{position:absolute;z-index:3;top:16px;right:max(16px,calc((100% - 1120px)/2));display:flex;align-items:center;gap:7px;'+
+      'padding:5px 12px 5px 10px;border-radius:999px;background:rgba(241,236,226,.8);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);'+
+      'border:1px solid rgba(47,64,52,.18);color:#1a1815;white-space:nowrap;opacity:0;transition:opacity .6s ease;pointer-events:none;}'+
+      '.pm-wx-pill.on{opacity:1;}.pm-wx-pill .ic{width:19px;height:19px;color:#2f4034;flex:none;}'+
+      '.pm-wx-pill b{font-family:Fraunces,serif;font-weight:400;font-size:15px;line-height:1;}'+
+      '@media(max-width:600px){.pm-wx-pill{top:12px;right:14px;padding:4px 11px 4px 9px;}.pm-wx-pill .ic{width:18px;height:18px;}.pm-wx-pill b{font-size:14.5px;}}'+
       '.pm-wx-box{min-height:120px;margin:4px 0 30px;padding:14px 18px;border-left:2px solid #2f4034;background:#faf6ee;'+
       'font-family:"Be Vietnam Pro",sans-serif;opacity:0;transition:opacity .5s ease;box-sizing:border-box;}'+
-      '.pm-wx-box.on{opacity:1;}.pm-wx-box .k{display:block;font-size:10.5px;letter-spacing:2px;text-transform:uppercase;color:#2f4034;font-weight:500;margin-bottom:5px;}'+
-      '.pm-wx-box .v{display:block;font-family:Fraunces,serif;font-size:19px;line-height:1.35;color:#1a1815;}'+
-      '.pm-wx-box .n{display:block;font-size:12px;line-height:1.55;color:#6e6759;margin-top:5px;text-wrap:pretty;}'+
+      '.pm-wx-box.on{opacity:1;}.pm-wx-box .k{display:block;font-size:10.5px;letter-spacing:2px;text-transform:uppercase;color:#2f4034;font-weight:500;margin-bottom:6px;}'+
+      '.pm-wx-box .v{display:flex;align-items:center;gap:10px;font-family:Fraunces,serif;font-size:19px;line-height:1.35;color:#1a1815;}'+
+      '.pm-wx-box .v .ic{width:24px;height:24px;color:#2f4034;flex:none;}.pm-wx-box .v .h{font-family:"Be Vietnam Pro",sans-serif;font-size:13px;color:#6e6759;}'+
+      '.pm-wx-box .n{display:block;font-size:12px;line-height:1.55;color:#6e6759;margin-top:6px;text-wrap:pretty;}'+
       '@media(max-width:600px){.pm-wx-box{min-height:128px;}}@media(max-width:370px){.pm-wx-box{min-height:138px;}}';
     var st=document.createElement('style'); st.textContent=css; document.head.appendChild(st);
     function hhmm(t){ var m=/T(\d{2}):(\d{2})/.exec(t||''); return m? (m[1]+':'+m[2]) : ''; }
     function render(d){
-      var desc=WMO[d.code]||'', at=hhmm(d.time);
+      var k=kind(d.code, d.day!==0), at=hhmm(d.time);
       for(var i=0;i<slots.length;i++){
-        var el=slots[i], kind=el.getAttribute('data-pm-weather');
-        el.setAttribute('title','Ước tính theo mô hình thời tiết Open-Meteo cho trung tâm xã Nam Ban'+(at?(', cập nhật '+at+' giờ Việt Nam'):''));
-        if(kind==='box'){
+        var el=slots[i], type=el.getAttribute('data-pm-weather');
+        el.setAttribute('role','img');
+        el.setAttribute('aria-label','Nhiệt độ lúc này ở trung tâm Nam Ban: '+d.temp+' độ C, '+k.t);
+        el.setAttribute('title','Trung tâm Nam Ban · Open-Meteo'+(at?(' · cập nhật '+at):''));
+        if(type==='box'){
+          el.removeAttribute('role');
           el.innerHTML='<span class="k">Lúc này ở trung tâm Nam Ban</span>'+
-            '<span class="v">'+d.temp+'°C'+(desc?(' · '+desc.toLowerCase()):'')+(typeof d.rh==='number'?(' · độ ẩm '+Math.round(d.rh)+'%'):'')+'</span>'+
-            '<span class="n">Ước tính theo mô hình Open-Meteo'+(at?(', cập nhật '+at+' giờ Việt Nam'):'')+
-            '. Trung bình năm khoảng 19–21°C.</span>';
+            '<span class="v">'+svg(k.i)+'<span>'+d.temp+'°C</span>'+(typeof d.rh==='number'?('<span class="h">độ ẩm '+Math.round(d.rh)+'%</span>'):'')+'</span>'+
+            '<span class="n">Ước tính theo mô hình Open-Meteo'+(at?(', cập nhật '+at+' giờ Việt Nam'):'')+'. Trung bình năm khoảng 19–21°C.</span>';
         }else{
-          el.innerHTML='<span class="l">Nam Ban lúc này</span><b>'+d.temp+'°C</b>'+(desc?('<span class="l">· '+desc+'</span>'):'');
+          el.innerHTML=svg(k.i)+'<b>'+d.temp+'°C</b>';
         }
         el.classList.add('on');
       }
@@ -983,15 +1008,15 @@
     function hide(){ for(var i=0;i<slots.length;i++){ slots[i].style.display='none'; } }
     try{ var c=JSON.parse(localStorage.getItem(KEY)||'null'); if(c && c.d && (Date.now()-c.t)<TTL){ render(c.d); return; } }catch(e){}
     var url='https://api.open-meteo.com/v1/forecast?latitude='+LAT+'&longitude='+LON+
-      '&current=temperature_2m,relative_humidity_2m,weather_code&timezone=Asia%2FHo_Chi_Minh';
+      '&current=temperature_2m,relative_humidity_2m,weather_code,is_day&timezone=Asia%2FHo_Chi_Minh';
     var ctl=window.AbortController? new AbortController() : null;
     var to=setTimeout(function(){ if(ctl) ctl.abort(); }, 6000);
     fetch(url, ctl? {signal:ctl.signal} : {}).then(function(r){ return r.ok? r.json() : Promise.reject(r.status); }).then(function(j){
       clearTimeout(to);
       var cur=j && j.current;
       if(!cur || typeof cur.temperature_2m!=='number'){ hide(); return; }
-      var d={temp:Math.round(cur.temperature_2m), rh:cur.relative_humidity_2m, code:cur.weather_code, time:cur.time};
-      try{ localStorage.setItem(KEY, JSON.stringify({t:Date.now(), d:d})); }catch(e){}
+      var d={temp:Math.round(cur.temperature_2m), rh:cur.relative_humidity_2m, code:cur.weather_code, day:cur.is_day, time:cur.time};
+      try{ localStorage.setItem(KEY, JSON.stringify({t:Date.now(), d:d})); localStorage.removeItem('pm-wx'); }catch(e){}
       render(d);
     })['catch'](function(){ clearTimeout(to); hide(); });
   }catch(e){}
