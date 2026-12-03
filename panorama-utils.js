@@ -305,7 +305,7 @@
     var nodes=body.querySelectorAll('h2,h3,p,li,blockquote');
     for(var i=0;i<nodes.length;i++){
       var n=nodes[i];
-      if(n.closest('.pm-endcontact,.art-breadcrumb,.pm-audio,figure'))continue;
+      if(n.closest('.pm-endcontact,.art-breadcrumb,.pm-audio,figure,[data-pm-weather]'))continue;   /* ô nhiệt độ không đọc (Chú chốt 3/12/2026) */
       if(n.tagName==='LI'&&n.querySelector('a'))continue;         /* bỏ list link "Đọc gì tiếp" */
       var t=(n.textContent||'').trim();
       if(!t||t==='Đọc gì tiếp:'||/^Đọc gì tiếp/i.test(t))continue;
@@ -942,7 +942,7 @@
    "pill" = ô nhỏ góc phải hero trang chủ (đặt tuyệt đối, không xô trang) · "box" = khung dưới ô trả lời nhanh /khi-hau-nam-ban.
    Số lấy từ Open-Meteo (miễn phí, không khoá) ngay trên máy người đọc, toạ độ trung tâm xã (11.8406, 108.3356 — giống places.json),
    lưu 20 phút trong localStorage. Lỗi mạng / quá 6 giây → ẩn. data-nosnippet để Google không đưa một nhiệt độ nhất thời vào đoạn trích.
-   Biểu tượng tự vẽ (nét 1.5, màu forest), không emoji. Chữ tả trời chỉ còn ở aria-label cho trình đọc màn hình. ── */
+   Biểu tượng tự vẽ (nét 1.5, màu forest), không emoji. Không đọc thành tiếng: aria-hidden, bộ đọc bài bỏ qua [data-pm-weather] (Chú chốt 3/12/2026). ── */
 (function(){
   try{
     var slots=document.querySelectorAll('[data-pm-weather]');
@@ -991,11 +991,8 @@
       var k=kind(d.code, d.day!==0), at=hhmm(d.time);
       for(var i=0;i<slots.length;i++){
         var el=slots[i], type=el.getAttribute('data-pm-weather');
-        el.setAttribute('role','img');
-        el.setAttribute('aria-label','Nhiệt độ lúc này ở trung tâm Nam Ban: '+d.temp+' độ C, '+k.t);
-        el.setAttribute('title','Trung tâm Nam Ban · Open-Meteo'+(at?(' · cập nhật '+at):''));
+        el.setAttribute('aria-hidden','true');   /* Chú chốt 3/12/2026: audio / trình đọc màn hình không đọc nhiệt độ */
         if(type==='box'){
-          el.removeAttribute('role');
           el.innerHTML='<span class="k">Lúc này ở trung tâm Nam Ban</span>'+
             '<span class="v">'+svg(k.i)+'<span>'+d.temp+'°C</span>'+(typeof d.rh==='number'?('<span class="h">độ ẩm '+Math.round(d.rh)+'%</span>'):'')+'</span>'+
             '<span class="n">Ước tính theo mô hình Open-Meteo'+(at?(', cập nhật '+at+' giờ Việt Nam'):'')+'. Trung bình năm khoảng 19–21°C.</span>';
