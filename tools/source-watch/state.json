@@ -29,7 +29,7 @@
    }
   },
   "xa": {
-   "errors": 2,
+   "errors": 3,
    "last_error": "2026-12-04: https://nambanlamha.lamdong.gov.vn/: <urlopen error [Errno 101] Network is unreachable>",
    "seen": {}
   }
