@@ -2728,6 +2728,21 @@
     ]
    }
   },
+  "duong-be-tong-doc-lo-co-coc-ranh.webp": {
+   "kb": 260,
+   "dims": [
+    960,
+    1224
+   ],
+   "used_in": {
+    "dat-nam-ban-xuong-gia-ban-hay-giu.html": [
+     "display"
+    ],
+    "mua-chung-dat-nam-ban.html": [
+     "display"
+    ]
+   }
+  },
   "duong-be-tong-doi-nam-ban.webp": {
    "kb": 176,
    "dims": [
@@ -4803,24 +4818,6 @@
    ],
    "used_in": {
     "nam-ban-co-sap-nhap-da-lat.html": [
-     "display"
-    ],
-    "image-sitemap.xml": [
-     "ref"
-    ]
-   }
-  },
-  "loi-dat-do-doc-lo-co-coc-ranh.webp": {
-   "kb": 260,
-   "dims": [
-    960,
-    1224
-   ],
-   "used_in": {
-    "dat-nam-ban-xuong-gia-ban-hay-giu.html": [
-     "display"
-    ],
-    "mua-chung-dat-nam-ban.html": [
      "display"
     ],
     "image-sitemap.xml": [
