@@ -8,8 +8,8 @@
   "css": "nền qua url() trong CSS",
   "unused": "chưa trỏ ở đâu — dự trữ trong kho"
  },
- "total_images": 539,
- "unused_count": 112,
+ "total_images": 555,
+ "unused_count": 124,
  "unused": [
   "anh-ve-tinh-thua-dat-nam-ban-gis.webp",
   "ban-an-trang-tri-giang-sinh.webp",
@@ -22,11 +22,15 @@
   "bien-may-buoi-sang-tren-doi-2.webp",
   "bien-may-buoi-sang-tren-doi.webp",
   "bien-may-dem-trang-dong-thanh-2.webp",
+  "bien-may-thung-lung-co-lau.webp",
+  "biet-thu-bac-thang-da-san-gach-nam-ban.webp",
   "biet-thu-bac-thang-den-dem.webp",
   "biet-thu-da-luc-hoang-hon.webp",
   "biet-thu-go-giua-rung-thong.webp",
   "biet-thu-len-den-tu-tren-cao.webp",
   "biet-thu-mai-nhon-san-vuon-thong.webp",
+  "biet-thu-trang-mai-do-hai-can.webp",
+  "biet-thu-trang-mai-do-luc-chang-van.webp",
   "bo-chuoi-dua-hau-dau-rong-tren-ban.webp",
   "bon-hoa-ven-hang-rao-nam-ban.webp",
   "bui-hoa-tim-ven-duong-gia-lam.webp",
@@ -72,6 +76,7 @@
   "hoa-hong-leo-tuong-trang.webp",
   "hoa-vien-tiec-cuoi-ba-dinh-nam-ban.webp",
   "hoa-vuon-nam-ban-05.webp",
+  "hoang-hon-suong-mu-doi-nui.webp",
   "hoang-hon-thung-lung-den-dien.webp",
   "lam-banh-cuon-nam-ban.webp",
   "lien-khuong-bang-gio-bay.webp",
@@ -82,10 +87,13 @@
   "mai-ngoi-nhin-doi-ca-phe.webp",
   "mam-com-toi-nam-ban.webp",
   "may-bay-tren-san-do-san-bay.webp",
+  "may-phu-doi-thung-lung-nha-kinh.webp",
   "me-linh-vuon-doi-cao.webp",
   "mon-nuoc-rau-song.webp",
   "nam-ban-toan-canh-chua.jpg",
   "nam-ban-vista.jpg",
+  "nha-hai-tang-vuon-hoa.webp",
+  "nha-mai-ngoi-hoang-hon-hoa-tim.webp",
   "nha-ong-mai-doc-san-trong.webp",
   "nha-tho-giao-xu-nam-ban.webp",
   "noi-that-biet-thu-ban-dao-bep.webp",
@@ -100,11 +108,15 @@
   "quan-sen-viet-xe-o-to-nam-ban.webp",
   "ruong-bap-nam-ban.webp",
   "san-vuon-ban-dem-nam-ban.webp",
+  "san-vuon-chau-cay-nhin-ra-doi-thong.webp",
+  "san-vuon-hoa-hong-loi-da-nam-ban.webp",
   "san-vuon-hoa-nhin-xuong-thung-lung.webp",
   "san-vuon-hoa-va-doi-nam-ban.webp",
   "san-vuon-qua-khung-cua-so.webp",
   "tam-giac-mach-cum-nam-ban-panorama-thung-lung.webp",
   "tam-pin-mat-troi-nam-ban.webp",
+  "thac-nho-giua-doi-ca-phe.webp",
+  "thac-nho-giua-vach-dat-do.webp",
   "thung-lung-duong-dat-giua-doi.webp",
   "thung-lung-may-trang-day-dien.webp",
   "thung-lung-nam-ban-nha-kinh-nhin-tu-tren-cao.webp",
@@ -170,6 +182,9 @@
      "og",
      "schema",
      "twitter"
+    ],
+    "image-sitemap.xml": [
+     "ref"
     ]
    }
   },
@@ -562,6 +577,24 @@
     ]
    }
   },
+  "bien-may-thung-lung-co-lau.webp": {
+   "kb": 62,
+   "dims": [
+    699,
+    1243
+   ],
+   "used_in": {},
+   "status": "unused"
+  },
+  "biet-thu-bac-thang-da-san-gach-nam-ban.webp": {
+   "kb": 158,
+   "dims": [
+    900,
+    1600
+   ],
+   "used_in": {},
+   "status": "unused"
+  },
   "biet-thu-bac-thang-den-dem.webp": {
    "kb": 158,
    "dims": [
@@ -607,6 +640,24 @@
    "used_in": {},
    "status": "unused"
   },
+  "biet-thu-trang-mai-do-hai-can.webp": {
+   "kb": 120,
+   "dims": [
+    1080,
+    810
+   ],
+   "used_in": {},
+   "status": "unused"
+  },
+  "biet-thu-trang-mai-do-luc-chang-van.webp": {
+   "kb": 120,
+   "dims": [
+    1600,
+    900
+   ],
+   "used_in": {},
+   "status": "unused"
+  },
   "bo-booth-vao-vu-vua-nam-ban.webp": {
    "kb": 231,
    "dims": [
@@ -619,6 +670,9 @@
     ],
     "kinh-te-so-nam-ban.html": [
      "display"
+    ],
+    "image-sitemap.xml": [
+     "ref"
     ]
    }
   },
@@ -732,6 +786,9 @@
    "used_in": {
     "lam-viec-tu-xa-o-nam-ban.html": [
      "display"
+    ],
+    "image-sitemap.xml": [
+     "ref"
     ]
    }
   },
@@ -972,6 +1029,9 @@
     ],
     "ai-nam-ban.html": [
      "display"
+    ],
+    "image-sitemap.xml": [
+     "ref"
     ]
    }
   },
@@ -1290,6 +1350,9 @@
      "og",
      "schema",
      "twitter"
+    ],
+    "image-sitemap.xml": [
+     "ref"
     ]
    }
   },
@@ -2448,6 +2511,9 @@
    "used_in": {
     "dat-nam-ban-kinh-doanh-gi.html": [
      "display"
+    ],
+    "image-sitemap.xml": [
+     "ref"
     ]
    }
   },
@@ -2537,6 +2603,9 @@
     ],
     "quy-trinh-mua-dat-nam-ban.html": [
      "display"
+    ],
+    "image-sitemap.xml": [
+     "ref"
     ]
    }
   },
@@ -2549,6 +2618,9 @@
    "used_in": {
     "chi-phi-trong-ca-phe-nam-ban.html": [
      "display"
+    ],
+    "image-sitemap.xml": [
+     "ref"
     ]
    }
   },
@@ -2683,6 +2755,9 @@
     ],
     "doc-tin-rao-dat-nam-ban.html": [
      "display"
+    ],
+    "image-sitemap.xml": [
+     "ref"
     ]
    }
   },
@@ -2737,6 +2812,9 @@
    "used_in": {
     "quy-hoach-chung-nam-ban.html": [
      "display"
+    ],
+    "image-sitemap.xml": [
+     "ref"
     ]
    }
   },
@@ -2773,6 +2851,9 @@
    "used_in": {
     "o-nam-ban-mot-nam-moi-biet.html": [
      "display"
+    ],
+    "image-sitemap.xml": [
+     "ref"
     ]
    }
   },
@@ -2803,6 +2884,9 @@
     ],
     "5km-o-nam-ban.html": [
      "display"
+    ],
+    "image-sitemap.xml": [
+     "ref"
     ]
    }
   },
@@ -2815,6 +2899,9 @@
    "used_in": {
     "nguoi-ngoai-tinh-mua-dat-nam-ban.html": [
      "display"
+    ],
+    "image-sitemap.xml": [
+     "ref"
     ]
    }
   },
@@ -2830,6 +2917,9 @@
     ],
     "tach-thua-dat-nam-ban.html": [
      "display"
+    ],
+    "image-sitemap.xml": [
+     "ref"
     ]
    }
   },
@@ -2857,6 +2947,9 @@
    "used_in": {
     "xem-dat-nam-ban-chua-mua-duoc.html": [
      "display"
+    ],
+    "image-sitemap.xml": [
+     "ref"
     ]
    }
   },
@@ -2879,11 +2972,6 @@
     "duong-di-nam-ban.html": [
      "og",
      "ref",
-     "schema",
-     "twitter"
-    ],
-    "thi-truong-dat-nam-ban-6-thang-dau-nam-2026.html": [
-     "og",
      "schema",
      "twitter"
     ],
@@ -3071,6 +3159,9 @@
     ],
     "lo-dat-nam-ban-binh-thuong.html": [
      "display"
+    ],
+    "image-sitemap.xml": [
+     "ref"
     ]
    }
   },
@@ -3092,6 +3183,9 @@
    "used_in": {
     "dat-vuon-nam-ban-xay-duoc-gi.html": [
      "display"
+    ],
+    "image-sitemap.xml": [
+     "ref"
     ]
    }
   },
@@ -3107,6 +3201,9 @@
     ],
     "hop-tac-canh-tac-dat-nam-ban.html": [
      "display"
+    ],
+    "image-sitemap.xml": [
+     "ref"
     ]
    }
   },
@@ -3119,6 +3216,9 @@
    "used_in": {
     "doc-tin-rao-dat-nam-ban.html": [
      "display"
+    ],
+    "image-sitemap.xml": [
+     "ref"
     ]
    }
   },
@@ -3140,6 +3240,9 @@
    "used_in": {
     "chi-phi-dat-dai-nam-ban.html": [
      "display"
+    ],
+    "image-sitemap.xml": [
+     "ref"
     ]
    }
   },
@@ -3161,6 +3264,21 @@
    "used_in": {},
    "status": "unused"
   },
+  "flycam-nha-nho-giua-vuon-rau.webp": {
+   "kb": 144,
+   "dims": [
+    1110,
+    684
+   ],
+   "used_in": {
+    "nhan-tien-den-bu-dat-nen-lam-gi.html": [
+     "display"
+    ],
+    "image-sitemap.xml": [
+     "ref"
+    ]
+   }
+  },
   "flycam-thac-voi-trung-tam-nam-ban.webp": {
    "kb": 205,
    "dims": [
@@ -3170,6 +3288,9 @@
    "used_in": {
     "tuyen-duong-dong-luc-nam-ban.html": [
      "display"
+    ],
+    "image-sitemap.xml": [
+     "ref"
     ]
    }
   },
@@ -3194,6 +3315,9 @@
     ],
     "vi-sao-nam-ban-nhieu-giao-dich.html": [
      "display"
+    ],
+    "image-sitemap.xml": [
+     "ref"
     ]
    }
   },
@@ -3209,6 +3333,9 @@
     ],
     "brief-03.html": [
      "display"
+    ],
+    "image-sitemap.xml": [
+     "ref"
     ]
    }
   },
@@ -3943,6 +4070,9 @@
    "used_in": {
     "mua-nha-nam-ban-khong-o.html": [
      "display"
+    ],
+    "image-sitemap.xml": [
+     "ref"
     ]
    }
   },
@@ -3951,6 +4081,15 @@
    "dims": [
     1320,
     990
+   ],
+   "used_in": {},
+   "status": "unused"
+  },
+  "hoang-hon-suong-mu-doi-nui.webp": {
+   "kb": 52,
+   "dims": [
+    1600,
+    1200
    ],
    "used_in": {},
    "status": "unused"
@@ -4461,6 +4600,9 @@
    "used_in": {
     "thi-truong-dat-nam-ban-quy-3-2026.html": [
      "display"
+    ],
+    "image-sitemap.xml": [
+     "ref"
     ]
    }
   },
@@ -4668,6 +4810,24 @@
     ]
    }
   },
+  "loi-dat-do-doc-lo-co-coc-ranh.webp": {
+   "kb": 260,
+   "dims": [
+    960,
+    1224
+   ],
+   "used_in": {
+    "dat-nam-ban-xuong-gia-ban-hay-giu.html": [
+     "display"
+    ],
+    "mua-chung-dat-nam-ban.html": [
+     "display"
+    ],
+    "image-sitemap.xml": [
+     "ref"
+    ]
+   }
+  },
   "loi-di-chung-dat-nam-ban.jpg": {
    "kb": 101,
    "dims": [
@@ -4765,8 +4925,20 @@
     ],
     "mua-lon-nam-ban.html": [
      "display"
+    ],
+    "image-sitemap.xml": [
+     "ref"
     ]
    }
+  },
+  "may-phu-doi-thung-lung-nha-kinh.webp": {
+   "kb": 92,
+   "dims": [
+    1600,
+    1200
+   ],
+   "used_in": {},
+   "status": "unused"
   },
   "may-xuc-san-lap-mat-bang.webp": {
    "kb": 270,
@@ -4777,6 +4949,9 @@
    "used_in": {
     "chi-phi-dat-dai-nam-ban.html": [
      "display"
+    ],
+    "image-sitemap.xml": [
+     "ref"
     ]
    }
   },
@@ -5031,6 +5206,9 @@
      "og",
      "schema",
      "twitter"
+    ],
+    "image-sitemap.xml": [
+     "ref"
     ]
    }
   },
@@ -5063,6 +5241,9 @@
      "og",
      "schema",
      "twitter"
+    ],
+    "image-sitemap.xml": [
+     "ref"
     ]
    }
   },
@@ -5273,6 +5454,9 @@
      "og",
      "schema",
      "twitter"
+    ],
+    "image-sitemap.xml": [
+     "ref"
     ]
    }
   },
@@ -5830,6 +6014,24 @@
     ]
    }
   },
+  "nha-hai-tang-vuon-hoa.webp": {
+   "kb": 288,
+   "dims": [
+    1200,
+    1600
+   ],
+   "used_in": {},
+   "status": "unused"
+  },
+  "nha-mai-ngoi-hoang-hon-hoa-tim.webp": {
+   "kb": 147,
+   "dims": [
+    722,
+    1280
+   ],
+   "used_in": {},
+   "status": "unused"
+  },
   "nha-moi-xay-duoi-doi-thong.webp": {
    "kb": 243,
    "dims": [
@@ -5842,6 +6044,9 @@
     ],
     "mua-nha-xay-san-nam-ban.html": [
      "display"
+    ],
+    "image-sitemap.xml": [
+     "ref"
     ]
    }
   },
@@ -5994,6 +6199,9 @@
      "og",
      "schema",
      "twitter"
+    ],
+    "image-sitemap.xml": [
+     "ref"
     ]
    }
   },
@@ -6863,6 +7071,15 @@
     ]
    }
   },
+  "san-vuon-chau-cay-nhin-ra-doi-thong.webp": {
+   "kb": 279,
+   "dims": [
+    1280,
+    960
+   ],
+   "used_in": {},
+   "status": "unused"
+  },
   "san-vuon-hoa-dua-can-nam-ban.webp": {
    "kb": 289,
    "dims": [
@@ -6877,6 +7094,15 @@
      "ref"
     ]
    }
+  },
+  "san-vuon-hoa-hong-loi-da-nam-ban.webp": {
+   "kb": 274,
+   "dims": [
+    900,
+    1600
+   ],
+   "used_in": {},
+   "status": "unused"
   },
   "san-vuon-hoa-nhin-xuong-thung-lung.webp": {
    "kb": 281,
@@ -7030,6 +7256,9 @@
     ],
     "thi-truong-dat-nam-ban-quy-3-2026.html": [
      "display"
+    ],
+    "image-sitemap.xml": [
+     "ref"
     ]
    }
   },
@@ -7191,8 +7420,29 @@
     ],
     "thue-nguoi-lam-vuon-nam-ban.html": [
      "display"
+    ],
+    "image-sitemap.xml": [
+     "ref"
     ]
    }
+  },
+  "thac-nho-giua-doi-ca-phe.webp": {
+   "kb": 274,
+   "dims": [
+    1280,
+    720
+   ],
+   "used_in": {},
+   "status": "unused"
+  },
+  "thac-nho-giua-vach-dat-do.webp": {
+   "kb": 219,
+   "dims": [
+    1024,
+    577
+   ],
+   "used_in": {},
+   "status": "unused"
   },
   "thac-voi-nam-ban.webp": {
    "kb": 280,
@@ -7291,6 +7541,23 @@
     ],
     "zh/nam-ban-daxiang-pubu.html": [
      "schema"
+    ],
+    "image-sitemap.xml": [
+     "ref"
+    ]
+   }
+  },
+  "thi-truong-dat-nam-ban-6-thang-dau-nam-2026.jpg": {
+   "kb": 125,
+   "dims": [
+    1200,
+    630
+   ],
+   "used_in": {
+    "thi-truong-dat-nam-ban-6-thang-dau-nam-2026.html": [
+     "og",
+     "schema",
+     "twitter"
     ],
     "image-sitemap.xml": [
      "ref"
@@ -7429,6 +7696,9 @@
     ],
     "nam-ban-giong-vung-nao-tren-the-gioi.html": [
      "display"
+    ],
+    "image-sitemap.xml": [
+     "ref"
     ]
    }
   },
@@ -7450,6 +7720,9 @@
    "used_in": {
     "mua-nha-xay-san-nam-ban.html": [
      "display"
+    ],
+    "image-sitemap.xml": [
+     "ref"
     ]
    }
   },
@@ -7514,6 +7787,9 @@
    "used_in": {
     "o-nam-ban-mot-nam-moi-biet.html": [
      "display"
+    ],
+    "image-sitemap.xml": [
+     "ref"
     ]
    }
   },
@@ -7749,6 +8025,9 @@
    "used_in": {
     "vi-sao-nam-ban-nhieu-giao-dich.html": [
      "display"
+    ],
+    "image-sitemap.xml": [
+     "ref"
     ]
    }
   },
@@ -7790,6 +8069,24 @@
     "en/trao-doi.html": [
      "og",
      "twitter"
+    ],
+    "image-sitemap.xml": [
+     "ref"
+    ]
+   }
+  },
+  "trien-doi-loi-dat-nhin-xuong-thung-lung-nam-ban.webp": {
+   "kb": 158,
+   "dims": [
+    1600,
+    900
+   ],
+   "used_in": {
+    "brief-02.html": [
+     "display"
+    ],
+    "thi-truong-dat-nam-ban-6-thang-dau-nam-2026.html": [
+     "display"
     ],
     "image-sitemap.xml": [
      "ref"
@@ -7984,6 +8281,9 @@
      "og",
      "schema",
      "twitter"
+    ],
+    "image-sitemap.xml": [
+     "ref"
     ]
    }
   },
@@ -8249,6 +8549,9 @@
      "og",
      "schema",
      "twitter"
+    ],
+    "image-sitemap.xml": [
+     "ref"
     ]
    }
   },
@@ -8342,6 +8645,9 @@
      "og",
      "schema",
      "twitter"
+    ],
+    "image-sitemap.xml": [
+     "ref"
     ]
    }
   }

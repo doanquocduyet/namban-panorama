@@ -51,6 +51,7 @@
   </url>
   <url>
     <loc>https://nambanpanorama.com/brief-02</loc>
+    <image:image><image:loc>https://nambanpanorama.com/images/trien-doi-loi-dat-nhin-xuong-thung-lung-nam-ban.webp</image:loc></image:image>
     <image:image><image:loc>https://nambanpanorama.com/images/brief-02.jpg</image:loc></image:image>
   </url>
   <url>
@@ -249,6 +250,7 @@
   </url>
   <url>
     <loc>https://nambanpanorama.com/dat-nam-ban-xuong-gia-ban-hay-giu</loc>
+    <image:image><image:loc>https://nambanpanorama.com/images/loi-dat-do-doc-lo-co-coc-ranh.webp</image:loc></image:image>
     <image:image><image:loc>https://nambanpanorama.com/images/dat-nam-ban-xuong-gia-ban-hay-giu.jpg</image:loc></image:image>
   </url>
   <url>
@@ -680,6 +682,7 @@
   </url>
   <url>
     <loc>https://nambanpanorama.com/mua-chung-dat-nam-ban</loc>
+    <image:image><image:loc>https://nambanpanorama.com/images/loi-dat-do-doc-lo-co-coc-ranh.webp</image:loc></image:image>
     <image:image><image:loc>https://nambanpanorama.com/images/mua-chung-dat-nam-ban.jpg</image:loc></image:image>
   </url>
   <url>
@@ -915,6 +918,7 @@
   </url>
   <url>
     <loc>https://nambanpanorama.com/nhan-tien-den-bu-dat-nen-lam-gi</loc>
+    <image:image><image:loc>https://nambanpanorama.com/images/flycam-nha-nho-giua-vuon-rau.webp</image:loc></image:image>
     <image:image><image:loc>https://nambanpanorama.com/images/nhan-tien-den-bu-dat-nen-lam-gi.jpg</image:loc></image:image>
   </url>
   <url>
@@ -1037,7 +1041,8 @@
   </url>
   <url>
     <loc>https://nambanpanorama.com/thi-truong-dat-nam-ban-6-thang-dau-nam-2026</loc>
-    <image:image><image:loc>https://nambanpanorama.com/images/duong-di-nam-ban.jpg</image:loc></image:image>
+    <image:image><image:loc>https://nambanpanorama.com/images/trien-doi-loi-dat-nhin-xuong-thung-lung-nam-ban.webp</image:loc></image:image>
+    <image:image><image:loc>https://nambanpanorama.com/images/thi-truong-dat-nam-ban-6-thang-dau-nam-2026.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://nambanpanorama.com/thi-truong-dat-nam-ban-quy-3-2026</loc>
