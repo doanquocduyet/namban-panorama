@@ -2,15 +2,16 @@
  "sources": {
   "baolamdong": {
    "errors": 0,
-   "last_ok": "2026-12-08",
+   "last_ok": "2026-12-09",
    "seen": {
     "https://baolamdong.vn/cang-hang-khong-quoc-te-lien-khuong-moi-chao-gia-dich-vu-trang-tri-hoa-phuc-vu-festival-hoa-da-lat-2026-477253.html": "2026-12-06",
+    "https://baolamdong.vn/video-maker-trong-google-photos-dung-clip-tong-ket-cuoi-nam-bang-cau-lenh-va-khop-nhip-nhac-477875.html": "2026-12-09",
     "https://baolamdong.vn/xa-bao-lam-2-hoan-thanh-giai-toa-ban-giao-mat-bang-du-an-cao-toc-bao-loc-lien-khuong-476809.html": "2026-12-04"
    }
   },
   "nambanvn": {
    "errors": 0,
-   "last_ok": "2026-12-08",
+   "last_ok": "2026-12-09",
    "seen": {
     "https://namban.vn/": "2026-12-02",
     "https://namban.vn/benh-dich-ta-heo-chau-phi-va-giai-phap-phong-chong/": "2026-12-02",
@@ -30,8 +31,8 @@
    }
   },
   "xa": {
-   "errors": 7,
-   "last_error": "2026-12-08: https://nambanlamha.lamdong.gov.vn/: <urlopen error [Errno 101] Network is unreachable>",
+   "errors": 8,
+   "last_error": "2026-12-09: https://nambanlamha.lamdong.gov.vn/: <urlopen error [Errno 101] Network is unreachable>",
    "seen": {}
   }
  }
