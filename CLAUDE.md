@@ -1901,6 +1901,17 @@ qua Zalo →" (gạch chân mảnh, KHÔNG nút khối, KHÔNG icon) → "hoặc
 chép · Giá đất đo mỗi tuần · Ảnh chụp tại chỗ" — số trang đếm từ `search-index.json`, đừng tăng khi chưa đếm lại) → ảnh
 `doi-ca-phe-suong-nam-ban.webp` (đủ trần 2 bài cùng `/do-cao-nam-ban`; KHÔNG chú thích dưới ảnh — Chú gỡ 4/10) → câu ký → footer. Đừng dựng lại form hay khối
 "Cứ nhắn" thứ hai.
+**CỬA VÀO HAI CHIỀU (phiếu ô content, Chú duyệt 10/12/2026; mục tiêu 50 người thật biết và tin Chú, không phải lượt xem).**
+(1) `/trao-doi`: dòng "Gửi thẳng một tin qua Zalo →" + "hoặc thư điện tử · SĐT" đã THAY bằng khối tin nhắn mẫu (giữa ký tên và dòng ba
+sự thật, nền `#ece5d7` như khối Cộng đồng trang chủ): H2 "Một tin nhắn như thế này là đủ", 4 chip `aria-pressed` (Định lên sống · Có đất
+· Làm nghề ở đây · Môi giới) đổi hai bong bóng trong khung điện thoại CSS, nút "Chép năm dòng" (chép đúng 5 dòng "Tôi là: …"…; bị chặn
+clipboard thì bôi đen bong bóng), "Mở Zalo", dòng nhỏ "Zalo 0978 758 788. Tôi chỉ giới thiệu khi cả hai bên đồng ý…". SĐT chỉ còn ở khối này
+và chân trang; email ở chân trang. Bong bóng + dòng nhỏ có `.pm-selectable` (lớp chặn copy chừa ra). Khung chat giữ cao bằng cặp tin dài nhất
+(JS `fit()`) để đổi chip không nhảy trang. Không form, không lưu gì. `/en/trao-doi` chưa đổi (phiếu chỉ áp `/` và `/trao-doi`).
+(2) Trang chủ khối "Bắt đầu từ đây": công tắc hai nút (`.jn-sw`, mặc định "Tôi đang tìm hiểu Nam Ban"; ≤560px chữ ngắn "Đang tìm hiểu" /
+"Đã có đất, có việc") lật giữa bộ ô cũ `#jnA` và bộ ô mới `#jnB` (Có đất ở đây · Làm nghề, làm ăn ở đây · Làm môi giới · Kể cho Panorama),
+cùng thẻ `.jn-card` + "Gợi ý đọc" xổ trong thẻ; chữ link = H1 bài. Bo 18px (≤560: 16px), mobile luôn 2×2, các thẻ đóng cao bằng nhau
+(min-height). KHÔNG thêm hàng thẻ thứ hai, không thêm lựa chọn vào quiz 2 câu, không sửa khối Cộng đồng, không có chữ "Villas".
 
 ### 7.4 Pillar — GIẢI MÂU THUẪN
 

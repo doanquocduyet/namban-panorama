@@ -198,31 +198,44 @@
   .jn{padding:50px 0 54px;}
   .jn-head{text-align:center;margin-bottom:28px;}
   .jn-q{font-family:'Fraunces',serif;font-weight:400;font-size:clamp(20px,2.6vw,26px);letter-spacing:-.3px;margin-top:10px;}
-  .jn-grid{display:grid;grid-template-columns:repeat(4,1fr);align-items:start;gap:14px;}
+  .jn-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));align-items:start;gap:16px;}
+  .jn-grid[hidden]{display:none;}
+  /* CÔNG TẮC HAI CHIỀU (phiếu "Cửa vào hai chiều", Chú duyệt 10/12/2026) — mở trang luôn hiện bộ ô cũ */
+  .jn-sw{display:inline-grid;grid-template-columns:1fr 1fr;gap:4px;margin:22px auto 0;padding:4px;background:var(--card);border:1px solid var(--line);border-radius:99px;}
+  .jn-sw button{font:500 15px 'Be Vietnam Pro',sans-serif;min-height:44px;padding:0 20px;border:0;border-radius:99px;background:transparent;color:var(--muted);cursor:pointer;white-space:nowrap;transition:background .25s,color .25s;}
+  .jn-sw button[aria-pressed="true"]{background:var(--ink);color:var(--paper);}
+  .jn-sw button:focus-visible{outline:2px solid var(--clay-text,#9a5b37);outline-offset:2px;}
+  .jn-sw .s{display:none;}
+  @media(max-width:560px){.jn-sw{display:grid;width:100%;}.jn-sw button{font-size:14px;padding:0 6px;}.jn-sw .l{display:none;}.jn-sw .s{display:inline;}}
     .jn-grid .jn-card:nth-child(2){transition-delay:.09s;}
   .jn-grid .jn-card:nth-child(3){transition-delay:.18s;}
   .jn-grid .jn-card:nth-child(4){transition-delay:.27s;}
-  .jn-card{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:4px;overflow:hidden;transition:box-shadow .45s cubic-bezier(.22,1,.36,1),border-color .45s cubic-bezier(.22,1,.36,1),transform .45s cubic-bezier(.22,1,.36,1);}
-  @media(hover:hover){.jn-card:hover{box-shadow:0 10px 26px rgba(26,24,21,.09);border-color:var(--stone-text,#726a5c);transform:translateY(-3px);}}
-  .jn-btn,.jn-link{display:flex;flex-direction:column;line-height:normal;min-height:172px;padding:20px 18px;text-align:left;cursor:pointer;font-family:inherit;color:var(--ink);text-decoration:none;width:100%;}
+  .jn-card{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;transition:border-color .3s ease,transform .3s ease;}
+  @media(hover:hover){.jn-card:hover{border-color:var(--clay-text,#9a5b37);transform:translateY(-2px);}}
+  @media(prefers-reduced-motion:reduce){.jn-card,.jn-card:hover{transition:none;transform:none;}}
+  .jn-btn,.jn-link{display:flex;flex-direction:column;line-height:normal;min-height:172px;padding:24px 22px 20px;text-align:left;cursor:pointer;font-family:inherit;color:var(--ink);text-decoration:none;width:100%;}
   .jn-btn{background:none;border:0;}
   /* thẻ 04 là <a> (không bọc div có viền) — cộng 2px viền để cao bằng ba thẻ kia (3/12/2026) */
   .jn-card.jn-link{min-height:174px;}
   .jn-num{font-family:'Fraunces',serif;font-style:italic;font-weight:300;font-size:14px;color:var(--stone-text,#726a5c);margin-bottom:10px;}
-  .jn-t{font-family:'Fraunces',serif;font-size:17.5px;line-height:1.25;margin-bottom:7px;text-wrap:balance;}
+  .jn-t{font-family:'Fraunces',serif;font-size:clamp(19px,1.7vw,21px);line-height:1.22;margin-bottom:7px;text-wrap:balance;}
   .jn-d{font-size:12.5px;color:var(--muted);line-height:1.55;margin-bottom:14px;text-wrap:pretty;}
   .jn-go{margin-top:auto;font-size:10.5px;letter-spacing:1.5px;text-transform:uppercase;color:var(--clay-text,#9a5b37);font-weight:500;display:flex;align-items:center;gap:6px;}
   .jn-go i{font-style:normal;font-size:15px;transition:transform .3s ease;line-height:1;}
   .jn-card.open .jn-go i{transform:rotate(90deg);}
   .jn-link:hover .jn-go,.jn-btn:hover .jn-go{color:var(--forest);}
   .jn-panel{max-height:0;overflow:hidden;transition:max-height .35s ease;}
-  .jn-card.open .jn-panel{max-height:360px;}
-  .jn-panel-in{padding:0 18px 16px;border-top:1px solid var(--line);}
+  .jn-card.open .jn-panel{max-height:720px;}
+  .jn-panel-in{padding:0 22px 18px;border-top:1px solid var(--line);}
   .jn-panel-in a{display:block;font-family:'Fraunces',serif;font-size:14px;line-height:1.3;color:var(--ink);text-decoration:none;padding:9px 0;border-bottom:1px solid var(--line);transition:color .2s,padding-left .2s;}
   .jn-panel-in a:hover{color:var(--clay-text,#9a5b37);padding-left:5px;}
+  .jn-panel-in a:last-child{border-bottom:0;}
   .jn-panel-in .jn-all{border-bottom:0;font-size:10.5px;letter-spacing:1.5px;text-transform:uppercase;color:var(--clay-text,#9a5b37);font-weight:500;padding-top:12px;}
   .jn-panel-in .jn-all:hover{color:var(--forest);padding-left:0;}
-  @media(max-width:780px){.jn{padding:36px 0 40px;}.jn-grid{grid-template-columns:1fr 1fr;gap:10px;}.jn-btn{min-height:168px;}.jn-btn,.jn-link{padding:15px 14px;}.jn-card.jn-link{min-height:170px;}.jn-t{font-size:15.5px;}.jn-d{font-size:11.5px;}.jn-panel-in{padding:0 14px 13px;}}
+  @media(min-width:901px){.jn-btn{min-height:206px;}.jn-card.jn-link{min-height:208px;}}
+  @media(max-width:900px){.jn-grid{grid-template-columns:repeat(2,minmax(0,1fr));}}
+  @media(max-width:780px){.jn{padding:36px 0 40px;}}
+  @media(max-width:560px){.jn-grid{gap:10px;}.jn-card{border-radius:16px;}.jn-btn{min-height:184px;}.jn-btn,.jn-link{padding:14px 14px 12px;}.jn-card.jn-link{min-height:186px;}.jn-num{font-size:14px;margin-bottom:6px;}.jn-t{font-size:17px;line-height:1.2;margin-bottom:6px;}.jn-d{font-size:13px;line-height:1.45;margin-bottom:10px;}.jn-panel-in{padding:0 14px 12px;}}
 
   /* Ô CHẠY CHỮ */
   /* dải chữ khớp đúng bề rộng ảnh phía trên → hai cái thành MỘT khối liền */
@@ -526,7 +539,7 @@ a,button{touch-action:manipulation;}
       "h1"
     ]
   },
-  "dateModified": "2026-12-03T06:56:00+07:00",
+  "dateModified": "2026-12-10T16:00:00+07:00",
   "datePublished": "2026-07-02"
 }
 </script>
@@ -622,8 +635,12 @@ var PM={get:function(k){try{return JSON.parse(localStorage.getItem('pm_'+k));}ca
     <div class="jn-head">
       <span class="kicker">Bắt đầu từ đây</span>
       <div class="jn-q">Bạn đang ở đâu trong hành trình?</div>
+      <div class="jn-sw" role="group" aria-label="Chọn chiều đọc">
+        <button type="button" data-g="jnA" aria-pressed="true" aria-label="Tôi đang tìm hiểu Nam Ban" onclick="jnSwitch(this)"><span class="l">Tôi đang tìm hiểu Nam&nbsp;Ban</span><span class="s" aria-hidden="true">Đang tìm hiểu</span></button>
+        <button type="button" data-g="jnB" aria-pressed="false" aria-label="Tôi đã có đất, có việc ở đây" onclick="jnSwitch(this)"><span class="l">Tôi đã có đất, có việc ở&nbsp;đây</span><span class="s" aria-hidden="true">Đã có đất, có việc</span></button>
+      </div>
     </div>
-    <div class="jn-grid">
+    <div class="jn-grid" id="jnA">
       <div class="jn-card reveal">
         <button class="jn-btn" type="button" onclick="jnToggle(this)" aria-expanded="false">
           <span class="jn-num">01</span>
@@ -671,6 +688,55 @@ var PM={get:function(k){try{return JSON.parse(localStorage.getItem('pm_'+k));}ca
         <span class="jn-num">04</span>
         <span class="jn-t">Sẵn sàng trao đổi</span>
         <span class="jn-d">Một góc nhìn độc lập cho bạn.</span>
+        <span class="jn-go">Trao đổi →</span>
+      </a>
+    </div>
+    <div class="jn-grid" id="jnB" hidden>
+      <div class="jn-card">
+        <button class="jn-btn" type="button" onclick="jnToggle(this)" aria-expanded="false">
+          <span class="jn-num">01</span>
+          <span class="jn-t">Có đất ở đây</span>
+          <span class="jn-d">Bán, giữ, hay để người khác canh tác giúp.</span>
+          <span class="jn-go">Gợi ý đọc <i>›</i></span>
+        </button>
+        <div class="jn-panel"><div class="jn-panel-in">
+          <a href="dat-nam-ban-xuong-gia-ban-hay-giu">Mua đất Nam Ban rồi giá xuống: nên bán hay giữ?</a>
+          <a href="ban-dat-nam-ban">Bán đất Nam Ban: vì sao lô này ra hàng, lô kia nằm mãi</a>
+          <a href="chuan-bi-truoc-khi-ban-dat-nam-ban">Bán đất Nam Ban: cần làm gì trước khi rao?</a>
+          <a href="hop-tac-canh-tac-dat-nam-ban">Hợp tác canh tác đất Nam Ban: cho mượn, cho thuê hay ăn chia?</a>
+        </div></div>
+      </div>
+      <div class="jn-card">
+        <button class="jn-btn" type="button" onclick="jnToggle(this)" aria-expanded="false">
+          <span class="jn-num">02</span>
+          <span class="jn-t">Làm nghề, làm ăn ở đây</span>
+          <span class="jn-d">Thợ, vườn, quán xá, homestay, dịch vụ.</span>
+          <span class="jn-go">Gợi ý đọc <i>›</i></span>
+        </button>
+        <div class="jn-panel"><div class="jn-panel-in">
+          <a href="dat-nam-ban-kinh-doanh-gi">Mua đất Nam Ban kinh doanh gì?</a>
+          <a href="homestay-nam-ban-co-lai-khong">Kinh doanh homestay ở Nam Ban có lãi không?</a>
+          <a href="thue-nguoi-lam-vuon-nam-ban">Thuê người làm vườn ở Nam Ban giá bao nhiêu?</a>
+          <a href="ve-nam-ban-lam-gi">Về Nam Ban làm gì?</a>
+        </div></div>
+      </div>
+      <div class="jn-card">
+        <button class="jn-btn" type="button" onclick="jnToggle(this)" aria-expanded="false">
+          <span class="jn-num">03</span>
+          <span class="jn-t">Làm môi giới</span>
+          <span class="jn-d">Số liệu có nguồn để dùng chung, trích dẫn được.</span>
+          <span class="jn-go">Gợi ý đọc <i>›</i></span>
+        </button>
+        <div class="jn-panel"><div class="jn-panel-in">
+          <a href="namban-index">Giá đất Nam Ban hôm nay: giá rao từng loại đất, đo mỗi tuần</a>
+          <a href="vi-sao-nam-ban-nhieu-giao-dich">Vì sao đất Nam Ban nhiều người mua bán hơn các vùng ven Đà Lạt khác?</a>
+          <a href="khu-nao-o-nam-ban">Khu nào ở Nam Ban? Cách đọc một địa chỉ trước khi đi xem đất</a>
+        </div></div>
+      </div>
+      <a class="jn-card jn-link" href="trao-doi">
+        <span class="jn-num">04</span>
+        <span class="jn-t">Kể cho Panorama</span>
+        <span class="jn-d">Bạn có gì, cần gì, tôi nối với người hợp.</span>
         <span class="jn-go">Trao đổi →</span>
       </a>
     </div>
@@ -841,6 +907,14 @@ var PM={get:function(k){try{return JSON.parse(localStorage.getItem('pm_'+k));}ca
 
 
 <script>
+function jnSwitch(b){
+  document.querySelectorAll('.jn-sw button').forEach(function(x){
+    var on = x === b;
+    x.setAttribute('aria-pressed', on ? 'true' : 'false');
+    var g = document.getElementById(x.getAttribute('data-g'));
+    if(g) g.hidden = !on;
+  });
+}
 function jnToggle(btn){
   var card = btn.closest('.jn-card');
   var open = card.classList.toggle('open');

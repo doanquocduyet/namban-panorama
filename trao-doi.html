@@ -118,11 +118,6 @@
   .L .sign img{width:68px;height:68px;border-radius:50%;object-fit:cover;object-position:50% 16%;flex:none;}
   .L .sign .nm{font-family:'Fraunces',serif;font-style:italic;font-weight:400;font-size:24px;line-height:1.2;color:var(--ink);letter-spacing:0;}
   .L .sign .rl{font-size:10.5px;letter-spacing:.26em;text-transform:uppercase;color:var(--muted);margin-top:6px;}
-  .L .act{margin-top:72px;padding-top:52px;border-top:1px solid var(--line);text-align:center;}
-  .L .lnk{display:inline-flex;align-items:baseline;gap:14px;font-family:'Fraunces',serif;font-weight:400;font-size:28px;color:var(--forest-deep);border-bottom:1px solid var(--forest);padding-bottom:8px;transition:gap .35s ease;}
-  .L .lnk:hover{gap:22px;}
-  .L .alt{margin-top:26px;font-size:13.5px;color:var(--muted);}
-  .L .alt a{color:var(--ink);border-bottom:1px solid var(--line);padding-bottom:1px;}
   .L .facts{display:flex;justify-content:center;margin:64px -120px 0;font-size:10.5px;letter-spacing:.24em;text-transform:uppercase;color:var(--muted);}
   .L .facts span{padding:0 18px;border-left:1px solid var(--line);white-space:nowrap;}
   .L .facts span:first-child{border-left:0;}
@@ -138,10 +133,46 @@
     .L h1{font-size:48px;}
     .L .rule{height:44px;margin:36px auto;}
     .L .letter{font-size:19px;}
-    .L .act{margin-top:56px;padding-top:40px;}
-    .L .lnk{font-size:22px;gap:10px;}
     .L .band{height:300px;margin-top:72px;}
     .L .closing{padding-top:64px;padding-bottom:56px;}
+  }
+
+  /* ═══════════ KHỐI TIN NHẮN MẪU (phiếu "Cửa vào hai chiều", Chú duyệt 10/12/2026) ═══════════
+     Thay dòng "Gửi thẳng một tin qua Zalo" cũ: số điện thoại chỉ còn ở khối này và chân trang. */
+  .L .tk{background:#ece5d7;border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-top:72px;padding:76px 24px;}
+  .L .tk-in{max-width:1000px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,400px);grid-template-areas:". ph" "intro ph" "chips ph" "acts ph" ". ph";grid-template-rows:1fr auto auto auto 1fr;column-gap:clamp(32px,6vw,80px);text-align:left;}
+  .L .tk-intro{grid-area:intro;}
+  .L .tk h2{font-family:'Fraunces',serif;font-weight:400;font-size:clamp(28px,3vw,36px);line-height:1.12;letter-spacing:-.01em;color:var(--ink);text-wrap:balance;margin:0 0 16px;}
+  .L .tk-intro p{font-size:16px;line-height:1.65;color:var(--ink);opacity:.74;}
+  .L .tk-chips{grid-area:chips;display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 24px;}
+  .L .tk-chip{font:400 14px 'Be Vietnam Pro',sans-serif;min-height:40px;padding:0 16px;border:1px solid var(--stone);border-radius:99px;background:transparent;color:var(--ink);cursor:pointer;transition:border-color .2s,color .2s;}
+  .L .tk-chip[aria-pressed="true"]{border-color:var(--clay-text,#9a5b37);color:var(--clay-text,#9a5b37);background:var(--card);}
+  .L .tk-acts{grid-area:acts;}
+  .L .tk-btns{display:flex;flex-wrap:wrap;gap:10px;}
+  .L .tk-btn{font:500 15px 'Be Vietnam Pro',sans-serif;min-height:46px;padding:0 24px;display:inline-flex;align-items:center;justify-content:center;border:1px solid var(--ink);border-radius:99px;background:var(--ink);color:var(--paper);cursor:pointer;}
+  .L .tk-btn.ghost{background:transparent;color:var(--ink);}
+  .L .tk-chip:focus-visible,.L .tk-btn:focus-visible{outline:2px solid var(--clay-text,#9a5b37);outline-offset:2px;}
+  .L .tk-note{font-size:13.5px;line-height:1.6;color:var(--ink);opacity:.74;margin-top:16px;}
+  .L .tk-ph{grid-area:ph;align-self:center;}
+  .L .phone{background:var(--ink);border-radius:36px;padding:12px;}
+  .L .screen{background:var(--paper);border-radius:24px;overflow:hidden;min-height:486px;display:flex;flex-direction:column;}
+  .L .pbar{display:flex;align-items:center;gap:10px;padding:13px 16px;background:var(--card);border-bottom:1px solid var(--line);}
+  .L .pbar img{width:34px;height:34px;border-radius:50%;object-fit:cover;object-position:50% 16%;flex:none;}
+  .L .pbar b{display:block;font-weight:500;font-size:15px;line-height:1.25;color:var(--ink);}
+  .L .pbar small{display:block;font-size:12.5px;color:var(--muted);line-height:1.3;}
+  .L .thread{display:flex;flex-direction:column;gap:12px;padding:16px 14px 18px;}
+  .L .bub{max-width:88%;padding:11px 15px;border-radius:18px;font-size:15px;line-height:1.55;white-space:pre-line;text-wrap:pretty;}
+  .L .bub.me{align-self:flex-end;background:var(--clay-text,#9a5b37);color:#fff;border-bottom-right-radius:6px;}
+  .L .bub.him{align-self:flex-start;background:var(--card);color:var(--ink);border:1px solid var(--line);border-bottom-left-radius:6px;}
+  .L .tk-cap{font-size:12.5px;color:var(--ink);opacity:.74;text-align:center;margin-top:12px;}
+  .L .sheet.s2{padding-top:0;}
+  @media(max-width:880px){.L .tk{margin-top:56px;padding:56px 20px;}}
+  @media(max-width:760px){
+    .L .tk-in{grid-template-columns:minmax(0,1fr);grid-template-areas:"intro" "chips" "ph" "acts";grid-template-rows:auto;}
+    .L .tk-chips{margin:20px 0 26px;}
+    .L .tk-ph{max-width:400px;width:100%;margin:0 auto;}
+    .L .screen{min-height:0;}
+    .L .tk-acts{margin-top:26px;}
   }
 
   /* ═══════════ FOOTER ═══════════ */
@@ -257,7 +288,7 @@
   "inLanguage": "vi",
   "isPartOf": { "@id": "https://nambanpanorama.com/#website" },
   "about": { "@id": "https://nambanpanorama.com/#organization" },
-  "dateModified": "2026-10-04T15:00:00+07:00",
+  "dateModified": "2026-12-10T16:00:00+07:00",
   "datePublished": "2026-07-02"
 }
 </script>
@@ -307,10 +338,45 @@ var PM={get:function(k){try{return JSON.parse(localStorage.getItem('pm_'+k));}ca
     <img src="/images/founder.webp" width="440" height="440" decoding="async" alt="Đoàn Quốc Duyệt ngoài thực địa ở Nam Ban">
     <div><h2 class="nm">Đoàn Quốc Duyệt</h2><p class="rl">Ghi chép tại Nam Ban</p></div>
   </div>
-  <div class="act">
-    <a class="lnk" href="https://zalo.me/0978758788" target="_blank" rel="noopener">Gửi thẳng một tin qua Zalo <span aria-hidden="true">&rarr;</span></a>
-    <p class="alt">hoặc <a href="mailto:nambanpanorama@gmail.com">thư điện tử</a> · <a href="tel:0978758788">0978&nbsp;758&nbsp;788</a></p>
+</div>
+<section class="tk" aria-labelledby="tk-h">
+  <div class="tk-in">
+    <div class="tk-intro">
+      <h2 id="tk-h">Một tin nhắn như thế này là&nbsp;đủ</h2>
+      <p>Người định mua, người đang có đất, người làm nghề ở đây hay người làm môi giới, ai cũng nhắn được. Năm dòng giúp tôi hiểu bạn ngay từ tin&nbsp;đầu.</p>
+    </div>
+    <div class="tk-chips" role="group" aria-label="Chọn người nhắn">
+      <button class="tk-chip" type="button" data-k="song" aria-pressed="true">Định lên sống</button>
+      <button class="tk-chip" type="button" data-k="dat" aria-pressed="false">Có đất</button>
+      <button class="tk-chip" type="button" data-k="nghe" aria-pressed="false">Làm nghề ở đây</button>
+      <button class="tk-chip" type="button" data-k="mg" aria-pressed="false">Môi giới</button>
+    </div>
+    <div class="tk-ph">
+      <div class="phone" role="figure" aria-label="Khung tin nhắn minh họa">
+        <div class="screen">
+          <div class="pbar"><img src="/images/founder.webp" width="440" height="440" loading="lazy" decoding="async" alt=""><span><b>Đoàn Quốc Duyệt</b><small>Nam&nbsp;Ban Panorama</small></span></div>
+          <div class="thread">
+<div class="bub me pm-selectable" id="tk-msg">Tôi là: Hưng, làm thiết kế ở Sài Gòn
+Tôi quan tâm: lên Nam Ban sống trong hai năm tới
+Tôi đang cần: biết khu nào hợp nhà có con nhỏ
+Tôi có thể chia sẻ: kinh nghiệm làm việc từ xa
+Tôi mong nhận được: gặp vài người đã lên trước</div>
+<div class="bub him" id="tk-rep">Cảm ơn Hưng. Có vài gia đình đã lên trước, để tôi hỏi họ trước rồi giới thiệu. Có số Index mới tôi gửi luôn.</div>
+          </div>
+        </div>
+      </div>
+      <p class="tk-cap">Tin nhắn minh họa, tên là giả&nbsp;định</p>
+    </div>
+    <div class="tk-acts">
+      <div class="tk-btns">
+        <button class="tk-btn" type="button" id="tk-copy">Chép năm dòng</button>
+        <a class="tk-btn ghost" href="https://zalo.me/0978758788" target="_blank" rel="noopener">Mở Zalo</a>
+      </div>
+      <p class="tk-note pm-selectable">Zalo 0978&nbsp;758&nbsp;788. Tôi chỉ giới thiệu khi cả hai bên đồng ý, và không đưa số điện thoại hay giấy tờ của ai cho người khác khi chưa được&nbsp;phép.</p>
+    </div>
   </div>
+</section>
+<div class="sheet s2">
   <p class="facts"><span>Hơn 190 trang ghi chép</span><span>Giá đất đo mỗi tuần</span><span>Ảnh chụp tại chỗ</span></p>
 </div>
 <figure class="band"><img loading="lazy" decoding="async" src="/images/doi-ca-phe-suong-nam-ban.webp" width="1600" height="900" alt="Sương sớm trên đồi cà phê ở Nam Ban"></figure>
@@ -332,6 +398,40 @@ function toggleMenu(){
   document.body.style.overflow=open?'hidden':'';
 }
 document.addEventListener('keydown',function(e){if(e.key==='Escape'){var m=document.getElementById('mobileMenu');if(m&&m.classList.contains('open'))toggleMenu();}});
+/* Khối tin nhắn mẫu: chip đổi hai bong bóng, nút chép năm dòng. Không lưu, không gửi gì đi. */
+(function(){
+  var D={
+    song:['Tôi là: Hưng, làm thiết kế ở Sài Gòn\nTôi quan tâm: lên Nam Ban sống trong hai năm tới\nTôi đang cần: biết khu nào hợp nhà có con nhỏ\nTôi có thể chia sẻ: kinh nghiệm làm việc từ xa\nTôi mong nhận được: gặp vài người đã lên trước','Cảm ơn Hưng. Có vài gia đình đã lên trước, để tôi hỏi họ trước rồi giới thiệu. Có số Index mới tôi gửi luôn.'],
+    dat:['Tôi là: chị Lan, có 2.000 m² vườn cà phê ở Mê Linh\nTôi quan tâm: giữ đất nhưng không ở gần\nTôi đang cần: người chăm vườn đáng tin\nTôi có thể chia sẻ: kinh nghiệm trồng cà phê\nTôi mong nhận được: biết lô mình đang ở mức giá rao nào','Cảm ơn chị Lan. Giá rao nhóm đất trên 1.000 m² tôi gửi chị kèm cách đọc. Người chăm vườn thì tôi hỏi vài người quen rồi báo lại.'],
+    nghe:['Tôi là: anh Tâm, thợ xây ở Đông Thanh\nTôi quan tâm: nhận làm nhà nhỏ, nhà gỗ\nTôi đang cần: khách mới lên cần người làm\nTôi có thể chia sẻ: đất nào dễ làm móng, đường nào xe tải vào được\nTôi mong nhận được: được giới thiệu với người vừa mua đất','Cảm ơn anh Tâm. Có người mới mua đất hỏi thợ, tôi hỏi họ trước rồi gửi số anh nếu họ đồng ý.'],
+    mg:['Tôi là: Phong, môi giới đất ở Lâm Đồng\nTôi quan tâm: số giá có nguồn để nói với khách\nTôi đang cần: hiểu từng khu kỹ hơn\nTôi có thể chia sẻ: tin rao và giá chốt tôi gặp\nTôi mong nhận được: số Index mới mỗi tháng','Cảm ơn Phong. Index mới tôi gửi mỗi kỳ. Giá chốt bạn gặp mà kiểm được, tôi ghi tên bạn bên cạnh nếu bạn muốn.']
+  };
+  var msg=document.getElementById('tk-msg'),rep=document.getElementById('tk-rep'),cp=document.getElementById('tk-copy');
+  if(!msg||!rep||!cp)return;
+  var chips=document.querySelectorAll('.tk-chip'),th=msg.parentNode,cur='song';
+  /* giữ khung chat cao bằng cặp tin dài nhất để đổi chip không làm trang nhảy */
+  function fit(){
+    th.style.minHeight='';var m=0;
+    for(var k in D){msg.textContent=D[k][0];rep.textContent=D[k][1];m=Math.max(m,th.offsetHeight);}
+    msg.textContent=D[cur][0];rep.textContent=D[cur][1];th.style.minHeight=m+'px';
+  }
+  fit();var rt;window.addEventListener('resize',function(){clearTimeout(rt);rt=setTimeout(fit,150);});
+  if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);
+  chips.forEach(function(c){c.addEventListener('click',function(){
+    cur=c.getAttribute('data-k');
+    var k=c.getAttribute('data-k');if(!D[k])return;
+    msg.textContent=D[k][0];rep.textContent=D[k][1];
+    chips.forEach(function(x){x.setAttribute('aria-pressed',x===c?'true':'false');});
+  });});
+  var T='Tôi là: …\nTôi quan tâm: …\nTôi đang cần: …\nTôi có thể chia sẻ: …\nTôi mong nhận được: …',tm;
+  function label(t){cp.textContent=t;clearTimeout(tm);tm=setTimeout(function(){cp.textContent='Chép năm dòng';},2600);}
+  function pick(){try{var r=document.createRange();r.selectNodeContents(msg);var s=window.getSelection();s.removeAllRanges();s.addRange(r);}catch(e){}label('Đã bôi đen, giữ để chép');}
+  cp.addEventListener('click',function(){
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(T).then(function(){label('Đã chép, dán vào Zalo');},pick);
+    }else{pick();}
+  });
+})();
 </script>
 <script defer src="/_vercel/insights/script.js"></script>
 <script defer src="/panorama-utils.js"></script>
