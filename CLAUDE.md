@@ -1904,7 +1904,7 @@ chép · Giá đất đo mỗi tuần · Ảnh chụp tại chỗ" — số tran
 **CỬA VÀO HAI CHIỀU (phiếu ô content, Chú duyệt 10/12/2026; mục tiêu 50 người thật biết và tin Chú, không phải lượt xem).**
 (1) `/trao-doi`: dòng "Gửi thẳng một tin qua Zalo →" + "hoặc thư điện tử · SĐT" đã THAY bằng khối tin nhắn mẫu (giữa ký tên và dòng ba
 sự thật, nền `#ece5d7` như khối Cộng đồng trang chủ): H2 "Một tin nhắn như thế này là đủ", 4 chip `aria-pressed` (Định lên sống · Có đất
-· Làm nghề ở đây · Môi giới) đổi hai bong bóng trong khung điện thoại CSS, nút "Chép năm dòng" (chép đúng 5 dòng "Tôi là: …"…; bị chặn
+· Làm nghề ở đây · Môi giới) đổi hai bong bóng trong khung điện thoại CSS, thanh trên khung chỉ ghi "Nam Ban Panorama" + ảnh `nam-ban-panorama-chat-avatar.webp` (Chú đổi 10/12, bỏ tên), nút "Chép năm dòng" (chép đúng 5 dòng "Tôi là: …"…; bị chặn
 clipboard thì bôi đen bong bóng), "Mở Zalo", dòng nhỏ "Zalo 0978 758 788. Tôi chỉ giới thiệu khi cả hai bên đồng ý…". SĐT chỉ còn ở khối này
 và chân trang; email ở chân trang. Bong bóng + dòng nhỏ có `.pm-selectable` (lớp chặn copy chừa ra). Khung chat giữ cao bằng cặp tin dài nhất
 (JS `fit()`) để đổi chip không nhảy trang. Không form, không lưu gì. `/en/trao-doi` chưa đổi (phiếu chỉ áp `/` và `/trao-doi`).
