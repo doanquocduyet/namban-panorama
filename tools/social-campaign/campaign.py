@@ -208,6 +208,77 @@ CARDS = {
                  "Tính tới tháng 12/2026"),
 }
 
+
+# BÀI VUI (Chú duyệt 10/12/2026: "chọn cả 4 phong cách A, B, C, D", thay khoảng 1/3 lịch; tỉ lệ thử 35 % hài đời thường ·
+# 30 % ảnh + câu thông minh · 20 % bình chọn · 15 % hài về bất động sản). Ba cấp: đọc xong mỉm cười → muốn gửi bạn → nhớ tới
+# Panorama. Hài có quan sát thật, không chọc ai, câu chốt về bất động sản luôn nghiêng về phía cẩn thận. Câu hỏi là hỏi thật,
+# KHÔNG bảo người đọc "bình luận A/B" (Meta tính là vote baiting).
+# style A: câu ngắn trên nền giấy · B: ảnh thật + một câu · C: chọn A hay B (hai ảnh) · D: người phố – người Nam Ban.
+FUN = {
+    "2026-12-16": dict(style="A", label="Nam Ban nói nhỏ", nhom="Hài đời thường",
+        lines=["Tháng này ở Nam Ban,", "gặp nhau buổi sáng", "không ai hỏi “ăn sáng chưa”.", "<em>Hỏi: “hái xong chưa?”</em>"],
+        text="Mùa cà phê thì câu chào cũng đổi theo mùa.\nNhà mình hái xong chưa?", extra="#CaPhe"),
+    "2026-12-17": dict(style="A", label="Chuyện đi xem đất", nhom="Hài bất động sản",
+        lines=["Đi xem đất có ba lúc.", "Trước khi đi: xem&nbsp;cho&nbsp;biết&nbsp;thôi.", "Đứng trên lô: view&nbsp;này&nbsp;bỏ&nbsp;thì&nbsp;tiếc.",
+               "<em>Lúc về: ủa, quên hỏi sổ.</em>"],
+        text="Ai từng đi xem đất chắc thấy mình trong này.\nCâu hỏi rẻ nhất khi mua đất là “sổ đâu anh?”. Câu đắt nhất là câu "
+             "mình quên hỏi.", extra="#MuaDat"),
+    "2026-12-21": dict(style="C", label="Chọn đi", nhom="Bình chọn", q="Sáng sớm ở Nam Ban,<br>bạn chọn cái nào?",
+        a=("bien-may-dong-thanh-nam-ban", "Dậy sớm săn mây ở Đông&nbsp;Thanh"),
+        b=("quan-ca-phe-trong-nam-ban", "Ngủ thêm, rồi cà phê trong&nbsp;vườn"),
+        text="Sáng sớm ở Nam Ban, bạn chọn cái nào: dậy sớm săn mây ở Đông Thanh, hay ngủ thêm chút rồi pha cà phê ngồi "
+             "ngoài vườn?", extra="#BienMay"),
+    "2026-12-22": dict(style="B", label="Nam Ban nói nhỏ", nhom="Ảnh + câu", photo="doi-ca-phe-suong-nam-ban",
+        line="Ở Nam Ban, sương dậy<br><em>còn sớm hơn người.</em>",
+        text="Bạn dậy sớm cỡ nào cũng chưa sớm bằng sương trên đồi cà phê Nam Ban.", extra="#CaPhe"),
+    "2026-12-30": dict(style="B", label="Nam Ban nói nhỏ", nhom="Hài đời thường", photo="ho-tron-nam-ban-toan-canh-flycam",
+        line="Người Nam Ban chỉ&nbsp;đường<br>không nói số&nbsp;nhà.<br><em>Chỉ nói: qua chợ, tới cái hồ tròn, rồi hỏi tiếp.</em>",
+        text="Lên Nam Ban mà lạc thì cứ hỏi. Ai cũng chỉ, chỉ là chỉ bằng chợ, bằng hồ, bằng cây xăng, ít ai nói số nhà.\n"
+             "Trong ảnh là hồ Tròn, giữa trung tâm Nam Ban.", extra="#HoTron"),
+    "2027-01-04": dict(style="D", label="Người phố · người Nam Ban", nhom="Hài đời thường",
+        rows=[("Mạng mấy G?", "Nước giếng hay nước máy?"), ("Cuối tuần đi đâu?", "Nắng thế này, phơi cà phê chưa?"),
+              ("Đường có xa không?", "Mấy con dốc?"), ("Hoa mua ở đâu?", "Xin cành ở hàng rào nhà bên.")],
+        text="Ở phố, câu hỏi là mạng mấy G. Lên đây một thời gian, câu hỏi thành nước giếng hay nước máy.\n"
+             "Bạn đang hỏi câu ở cột nào?", extra="#SongChamLai"),
+    "2027-01-11": dict(style="B", label="Nam Ban nói nhỏ", nhom="Ảnh + câu", photo="thung-lung-nam-ban-nha-kinh-nhin-tu-tren-cao",
+        line="Nhìn từ trên cao mới biết:<br><em>ở Nam Ban, nhà kính cũng có view.</em>",
+        text="Thung lũng Nam Ban nhìn từ trên cao: vườn, nhà kính và nhà dân xen nhau tới tận chân núi.", extra="#LamDong"),
+    "2027-01-13": dict(style="C", label="Chọn đi", nhom="Bình chọn", q="Một buổi sáng ở Nam Ban,<br>bạn chọn cái nào?",
+        a=("deo-ta-nung", "Chạy xe qua đèo Tà&nbsp;Nung"), b=("bua-trua-ngoai-troi-nhin-thung-lung-nam-ban", "Ngồi cà phê ngắm thung&nbsp;lũng"),
+        text="Một buổi sáng ở Nam Ban: chạy xe qua đèo Tà Nung, hay ngồi cà phê ngắm thung lũng?", extra="#DeoTaNung"),
+    "2027-01-14": dict(style="A", label="Chuyện đi xem đất", nhom="Hài đời thường",
+        lines=["Định đi xem một lô đất.", "Về nhà biết thêm năm con đường,", "ba quán cà phê", "<em>và hai chủ đất.</em>"],
+        text="Đi xem đất ở Nam Ban hiếm khi chỉ xem đúng một lô. Đi một buổi là thuộc thêm cả một vùng.", extra="#MuaDat"),
+    "2027-01-19": dict(style="B", label="Nam Ban nói nhỏ", nhom="Ảnh + câu", photo="canh-ca-phe-qua-xanh-nam-ban",
+        line="Trái cà phê không vội.<br><em>Ở lâu với vườn, người cũng bớt vội.</em>",
+        text="Từ trái xanh tới lúc chín đỏ mất nhiều tháng. Mùa tới của vườn là mùa hoa cà phê, khoảng tháng 2 tới tháng 4.",
+        extra="#CaPhe"),
+    "2027-01-21": dict(style="B", label="Nam Ban nói nhỏ", nhom="Ảnh + câu", photo="thung-lung-nam-ban-may-trang-troi-xanh",
+        line="Nam Ban cách Đà Lạt chừng 25&nbsp;km mà đi mất 45&nbsp;phút.<br><em>Không phải đường xa, là đèo Tà Nung muốn giữ người ta ngắm thêm.</em>",
+        text="Ai đi đèo Tà Nung rồi sẽ hiểu vì sao 25 km mà chẳng ai muốn chạy nhanh.", extra="#DeoTaNung"),
+    "2027-01-22": dict(style="B", label="Nam Ban nói nhỏ", nhom="Hài đời thường", photo="ga-tha-vuon-dat-do-nam-ban",
+        line="Ở Nam Ban, báo thức không phải điện thoại.<br><em>Là gà nhà bên.</em>",
+        text="Mà gà thì không có nút báo lại.", extra="#SongChamLai"),
+    "2027-01-26": dict(style="A", label="Nam Ban nói nhỏ", nhom="Hài đời thường",
+        lines=["Ở Nam Ban có Ba&nbsp;Đình,", "Hoàn&nbsp;Kiếm, Đống&nbsp;Đa, Thăng&nbsp;Long.", "Người Hà Nội lên chơi",
+               "<em>hay phải đọc tên khu&nbsp;phố hai&nbsp;lần.</em>"],
+        text="Có lý do cả: năm 1976, các đoàn thanh niên Hà Nội lên đây mở đất, mang theo tên phố quê nhà.", extra="#HaNoi"),
+    "2027-01-28": dict(style="C", label="Chọn đi", nhom="Bình chọn", q="Một lô đất ở Nam Ban,<br>bạn chọn bên nào?",
+        a=("dat-doi-ven-rung-nam-ban", "View thung lũng, nhưng đường&nbsp;đất"),
+        b=("duong-be-tong-moi-giua-doi-nam-ban", "Đường bê tông, nhưng không&nbsp;view"),
+        text="Một lô đất ở Nam Ban: view thung lũng mà đường đất, hay đường bê tông mà không có view?\n"
+             "Câu này không có đáp án đúng cho mọi người. Bạn sẽ chọn bên nào, vì sao?", extra="#MuaDat"),
+    "2027-01-31": dict(style="A", label="Chuyện đi xem đất", nhom="Hài bất động sản",
+        lines=["Người mới hỏi:", "bao giờ đất tăng giá?", "Người đi lâu hỏi:",
+               "<em>ba năm nữa chưa tăng thì mình có ở&nbsp;được&nbsp;không?</em>"],
+        text="Mua đất để ở được, sống được, thì chuyện giá lên chậm hay nhanh bớt đáng lo hơn.", extra="#MuaDat"),
+    "2027-02-03": dict(style="B", label="Chuyện đi xem đất", nhom="Ảnh + câu", photo="thua-dat-rao-giu-nam-ban",
+        line="Đất có thể rất đẹp.<br><em>Nhưng giấy tờ mới là thứ cần đọc kỹ.</em>",
+        text="Ngắm view thì nhanh, đọc giấy tờ thì lâu. Phần lâu mới là phần đáng làm kỹ.", extra="#MuaDat"),
+}
+PLAN = [(r[0], "vui", r[0], FUN[r[0]]["text"], FUN[r[0]]["extra"], None) if r[0] in FUN else r for r in PLAN]
+assert sum(1 for r in PLAN if r[1] == "vui") == len(FUN), "ngày bài vui không khớp lịch"
+
 IMG_DIR = os.path.join(ROOT, "images", "social")
 VID_DIR = os.path.join(ROOT, "video", "social")
 
@@ -227,6 +298,9 @@ def entries():
              "priority": 3, "message": message(text, extra), "threads": text}
         if kind == "the":
             e["image"] = "/images/social/%s-the-%s.jpg" % (tag(day), src)
+        elif kind == "vui":
+            e["image"] = "/images/social/%s-vui.jpg" % tag(day)
+            e["style"] = FUN[day]["style"]
         elif kind == "video":
             e["image"] = "/images/social/%s-%s.jpg" % (tag(day), src[0])
             e["video"] = "/video/social/%s.mp4" % tag(day)
@@ -355,6 +429,53 @@ h1{font-family:'Fraunces',serif;font-weight:300;font-size:calc(100px*var(--s));l
 </body></html>""" % ("list" if len(rows) > 3 else "", kick, title, rws, foot)
 
 
+def fun_html(day):
+    f = FUN[day]
+    img = lambda n: "file://" + os.path.join(ROOT, "images", n + ".webp")
+    head = """<!doctype html><html lang="vi"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;1,9..144,300&family=Be+Vietnam+Pro:wght@400;500;600&display=block" rel="stylesheet">
+<style>*{margin:0;padding:0;box-sizing:border-box}html,body{width:1080px;height:1350px;overflow:hidden;font-family:'Be Vietnam Pro',sans-serif;color:#1a1815}
+.lab{font-size:24px;letter-spacing:.28em;text-transform:uppercase;color:#9a5b37;font-weight:500}
+.brand{font-family:Fraunces,serif;font-size:28px;letter-spacing:.06em;white-space:nowrap}
+em{font-style:italic;color:#2f4034}p{text-wrap:balance}
+</style></head>"""
+    if f["style"] == "A":
+        ls = "".join("<p>%s</p>" % x for x in f["lines"])
+        body = ("""<body style="background:#f1ece2;padding:110px 100px 90px;display:flex;flex-direction:column">
+<div class="lab">%s</div><div style="margin:auto 0;font-family:Fraunces,serif;font-weight:300;font-size:70px;line-height:1.2;letter-spacing:-.01em">%s</div>
+<div style="display:flex;justify-content:space-between;align-items:flex-end;border-top:1.5px solid #1a1815;padding-top:26px">
+<span style="font-size:24px;color:#6e6759">Hiểu vùng đất trước khi hiểu giá đất</span><span class="brand">Nam Ban Panorama</span></div></body>"""
+                % (f["label"], ls))
+    elif f["style"] == "B":
+        body = ("""<body style="background:#faf6ee;display:flex;flex-direction:column">
+<div style="height:820px;background:url(%s) center/cover"></div>
+<div style="flex:1;padding:54px 80px 56px;display:flex;flex-direction:column">
+<p style="font-family:Fraunces,serif;font-weight:300;font-size:50px;line-height:1.22">%s</p>
+<div style="margin-top:auto;display:flex;justify-content:space-between"><span class="lab" style="font-size:20px">%s</span>
+<span class="brand" style="font-size:24px">Nam Ban Panorama</span></div></div></body>""" % (img(f["photo"]), f["line"], f["label"]))
+    elif f["style"] == "C":
+        opt = lambda k, o: ("""<div style="display:flex;flex-direction:column;min-width:0"><div style="flex:1;border-radius:14px;
+background:url(%s) center/cover"></div><div style="font-size:34px;line-height:1.3;margin-top:20px"><b style="font-family:Fraunces,serif;
+font-weight:400;font-size:52px;color:#e0a07a;margin-right:12px">%s</b>%s</div></div>""" % (img(o[0]), k, o[1]))
+        body = ("""<body style="background:#1e2a20;color:#f1ece2;padding:80px 64px 64px;display:flex;flex-direction:column">
+<div class="lab" style="color:#e0a07a">%s</div>
+<p style="font-family:Fraunces,serif;font-weight:300;font-size:64px;line-height:1.1;margin-top:20px">%s</p>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:48px;flex:1">%s%s</div>
+<div style="display:flex;justify-content:flex-end;margin-top:36px"><span class="brand" style="font-size:24px">Nam Ban Panorama</span></div></body>"""
+                % (f["label"], f["q"], opt("A", f["a"]), opt("B", f["b"])))
+    else:
+        cell = ("padding:44px %s 44px %s;border-bottom:1px solid #d8cfbd;font-family:Fraunces,serif;font-size:54px;line-height:1.15")
+        rows = "".join("""<div style="%s;font-weight:300">%s</div><div style="%s;font-weight:400;color:#2f4034;border-left:1px solid #d8cfbd">%s</div>"""
+                       % (cell % ("30px", "0"), a, cell % ("0", "30px"), b) for a, b in f["rows"])
+        body = ("""<body style="background:#f1ece2;padding:100px 80px 80px;display:flex;flex-direction:column">
+<div class="lab">%s</div><div style="display:grid;grid-template-columns:1fr 1fr;margin-top:56px;border-top:1.5px solid #1a1815">
+<div style="padding:26px 30px 0 0;font-size:26px;color:#6e6759;letter-spacing:.12em;text-transform:uppercase">Người phố hỏi</div>
+<div style="padding:26px 0 0 30px;font-size:26px;color:#2f4034;letter-spacing:.12em;text-transform:uppercase;border-left:1px solid #d8cfbd">Người Nam Ban hỏi</div>
+%s</div><div style="margin-top:auto;display:flex;justify-content:flex-end"><span class="brand">Nam Ban Panorama</span></div></body>"""
+                % (f["label"], rows))
+    return head + body + "</html>"
+
+
 def render_cards(todo):
     """Vẽ thẻ số bằng Chromium (Playwright). Font Google tải qua Node; máy không ra mạng được thì đặt biến
     FONT_ROUTE trỏ tới một module route font cục bộ (xem tools/brief-zalo)."""
@@ -362,9 +483,9 @@ def render_cards(todo):
     d = tempfile.mkdtemp()
     jobs = []
     for key, dst in todo:
-        h = os.path.join(d, key + ".html")
+        h = os.path.join(d, key.replace(":", "-") + ".html")
         with open(h, "w", encoding="utf-8") as fh:
-            fh.write(card_html(key))
+            fh.write(fun_html(key[4:]) if key.startswith("vui:") else card_html(key))
         jobs.append([h, dst])
     js = os.path.join(d, "r.js")
     with open(js, "w") as fh:
@@ -373,7 +494,7 @@ def render_cards(todo):
 for(const [h,o] of jobs){await p.goto('file://'+h,{waitUntil:'networkidle'});await p.evaluate(()=>document.fonts.ready);
 const ok=await p.evaluate(()=>document.fonts.check('30px Fraunces'));if(!ok){console.error('THIẾU FONT',h);process.exit(2)}
 const of=await p.evaluate(()=>document.body.scrollHeight>1350);if(of){console.error('TRÀN',h);process.exit(3)}
-await p.screenshot({path:o+'.png'});}
+await p.waitForTimeout(200);await p.screenshot({path:o+'.png'});}
 await b.close();})();""" % json.dumps(jobs))
     env = dict(os.environ)
     env.setdefault("NODE_PATH", subprocess.run(["npm", "root", "-g"], capture_output=True, text=True).stdout.strip())
@@ -393,6 +514,10 @@ def assets(force=False):
             dst = os.path.join(IMG_DIR, "%s-the-%s.jpg" % (tag(day), src))
             if force or not os.path.exists(dst):
                 cards.append((src, dst))
+        elif kind == "vui":
+            dst = os.path.join(IMG_DIR, "%s-vui.jpg" % tag(day))
+            if force or not os.path.exists(dst):
+                cards.append(("vui:" + day, dst))
         elif kind == "video":
             dst = os.path.join(VID_DIR, "%s.mp4" % tag(day))
             cov = os.path.join(IMG_DIR, "%s-%s.jpg" % (tag(day), src[0]))
