@@ -5566,7 +5566,7 @@
    }
   },
   "nam-ban-panorama-chat-avatar.webp": {
-   "kb": 7,
+   "kb": 10,
    "dims": [
     192,
     192
@@ -5574,6 +5574,9 @@
    "used_in": {
     "trao-doi.html": [
      "display"
+    ],
+    "image-sitemap.xml": [
+     "ref"
     ]
    }
   },
