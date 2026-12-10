@@ -110,6 +110,18 @@ bộ tự chọn bỏ qua · tin xã: đăng tin này không chặn tin khác, t
 câu mở bằng chữ thường, giá/m² ở trang không LIVE, mốc "tính tới / giá … ngày" cũ hơn 120 ngày · Threads có tựa, không cắt mất ý đã hứa ("bốn điểm")
 · câu mồi Index không đưa số "tin còn đang rao" (đang lẫn tin cũ, chờ Chú), từ kỳ 2027 dùng ảnh không in năm. Xem trước bằng `python3 tools/social_auto.py [YYYY-MM-DD]`. Luật "thêm mục `priority: 0`
 trong cùng commit" ở trên **không còn bắt buộc** (tin ≤ 14 ngày tự vào); vẫn viết tay khi muốn câu mồi riêng hoặc tin gấp (`now`).
+**CHIẾN DỊCH MẠNG XÃ HỘI 60 NGÀY 11/12/2026 – 8/2/2027 (Chú giao 10/12/2026: "nghiên cứu và làm tất cả mọi cách để fb được viral,
+chiến dịch 60 ngày, lâu lâu đăng xen kẽ"; Chú gật quán cà phê/món ăn và loạt "Nam Ban xưa và nay" bằng ảnh cũ của Chú).** Facebook là
+kênh riêng, không chỉ đăng lại bài web. Lịch ở `tools/social-campaign/campaign.py` (PLAN + CARDS): 49 bài `camp: true` trong hàng đợi
+(ảnh · câu hỏi thật cho cộng đồng · đời sống · 8 thẻ số 1080×1350 · 8 video dọc 9:16 từ ảnh), chữ ngắn, không link trên bài (thẻ số có link
+nguồn ở comment); 11 ngày trống = ngày bài web tự chọn chen vào (trong khoảng chiến dịch nhịp bài web nới còn 3 ngày). Mỗi kênh tối đa
+một bài/ngày, bài chiến dịch trễ quá 1 ngày thì bỏ. Ảnh chỉ dùng tấm đã biết chụp ở đâu; dữ kiện chỉ lấy từ bài đã kiểm; KHÔNG xin
+like/share/tag (Meta hạ phân phối "engagement bait"), chỉ hỏi câu thật. Ảnh mạng xã hội là JPEG ở `images/social/` (Instagram không nhận
+webp), video ở `video/social/` (Facebook `/videos` → Reels; Instagram REELS; Threads VIDEO; lỗi thì tự lùi về ảnh bìa). Sửa lịch: sửa PLAN →
+`campaign.py assets` (cần Pillow, ffmpeg, Playwright; máy không tải được font thì đặt `FONT_ROUTE`) → `campaign.py queue` (mục đã lên một
+kênh thì không đổi chữ). Số đo: `tools/social-stats.py` + workflow `social-stats.yml` mỗi thứ Hai ghi `docs/social-stats.md`.
+Không xoá bài cũ trên Trang (xoá không làm tăng tiếp cận). Phần chỉ Chú làm được: chia sẻ về trang cá nhân + vào nhóm Lâm Hà/Đà Lạt,
+trả lời bình luận trong giờ đầu, gửi ảnh cũ cho loạt "xưa và nay".
 **THEO DÕI NGUỒN TIN LIÊN TỤC (Chú giao 2/12/2026: "cập nhật liên tục tất cả cho web theo các link này" — cổng xã, trang du lịch 360 của xã, namban.vn).**
 `tools/source-watch.py` + workflow `source-watch.yml` (mỗi ngày, không tốn token): đọc trang danh sách, tin mới lưu vào `tools/source-watch/inbox/`
 (không lên web). **Cổng xã và mọi trang `*.lamdong.gov.vn` (IP 14.225.40.38) chặn máy ở nước ngoài** — cả máy GitHub lẫn phiên Claude đều

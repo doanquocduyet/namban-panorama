@@ -40,6 +40,12 @@ VN = datetime.timezone(datetime.timedelta(hours=7))
 FIELDS = ("posted", "posted_ig", "posted_threads")
 
 GAP_DAYS = 5          # một bài mỗi 5 ngày (Chú chốt 26/11/2026)
+# CHIẾN DỊCH 60 NGÀY (Chú giao 10/12/2026: "nghiên cứu và làm tất cả mọi cách để fb được viral, chiến dịch 60 ngày,
+# lâu lâu đăng xen kẽ"). Mục `camp: true` trong hàng đợi = bài riêng cho mạng xã hội (ảnh, câu hỏi, thẻ số, video),
+# KHÔNG dẫn về web, có `date` cố định. Mỗi kênh tối đa một bài/ngày; mục chiến dịch đi trước bài web; trễ quá
+# CAMP_LATE ngày thì bỏ, không dồn. Nhịp 5 ngày của bài web không tính bài chiến dịch, nên ngày trống của lịch
+# chiến dịch là ngày bài web chen vào. Lịch + ảnh: data/fb-queue.json (mục `camp`), thẻ số ở images/social/.
+CAMP_LATE = 1
 NEWS_DAYS = 14        # tin xã cũ hơn thì không còn là "tin"
 EVENT_DAYS = 3        # tin mời/dự báo/sự kiện ("mấy hôm này", "dự báo"…) chỉ đăng trong 3 ngày sau ngày cuối
 STALE_DAYS = 120      # câu mồi có mốc "tính tới / giá … ngày d/m/yyyy" cũ hơn thì không tự đăng
@@ -119,8 +125,8 @@ def posted_on(p, field):
     return _vn_date(p.get(field + "_at")) or _vn_date(p.get("date"))
 
 
-def last_post(queue, field):
-    ds = [d for d in (posted_on(p, field) for p in queue) if d]
+def last_post(queue, field, camp=True):
+    ds = [d for d in (posted_on(p, field) for p in queue if camp or not p.get("camp")) if d]
     return max(ds) if ds else None
 
 
@@ -526,24 +532,37 @@ def pick(queue, field, force=False, ok=lambda p: True, today=None):
     recent = {p.get("slug") for p in queue if posted_on(p, field)
               and (today - posted_on(p, field)).days < 2 * GAP_DAYS}
     catch = [p for p in queue if not p.get(field) and other_day(p)
-             and (today - other_day(p)).days <= GAP_DAYS
-             and ("-tin-" in str(p.get("key") or "") or p.get("slug") not in recent)]
+             and (today - other_day(p)).days <= (CAMP_LATE if p.get("camp") else GAP_DAYS)
+             and (p.get("camp") or "-tin-" in str(p.get("key") or "") or p.get("slug") not in recent)]
     if catch:
         p = sorted(catch, key=other_day)[0]
         return p, "bắt kịp: /%s đã lên kênh khác ngày %s" % (p.get("slug"), other_day(p))
 
     t = today.isoformat()
     # mục tự chọn của kênh khác chỉ sang kênh này qua đường bắt kịp (≤ GAP_DAYS); quá hạn thì bỏ, không đăng bù
-    due = sorted([p for p in queue if not p.get(field) and not p.get("auto") and str(p.get("date") or "9999") <= t],
+    due = sorted([p for p in queue if not p.get(field) and not p.get("auto") and not p.get("camp")
+                  and str(p.get("date") or "9999") <= t],
                  key=lambda p: (p.get("priority", 5), str(p.get("date") or "9999")))
     urgent = [p for p in due if p.get("now")]
     if urgent:
         return urgent[0], "mục gấp (`now: true`)"
 
-    last = last_post(queue, field)
-    if not force and last and (today - last).days < GAP_DAYS:
-        return None, ("chưa tới lượt: kênh này đăng lần cuối %s, nhịp %d ngày → lượt tới %s"
-                      % (last, GAP_DAYS, last + datetime.timedelta(days=GAP_DAYS)))
+    if not force and last_post(queue, field) == today:
+        return None, "kênh này đã đăng một bài hôm nay — mỗi ngày một bài"
+    y = (today - datetime.timedelta(days=CAMP_LATE)).isoformat()
+    camp = sorted([p for p in queue if p.get("camp") and not p.get(field) and y <= str(p.get("date") or "") <= t],
+                  key=lambda p: str(p.get("date")), reverse=True)
+    if camp:
+        return camp[0], "chiến dịch: bài ngày %s (%s)" % (camp[0]["date"], camp[0].get("kind", ""))
+    if not force and any(p.get("camp") and str(p.get("date")) == t for p in queue):
+        return None, "hôm nay là ngày của bài chiến dịch (đã đăng hoặc đang chờ kênh khác) — không chen bài web"
+    last = last_post(queue, field, camp=False)
+    # trong khoảng chiến dịch, bài web chỉ chen vào ngày trống của lịch → nới nhịp còn 3 ngày cho khỏi lỡ ngày trống
+    span = [str(p.get("date")) for p in queue if p.get("camp")]
+    gap = 3 if span and min(span) <= t <= max(span) else GAP_DAYS
+    if not force and last and (today - last).days < gap:
+        return None, ("chưa tới lượt: kênh này đăng bài web lần cuối %s, nhịp %d ngày → lượt tới %s"
+                      % (last, gap, last + datetime.timedelta(days=gap)))
     lead = "bấm chạy tay, bỏ qua nhịp — " if force else ""
     if due:
         return due[0], lead + "mục viết tay trong hàng đợi (ưu tiên %s)" % due[0].get("priority", 5)

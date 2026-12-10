@@ -227,6 +227,19 @@ def pick_image(post):
     return SITE + rel, rel
 
 
+def pick_video(post):
+    """Video dọc của mục chiến dịch (`video`: đường dẫn trong repo, vd /video/social/x.mp4). Trả url tuyệt đối hoặc None.
+    Facebook từ 2025 đăng mọi video thành Reels; Instagram đăng dạng REELS; Threads dạng VIDEO."""
+    rel = (post.get("video") or "").strip()
+    if not rel:
+        return None
+    rel = "/" + rel.replace(SITE, "").lstrip("/")
+    if not os.path.exists(os.path.join(ROOT, rel.lstrip("/"))):
+        print("CẢNH BÁO: video không có trong repo: %s — đăng ảnh thay." % rel)
+        return None
+    return SITE + rel
+
+
 def _grab_module():
     """Nạp `scripts/gen_audio_edge.py` làm module rời, không chạy phần main."""
     path = os.path.join(ROOT, "scripts", "gen_audio_edge.py")
@@ -476,6 +489,7 @@ def main():
         return 1
 
     img, note = pick_image(post)
+    vid = pick_video(post)
 
     if dry:
         print("=== CHẠY KHÔ — KHÔNG ĐĂNG GÌ ===")
@@ -487,6 +501,7 @@ def main():
         print("ngày :", post.get("date"))
         print("bài  :", link or "(không có link)")
         print("ảnh  :", img or "KHÔNG CÓ — sẽ đăng chữ (%s)" % note)
+        print("video:", vid or "(không)")
         print("---- caption (%s) ----" % why)
         print(caption)
         print("---- comment 1 ----")
@@ -500,7 +515,20 @@ def main():
         page, who = resolve_page(token)
         print("Đăng lên Trang:", who, "· id", page)
 
-    if img:
+    pid = None
+    if vid:
+        # Mục chiến dịch có video: đăng qua /videos (từ 2025 Facebook tự đăng thành Reels). Hỏng thì lùi về ảnh,
+        # không để mất bài của ngày hôm đó.
+        try:
+            res = api("/%s/videos" % page, {"file_url": vid, "description": caption, "published": "true"}, token)
+            pid = res.get("post_id") or res["id"]
+            print("Đã đăng video:", pid, "·", vid)
+        except urllib.error.HTTPError as e:
+            print("CẢNH BÁO: đăng video lỗi %s: %s — đăng ảnh thay."
+                  % (e.code, e.read().decode(errors="replace")[:300]))
+    if pid:
+        pass
+    elif img:
         # /photos trả về `id` của ảnh và `post_id` của bài trên tường.
         # Comment phải gắn vào `post_id` thì mới nằm dưới bài.
         res = api("/%s/photos" % page,

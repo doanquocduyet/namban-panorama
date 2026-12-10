@@ -108,7 +108,33 @@ def ig_target(token):
     return ig, uname or "(chưa rõ username)"
 
 
-def ig_post(token, caption, img, comment, dry):
+def ig_wait(cid, token, what):
+    """Chờ Instagram xử lý xong video (status_code FINISHED). Trả True/False."""
+    for _ in range(36):
+        st = req(GRAPH, "/%s" % cid, {"fields": "status_code"}, token, "GET").get("status_code")
+        if st == "FINISHED":
+            return True
+        if st in ("ERROR", "EXPIRED"):
+            print("CẢNH BÁO: Instagram xử lý %s lỗi (%s)." % (what, st))
+            return False
+        time.sleep(10)
+    print("CẢNH BÁO: Instagram xử lý %s quá 6 phút." % what)
+    return False
+
+
+def ig_post(token, caption, img, comment, dry, video=None):
+    if video and not dry:
+        ig, uname = ig_target(token)
+        try:
+            c = req(GRAPH, "/%s/media" % ig, {"media_type": "REELS", "video_url": video, "caption": caption,
+                                               "share_to_feed": "true"}, token)["id"]
+            if ig_wait(c, token, "video"):
+                mid = req(GRAPH, "/%s/media_publish" % ig, {"creation_id": c}, token)["id"]
+                print("Đã đăng Instagram (Reels):", mid)
+                return mid
+        except urllib.error.HTTPError as e:
+            print("CẢNH BÁO: Instagram video lỗi %s: %s — đăng ảnh thay."
+                  % (e.code, e.read().decode(errors="replace")[:300]))
     if not img:
         print("DỪNG — Instagram bắt buộc phải có ảnh, bài này không tìm ra ảnh.")
         return None
@@ -178,6 +204,19 @@ def th_target(token):
         raise RuntimeError("Token trỏ tới Threads %r, không phải %r. "
                            "Không đăng." % (uname, EXPECT_THREADS))
     return me["id"], uname or "(chưa rõ username)"
+
+
+def th_publish_video(token, uid, params):
+    """Threads cần xử lý video trước khi publish: chờ status FINISHED (tối đa ~5 phút)."""
+    c = req(THREADS, "/%s/threads" % uid, params, token)["id"]
+    for _ in range(30):
+        time.sleep(10)
+        st = req(THREADS, "/%s" % c, {"fields": "status,error_message"}, token, "GET")
+        if st.get("status") == "FINISHED":
+            return req(THREADS, "/%s/threads_publish" % uid, {"creation_id": c}, token)["id"]
+        if st.get("status") in ("ERROR", "EXPIRED"):
+            raise RuntimeError("Threads xử lý video lỗi: %s" % st.get("error_message"))
+    raise RuntimeError("Threads xử lý video quá 5 phút")
 
 
 def th_publish(token, uid, params):
@@ -273,7 +312,7 @@ def th_one(slug, link, limit=None):
     return out + "\n\n" + link, len(kept)
 
 
-def th_post(token, caption, img, comment, dry, one=None):
+def th_post(token, caption, img, comment, dry, one=None, video=None):
     uid, uname = th_target(token) if not dry else ("(chạy khô)", EXPECT_THREADS)
     print("Threads: @%s · id %s" % (uname, uid))
     if one:
@@ -292,7 +331,13 @@ def th_post(token, caption, img, comment, dry, one=None):
 
     first = {"media_type": "IMAGE", "image_url": img, "text": posts[0]} \
         if img else {"media_type": "TEXT", "text": posts[0]}
-    root = th_publish(token, uid, first)
+    root = None
+    if video:
+        try:
+            root = th_publish_video(token, uid, {"media_type": "VIDEO", "video_url": video, "text": posts[0]})
+        except (RuntimeError, urllib.error.HTTPError) as e:
+            print("CẢNH BÁO: Threads video lỗi (%s) — đăng ảnh thay." % e)
+    root = root or th_publish(token, uid, first)
     print("Đã đăng Threads:", root)
     prev = root
     for i, p in enumerate(posts[1:], 2):
@@ -387,7 +432,8 @@ def main():
         return 1
 
     img, note = fb.pick_image(post)
-    print("ảnh:", img or "KHÔNG CÓ (%s)" % note)
+    vid = fb.pick_video(post)
+    print("ảnh:", img or "KHÔNG CÓ (%s)" % note, "· video:", vid or "(không)")
 
     if dry:
         print("=== CHẠY KHÔ — KHÔNG ĐĂNG GÌ (%s) ===" % plat)
@@ -399,9 +445,9 @@ def main():
             print("(Instagram không cho link bấm được trong caption lẫn "
                   "comment — link chỉ để người đọc copy; chỗ bấm được là bio.)")
     if plat == "instagram":
-        pid = ig_post(token, caption, img, comment, dry)
+        pid = ig_post(token, caption, img, comment, dry, video=vid)
     else:
-        pid = th_post(token, caption, img, comment, dry, one=one)
+        pid = th_post(token, caption, img, comment, dry, one=one, video=vid)
     if dry or pid is None:
         print("=== hết. Chưa đăng gì lên %s. ===" % plat)
         return 0 if pid is not None or dry else 1

@@ -1,0 +1,44 @@
+name: Số đo mạng xã hội (hằng tuần)
+
+# Chiến dịch 60 ngày (Chú giao 10/12/2026): đọc người theo dõi + tương tác từng bài của Facebook, Instagram,
+# Threads rồi ghi docs/social-stats.md. Chỉ đọc. Quyền nào token chưa có thì ghi "chưa đọc được", không đỏ.
+on:
+  schedule:
+    - cron: "17 2 * * 1"     # thứ Hai (GitHub hay chạy trễ vài giờ — không sao)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: social-stats
+  cancel-in-progress: false
+
+jobs:
+  stats:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+      - name: Đọc số
+        env:
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+          THREADS_TOKEN: ${{ secrets.THREADS_TOKEN }}
+        run: python3 tools/social-stats.py
+      - name: Ghi lại
+        run: |
+          cp docs/social-stats.md /tmp/stats.md
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for i in 1 2 3 4 5; do
+            git fetch origin main
+            git reset --hard origin/main
+            cp /tmp/stats.md docs/social-stats.md
+            git diff --quiet -- docs/social-stats.md && { echo "Không đổi."; exit 0; }
+            git add docs/social-stats.md
+            git commit -m "mxh: số đo tuần"
+            git push origin HEAD:main && exit 0
+            echo "Push bị chặn, thử lại lần $i..."
+          done
+          exit 1
