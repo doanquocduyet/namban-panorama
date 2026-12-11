@@ -2,17 +2,18 @@
  "sources": {
   "baolamdong": {
    "errors": 0,
-   "last_ok": "2026-12-10",
+   "last_ok": "2026-12-11",
    "seen": {
     "https://baolamdong.vn/cang-hang-khong-quoc-te-lien-khuong-moi-chao-gia-dich-vu-trang-tri-hoa-phuc-vu-festival-hoa-da-lat-2026-477253.html": "2026-12-06",
     "https://baolamdong.vn/iphone-17-series-giam-gia-tai-viet-nam-ban-256gb-tu-28-99-trieu-dong-dang-mua-den-dau-477910.html": "2026-12-10",
+    "https://baolamdong.vn/lam-dong-de-xuat-dau-tu-tuyen-duong-ket-noi-lien-khuong-da-lat-theo-phuong-thuc-bt-478294.html": "2026-12-11",
     "https://baolamdong.vn/video-maker-trong-google-photos-dung-clip-tong-ket-cuoi-nam-bang-cau-lenh-va-khop-nhip-nhac-477875.html": "2026-12-09",
     "https://baolamdong.vn/xa-bao-lam-2-hoan-thanh-giai-toa-ban-giao-mat-bang-du-an-cao-toc-bao-loc-lien-khuong-476809.html": "2026-12-04"
    }
   },
   "nambanvn": {
    "errors": 0,
-   "last_ok": "2026-12-10",
+   "last_ok": "2026-12-11",
    "seen": {
     "https://namban.vn/": "2026-12-02",
     "https://namban.vn/benh-dich-ta-heo-chau-phi-va-giai-phap-phong-chong/": "2026-12-02",
@@ -32,9 +33,37 @@
    }
   },
   "xa": {
-   "errors": 9,
+   "errors": 0,
    "last_error": "2026-12-10: https://nambanlamha.lamdong.gov.vn/: <urlopen error [Errno 101] Network is unreachable>",
-   "seen": {}
+   "last_ok": "2026-12-11",
+   "seen": {
+    "http://nambanlamha.lamdong.gov.vn/cai-cach-hanh-chinh/cong-tac-chi-dao-dieu-hanh-cai-cach-hanh-chinh-cchc-va-ket-qua-trong-nam-2026-1100667": "2026-12-11",
+    "http://nambanlamha.lamdong.gov.vn/cai-cach-hanh-chinh/luat-dat-dai-2026-nhung-diem-moi-quan-trong-ve-cap-giay-chung-nhan-quyen-su-dung-dat-bang-gia-va-1100671": "2026-12-11",
+    "http://nambanlamha.lamdong.gov.vn/pl-qp-an/ke-hoach-truyen-thong-du-thao-quyet-dinh-ban-hanh-quy-che-thuc-hien-dan-chu-o-co-so-tren-dia-ban-1102570": "2026-12-11",
+    "http://nambanlamha.lamdong.gov.vn/tin-tuc-su-kien/danh-sach-niem-yet-dich-vu-cong-truc-tuyen-1101407": "2026-12-11",
+    "http://nambanlamha.lamdong.gov.vn/tin-tuc-su-kien/v-v-day-manh-tuyen-truyen-huong-dan-tham-gia-dong-gop-y-tuong-sang-kien-phan-anh-kien-nghi-tren--1101460": "2026-12-11",
+    "https://nambanlamha.lamdong.gov.vn/cai-cach-hanh-chinh/cac-diem-moi-cua-luat-ho-tich-nam-2026-1100646": "2026-12-11",
+    "https://nambanlamha.lamdong.gov.vn/cai-cach-hanh-chinh/cong-khai-thu-tuc-hanh-chinh-1064252": "2026-12-11",
+    "https://nambanlamha.lamdong.gov.vn/cai-cach-hanh-chinh/cong-tac-chi-dao-dieu-hanh-cai-cach-hanh-chinh-cchc-va-ket-qua-trong-nam-2026-1100667": "2026-12-11",
+    "https://nambanlamha.lamdong.gov.vn/cai-cach-hanh-chinh/danh-sach-niem-yet-thu-tuc-hanh-chinh-1100429": "2026-12-11",
+    "https://nambanlamha.lamdong.gov.vn/cai-cach-hanh-chinh/luat-dat-dai-2026-nhung-diem-moi-quan-trong-ve-cap-giay-chung-nhan-quyen-su-dung-dat-bang-gia-va-boi-thuong-thu-hoi-dat-1100671": "2026-12-11",
+    "https://nambanlamha.lamdong.gov.vn/chi-tiet-da-phuong-tien?m_id=21640": "2026-12-11",
+    "https://nambanlamha.lamdong.gov.vn/chinh-tri/bau-cu-dai-bieu-quoc-hoi-khoa-xvi-hdnd-cac-cap-nhiem-ky-2026-2031-944727": "2026-12-11",
+    "https://nambanlamha.lamdong.gov.vn/chinh-tri/danh-sach-chinh-thuc-ung-cu-dai-bieu-hdnd-xa-nam-ban-lam-ha-nhiem-ky-2026-2031-944729": "2026-12-11",
+    "https://nambanlamha.lamdong.gov.vn/chinh-tri/rien-khai-nghi-quyet-so-72-nq-tw-ve-bao-ve-cham-soc-va-nang-cao-suc-khoe-nhan-dan-944726": "2026-12-11",
+    "https://nambanlamha.lamdong.gov.vn/chinh-tri/trien-khai-nghi-quyet-so-71-nq-tw-ve-dot-pha-phat-trien-giao-duc-va-dao-tao-944728": "2026-12-11",
+    "https://nambanlamha.lamdong.gov.vn/du-lich-360": "2026-12-11",
+    "https://nambanlamha.lamdong.gov.vn/pl-qp-an/ke-hoach-truyen-thong-du-thao-quyet-dinh-ban-hanh-quy-che-thuc-hien-dan-chu-o-co-so-tren-dia-ban-xa-nam-ban-lam-ha-1102570": "2026-12-11",
+    "https://nambanlamha.lamdong.gov.vn/suc-khoe-cong-dong": "2026-12-11",
+    "https://nambanlamha.lamdong.gov.vn/thong-tin-da-phuong-tien": "2026-12-11",
+    "https://nambanlamha.lamdong.gov.vn/tin-trong-xa/danh-sach-niem-yet-dich-vu-cong-truc-tuyen-1101407": "2026-12-11",
+    "https://nambanlamha.lamdong.gov.vn/tin-trong-xa/v-v-day-manh-tuyen-truyen-huong-dan-tham-gia-dong-gop-y-tuong-sang-kien-phan-anh-kien-nghi-tren-he-thong-tiep-nhan-tai-dia-chi-https-pakn-dcs-vn-1101460": "2026-12-11",
+    "https://nambanlamha.lamdong.gov.vn/tin-trong-xa/xa-nam-ban-lam-ha-be-mac-lop-truyen-day-van-hoa-cong-chieng-mua-xoang-va-ra-mat-cau-lac-bo-cong-chieng-thon-cillcus-1100494": "2026-12-11",
+    "https://nambanlamha.lamdong.gov.vn/tin-trong-xa/xa-nam-ban-lam-ha-be-mac-lop-truyen-day-van-hoa-cong-chieng-mua-xoang-va-ra-mat-cau-lac-bo-cong-chieng-thon-cillcus-1100495": "2026-12-11",
+    "https://nambanlamha.lamdong.gov.vn/tin-trong-xa/xa-nam-ban-lam-ha-be-mac-lop-truyen-day-van-hoa-cong-chieng-mua-xoang-va-ra-mat-cau-lac-bo-cong-chieng-thon-cillcus-1100496": "2026-12-11",
+    "https://nambanlamha.lamdong.gov.vn/tin-tuc-su-kien/danh-sach-niem-yet-dich-vu-cong-truc-tuyen-1101407": "2026-12-11",
+    "https://nambanlamha.lamdong.gov.vn/tin-tuc-su-kien/v-v-day-manh-tuyen-truyen-huong-dan-tham-gia-dong-gop-y-tuong-sang-kien-phan-anh-kien-nghi-tren-he-thong-tiep-nhan-tai-dia-chi-https-pakn-dcs-vn-1101460": "2026-12-11"
+   }
   }
  }
 }
