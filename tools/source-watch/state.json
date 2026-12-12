@@ -2,7 +2,7 @@
  "sources": {
   "baolamdong": {
    "errors": 0,
-   "last_ok": "2026-12-11",
+   "last_ok": "2026-12-12",
    "seen": {
     "https://baolamdong.vn/cang-hang-khong-quoc-te-lien-khuong-moi-chao-gia-dich-vu-trang-tri-hoa-phuc-vu-festival-hoa-da-lat-2026-477253.html": "2026-12-06",
     "https://baolamdong.vn/iphone-17-series-giam-gia-tai-viet-nam-ban-256gb-tu-28-99-trieu-dong-dang-mua-den-dau-477910.html": "2026-12-10",
@@ -13,7 +13,7 @@
   },
   "nambanvn": {
    "errors": 0,
-   "last_ok": "2026-12-11",
+   "last_ok": "2026-12-12",
    "seen": {
     "https://namban.vn/": "2026-12-02",
     "https://namban.vn/benh-dich-ta-heo-chau-phi-va-giai-phap-phong-chong/": "2026-12-02",
@@ -35,7 +35,7 @@
   "xa": {
    "errors": 0,
    "last_error": "2026-12-10: https://nambanlamha.lamdong.gov.vn/: <urlopen error [Errno 101] Network is unreachable>",
-   "last_ok": "2026-12-11",
+   "last_ok": "2026-12-12",
    "seen": {
     "http://nambanlamha.lamdong.gov.vn/cai-cach-hanh-chinh/cong-tac-chi-dao-dieu-hanh-cai-cach-hanh-chinh-cchc-va-ket-qua-trong-nam-2026-1100667": "2026-12-11",
     "http://nambanlamha.lamdong.gov.vn/cai-cach-hanh-chinh/luat-dat-dai-2026-nhung-diem-moi-quan-trong-ve-cap-giay-chung-nhan-quyen-su-dung-dat-bang-gia-va-1100671": "2026-12-11",
