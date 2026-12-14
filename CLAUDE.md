@@ -53,6 +53,9 @@ Liên Khương thôi đọc loa gọi khách (1/10–1/11/2026) — Chú: "đưa
 gì mới". Tin vận hành của một chủ đề đã có bài riêng (sân bay, cầu Tổng Đội, hồ Tròn…) thì thêm mục/FAQ/nguồn vào bài đó và
 hàng đợi MXH (`key` riêng, `full:false`). `/nam-ban-co-gi-moi` chỉ nhận tin về chính xã Nam Ban (xã làm việc, dự án, quy hoạch,
 đời sống trong xã). Phân vân thì hỏi.
+**Bổ sung 14/12/2026 (Chú: "Nam Ban có gì mới phải cập nhật giải pick chứ"):** sự kiện do chính UBND xã tổ chức (giải thể thao, lễ, chương trình
+của xã) mà chủ đề đã có bài nhà → làm CẢ HAI: mục/FAQ trong bài nhà + mục tin trên `/nam-ban-co-gi-moi` dẫn về bài nhà. Luật "không vào trang tin"
+chỉ áp cho tin vận hành của một chủ đề (sân bay đổi lịch, cầu, hồ…), không áp cho việc của xã. Có bài viết tay trong hàng đợi thì mục tin gắn `data-social="no"`.
 
 **KHỐI "NAM BAN CÓ GÌ MỚI" TRÊN HUB `/nam-ban` TỰ SINH (Chú gật 3/10/2026).** `/nam-ban-co-gi-moi` là nguồn,
 `/nam-ban` hiện 3 mục đầu. `tools/sync-hub-news.py` ghi HTML tĩnh giữa marker `HUB-NEWS:START/END` (đừng sửa tay),
