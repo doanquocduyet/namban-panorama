@@ -304,6 +304,11 @@
     <image:image><image:loc>https://nambanpanorama.com/images/og-dau-tu.jpg</image:loc></image:image>
   </url>
   <url>
+    <loc>https://nambanpanorama.com/deo-ca-nam-ban</loc>
+    <image:image><image:loc>https://nambanpanorama.com/images/nam-ban-aerial.webp</image:loc></image:image>
+    <image:image><image:loc>https://nambanpanorama.com/images/nam-ban-aerial-og.jpg</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://nambanpanorama.com/dieu-de-lai-cho-con</loc>
     <image:image><image:loc>https://nambanpanorama.com/images/homestay-hoang-hon.webp</image:loc></image:image>
     <image:image><image:loc>https://nambanpanorama.com/images/og-dieu-de-lai-cho-con.jpg</image:loc></image:image>

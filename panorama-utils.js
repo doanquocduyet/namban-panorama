@@ -38,6 +38,8 @@
       "mua-dat-nam-ban-can-kiem-tra-gi",
       /* thêm 26/9/2026 — bảng giá đất nhà nước, bài đất, thuộc diện §2.2 */
       "bang-gia-dat-nam-ban",
+      /* thêm 14/12/2026 — đề xuất Đèo Cả đổi 3.980 ha đất Nam Ban lấy đường BT: bài đất/đầu tư, thuộc diện §2.2 */
+      "deo-ca-nam-ban",
       /* thêm 26/9/2026 — đấu giá đất, bài thị trường, thuộc diện §2.2 */
       "dau-gia-dat-nam-ban",
       /* thêm 26/9/2026 — hợp tác canh tác, bài giữ đất / cho thuê đất, thuộc diện §2.2 */

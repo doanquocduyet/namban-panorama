@@ -70,7 +70,7 @@ không gian · 03 Hạ tầng & kết nối · 04 Giá vốn, pháp lý & dòng 
 Mục 04 đi **giá mua → chi phí (chi phí đất đai, chuyển mục đích, san lấp/hạ tầng) → "Sau giá vốn · khai thác và dòng tiền"**;
 khối "Rủi ro không nằm ngoài bài toán giá vốn" nằm ngay sau 04. Không thêm mục, không thêm bài "rủi ro", không đặt form —
 khối Trao đổi gửi thẳng Zalo; khối Brief giữ như `/nam-ban`, `/dat`. ItemList = các bài trong 5 mục, đúng thứ tự trên trang
-(32 bài từ 20/10/2026, thêm `/kinh-doanh-bat-dong-san-nam-ban` vào `<details>` mục 04); link trong khối trả lời nhanh đầu trang KHÔNG tính.
+(33 bài từ 14/12/2026: thêm `/kinh-doanh-bat-dong-san-nam-ban` vào `<details>` mục 04 ngày 20/10, `/deo-ca-nam-ban` vào `<details>` mục 03 ngày 14/12); link trong khối trả lời nhanh đầu trang KHÔNG tính.
 **Khối trả lời nhanh (Chú duyệt 20/10/2026):** H2 "Đầu tư bất động sản ở Nam Ban là làm gì?" + "Nếu hỏi nhanh" + 5 bước, đặt giữa câu mở
 đầu và "Đọc theo thứ tự"; không phải chương (không `.hgroup`, không `.heye`), CSS riêng trong `<style>` của trang. Đừng thêm khối thứ hai.
 **Sổ chờ:** Luật Kinh doanh BĐS (sửa đổi) đang trình Quốc hội (NQ 184/NQ-CP 9/7/2026) — thông qua thì xem lại 3 câu về môi giới ở
@@ -1322,6 +1322,16 @@ Báo cáo đầy đủ nằm ở scratchpad phiên 2/11 (không vào repo). Chú
 - **Không dùng:** tin chỉ có ở Dân Việt (trang chặn máy đọc — đường Buôn Chuối "đã thảm nhựa", 34,5 tỷ đầu tư công, đề án 1.000 ha rau
   hoa, nhà đầu tư thuê đất thác Voi) cho tới khi đọc được bản gốc · diện tích cây trồng "tại Nam Ban" trong Báo Lâm Đồng 25/10 (vô lý về
   số học) · thu ngân sách 195 tỷ / 187 tỷ (giữ số xã sửa 10/10: 192 tỷ, 159 %) · 5.500 ha cà phê (chưa gom số).
+
+### ĐÈO CẢ – 3.980 HA — NHÀ LÀ `/deo-ca-nam-ban` (phiếu ô content, Chú duyệt 14/12/2026)
+- Đã đối chiếu 4 báo (Báo Lâm Đồng 11/12, Báo Đầu tư, Người Quan sát, 1Thegioi 12/12/2026): chiều 11/12/2026 liên danh CTCP Tập đoàn Đèo Cả + Công ty
+  TNHH MTV Thương mại Đầu tư Trí Tín đề xuất hai tuyến BT, tổng mức sơ bộ khoảng 19.427 tỷ cho CẢ HAI tuyến (chưa tách): Liên Khương – Đà Lạt (xã Hiệp Thạnh →
+  phường Cam Ly, khoảng 23 km, đường đô thị 4 làn) + tuyến nối Lâm Hà với cao tốc Liên Khương – Prenn (khoảng 9 km, giao tuyến kia tại Km9+00). Quỹ đất đề xuất
+  thanh toán: khu đô thị du lịch, nghỉ dưỡng Nam Ban khoảng 3.980 ha (khoảng 34 % của 11.753,83 ha), 9 ha đường Trần Quốc Toản (phường Xuân Hương), chợ cũ Bảo Lộc
+  10.470 m². Tỉnh giao Sở Xây dựng khảo sát tuyến, Sở Tài chính + Sở Nông nghiệp và Môi trường rà soát quỹ đất, đặc biệt đất rừng; ưu tiên tuyến số 1.
+  Con số "40.000 tỉ" ở tựa 1Thegioi là CỘNG thêm dự án đường ven biển của liên danh CII (20.790 tỷ) — KHÔNG phải của Đèo Cả. Chưa có ranh, bản đồ, thôn,
+  chủ trương đầu tư; không báo nào nối với Novaland hay tuyến đường động lực. Có bản đồ/chủ trương thì cập nhật bài nhà + mục tin + hàng đợi `key` riêng.
+- Ảnh `nam-ban-toan-canh-nong-nghiep-flycam.webp` (đang ở `/brief-01`) có vạch đỏ khoanh lô kiểu tin rao — trái Luật 20; chưa gỡ, chờ Chú.
 
 ### KING COFFEE Ở NAM BAN — NHÀ LÀ `/ca-phe-nam-ban-ai` (phiếu ô content, Chú duyệt 5/11/2026)
 - Ba mốc, đừng viết ngược: tháng 7/2026 khảo sát (thí điểm khoảng 10 ha) · 29/9/2026 đề xuất (tối thiểu 300 ha, 150–200 hộ, nhà máy
