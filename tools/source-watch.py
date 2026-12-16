@@ -33,15 +33,38 @@ SOURCES = [
     # Cổng xã (và mọi trang *.lamdong.gov.vn, IP 14.225.40.38) chặn máy ở nước ngoài — cả máy GitHub lẫn phiên
     # Claude đều "Network is unreachable" (đo 2/12/2026). Giữ nguồn này phòng khi mở lại; tin của xã thường lên
     # Báo Lâm Đồng nên đọc thêm nguồn dưới.
-    {"id": "baolamdong", "name": "Báo Lâm Đồng (lọc theo đường dẫn bài)", "kind": "daily",
+    {"id": "baolamdong", "name": "Báo Lâm Đồng (lọc theo đường dẫn bài, rồi kiểm thân bài)", "kind": "daily",
      "host": "baolamdong.vn", "daily": "https://baolamdong.vn/sitemap-article-{d}.xml", "days": 3,
-     "match": r"nam-ban|thac-voi|chua-linh-an|tong-doi|cau-tien-lam|lien-khuong|ta-nung|nam-ha-lam-ha|dt-?725",
+     # Tầng 1 — đường dẫn có địa danh trong vùng. Vẫn kiểm thân bài vì "viet-nam-ban-256gb" cũng khớp "nam-ban".
+     "match": r"(?<!viet)(^|-)(nam-ban|lam-ha|dinh-van|phi-to|nam-ha-lam-ha|thac-voi|linh-an|tong-doi|tien-lam|"
+              r"lien-khuong|ta-nung|dt-?725|deo-ca|prenn|me-linh|dong-thanh|gia-lam|tan-ha-lam-ha)(-|$)",
+     # Tầng 2 — chủ đề Panorama theo dõi ở cấp tỉnh (đất đai, quy hoạch, hạ tầng, cây trồng). Chỉ nhận khi thân bài
+     # nói tới Lâm Đồng hoặc địa danh trong vùng; tin giá cà phê mỗi ngày, dự báo thời tiết cả nước bị bỏ.
+     "match_topic": r"(^|-)(tach-thua|hop-thua|chuyen-muc-dich|bang-gia-dat|gia-dat|luat-dat-dai|dat-dai|thu-hoi-dat|"
+                    r"giai-phong-mat-bang|dau-gia|quy-hoach|cao-toc|giay-phep-xay-dung|ca-phe|eudr|dau-tam|bo-sap|"
+                    r"ocop|bat-dong-san|nha-o-xa-hoi|san-bay|duong-ket-noi|du-lich-nong-nghiep)(-|$)",
+     "skip": r"^(gia-ca-phe-(hom-nay|chieu-nay)|du-bao-thoi-tiet|thoi-tiet-ngay)|website|ky-gui|bo-xit",
+     # Tầng 2 không có địa danh trong vùng thì chỉ nhận khi tựa có "Lâm Đồng" và chủ đề là đất đai, hạ tầng lớn, EUDR.
+     "topic_core": r"(^|-)(tach-thua|hop-thua|chuyen-muc-dich|bang-gia-dat|gia-dat|luat-dat-dai|dat-dai|thu-hoi-dat|"
+                   r"giay-phep-xay-dung|eudr|cao-toc|san-bay)(-|$)",
      "pages": []},
+    # lamdong.gov.vn và cổng xã: máy GitHub và máy phiên Claude không vào được, nhưng công cụ đọc web (WebFetch) của
+    # phiên Claude vào được (kiểm 16/12/2026). Nên hai nguồn này do phiên Claude theo lịch đọc, xem CLAUDE_ONLY.
     {"id": "nambanvn", "name": "namban.vn (blog cá nhân — chỉ dùng làm radar đề tài)", "kind": "sitemap",
      "host": "namban.vn", "sitemap": "https://namban.vn/sitemap_index.xml",
      "pages": ["https://namban.vn/", "https://namban.vn/blog/"]},
 ]
 # Link không phải bài: trang chức năng, phân trang, tệp, mạng xã hội.
+# Nguồn chỉ đọc được bằng công cụ đọc web của phiên Claude (không chạy ở đây). Phiên theo lịch đọc các trang này,
+# lọc tin theo KEEP / chủ đề như dưới, rồi xử lý như tin trong inbox.
+CLAUDE_ONLY = [
+    "https://lamdong.gov.vn/ (Tin nổi bật, Tin trong tỉnh, Tin địa phương, Văn bản chỉ đạo)",
+    "https://lamdong.gov.vn/sitemap",
+    "https://nambanlamha.lamdong.gov.vn/ (cổng xã: tin tức sự kiện, thông báo)",
+]
+# Thân bài phải nhắc một trong các tên này mới vào inbox (tầng 1); tầng 2 nhận thêm "Lâm Đồng".
+KEEP = re.compile(r"(?<!Việt )Nam Ban|Lâm Hà|Đinh Văn|Phi Tô|Liên Khương|Tà Nung|thác Voi|Linh Ẩn|Tổng Đội|Tiền Lâm|"
+                  r"ĐT\.?\s?725|Prenn|Đèo Cả|Nam Hà Lâm Hà|Tân Hà Lâm Hà", re.I)
 SKIP = re.compile(r"(/tag/|/category/|/author/|/page/\d|/wp-|/feed|/lien-he|/contact|/gioi-thieu-ban-than|"
                   r"/chinh-sach|/sitemap|/search|/tim-kiem|/dang-nhap|/login|#|\.(jpg|jpeg|png|gif|webp|pdf|docx?|xlsx?|zip)$)",
                   re.I)
@@ -160,7 +183,7 @@ def save_state(st):
         f.write("\n")
 
 
-def run(snapshot=False):
+def run(snapshot=False, backfill=0):
     st = load_state()
     today = now_vn().strftime("%Y-%m-%d")
     report = []
@@ -174,11 +197,16 @@ def run(snapshot=False):
                 for u, lm in sitemap_urls(src["sitemap"]).items():
                     found[u] = lm
             if src["kind"] == "daily":
-                for k in range(src["days"]):
+                for k in range(max(src["days"], backfill)):
                     d = (now_vn() - dt.timedelta(days=k)).strftime("%Y-%m-%d")
                     for u in sitemap_urls(src["daily"].format(d=d)):
-                        if re.search(src["match"], u, re.I):
-                            found[u] = d
+                        slug = u.rstrip("/").rsplit("/", 1)[-1]
+                        if src.get("skip") and re.search(src["skip"], slug, re.I):
+                            continue
+                        if re.search(src["match"], slug, re.I):
+                            found[u] = "vung"
+                        elif src.get("match_topic") and re.search(src["match_topic"], slug, re.I):
+                            found[u] = "chu-de"
                     time.sleep(1)
             for pg in src["pages"]:
                 ph = get(pg)
@@ -203,22 +231,38 @@ def run(snapshot=False):
         if first:
             report.append(f"{sid}: lượt đầu, ghi nhận {len(found)} link làm mốc")
             continue
-        n_saved = 0
-        for u in new[:15]:
+        n_saved = n_drop = 0
+        for u in new[:40]:
+            if n_saved >= 15:
+                break
             try:
                 title, date, body = article(u)
             except Exception as e:  # noqa: BLE001
                 report.append(f"{sid}: không tải được {u}: {e}")
                 continue
+            tier = found.get(u) if src["kind"] == "daily" else ""
+            if tier:
+                # Chỉ xét tựa + phần đầu bài: phần cuối trang báo hay lẫn tin liên quan, nhắc địa danh không dính bài.
+                hits = sorted({m.group(0) for m in KEEP.finditer(title + "\n" + body[:6000])})
+                slug = u.rstrip("/").rsplit("/", 1)[-1]
+                core = (tier == "chu-de" and "Lâm Đồng" in title and src.get("topic_core")
+                        and re.search(src["topic_core"], slug, re.I))
+                if not hits and not core:
+                    n_drop += 1
+                    time.sleep(1)
+                    continue
+                tier = f"{tier} · {', '.join(hits[:6]) or 'Lâm Đồng'}"
             os.makedirs(INBOX, exist_ok=True)
             fn = os.path.join(INBOX, f"{today}-{sid}-{slugify(title)}.md")
             with open(fn, "w", encoding="utf-8") as f:
                 f.write(f"---\nsource: {sid}\nsource_name: {src['name']}\nurl: {u}\ntitle: {title}\n"
-                        f"published: {date}\nfirst_seen: {today}\n---\n\n{body}\n")
+                        f"published: {date}\nfirst_seen: {today}\n" + (f"match: {tier}\n" if tier else "") +
+                        f"---\n\n{body}\n")
             n_saved += 1
             time.sleep(2)
-        report.append(f"{sid}: {len(found)} link, {len(new)} mới, lưu {n_saved} vào inbox")
+        report.append(f"{sid}: {len(found)} link, {len(new)} mới, lưu {n_saved} vào inbox, bỏ {n_drop} (thân bài không nói tới vùng)")
     save_state(st)
+    report.append("Đọc bằng phiên Claude (máy này không vào được): " + " · ".join(CLAUDE_ONLY))
     print("\n".join(report))
 
 
@@ -234,8 +278,9 @@ if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("--snapshot", action="store_true")
     ap.add_argument("--done", nargs="+")
+    ap.add_argument("--backfill", type=int, default=0, help="đọc lùi N ngày sitemap Báo Lâm Đồng (chạy tay)")
     a = ap.parse_args()
     if a.done:
         done(a.done)
     else:
-        run(snapshot=a.snapshot)
+        run(snapshot=a.snapshot, backfill=a.backfill)

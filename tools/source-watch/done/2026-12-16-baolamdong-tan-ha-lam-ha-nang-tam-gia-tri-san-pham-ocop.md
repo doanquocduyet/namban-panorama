@@ -1,0 +1,30 @@
+---
+source: baolamdong
+source_name: Báo Lâm Đồng (lọc theo đường dẫn bài, rồi kiểm thân bài)
+url: https://baolamdong.vn/tan-ha-lam-ha-nang-tam-gia-tri-san-pham-ocop-477998.html
+title: Tân Hà Lâm Hà nâng tầm giá trị sản phẩm OCOP
+published: 2026-12-10T07:12:01+07:00
+first_seen: 2026-12-16
+match: vung · Lâm Hà, Tân Hà Lâm Hà
+---
+
+Kinh tế Tân Hà Lâm Hà nâng tầm giá trị sản phẩm OCOP
+Hoàng Sa • 10/12/2026 07:12
+Phát huy lợi thế nông nghiệp, xã Tân Hà Lâm Hà (Lâm Đồng) đang phát triển sản phẩm OCOP gắn với chế biến sâu, ứng dụng công nghệ và xây dựng thương hiệu, từng bước nâng cao giá trị nông sản, mở rộng thị trường, thúc đẩy kinh tế địa phương.
+Điều kiện tự nhiên thuận lợi giúp xã Tân Hà Lâm Hà phát triển các cây trồng chủ lực như cà phê, mắc ca...
+Đa dạng sản phẩm, phát huy lợi thế nông nghiệp
+Ông Nguyễn Minh Toản, Phó Chủ tịch UBND xã Tân Hà Lâm Hà cho biết, với điều kiện tự nhiên thuận lợi, địa phương có thế mạnh về sản xuất cà phê, mắc ca, bơ, sầu riêng, chè và mật ong. Đây là nguồn nguyên liệu quan trọng để các doanh nghiệp, hợp tác xã và hộ kinh doanh đầu tư chế biến, phát triển sản phẩm đặc trưng, nâng cao giá trị nông sản.
+Thực tế, danh mục OCOP của xã khá đa dạng, với sự góp mặt của nhiều chủ thể và ngành hàng. Trong đó, mắc ca là một trong những nhóm sản phẩm nổi bật. Nhiều sản phẩm đã đạt OCOP 4 sao như Macca Lâm Hà, hạt mắc ca sấy nứt, Macca sấy Viet’s Nuts Lâm Hà và dầu hạt mắc ca.
+Mắc ca là một trong những nhóm sản phẩm OCOP nổi bật của xã Tân Hà Lâm Hà đạt hạng 4 sao Bên cạnh đó, các sản phẩm Macca Tươi Thủy, Macca sấy khô Nguyên Kim, hạt Macca Agritech VietNam Co.op và Rio Macca - Hạt Macca sấy khô được công nhận OCOP 3 sao. Việc phát triển nhiều dòng sản phẩm từ cùng nguồn nguyên liệu, từ hạt sấy đến dầu mắc ca, góp phần đa dạng hóa sản phẩm, nâng cao giá trị chế biến và khả năng tiếp cận thị trường.
+Cùng với mắc ca, cà phê tiếp tục là ngành hàng có thế mạnh với các sản phẩm CHIL COFFEE, cà phê túi lọc, cà phê bột và cà phê hạt đạt OCOP 3 sao. Ở nhóm sản phẩm chế biến, Bộ trà Olong Ba bông mai đạt OCOP 4 sao.
+Xã Tân Hà Lâm Hà hiện có 23 sản phẩm đạt chứng nhận OCOP, xếp hạng từ 3 - 4 sao Các sản phẩm từ bơ, sầu riêng, mật ong, đậu phộng và bánh hạt mix vị cũng góp phần làm phong phú danh mục OCOP của địa phương. Qua đó cho thấy, chương trình không chỉ khuyến khích khai thác lợi thế nguyên liệu sẵn có mà còn thúc đẩy các chủ thể chuyển từ sản xuất, tiêu thụ nông sản thô sang chế biến, xây dựng thương hiệu và phát triển sản phẩm có giá trị gia tăng.
+Ứng dụng công nghệ, mở rộng thị trường
+Không chỉ chú trọng phát triển sản phẩm, các hợp tác xã trên địa bàn xã còn từng bước đổi mới phương thức sản xuất, ứng dụng công nghệ số và xây dựng vùng nguyên liệu theo tiêu chuẩn.
+Liên kết sản xuất và những cách làm mới giúp nông dân phát huy lợi thế địa phương và thích ứng với yêu cầu ngày càng cao của thị trường Điển hình, Hợp tác xã Nông nghiệp Công nghệ Việt Nam đã triển khai nhật ký sản xuất điện tử trên 3 ha cà phê để thử nghiệm, đánh giá hiệu quả trước khi nhân rộng. Theo anh Phạm Việt Hùng, Giám đốc Hợp tác xã, việc số hóa nhật ký sản xuất giúp ghi nhận có hệ thống quá trình canh tác, kiểm soát quy trình và đáp ứng yêu cầu sản xuất không phá rừng theo các tiêu chuẩn 4C, EUDR và GAP.
+Hợp tác xã còn ứng dụng nền tảng zalo, tích hợp mã QR truy xuất nguồn gốc để quảng bá sản phẩm, tăng tính minh bạch và nhận diện thương hiệu. Hơn 15 sản phẩm OCOP của hợp tác xã được tiêu thụ trực tiếp, kết hợp livestream quảng bá đến khách du lịch tham quan đô thị Đà Lạt.
+Livestream bán hàng, quảng bá sản phẩm OCOP, góp phần xây dựng thương hiệu và nâng giá trị tài sản trí tuệ của nông sản địa phương Đến nay, hợp tác xã đã liên kết 49 nông hộ, tổ chức sản xuất gắn với ứng dụng công nghệ số trên gần 53 ha cà phê tại địa phương. Doanh thu tăng từ 400 triệu đồng năm 2024 lên gần 5 tỷ đồng năm 2025. Kết quả này cho thấy hiệu quả bước đầu của việc kết hợp tổ chức sản xuất, quản trị vùng nguyên liệu và đa dạng hóa kênh tiêu thụ.
+Một mô hình khác là Hợp tác xã Bắc Tân Hà Group với hướng phát triển cà phê hữu cơ thông qua liên kết nông hộ. Hợp tác xã hiện liên kết khoảng 200 hộ, canh tác 350 ha cà phê hữu cơ tại Tân Hà Lâm Hà và một số xã lân cận. Các hộ được hướng dẫn kỹ thuật, chuyển giao quy trình canh tác và ứng trước phân bón vi sinh theo nhu cầu; đổi lại, hợp tác xã bao tiêu sản phẩm sau thu hoạch với giá cao hơn khoảng 10% so với thị trường.
+Không chỉ chú trọng phát triển sản phẩm, các hợp tác xã trên địa bàn còn từng bước đổi mới phương thức sản xuất, ứng dụng công nghệ số và xây dựng vùng nguyên liệu theo tiêu chuẩn Ông Nguyễn Đình Quý, Giám đốc Hợp tác xã Bắc Tân Hà Group cho biết, hiện hợp tác xã có khoảng 100 ha cà phê đã và đang hoàn thành quy trình cấp chứng nhận hữu cơ. Diện tích 250 ha còn lại đang được canh tác theo hướng hữu cơ, giảm dần tỷ lệ sử dụng các chất vô cơ theo từng giai đoạn, hướng đến chuyển đổi toàn bộ diện tích sang sản xuất hữu cơ.
+Đặc biệt, hợp tác xã đã đưa vào sử dụng hơn 10.000 lít phân hữu cơ để chăm sóc cà phê. Theo đánh giá của hợp tác xã, cách làm này giúp cây phát triển bộ rễ, tăng kích thước trái và giảm chi phí đầu vào ước đến 30% so với canh tác vô cơ. Hợp tác xã còn phối hợp triển khai công nghệ xử lý các chất vô cơ tồn dư trong đất, hướng đến xây dựng vùng nguyên liệu đáp ứng tiêu chuẩn hữu cơ phục vụ thị trường.
+Từ những mô hình trên cho thấy, phát triển OCOP tại Tân Hà Lâm Hà đang từng bước gắn với đổi mới sáng tạo, kiểm soát chất lượng và xây dựng chuỗi liên kết. Thời gian tới, địa phương cần tiếp tục đồng hành, hỗ trợ các chủ thể hoàn thiện quy trình sản xuất, đầu tư chế biến, cải tiến mẫu mã, bao bì, truy xuất nguồn gốc và kết nối tiêu thụ.
+Việc phát triển sản phẩm OCOP không chỉ dừng ở số lượng hay phân hạng sao mà quan trọng hơn là duy trì chất lượng, xây dựng thương hiệu và bảo đảm đầu ra ổn định. Đây sẽ là nền tảng để nông sản Tân Hà Lâm Hà nâng cao giá trị, mở rộng thị trường, góp phần tăng thu nhập cho người dân và thúc đẩy kinh tế nông thôn phát triển bền vững.
