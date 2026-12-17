@@ -1,0 +1,114 @@
+# Luật kỹ thuật đầy đủ (bản gốc §3, phần bullet đầu)
+
+<!-- Tách nguyên văn từ CLAUDE.md ngày 17/12/2026 (Chú duyệt "Rút gọn CLAUDE.md"). Luật ở đây vẫn có hiệu lực như khi nằm trong CLAUDE.md; CLAUDE.md giữ bản tóm tắt + chỉ đường. -->
+
+
+## 3. LUẬT KỸ THUẬT (bắt buộc mỗi lần sửa)
+
+- Sửa bằng **`str_replace`/Edit exact từng đoạn**. TUYỆT ĐỐI KHÔNG regex DOTALL xóa cả
+  block (đã từng gây vỡ layout). Đọc chuỗi thật → thay chuỗi thật.
+- **H2 CÓ `&nbsp;` (ghi 25/9/2026):** 66 H2 (đợt 97 câu, 9/2026) dùng &nbsp; nối tên riêng.
+  Mọi phiếu str_replace trên H2 phải chạy khô với cả bản có &nbsp;; mọi grep/đếm phải chuẩn
+  hóa &nbsp; về khoảng trắng trước khi so. *(Đếm toàn site 25/9: **418 H2 trên 82 trang vi**
+  có `&nbsp;`, không riêng 66 câu của đợt đó — nên luật áp cho MỌI H2, xem thêm Luật 13d.)*
+- **Verify trước khi push**: (1) CSS braces cân `{`=`}` trong `<style>`; (2)
+  `<div>/<section>/<nav>/<footer>/<script>` mở=đóng; (3) mọi JSON-LD `JSON.parse()` được.
+- **QA THẬT bằng Playwright trên CẢ HAI khổ 1440px + 390px** (và kiểm 1920px không tràn):
+  tràn ngang (`scrollWidth > innerWidth`), tỷ lệ/kích thước ảnh, số dòng chữ, contrast.
+- Không tràn ngang ở 1440/1920/390. Trang dùng `html{overflow-x:clip}` + ẩn `.mobile-menu`
+  trên PC (`@media(min-width:901px)`) — **giữ nguyên cơ chế, đừng chồng `overflow-x:hidden`**.
+- Hamburger nằm **NGOÀI** `.navlinks`. Menu mobile là panel `#mobileMenu` + `#menuOverlay`,
+  mở bằng `toggleMenu()`.
+- **WCAG ≥ 4.5.** Số/giá KHÔNG để màu clay/gold trên nền trắng (fail contrast). Chữ trắng
+  trên ảnh phải có overlay đủ tối.
+- **VỠ DÒNG CHỮ PHẢI ĐẸP — KHÔNG "RỚT CHỮ" (Chú nhắc SUỐT — bổ sung 29/7, phần UX/UI hay bị bỏ sót).**
+  Mọi câu — nhất là **câu dẫn (standfirst), câu ký/khẩu hiệu, tiêu đề, caption, tên/dòng mô tả** —
+  phải ngắt dòng ĐẸP: **không để 1–2 chữ rơi lẻ xuống dòng cuối** (widow/orphan), **không cắt giữa
+  cụm từ** (vd "Những gì" treo cuối dòng). 3 tầng xử lý: (1) câu ký/khẩu hiệu **2 vế → chủ động
+  `<br>` đúng chỗ ngắt ý** (vd `Panorama không có huy chương.<br>Chỉ có dấu chân trên từng nơi đã đi.`);
+  (2) thêm **`text-wrap:balance`** cho tiêu đề/câu ngắn, **`text-wrap:pretty`** cho thân bài; (3)
+  **`&nbsp;`** giữa 2 chữ cuối để chữ chót không rớt lẻ. **BẮT BUỘC ngó lại chữ đã wrap trên CẢ
+  1440 lẫn 390 (Playwright screenshot) trước khi đăng** — chữ vỡ dòng đẹp là một phần của "im lặng
+  mà sang", đừng để câu hay bị hình thức làm hỏng.
+  **KHÔNG có luật "đoạn tối đa N dòng ở 360px" (gỡ 31/8/2026).** Từng có phiếu đặt trần
+  "tối đa 3 dòng" — đo thật thì KHÔNG bài nào trên site đạt, kể cả bài trụ (`/truoc-khi-xuong-tien`
+  đoạn dài nhất **19 dòng**; bài mới nhất 8 dòng, tức đã gọn hơn nhiều). Giữ trần đó = phải bẻ
+  văn Chú thành câu cụt, trái mục 4 §0. Thước đo đúng chỉ là: **chữ vỡ dòng đẹp, không rớt lẻ
+  1–2 chữ ở CẢ 1440 lẫn 360**. Đừng tự đặt lại trần số dòng, cũng đừng nhận phiếu có trần đó.
+- **Animation phải có fallback**: khối `.reveal` ẩn tự hiện sau 2.5s nếu observer lỗi; hiện
+  luôn nếu không JS (chỉ ẩn khi `<html class="js">`). Không để nội dung biến mất.
+- **Ảnh chỉ dùng file trong `/images/`.** KHÔNG URL ảnh ngoài. Ảnh mới optimize <300KB
+  (~quality 85), đặt vào `/images/`. File nặng/rác/0-tham-chiếu → xóa.
+- **CHỌN LỌC ẢNH — KHÔNG NHỒI (Chú chốt 30/7, "ko phải web tạp nham").** Chú đưa cả kho ảnh
+  là để **CHỌN**, không phải nhét hết. Kho hình là **dữ liệu dùng dần cho nhiều bài sau** — cứ để dành.
+  Mỗi bài chỉ gắn **1–2 ảnh thật sự TÔN bài** (đúng nội dung đoạn đó), đặt cách nhau bằng chữ; **cấm
+  2 ảnh cùng loại dính sát nhau** (vd 2 quán café kề nhau → nát bài). Ảnh Chú up **không xóa tấm nào**
+  (mỗi tấm có ý — kể cả đồ ăn/đồ uống = sinh hoạt thường nhật, để dành bài đời sống), chỉ **nén lại**
+  cho web. Thà ít mà tinh (quiet luxury) còn hơn nhiều mà rối. Không chắc ảnh có tôn bài không → để dành.
+- **ẢNH TRÊN PANORAMA MẶC ĐỊNH LÀ CHÚ CHỤP (Chú chốt 24/9/2026)** — kể cả ảnh flycam, ảnh
+  camera nhà (EZVIZ). **Không cần ghi chú người chụp, không cần ghi bản quyền** — không thêm
+  dòng "ảnh: …" vào caption, không thêm `creator`/`creditText`/`copyrightNotice` vào schema
+  bài mới (schema giữ `"image": "<og url>"` như nếp bài thường). Đừng hỏi lại bản quyền. Cái
+  vẫn phải hỏi là **chụp ở đâu** khi nhìn ảnh không xác định được (Luật 19); tự chụp ≠ biết vị trí.
+  Ảnh chụp màn hình chat/mạng xã hội có tên người khác → không đưa lên web, dù Chú chụp.
+  Up ảnh thẳng vào gốc repo là **lên web công khai ngay** (không có `.vercelignore`) — em
+  nén rồi chuyển vào `/images/`, gỡ file gốc khỏi gốc repo.
+- **TRẦN DÙNG LẠI: MỘT TẤM TỐI ĐA 2 BÀI (Chú chốt 13/9/2026).** Chú ở Nam Ban, kho ảnh gốc
+  còn nhiều — không có lý do gì để một tấm đi khắp site. Trần này tính trên **bài gốc tiếng
+  Việt**, tách riêng hai vai: ảnh **hiển thị** trong thân bài đếm riêng, ảnh **og** đếm riêng.
+  **KHÔNG tính bản dịch** (`en/ fr/ zh/ ko/ ja/`) — bản dịch của cùng một bài BẮT BUỘC dùng
+  cùng ảnh, đếm gộp vào là báo động giả (đếm thô ra 22 tấm vượt trần, lọc đúng còn 10 + 4).
+  Rà bằng `data/images-manifest.json`, lọc `used_in` bỏ tiền tố ngoại ngữ, tách vai
+  `display` với `og`/`twitter`/`schema`.
+  **Ngoại lệ duy nhất:** ảnh brand mặc định (`nam-ban-toan-canh-og.jpg`…) được phép vượt trần
+  **tạm thời** ở bài chưa có ảnh riêng — nhưng mỗi lần Chú cấp ảnh mới thì phải rút dần, không
+  coi là chuyện bình thường. Bài mới: **không lấy ảnh đã dùng 2 bài**, chọn tấm chưa dùng
+  trong kho hoặc xin Chú chụp.
+- **BẢN ĐỒ ẢNH — đọc trước, đừng rà tay (tiết kiệm token/time).** Ảnh nào dùng ở đâu, đóng
+  vai gì (`display`/`og`/`twitter`/`schema`), tấm nào chưa dùng → xem `data/images-manifest.json`.
+  Sinh bằng `python3 tools/gen-image-manifest.py`. **Sau mỗi lần thêm/xóa/đổi tên ảnh → chạy
+  lại script rồi commit manifest.** Quy ước site: `.webp` cho ảnh hiển thị (nhẹ, nhanh),
+  `.jpg` cho ảnh `og:image` chia sẻ (Facebook/Zalo — 56 trang theo chuẩn này). Không nuôi
+  cả 2 định dạng cùng 1 ảnh trừ khi mỗi bản đóng đúng 1 vai (vd `deo-ta-nung`: webp=hiển thị,
+  jpg=OG). 5 tấm để dành có chủ đích trong kho: `gia-lam-biet-thu-o-to.webp` (biệt thự người
+  khác — lệch làn), `me-linh-vuon-doi-cao.webp` (đồi chè — sai chủ đề cà phê), `duong-deo-mua-suong-mo.webp` (đường đèo mưa sương mờ — Chú để dành up bài khác),
+  `duong-ta-nung-nam-ban-dt725.webp` (ĐT.725 đoạn Tà Nung – Nam Ban; biển hiệu một quán chiếm
+  góc phải khá lớn, gắn vào bài dễ thành giới thiệu cơ sở kinh doanh — §5 kill-list luật 2),
+  `doi-che-chua-ro-vi-tri.jpg` (đồi chè, **chưa xác định chụp ở đâu** — nguyên là og cũ của
+  `/ho-me-linh-nam-ban-cam-ly-thuong`, đã gỡ theo Luật 19; chờ Chú xác nhận vị trí mới dùng).
+- **CHUẨN og:image (Chú chốt 26/7/2026 — làm VẬY cho MỌI bài từ nay):** ảnh chia sẻ Zalo/FB
+  = **`/images/<slug>.jpg`, cắt chuẩn 1200×630** (tỷ lệ 1.91:1) từ ảnh đẹp của bài,
+  **KHÔNG ghi chữ lên hình** (thiết kế chữ-trên-ảnh không đẹp), có **mờ đen NHẸ mép dưới**
+  (gradient bắt đầu ~60% chiều cao, tối đa ~28%). Chèn 4 thẻ: `og:image` + `og:image:width=1200`
+  + `og:image:height=630` + `twitter:image`. **Bài KHÔNG có ảnh** → lấy ảnh HỢP CHỦ ĐỀ nhất từ
+  kho làm og (bài bơ→ảnh bơ; bài đất→ảnh lô đất/toàn cảnh); không có ảnh hợp thì dùng **ảnh
+  brand mặc định** (`nam-ban-aerial.jpg` / `nam-ban-toan-canh.jpg`) — TRÁNH ảnh lệch làn
+  (villa/HT86). Không để bài nào thẻ share trống.
+- **BA SCRIPT PHẢI CHẠY LẠI KHI THÊM/XÓA BÀI HOẶC ẢNH — gom một chỗ để khỏi sót:**
+  `python3 tools/gen-search-index.py` (sau khi **thêm/xóa/đổi tựa hoặc description một bài**
+  — nếu quên thì bài mới không tìm được trong ô search) · `python3 tools/gen-image-manifest.py`
+  và `python3 tools/gen-image-sitemap.py` (sau khi **thêm/xóa/đổi tên ảnh**). Commit luôn file
+  chúng sinh ra (`search-index.json`, `data/images-manifest.json`, `image-sitemap.xml`).
+  **Thêm script thứ tư (25/9/2026): `python3 tools/sync-updated-date.py` sau MỖI lần sửa bài (đổi
+  `dateModified`).** Nó ghi sẵn `<time id="pm-updated" datetime="…">Cập nhật d/m/yyyy</time>` vào HTML gốc —
+  bot AI (GPTBot, PerplexityBot, ClaudeBot…) không chạy JS nên trước đây không thấy ngày chính xác. Ô ngày
+  vốn ghi "CẬP NHẬT THÁNG …" thì được thay bằng ngày chính xác ngay trong ô (khỏi hai dòng "cập nhật");
+  ô ghi "Tháng …, 2026" (tháng đăng) giữ nguyên, ngày cập nhật đứng cạnh. Quên chạy thì người đọc vẫn thấy
+  đúng (JS tự đồng bộ chữ + `datetime` theo JSON-LD), chỉ bot thấy ngày cũ. Không đổi lời đọc audio.
+  (14/10/2026: script giờ có phương án cuối "h1 bất kỳ" như JS, nên 21 bài template cũ không có `.art-header` cũng có ngày tĩnh.)
+  (19/11/2026: trang không có Article — FAQPage `/hoi-nhanh`, `/doc-nhanh` — từng đứng "Cập nhật Tháng 6/T6/2026" dù đã sửa nhiều lần;
+  script và JS giờ lấy `dateModified` mới nhất của mọi khối JSON-LD và thay ngay trong ô `.issue-date`. Không chèn dòng mới vào hub.)
+- **KHOÁ TỰA — `python3 tools/check-title-locks.py` TRƯỚC MỖI LẦN PUSH (học Villas 13/10/2026).** Danh sách `tools/title-locks.json`
+  (không lên web): 42 trang = mọi khoá tựa trong CLAUDE.md + trang có lượt hiện GSC 28 ngày tới 9/10/2026. So title + H1 theo chữ
+  người đọc thấy (thêm `&nbsp;`, `<br>`, span nowrap không tính là đổi). Lệch → báo đỏ, trả lại tựa cũ. Chú duyệt đổi tựa thì chạy
+  `--update <slug>`. Workflow `title-lock-check.yml` chạy lại sau mỗi lần `main` đổi (chỉ báo, không chặn được push — nên phải chạy
+  tay trước). Khoá có hạn (`until`) tự hết; trang mới lên hạng thì thêm vào danh sách. Villas rớt key "giá đất nam ban hôm nay" sau 4 lần
+  đổi tựa trong 8 ngày — đây là lý do có bộ kiểm.
+- **Dòng "nguồn ưu tiên trên Google" ở footer — ĐÃ GỠ 4/10/2026 (Chú: "tôi ko hiểu dòng đó là sao… bỏ đi, khó khăn
+  quá").** Người đọc Việt không biết tính năng Preferred sources, bấm vào là rời site sang Google không quay lại, Panorama
+  là bài phân tích nên ít vào khối tin. Không qua bộ lọc 2/3 (người đọc · Google · AI). Đừng dựng lại.
+- **Slug mới → kiểm `vercel.json` trước (vấp thật 26/9/2026).** `/khi-hau-nam-ban` đăng xong vẫn bị một luật
+  `redirects` cũ (25/8/2026, lúc slug này đã bị xóa) chuyển 308 sang `/nam-ban-co-dang-song` — trang có trong repo,
+  sitemap, hub, mà người đọc và Google không bao giờ tới được. Đặt slug mới hoặc dựng lại slug cũ thì
+  `grep '"/<slug>"' vercel.json`; có luật thì gỡ. Sau deploy, `curl -sI` từng link mới phải ra **200**, không phải 308.
+- Xong: `git add -A && git commit && git push origin main` → chờ Vercel → **báo link**.
