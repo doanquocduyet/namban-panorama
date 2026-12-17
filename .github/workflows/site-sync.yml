@@ -1,0 +1,88 @@
+# Đồng bộ toàn site sau mỗi lần trang đổi trên main — MỘT workflow, MỘT commit (thay 3 workflow cũ:
+# search-indexes.yml, home-latest.yml, hub-news-sync.yml — gộp 17/12/2026 để đỡ tốn lượt deploy Vercel
+# và để phiên Claude chỉ cần sửa HTML + dateModified, khỏi chạy tay các bộ sinh).
+# Thứ tự:
+#   1. sync-hub-news.py      → 3 tin mới nhất của /nam-ban-co-gi-moi lên hub /nam-ban
+#   2. sync-home-latest.py   → khối "Mới cập nhật" trang chủ
+#   3. sync-updated-date.py  → <time id="pm-updated"> tĩnh theo dateModified (cho bot AI)
+#   4. sync-lastmod.py       → <lastmod> sitemap tiến theo dateModified (không lùi)
+#   5. gen_feed.py           → feed.xml
+#   6. gen-search-index.py + gen-chat-index.py → ô tìm kiếm + thẻ Trả lời nhanh
+#   7. gen-image-manifest.py + gen-image-sitemap.py → bản đồ ảnh
+# Không có gì khác thì không commit (không tốn lượt deploy). Commit của bot không kích lại workflow.
+name: Đồng bộ site sau khi trang đổi
+on:
+  push:
+    branches: [main]
+    paths: ['**/*.html', 'images/**', 'tools/gen-search-index.py', 'tools/gen-chat-index.py', 'gen_feed.py']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: site-sync
+  cancel-in-progress: false
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Hub, trang chủ, ngày cập nhật, sitemap, feed
+        run: |
+          python3 tools/sync-hub-news.py
+          python3 tools/sync-home-latest.py
+          python3 tools/sync-updated-date.py
+          python3 tools/sync-lastmod.py
+          python3 gen_feed.py
+          # feed chỉ đổi dòng lastBuildDate (giờ chạy) thì bỏ, khỏi commit thừa
+          if [ "$(git diff --numstat -- feed.xml | cut -f1)" = "1" ] && git diff -- feed.xml | grep -q '^+<lastBuildDate>'; then git checkout -- feed.xml; fi
+      - name: Kho tìm kiếm + kho hỏi–đáp
+        run: |
+          python3 tools/gen-search-index.py
+          python3 tools/gen-chat-index.py
+      - name: Bản đồ ảnh + sitemap ảnh
+        run: |
+          pip install --quiet pillow
+          python3 tools/gen-image-manifest.py
+          python3 tools/gen-image-sitemap.py
+      - id: commit
+        name: Commit & push nếu có thay đổi
+        run: |
+          git config user.name "namban-sync-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add -A -- '*.html' sitemap.xml feed.xml search-index.json chat-index.json data/images-manifest.json image-sitemap.xml
+          if git diff --cached --quiet; then
+            echo "Mọi thứ đã khớp, không commit."
+            exit 0
+          fi
+          CH=$(git diff --cached --name-only)
+          echo "$CH"
+          { echo 'files<<EOF'; echo "$CH"; echo 'EOF'; } >> "$GITHUB_OUTPUT"
+          git commit -q -m "Đồng bộ site: hub, trang chủ, ngày cập nhật, sitemap, feed, kho tìm kiếm"
+          for i in 1 2 3 4 5; do
+            if git push -q; then echo "pushed=true" >> "$GITHUB_OUTPUT"; exit 0; fi
+            echo "Push bị từ chối, rebase rồi thử lại (lần $i)..."
+            git fetch -q origin main
+            git rebase origin/main || { git rebase --abort; exit 1; }
+            sleep $((i*3))
+          done
+          exit 1
+      - name: Báo IndexNow trang do bot đổi (hub, trang chủ)
+        # Commit của bot đẩy bằng GITHUB_TOKEN không kích indexnow.yml, nên báo thẳng ở đây.
+        if: steps.commit.outputs.pushed == 'true'
+        env:
+          FILES: ${{ steps.commit.outputs.files }}
+        run: |
+          URLS=""
+          echo "$FILES" | grep -qx 'nam-ban.html' && URLS="$URLS\"https://nambanpanorama.com/nam-ban\","
+          echo "$FILES" | grep -qx 'index.html' && URLS="$URLS\"https://nambanpanorama.com/\","
+          [ -z "$URLS" ] && { echo "Không có trang bot đổi cần báo."; exit 0; }
+          sleep 90
+          curl -sS -X POST "https://api.indexnow.org/indexnow" -H "Content-Type: application/json; charset=utf-8" \
+            -d "{\"host\":\"nambanpanorama.com\",\"key\":\"aeba74e4ac00031d44bcb9899ddda293\",\"keyLocation\":\"https://nambanpanorama.com/aeba74e4ac00031d44bcb9899ddda293.txt\",\"urlList\":[${URLS%,}]}" \
+            -w "\nHTTP %{http_code}\n" || true

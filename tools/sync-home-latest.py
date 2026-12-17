@@ -5,7 +5,7 @@ Ghi HTML tĩnh giữa <!-- HOME-LATEST:START --> và <!-- HOME-LATEST:END --> tr
 bot AI đọc được ngay), rồi bump <lastmod> của trang chủ trong sitemap.xml khi danh sách đổi.
 Lý do (6/10/2026): 24 URL "đã phát hiện / chưa biết URL" trong Search Console đều là bài mới, trung vị 2–4 trang link
 vào (trang đã index: 6), và trang chủ — trang Google ghé nhiều nhất — không link tới bài nào trong số đó.
-Chạy: python3 tools/sync-home-latest.py   (workflow home-latest.yml tự chạy khi có trang .html đổi trên main)
+Chạy: python3 tools/sync-home-latest.py   (workflow site-sync.yml tự chạy khi có trang .html đổi trên main)
 Không đổi gì thì không ghi file.
 """
 import glob, html, json, os, re, datetime as dt

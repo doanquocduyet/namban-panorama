@@ -11,7 +11,7 @@
 - Chỉ ghi giữa hai marker HUB-NEWS:START / HUB-NEWS:END. Có đổi thì cập nhật
   dateModified của /nam-ban theo giờ Việt Nam và lastmod của /nam-ban trong sitemap.xml.
 
-Chạy: python3 tools/sync-hub-news.py   (workflow hub-news-sync.yml tự chạy khi trang tin đổi)
+Chạy: python3 tools/sync-hub-news.py   (workflow site-sync.yml tự chạy khi trang tin đổi)
 """
 import re
 import sys

@@ -1,10 +1,12 @@
-name: Auto voice giọng Việt (Nam Minh) cho bài mới
-# Tự chạy mỗi khi push bài .html lên main. Chỉ tạo giọng cho bài TIẾNG VIỆT
-# còn THIẾU mp3 (bỏ qua bài đã có + bài ngoại ngữ). Không cần bấm tay.
+name: Auto voice giọng Việt (Nam Minh) cho bài mới + bài sửa lời
+# Tự chạy mỗi khi push bài .html lên main. (1) Tạo giọng cho bài TIẾNG VIỆT còn THIẾU mp3.
+# (2) Từ 17/12/2026: sinh lại MP3 cho bài cũ mà lời đọc đã đổi so với lúc sinh MP3 (tools/audio-stale.py,
+# Luật 21b) — phiên Claude khỏi phải tự chạy TTS. Bài ngoại ngữ, bài pm-audio none: bỏ qua.
 on:
   push:
     branches: [main]
     paths: ['**/*.html']
+  workflow_dispatch:
 permissions:
   contents: write
 concurrency:
@@ -15,6 +17,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0   # audio-stale.py cần lịch sử để so lời đọc tại commit sinh MP3
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
@@ -27,6 +31,16 @@ jobs:
           RATE: "-4%"
           OVERWRITE: "0"
         run: python3 scripts/gen_audio_edge.py
+      - name: Sinh lại giọng cho bài cũ vừa sửa lời đọc
+        env:
+          VOICE: vi-VN-NamMinhNeural
+          RATE: "-4%"
+          OVERWRITE: "1"
+        run: |
+          S=$(python3 tools/audio-stale.py -v)
+          if [ -z "$S" ]; then echo "Không bài cũ nào đổi lời đọc."; exit 0; fi
+          echo "Sinh lại: $S"
+          SCOPE="$S" python3 scripts/gen_audio_edge.py || echo "::warning::Có bài sinh lại chưa xong (giữ MP3 cũ), lượt push sau tự thử lại."
       - name: Commit & push nếu có audio mới
         run: |
           git config user.name "namban-audio-bot"
@@ -35,7 +49,7 @@ jobs:
           if git diff --cached --quiet; then
             echo "Không có bài mới cần tạo giọng."
           else
-            git commit -m "Auto voice giọng Việt (Nam Minh) cho bài mới [skip ci]"
+            git commit -m "Auto voice giọng Việt (Nam Minh): bài mới + bài sửa lời [skip ci]"
             # main có thể đã tiến lên trong lúc sinh audio. Rebase rồi thử lại,
             # đừng để MP3 sinh xong bị vứt vì push bị reject.
             for i in 1 2 3 4 5; do

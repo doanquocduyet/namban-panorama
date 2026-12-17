@@ -160,7 +160,7 @@ def article(url):
     if body is None:
         body = text_of(re.sub(r"(?is)^.*?<body[^>]*>", "", page))
     date = re.search(r'(?i)(datePublished"?\s*[:=]\s*"?|article:published_time" content=")([0-9T:+\-]{10,25})', page)
-    return title.strip(), (date.group(2) if date else ""), body[:20000]
+    return title.strip(), (date.group(2) if date else ""), body[:6000]
 
 
 def slugify(t):

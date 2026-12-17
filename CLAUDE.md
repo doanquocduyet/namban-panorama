@@ -59,7 +59,7 @@ chỉ áp cho tin vận hành của một chủ đề (sân bay đổi lịch, c
 
 **KHỐI "NAM BAN CÓ GÌ MỚI" TRÊN HUB `/nam-ban` TỰ SINH (Chú gật 3/10/2026).** `/nam-ban-co-gi-moi` là nguồn,
 `/nam-ban` hiện 3 mục đầu. `tools/sync-hub-news.py` ghi HTML tĩnh giữa marker `HUB-NEWS:START/END` (đừng sửa tay),
-bump `dateModified` + `lastmod` sitemap của `/nam-ban`; workflow `hub-news-sync.yml` tự chạy khi trang tin đổi trên `main`.
+bump `dateModified` + `lastmod` sitemap của `/nam-ban`; workflow `site-sync.yml` tự chạy khi trang tin đổi trên `main`.
 Mỗi mục hiện ngày + tiêu đề + link bài nhà (không có thì dẫn về trang tin); muốn thêm một dòng mô tả ngắn thì gắn
 `data-hub-sum="…"` vào `.tl-item` đó. Bài rời khối tin mà hub không còn link nào khác → đưa vào nhóm cố định phù hợp
 (đã làm 3/10 cho sân bay, cầu Tổng Đội, cà phê và AI) để hub không mất link.
@@ -167,6 +167,17 @@ commit …"** ở dòng đầu phiếu, và **mỗi chủ đề chỉ một phi�
 **Link trong thân bài:** mỗi trang một link cùng đích, chữ trên link là cụm danh từ tả bài đích
 (không "đây", "xem thêm", "tại đây" — rà 27/9: còn 0). **Trang sống** (`/nam-ban-co-gi-moi`, các hub)
 được miễn luật một link: mỗi mục tin dẫn về bài nhà của nó, hai mục cùng nói một chuyện thì hai link.
+
+### GITHUB TỰ LÀM SAU MỖI PUSH — PHIÊN CLAUDE KHỎI CHẠY TAY (Chú giao 17/12/2026: "viết code cho github… để claude đỡ tốn token")
+Sửa bài chỉ cần: **sửa HTML + `dateModified` (+ llms nếu đổi dữ kiện) → `check-title-locks.py` → push.** Phần còn lại GitHub tự làm:
+- **`site-sync.yml`** (một workflow, một commit; thay `search-indexes.yml`, `home-latest.yml`, `hub-news-sync.yml`): hub `/nam-ban` 3 tin mới,
+  khối "Mới cập nhật" trang chủ, `sync-updated-date.py`, **`tools/sync-lastmod.py`** (lastmod sitemap tiến theo `dateModified`, không lùi),
+  `gen_feed.py` (bỏ qua khi chỉ đổi giờ build), `gen-search-index.py`, `gen-chat-index.py`, bản đồ ảnh + sitemap ảnh, IndexNow cho trang bot đổi.
+- **`audio-auto.yml`**: bài mới thiếu MP3 (như cũ) **và bài cũ đổi lời đọc** (`tools/audio-stale.py` so `narration()` với bản tại commit sinh MP3,
+  Luật 21b) → sinh lại. Phiên Claude KHÔNG tự chạy TTS nữa, trừ khi run báo `::warning::` (dịch vụ TTS chặn máy GitHub) — lúc đó mới sinh trong phiên.
+- Bộ đọc nguồn giữ 6.000 ký tự thân bài mỗi tin (trước 20.000) để phiên đọc inbox đỡ tốn.
+Chạy tay các script trên trong phiên vẫn được (kết quả giống hệt nên bot không commit lại), nhưng không bắt buộc. Cần xem ngay trên máy (QA
+Playwright) thì chạy `sync-updated-date.py` trước khi QA; còn lại để bot.
 
 ### ⚠️ CHÚ NHẮC ĐI NHẮC LẠI CẢ THÁNG — GOM 1 CHỖ, ĐỪNG ĐỂ NHẮC NỮA
 
@@ -597,7 +608,7 @@ máy, chưa sửa): câu "xã Lạc Dương cao hơn" ở `/nam-ban-hay-lac-duon
   (3) **Sửa dữ kiện:** "khu bảo tồn rừng … không xây được nhà / không được xây nhà" (câu tuyệt đối, đã bị gỡ ở `/len-tho-cu` 13/10) còn sót ở
   TLDR `/quy-hoach-2050` và og/twitter description `/ban-do-quy-hoach-nam-ban` → "khu bảo tồn và kinh tế dưới tán rừng … về nguyên tắc không
   phát triển đất ở". (4) **IndexNow:** `indexnow.yml` giờ báo cả trang đã xoá, bỏ khuôn `_*.html` + trang noindex, `en/index.html` báo đúng
-  `/en` (trước báo nhầm `/en/index`); `home-latest.yml` và `hub-news-sync.yml` tự báo IndexNow sau khi bot đẩy (commit của bot không kích
+  `/en` (trước báo nhầm `/en/index`); `site-sync.yml` (trước là `home-latest.yml` + `hub-news-sync.yml`) tự báo IndexNow sau khi bot đẩy (commit của bot không kích
   `indexnow.yml`). `indexnow-all.yml` chỉ chạy tay sau thay đổi lớn toàn site. (5) **Số đo mới:** `gsc_queries.py` đọc thêm lượt hiện theo
   trang ở tab Hình ảnh, tìm kiếm đa phương thức (`type: webMultimodal` — Lens, Circle to Search) và tách câu có / không có tên thương hiệu
   (`brandedClassification`; property nhỏ có thể chưa có dòng) — đều trong JSON mã hoá. (6) **Chú tự làm (đã gửi từng bước):** Bing Webmaster
@@ -680,7 +691,7 @@ hiện thẻ, chỉ còn danh sách bài; (2) `#pm-ask` đầu `/hoi-nhanh` (chi
 Câu hỏi không gửi đi đâu; GA4 chỉ nhận sự kiện `hoi_dap` (có/chưa có, bấm thẻ), không có chữ khách gõ.
 `/demo-hoi-dap` đã gỡ, 301 về `/hoi-nhanh`; `chat-index.json`, `search-index.json` gắn `X-Robots-Tag: noindex`.
 - **Sinh kho:** `python3 tools/gen-chat-index.py` cùng lúc với `gen-search-index.py` sau khi sửa bài. Quên thì workflow
-  `search-indexes.yml` tự sinh lại và commit (đã chạy sẵn thì hai file khớp, không tốn lượt deploy). `index-weekly.yml`
+  `site-sync.yml` tự sinh lại và commit (đã chạy sẵn thì hai file khớp, không tốn lượt deploy). `index-weekly.yml`
   sinh lại mỗi tuần để FAQ giá của Index trong bot theo kịp số mới.
 - **Chấm trước khi đẩy mỗi lần sửa `chat-bot.js` / `gen-chat-index.py`:** `node tools/chat-eval.js -v`. Mốc 19/11/2026:
   bộ chỉnh 93/100 đúng ngay câu đầu, 0 trả bừa; bộ giữ lại (chưa dùng để chỉnh) 35/44, 1 sai bài, 2/8 câu web không có
@@ -984,7 +995,7 @@ Thêm bài mới: theo hệ A thì **nhớ nạp `nav.css`**.
 ### Trang chủ — khối "Mới cập nhật" + video nhẹ cho điện thoại (Chú gật 6/10/2026: "làm tất cả những gì tốt nhất")
 - **Khối "04 · Mới cập nhật"** (sau mục 03, trước chân trang): 6 bài tiếng Việt đăng gần nhất theo `datePublished`, HTML
   tĩnh giữa marker `HOME-LATEST:START/END` — **đừng sửa tay**. Sinh bằng `tools/sync-home-latest.py` (bỏ hub, trang tin,
-  Index, trang noindex); workflow `home-latest.yml` tự chạy khi có `.html` đổi trên `main`, chỉ commit khi danh sách đổi.
+  Index, trang noindex); workflow `site-sync.yml` tự chạy khi có `.html` đổi trên `main`, chỉ commit khi danh sách đổi.
   Lý do: 24 URL Google chưa ghé đọc đều là bài mới có ít link vào; trang chủ là trang Google ghé nhiều nhất. Tiêu đề
   mục là `<h2 class="kicker">` (trang chủ trước đó 0 H2). Đo lại `docs/gsc-status.md` sau 2–3 tuần.
 - **Video hero:** điện thoại ≤ 440px tải `video/hero-m.mp4` (~0,7 MB, cắt sẵn phần giữa), PC/máy tính bảng giữ `hero.mp4`
