@@ -2,7 +2,7 @@
  "sources": {
   "baolamdong": {
    "errors": 0,
-   "last_ok": "2026-12-17",
+   "last_ok": "2026-12-18",
    "seen": {
     "https://baolamdong.vn/2-tuyen-cao-toc-qua-lam-dong-chay-dua-voi-mua-kho-478943.html": "2026-12-16",
     "https://baolamdong.vn/bai-toan-ca-phe-chuyen-doi-xanh-477011.html": "2026-12-16",
@@ -10,6 +10,7 @@
     "https://baolamdong.vn/can-cu-xac-dinh-van-bang-chuyen-khoa-khi-duy-tri-giay-phep-hanh-nghe-478702.html": "2026-12-16",
     "https://baolamdong.vn/cang-hang-khong-quoc-te-lien-khuong-moi-chao-gia-dich-vu-trang-tri-hoa-phuc-vu-festival-hoa-da-lat-2026-477253.html": "2026-12-06",
     "https://baolamdong.vn/dam-rong-1-phat-huy-tiem-nang-nang-tam-san-pham-ocop-477144.html": "2026-12-16",
+    "https://baolamdong.vn/dieu-kien-doi-voi-to-chuc-ca-nhan-khi-kinh-doanh-bat-dong-san-479169.html": "2026-12-18",
     "https://baolamdong.vn/dong-bao-dan-toc-thieu-so-lam-dong-ron-rang-thu-hoach-ca-phe-478044.html": "2026-12-16",
     "https://baolamdong.vn/dong-tien-tro-lai-bat-dong-san-uu-tien-tai-san-cho-thue-khi-gia-can-ho-thu-cap-ha-noi-giam-8-477024.html": "2026-12-16",
     "https://baolamdong.vn/duc-trong-soi-noi-chuong-trinh-tuyen-ca-phe-the-thao-am-nhac-478414.html": "2026-12-16",
@@ -24,12 +25,14 @@
     "https://baolamdong.vn/lam-dong-khan-truong-thao-go-vuong-mac-quy-hoach-bo-xit-478844.html": "2026-12-16",
     "https://baolamdong.vn/lam-dong-quyet-liet-thao-go-vuong-mac-day-nhanh-tien-do-du-an-duong-ket-noi-cao-toc-476933.html": "2026-12-16",
     "https://baolamdong.vn/lam-dong-tham-dinh-63-ho-so-san-pham-ocop-dot-2-nam-2026-478677.html": "2026-12-16",
+    "https://baolamdong.vn/lam-dong-tien-phong-xay-dung-co-so-du-lieu-eudr-nganh-ca-phe-479143.html": "2026-12-18",
     "https://baolamdong.vn/minh-bach-chinh-sach-dat-dai-cung-co-niem-tin-nhan-dan-477793.html": "2026-12-16",
     "https://baolamdong.vn/nato-dua-awacs-toi-litva-tau-san-bay-hat-nhan-my-cap-dien-cho-can-cu-uae-dam-phan-mua-brahmos-476902.html": "2026-12-16",
     "https://baolamdong.vn/nghi-dinh-so-435-2026-nd-cp-sua-doi-bo-sung-quy-dinh-thu-phi-su-dung-duong-bo-cao-toc-477506.html": "2026-12-16",
     "https://baolamdong.vn/nha-dat-duc-trong-xyz-website-mua-ban-ky-gui-bat-dong-san-duc-trong-478018.html": "2026-12-16",
     "https://baolamdong.vn/nhung-diem-moi-cua-luat-dat-dai-so-47-2026-qh16-478459.html": "2026-12-16",
     "https://baolamdong.vn/ocop-lac-duong-nang-tam-gia-tri-mo-rong-thi-truong-477226.html": "2026-12-16",
+    "https://baolamdong.vn/pho-bi-thu-tinh-uy-lam-dong-pham-thi-phuc-tham-tang-qua-cac-gia-dinh-chinh-sach-tai-lam-ha-479129.html": "2026-12-18",
     "https://baolamdong.vn/quy-dinh-van-ban-quy-pham-phap-luat-cua-chinh-quyen-dia-phuong-cap-tinh-cap-xa-477129.html": "2026-12-16",
     "https://baolamdong.vn/quy-hoach-su-dung-dat-cap-huyen-truoc-1-7-2025-co-con-hieu-luc-478392.html": "2026-12-16",
     "https://baolamdong.vn/sua-doi-dieu-kien-thuc-hien-viec-thu-phi-su-dung-duong-bo-cao-toc-477414.html": "2026-12-16",
@@ -37,6 +40,8 @@
     "https://baolamdong.vn/tan-ha-lam-ha-nang-tam-gia-tri-san-pham-ocop-477998.html": "2026-12-16",
     "https://baolamdong.vn/tau-ngam-dac-cong-tn-03-cua-viet-nam-lai-giua-tau-ngam-va-xuong-cao-toc-lan-sau-toi-da-20-m-478542.html": "2026-12-16",
     "https://baolamdong.vn/thu-hoi-dat-o-chua-co-nha-co-duoc-bo-tri-tai-dinh-cu-477564.html": "2026-12-16",
+    "https://baolamdong.vn/thu-hoi-dat-ruong-truong-hop-nao-duoc-ho-tro-chuyen-doi-nghe-479080.html": "2026-12-18",
+    "https://baolamdong.vn/toan-van-luat-kinh-doanh-bat-dong-san-479171.html": "2026-12-18",
     "https://baolamdong.vn/trien-lam-quoc-phong-2026-khai-mac-tai-gia-lam-himars-pantsir-va-loat-khi-tai-chong-uav-477885.html": "2026-12-16",
     "https://baolamdong.vn/tu-san-vat-dia-phuong-den-san-pham-ocop-476906.html": "2026-12-16",
     "https://baolamdong.vn/tu-thuc-tien-giai-phong-mat-bang-den-don-dau-luat-dat-dai-sua-doi-477010.html": "2026-12-16",
@@ -49,7 +54,7 @@
   },
   "nambanvn": {
    "errors": 0,
-   "last_ok": "2026-12-17",
+   "last_ok": "2026-12-18",
    "seen": {
     "https://namban.vn/": "2026-12-02",
     "https://namban.vn/benh-dich-ta-heo-chau-phi-va-giai-phap-phong-chong/": "2026-12-02",
@@ -69,8 +74,8 @@
    }
   },
   "xa": {
-   "errors": 6,
-   "last_error": "2026-12-17: https://nambanlamha.lamdong.gov.vn/: <urlopen error [Errno 101] Network is unreachable>",
+   "errors": 7,
+   "last_error": "2026-12-18: https://nambanlamha.lamdong.gov.vn/: <urlopen error [Errno 101] Network is unreachable>",
    "last_ok": "2026-12-12",
    "seen": {
     "http://nambanlamha.lamdong.gov.vn/cai-cach-hanh-chinh/cong-tac-chi-dao-dieu-hanh-cai-cach-hanh-chinh-cchc-va-ket-qua-trong-nam-2026-1100667": "2026-12-11",
