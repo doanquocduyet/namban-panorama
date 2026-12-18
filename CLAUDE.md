@@ -130,6 +130,8 @@ Lâm Đồng. **KHÔNG phải web bán hàng.**
 - **Mạng xã hội** (`data/fb-queue.json`, `tools/social_auto.py`): nhịp 5 ngày, tự chọn bài, chỉ đăng 7–22h VN; mục mới phải có `key`
   riêng (`<slug>#<ngày>-<chủ đề>`), `full:false`; chiến dịch 60 ngày 11/12/2026–8/2/2027 đang chạy (bài viết tay chỉ lên ngày trống);
   không xin like/share; đính chính bài đã đăng qua `social-fix.yml` (chạy khô trước). Không đặt nút Facebook/TikTok trên web.
+  **Từ 19/12/2026 mạng xã hội mở rộng ra Đà Lạt, vùng ven, Lâm Đồng, nhiều đề tài (bất động sản ~10 %); web vẫn chỉ Nam Ban** — dữ kiện
+  bài MXH vẫn chỉ lấy từ bài đã kiểm trên site.
 - **Nguồn tin:** `source-watch.yml` mỗi ngày → `tools/source-watch/inbox/`; lamdong.gov.vn + cổng xã chỉ WebFetch đọc được; phiên
   lịch thứ Hai/Năm 16:41 xử lý. namban.vn chỉ là radar đề tài. Không đăng mọi tin của xã.
 - **Brief Zalo** mỗi tháng (`tools/brief-zalo/make.py`, phiên lịch ngày 2). App bản đồ lô đất = việc của Villas.

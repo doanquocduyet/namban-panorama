@@ -79,6 +79,17 @@ webp), video ở `video/social/` (Facebook `/videos` → Reels; Instagram REELS;
 kênh thì không đổi chữ). Số đo: `tools/social-stats.py` + workflow `social-stats.yml` mỗi thứ Hai ghi `docs/social-stats.md`.
 Không xoá bài cũ trên Trang (xoá không làm tăng tiếp cận). Phần chỉ Chú làm được: chia sẻ về trang cá nhân + vào nhóm Lâm Hà/Đà Lạt,
 trả lời bình luận trong giờ đầu, gửi ảnh cũ cho loạt "xưa và nay".
+**MỞ RỘNG FACEBOOK TỪ 19/12/2026 (Chú duyệt 18/12/2026: "đọc chi tiết và xem cái nào tốt, tối ưu nhất và sửa", sau khi đối chiếu
+phương án của em với bản góp ý của ô khác).** Trang Facebook/IG/Threads không bó vào Nam Ban nữa: kể đời sống, mùa vụ, đường sá, thời tiết
+của **Đà Lạt, vùng ven, Lâm Đồng**; bất động sản giữ khoảng 10 % (hiện 3/42 bài). Web vẫn là publication về Nam Ban, chỉ mạng xã hội rộng ra.
+Từ 19/12: loạt thẻ "Cao nguyên hỏi nhanh" (Festival Hoa, vì sao Đà Lạt lạnh hơn, Lâm Đồng mới, Lạc Dương thành hai nơi, vùng ven mỗi
+nơi một kiểu, mỗi vùng một nghề) — dữ kiện CHỈ lấy từ bài đã kiểm trên site (`lam-dong-co-gi-de-lam-an`, `vung-ven-da-lat-nao-tot-nhat`,
+`nam-ban-hay-lac-duong`…); 9 bài vui chọn từ bản nháp 16 bài (bỏ kiểu bình chọn C và phần lớn hài bất động sản); bớt video ghép ảnh tĩnh
+(còn 4); câu hỏi chỉ giữ câu thật, rộng (xưa và nay, món dẫn khách, tên cũ hay tên mới). TAGS còn `#LamDong` + một tag riêng. Lý do: Meta
+2026 đẩy bài cho người chưa theo dõi theo sở thích — "Nam Ban" quá ít người quan tâm sẵn; nội dung gốc (ảnh/video tự quay, thẻ tự thiết kế)
+được ưu tiên; bài link thấp nhất (để link ở comment). Không đổi: luật số liệu, không engagement bait, không rao. Chưa có số đo thật trước
+18/12 vì `social-stats.yml` chưa từng lưu file (vá 18/12) — mốc đầu tiên thứ Hai 21/12, so lại sau 30 ngày. Viết thêm bài Đà Lạt/Lâm Đồng
+cho lịch sau 8/2 thì phải có nguồn kiểm như bài web; ảnh Đà Lạt chỉ dùng ảnh Chú chụp (hiện gần như chưa có → ưu tiên thẻ chữ).
 **THEO DÕI NGUỒN TIN LIÊN TỤC (Chú giao 2/12/2026: "cập nhật liên tục tất cả cho web theo các link này" — cổng xã, trang du lịch 360 của xã, namban.vn).**
 `tools/source-watch.py` + workflow `source-watch.yml` (mỗi ngày, không tốn token): đọc trang danh sách, tin mới lưu vào `tools/source-watch/inbox/`
 (không lên web). **Cổng xã và mọi trang `*.lamdong.gov.vn` (IP 14.225.40.38) chặn máy ở nước ngoài** — cả máy GitHub lẫn phiên Claude đều
