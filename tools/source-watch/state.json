@@ -2,7 +2,7 @@
  "sources": {
   "baolamdong": {
    "errors": 0,
-   "last_ok": "2026-12-19",
+   "last_ok": "2026-12-20",
    "seen": {
     "https://baolamdong.vn/2-tuyen-cao-toc-qua-lam-dong-chay-dua-voi-mua-kho-478943.html": "2026-12-16",
     "https://baolamdong.vn/bai-toan-ca-phe-chuyen-doi-xanh-477011.html": "2026-12-16",
@@ -55,7 +55,8 @@
    }
   },
   "nambanvn": {
-   "errors": 0,
+   "errors": 1,
+   "last_error": "2026-12-20: https://namban.vn/sitemap_index.xml: <urlopen error timed out>",
    "last_ok": "2026-12-19",
    "seen": {
     "https://namban.vn/": "2026-12-02",
@@ -76,8 +77,8 @@
    }
   },
   "xa": {
-   "errors": 8,
-   "last_error": "2026-12-19: https://nambanlamha.lamdong.gov.vn/: <urlopen error [Errno 101] Network is unreachable>",
+   "errors": 9,
+   "last_error": "2026-12-20: https://nambanlamha.lamdong.gov.vn/: <urlopen error [Errno 101] Network is unreachable>",
    "last_ok": "2026-12-12",
    "seen": {
     "http://nambanlamha.lamdong.gov.vn/cai-cach-hanh-chinh/cong-tac-chi-dao-dieu-hanh-cai-cach-hanh-chinh-cchc-va-ket-qua-trong-nam-2026-1100667": "2026-12-11",
