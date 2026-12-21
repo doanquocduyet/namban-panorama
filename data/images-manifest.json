@@ -8,8 +8,8 @@
   "css": "nền qua url() trong CSS",
   "unused": "chưa trỏ ở đâu — dự trữ trong kho"
  },
- "total_images": 556,
- "unused_count": 124,
+ "total_images": 557,
+ "unused_count": 122,
  "unused": [
   "anh-ve-tinh-thua-dat-nam-ban-gis.webp",
   "ban-an-trang-tri-giang-sinh.webp",
@@ -63,10 +63,8 @@
   "duong-deo-mua-suong-mo.webp",
   "duong-ta-nung-nam-ban-dt725.webp",
   "flycam-biet-thu-mai-xanh-san-co.webp",
-  "flycam-khu-phan-lo-duong-nhua-moi.webp",
   "flycam-lo-dat-moi-san-ui-giua-vuon.webp",
   "flycam-lo-dat-xe-trang-duong-dat.webp",
-  "flycam-thung-lung-vuon-ca-phe-duong-be-tong.webp",
   "ga-tha-vuon-dat-do-nam-ban.webp",
   "gia-lam-biet-thu-o-to.webp",
   "hang-rao-luoi-tren-doi-nhin-thung-lung.webp",
@@ -2033,6 +2031,20 @@
     ]
    }
   },
+  "dat-nam-ban-khi-nao-thi-truong-phuc-hoi.jpg": {
+   "kb": 172,
+   "dims": [
+    1200,
+    630
+   ],
+   "used_in": {
+    "dat-nam-ban-khi-nao-thi-truong-phuc-hoi.html": [
+     "og",
+     "schema",
+     "twitter"
+    ]
+   }
+  },
   "dat-nam-ban-kinh-doanh-gi.jpg": {
    "kb": 255,
    "dims": [
@@ -3246,8 +3258,11 @@
     1364,
     768
    ],
-   "used_in": {},
-   "status": "unused"
+   "used_in": {
+    "dat-nam-ban-khi-nao-thi-truong-phuc-hoi.html": [
+     "display"
+    ]
+   }
   },
   "flycam-lo-dat-do-duong-be-tong-moi.webp": {
    "kb": 159,
@@ -3318,8 +3333,11 @@
     1600,
     900
    ],
-   "used_in": {},
-   "status": "unused"
+   "used_in": {
+    "dat-nam-ban-khi-nao-thi-truong-phuc-hoi.html": [
+     "display"
+    ]
+   }
   },
   "flycam-tuong-quan-am-chua-linh-an.webp": {
    "kb": 163,

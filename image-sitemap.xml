@@ -230,6 +230,12 @@
     <image:image><image:loc>https://nambanpanorama.com/images/dat-nam-ban-gia-re.jpg</image:loc></image:image>
   </url>
   <url>
+    <loc>https://nambanpanorama.com/dat-nam-ban-khi-nao-thi-truong-phuc-hoi</loc>
+    <image:image><image:loc>https://nambanpanorama.com/images/flycam-khu-phan-lo-duong-nhua-moi.webp</image:loc></image:image>
+    <image:image><image:loc>https://nambanpanorama.com/images/flycam-thung-lung-vuon-ca-phe-duong-be-tong.webp</image:loc></image:image>
+    <image:image><image:loc>https://nambanpanorama.com/images/dat-nam-ban-khi-nao-thi-truong-phuc-hoi.jpg</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://nambanpanorama.com/dat-nam-ban-kinh-doanh-gi</loc>
     <image:image><image:loc>https://nambanpanorama.com/images/do-uong-ban-ca-phe-san-vuon.webp</image:loc></image:image>
     <image:image><image:loc>https://nambanpanorama.com/images/duong-be-tong-hang-cau-dua.webp</image:loc></image:image>
