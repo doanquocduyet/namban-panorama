@@ -30,7 +30,7 @@ Ban mới nhất". Đã bỏ: TL;DR, cta-strip 5 nút clay, hai mục trống "T
   Thêm nhãn kỳ ở trang mới thì dùng span này, đừng gõ cứng tháng.
   **SỐ GIÁ Ở CÁC BÀI "GIÁ HIỆN TẠI" CŨNG TỰ ĐỔI (Chú chốt 19/11/2026: "luôn luôn phải cập nhật mới nhất").** Danh sách `LIVE`
   trong `gen-index-history.py`: `/hoi-nhanh`, `/dat-gan-da-lat`, `/dat-nam-ban-gia-re`, `/mua-dat-nam-ban-500-trieu-1-ty`,
-  `/vung-ven-da-lat-nao-tot-nhat`. Mỗi lượt đo, bộ sinh lấy bộ số đã in lần trước (`tools/idx-live-state.json`) rồi thay bằng số kỳ
+  `/vung-ven-da-lat-nao-tot-nhat`, `/dat-nam-ban-khi-nao-thi-truong-phuc-hoi` (thêm 21/12/2026). Mỗi lượt đo, bộ sinh lấy bộ số đã in lần trước (`tools/idx-live-state.json`) rồi thay bằng số kỳ
   chính mới ở mô tả trang, FAQ trong schema, thân bài, bảng, tiền cả lô ("chừng 535 triệu"), `llms.txt`, `llms-full.txt`; bài đổi số
   thì `dateModified`, ô "Cập nhật d/m/yyyy", `lastmod` sitemap theo hôm nay, báo IndexNow, và gọi `generate-audio-free` cho bài có
   nghe bài. Chỉ thay chuỗi đúng khuôn: số đứng liền "triệu/m²", "(N tin)", "đo tới d/m/yyyy", "chừng … triệu/tỷ", "tháng M/YYYY" gắn

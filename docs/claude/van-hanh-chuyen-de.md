@@ -27,7 +27,7 @@ không gian · 03 Hạ tầng & kết nối · 04 Giá vốn, pháp lý & dòng 
 Mục 04 đi **giá mua → chi phí (chi phí đất đai, chuyển mục đích, san lấp/hạ tầng) → "Sau giá vốn · khai thác và dòng tiền"**;
 khối "Rủi ro không nằm ngoài bài toán giá vốn" nằm ngay sau 04. Không thêm mục, không thêm bài "rủi ro", không đặt form —
 khối Trao đổi gửi thẳng Zalo; khối Brief giữ như `/nam-ban`, `/dat`. ItemList = các bài trong 5 mục, đúng thứ tự trên trang
-(33 bài từ 14/12/2026: thêm `/kinh-doanh-bat-dong-san-nam-ban` vào `<details>` mục 04 ngày 20/10, `/deo-ca-nam-ban` vào `<details>` mục 03 ngày 14/12); link trong khối trả lời nhanh đầu trang KHÔNG tính.
+(34 bài từ 21/12/2026: thêm `/dat-nam-ban-khi-nao-thi-truong-phuc-hoi` vào danh sách nhỏ mục 01 ngày 21/12; trước đó 33 bài từ 14/12/2026: thêm `/kinh-doanh-bat-dong-san-nam-ban` vào `<details>` mục 04 ngày 20/10, `/deo-ca-nam-ban` vào `<details>` mục 03 ngày 14/12); link trong khối trả lời nhanh đầu trang KHÔNG tính.
 **Khối trả lời nhanh (Chú duyệt 20/10/2026):** H2 "Đầu tư bất động sản ở Nam Ban là làm gì?" + "Nếu hỏi nhanh" + 5 bước, đặt giữa câu mở
 đầu và "Đọc theo thứ tự"; không phải chương (không `.hgroup`, không `.heye`), CSS riêng trong `<style>` của trang. Đừng thêm khối thứ hai.
 **Sổ chờ:** Luật Kinh doanh BĐS (sửa đổi) đang trình Quốc hội (NQ 184/NQ-CP 9/7/2026) — thông qua thì xem lại 3 câu về môi giới ở

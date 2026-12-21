@@ -470,7 +470,7 @@ if period_files: print("Nhãn kỳ", PERIOD[""], "→", ", ".join(period_files))
 # KHÔNG đưa vào LIVE bài có số lịch sử theo tháng (báo cáo tháng/quý, /dat-nen-nam-ban-ngang-5m): số đó phải đứng yên.
 from decimal import Decimal, ROUND_HALF_UP
 LIVE = ["hoi-nhanh.html", "dat-gan-da-lat.html", "dat-nam-ban-gia-re.html", "mua-dat-nam-ban-500-trieu-1-ty.html",
-        "vung-ven-da-lat-nao-tot-nhat.html"]
+        "vung-ven-da-lat-nao-tot-nhat.html", "dat-nam-ban-khi-nao-thi-truong-phuc-hoi.html"]
 STATE = "tools/idx-live-state.json"
 def q2(v): return Decimal(str(v / 1e6)).quantize(Decimal("0.01"), ROUND_HALF_UP)
 def dec(x, n): return (f"{x:.{n}f}").replace(".", ",")

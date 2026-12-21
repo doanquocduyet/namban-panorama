@@ -3,7 +3,7 @@
    Chạy TRƯỚC bước rewrite tel→Zalo bên dưới để số trong khối cũng được rewrite. */
 (function(){
   try{
-    var IN=["namban-index","tiem-nang-dau-tu","quy-hoach-2050","ban-do-quy-hoach-nam-ban",
+    var IN=["namban-index","dat-nam-ban-khi-nao-thi-truong-phuc-hoi","tiem-nang-dau-tu","quy-hoach-2050","ban-do-quy-hoach-nam-ban",
       "chi-phi-dat-dai-nam-ban","dat-nam-ban-chua-xay","xem-dat-nam-ban-chua-mua-duoc","dai-hoc-da-lat-nam-ban","mua-nha-nam-ban-khong-o","vi-sao-nam-ban-nhieu-giao-dich","dat-nam-ban-kinh-doanh-gi","truoc-khi-xuong-tien","so-sanh-nam-ban-bao-loc-da-lat","doc-lo-dat","doc-lo-dat-02-view-ho",
       "khu-nao-o-nam-ban","doc-the-dat-nam-ban","len-tho-cu-het-bao-nhieu-tien","ban-dat-nam-ban",
       "mua-dat-nam-ban","mua-dat-co-vuon-ca-phe","mua-dat-co-vuon-bo","mua-dat-duong-gia-nam-ban",
