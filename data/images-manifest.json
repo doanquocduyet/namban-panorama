@@ -2042,6 +2042,9 @@
      "og",
      "schema",
      "twitter"
+    ],
+    "image-sitemap.xml": [
+     "ref"
     ]
    }
   },
@@ -3261,6 +3264,9 @@
    "used_in": {
     "dat-nam-ban-khi-nao-thi-truong-phuc-hoi.html": [
      "display"
+    ],
+    "image-sitemap.xml": [
+     "ref"
     ]
    }
   },
@@ -3336,6 +3342,9 @@
    "used_in": {
     "dat-nam-ban-khi-nao-thi-truong-phuc-hoi.html": [
      "display"
+    ],
+    "image-sitemap.xml": [
+     "ref"
     ]
    }
   },
