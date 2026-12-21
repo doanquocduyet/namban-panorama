@@ -2,7 +2,7 @@
  "sources": {
   "baolamdong": {
    "errors": 0,
-   "last_ok": "2026-12-20",
+   "last_ok": "2026-12-21",
    "seen": {
     "https://baolamdong.vn/2-tuyen-cao-toc-qua-lam-dong-chay-dua-voi-mua-kho-478943.html": "2026-12-16",
     "https://baolamdong.vn/bai-toan-ca-phe-chuyen-doi-xanh-477011.html": "2026-12-16",
@@ -35,6 +35,8 @@
     "https://baolamdong.vn/nhung-diem-moi-cua-luat-dat-dai-so-47-2026-qh16-478459.html": "2026-12-16",
     "https://baolamdong.vn/ocop-lac-duong-nang-tam-gia-tri-mo-rong-thi-truong-477226.html": "2026-12-16",
     "https://baolamdong.vn/pho-bi-thu-tinh-uy-lam-dong-pham-thi-phuc-tham-tang-qua-cac-gia-dinh-chinh-sach-tai-lam-ha-479129.html": "2026-12-18",
+    "https://baolamdong.vn/quy-dinh-doi-tuong-dieu-kien-duoc-huong-chinh-sach-ho-tro-ve-nha-o-xa-hoi-480573.html": "2026-12-21",
+    "https://baolamdong.vn/quy-dinh-moi-ve-ban-cho-thue-mua-cho-thue-nha-o-xa-hoi-480580.html": "2026-12-21",
     "https://baolamdong.vn/quy-dinh-van-ban-quy-pham-phap-luat-cua-chinh-quyen-dia-phuong-cap-tinh-cap-xa-477129.html": "2026-12-16",
     "https://baolamdong.vn/quy-hoach-su-dung-dat-cap-huyen-truoc-1-7-2025-co-con-hieu-luc-478392.html": "2026-12-16",
     "https://baolamdong.vn/sua-doi-dieu-kien-thuc-hien-viec-thu-phi-su-dung-duong-bo-cao-toc-477414.html": "2026-12-16",
@@ -55,9 +57,9 @@
    }
   },
   "nambanvn": {
-   "errors": 1,
+   "errors": 0,
    "last_error": "2026-12-20: https://namban.vn/sitemap_index.xml: <urlopen error timed out>",
-   "last_ok": "2026-12-19",
+   "last_ok": "2026-12-21",
    "seen": {
     "https://namban.vn/": "2026-12-02",
     "https://namban.vn/benh-dich-ta-heo-chau-phi-va-giai-phap-phong-chong/": "2026-12-02",
@@ -77,8 +79,8 @@
    }
   },
   "xa": {
-   "errors": 9,
-   "last_error": "2026-12-20: https://nambanlamha.lamdong.gov.vn/: <urlopen error [Errno 101] Network is unreachable>",
+   "errors": 10,
+   "last_error": "2026-12-21: https://nambanlamha.lamdong.gov.vn/: <urlopen error [Errno 101] Network is unreachable>",
    "last_ok": "2026-12-12",
    "seen": {
     "http://nambanlamha.lamdong.gov.vn/cai-cach-hanh-chinh/cong-tac-chi-dao-dieu-hanh-cai-cach-hanh-chinh-cchc-va-ket-qua-trong-nam-2026-1100667": "2026-12-11",
