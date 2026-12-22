@@ -143,7 +143,10 @@ if prev_weeks:
         if pm and cm and og.get("n", 0) >= 30 and cg.get("n", 0) >= 30 and abs(cm - pm) / pm > .25:
             alerts.append(f"trung vị {cg['label']} lệch {100*(cm-pm)/pm:.0f}% so tuần trước")
     # nguồn đã ĐÓNG CỬA hẳn (đã gỡ khỏi ma trận quét) — về 0 là đúng, không phải bị chặn
-    RETIRED = {"batdongsanonline.vn"}   # dừng hoạt động ~22/11/2026, trang chủ là thông báo dừng
+    RETIRED = {"batdongsanonline.vn",   # dừng hoạt động ~22/11/2026, trang chủ là thông báo dừng
+               # TẠM 22/12/2026: mọi trang danh sách thuviennhadat.vn chuyển 302 về /ban-nha-dat-toan-quoc, trang đó lại
+               # tự chuyển về chính nó (vòng lặp) — phía họ hỏng, trang chủ vẫn chạy. Gỡ dòng này khi danh sách chạy lại.
+               "thuviennhadat.vn"}
     for s_, n in prev_weeks[-1]["snapshot"]["sources"].items():
         if s_ in RETIRED: continue
         if n > 0 and raw_by_src.get(s_, 0) == 0: alerts.append(f"nguồn {s_} về 0 tin (tuần trước {n}) — nghi bị chặn")
