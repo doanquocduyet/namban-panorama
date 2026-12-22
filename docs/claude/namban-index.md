@@ -156,6 +156,10 @@ Ban mới nhất". Đã bỏ: TL;DR, cta-strip 5 nút clay, hai mục trống "T
   bị luật dừng chặn vì "nguồn về 0". Đã gỡ khỏi ma trận `index-weekly.yml` + `so-sanh-vung.yml`, thêm `RETIRED` trong `aggregate.py`
   (nguồn đóng cửa về 0 không tính là bị chặn), `n_src` 7 → 6, `meta.method` + Dataset ghi "batdongsanonline.vn tới 15/11/2026".
   Tin cũ của nguồn này vẫn nằm trong các tháng đã đo. Nguồn khác đóng cửa thì làm y vậy, đừng tắt luật dừng.
+- **thuviennhadat.vn HỎNG TẠM (~20/12/2026):** mọi trang danh sách chuyển 302 về `/ban-nha-dat-toan-quoc`, trang đó tự chuyển về
+  chính nó (vòng lặp); trang chủ vẫn chạy. Lượt đo 20/12 bị luật dừng chặn. 22/12 cho vào `RETIRED` (TẠM) nhưng GIỮ trong ma trận
+  `index-weekly.yml` để khi họ sửa xong tự có tin lại — lúc đó gỡ khỏi `RETIRED`. Nguồn này ~21 tin/tuần trên ~670.
+  **Khối tín hiệu tháng 12/2026** viết 22/12 theo Chú ("giao dịch tương đương tháng 11, giá ko còn giảm nữa") + `REASON[2026-12]`.
 - **Nguồn ghi "7 trang"** (nay 6) = danh sách quét trong `meta.method`, không đếm theo tháng có tin (mogi
   tháng 9 = 0 tin nhưng vẫn là nguồn). Có `nambanvillas.vn` (web cùng chủ) trong danh sách — đã khử
   trùng với 6 nguồn còn lại; chưa ghi chú xung đột lợi ích trên trang, cân nhắc sau.
