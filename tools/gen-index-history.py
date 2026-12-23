@@ -65,7 +65,13 @@ months = D["monthly"]; latest = months[-1]; base = D["baseline"]
 # "Kỳ này" = tháng mới nhất, TRỪ khi tháng đó còn đang đo mà chưa đủ 3/4 ô từ 10 tin — khi đó giữ tháng trước.
 # (5/10/2026: lượt đo 4/10 lấy tháng 10 mới 4 ngày làm kỳ này → mục 01 còn 1/4 ô, mục 02 kết luận "mềm đi −29 %"
 #  từ 20 tin; tháng 10 vẫn hiện trong bảng là cột "đang đo", chỉ không đứng làm kỳ chính.)
-def ready(m): return sum(1 for k, _, _ in GROUPS if val(m, k)) >= 3
+# SỬA 22/12/2026 (Chú: "cứ làm tháng 12 — web phải luôn cập nhật mới nhất"): tháng mới nhất làm kỳ chính ngay khi MỌI loại
+# đất có từ 5 tin (loại 5–9 tin dùng trung vị "mẫu nhỏ" của chính tháng đó, ghi rõ, không đem so tăng giảm) — không mượn số
+# tháng trước cho tháng mới. Còn loại nào dưới 5 tin thì luật cũ: đủ 3/4 ô từ 10 tin mới thay; không thì giữ tháng trước.
+def small(m, key):
+    g = m["ghi_nhan"]["groups"][key]
+    return (g["median_small_vnd_m2"], g["n"], "nho") if g.get("median_small_vnd_m2") and (g.get("n") or 0) >= 5 else None
+def ready(m): return all(val(m, k) or small(m, k) for k, _, _ in GROUPS) or sum(1 for k, _, _ in GROUPS if val(m, k)) >= 3
 last = latest
 if latest["status"] == "partial" and not ready(latest) and len(months) > 1: last = months[-2]
 LI = months.index(last)
@@ -74,16 +80,17 @@ m_on = dt.date.fromisoformat(base["measured_on"]).strftime("%-d/%-m/%Y"); last_m
 # ---- số của kỳ này, theo nhóm ----
 cur = {}   # key -> dict(v, n, src, prev_m, prev_v, d, w)
 for key, label, low in GROUPS:
-    c = val(last, key)
+    c = val(last, key) or (small(last, key) if last["status"] == "partial" else None)
     if not c: continue
     prev = None
     for m in reversed(months[:LI]):
         v = val(m, key)
         if v: prev = (m["month"], v); break
+    if c[2] == "nho": prev = None   # mẫu nhỏ: không so tăng giảm
     row = {"v": c[0], "n": c[1], "src": c[2], "prev": prev}
     if prev: row["d"], row["w"] = trend(c[0], prev[1][0])
     cur[key] = row
-def src_txt(r): return f'{r["n"]} tin rao' if r["src"] == "rao" else "sổ thực địa Panorama†"
+def src_txt(r): return f'{r["n"]} tin rao' if r["src"] == "rao" else (f'{r["n"]} tin rao, mẫu&nbsp;nhỏ' if r["src"] == "nho" else "sổ thực địa Panorama†")
 def cmp_txt(r):
     if not r.get("prev"): return '<span class="cmp-l">chưa có tháng trước</span><span class="cmp-v">để&nbsp;so</span>'
     pm, pv = r["prev"]
@@ -111,7 +118,7 @@ for key, label, low in GROUPS:
     if not r: continue
     rng = RANGE.get(key)
     rng_html = f'<div class="price-band">Khoảng rao nửa đầu 2026: <b>{tr1(rng[0])}–{tr1(rng[1])}&nbsp;tr/m²</b></div>' if rng else '<div class="price-band">Khoảng rao nửa đầu 2026: chờ số thực&nbsp;địa</div>'
-    if rng and r["v"] < rng[0]: below.append(low)
+    if rng and r["src"] != "nho" and round(r["v"] / 1e6, 2) < round(rng[0] / 1e6, 2): below.append(low)   # mẫu nhỏ không kết luận; so theo số đã làm tròn như trên ô
     cells.append(f'<div class="price-cell"><div class="price-tier">{label}</div><div class="price-range">{tr(r["v"])} <span class="idx-unit">tr/m²</span></div><div class="price-unit">trung vị của {src_txt(r)}</div>{rng_html}<div class="price-total">{NOTE[key]}</div></div>')
 why = ""
 if below:
@@ -154,7 +161,9 @@ for k, label, low in GROUPS:
     if k not in dirs: continue
     w = dirs[k]
     r = cur[k]
-    if w:
+    if r["src"] == "nho":
+        items.append(f'<li><span>{label}</span><span class="d"><em>chưa so</em><small>mẫu nhỏ, {r["n"]}&nbsp;tin</small></span></li>')
+    elif w:
         pm, pv = r["prev"]; sign = "+" if r["d"] > 0 else "−"
         # Dưới 20 tin ở một trong hai tháng thì vẫn nhắc thận trọng, nhưng KHÔNG dùng chữ "mẫu nhỏ" — chữ đó
         # từ 26/9/2026 là nhãn riêng của ô 5–9 tin trong bảng; dùng lại ở đây là hai nghĩa va nhau (sửa 30/9/2026).
@@ -267,12 +276,13 @@ if RANGE: q1 += "Khoảng rao phổ biến nửa đầu 2026 theo quan sát th�
 q1 += "Đây là giá rao, chưa phải giá chốt; mỗi lô khác nhau tùy vị trí, pháp lý, thương lượng."
 q2 = plain(verdict) + f" Tháng {last_m} so với tháng gần nhất có đủ số: " + "; ".join(
     f'{LOW[k]} {plain(cur[k]["w"]) if cur[k]["w"] != "khác&nbsp;hẳn" else "không so được vì mẫu hai tháng khác hẳn"}{" (ít tin)" if cur[k]["w"] != "khác&nbsp;hẳn" and few(k) else ""}' if cur[k].get("prev") else f'{LOW[k]} chưa có tháng trước để so'
+    if cur[k]["src"] != "nho" else f'{LOW[k]} mới có {cur[k]["n"]} tin (mẫu nhỏ), chưa so'
     for k, _, _ in GROUPS if k in cur) + ". "
 q2 += (REASON.get(last["month"], "") + " " if REASON.get(last["month"]) else "") + "Đây là giá rao; chưa đủ để kết luận xu hướng dài hạn."
 # Câu 1 mở bằng đúng cụm người ta gõ ("giá đất Nam Ban hôm nay"); câu 3, 4 trả lời hai chỗ hay nhầm (bao lâu cập nhật,
 # "thị trấn Nam Ban" trên tin rao). Câu "500 triệu mua được gì" có nhà riêng ở /mua-dat-nam-ban-500-trieu-1-ty nên không đặt ở đây (§7.3).
 q3 = (f"Mỗi tuần một lần. Sau mỗi lượt quét, số tin còn đang rao và trung vị của tháng đang đo được tính lại; lần đo gần nhất là {m_on}. "
-      "Tháng mới chỉ thay tháng trước làm kỳ chính khi ít nhất ba trong bốn loại đất có từ 10 tin trở lên; chưa đủ thì giữ kỳ trước và ghi rõ ngày đo.")
+      "Tháng mới làm kỳ chính ngay khi mỗi loại đất có từ 5 tin; loại nào dưới 10 tin ghi rõ là mẫu nhỏ và chưa dùng để so tăng giảm.")
 FAQ = [("Giá đất Nam Ban hôm nay bao nhiêu một mét vuông?", q1),
        ("Giá đất Nam Ban đang tăng hay giảm?", q2),
        ("Nam Ban Index cập nhật giá đất Nam Ban bao lâu một lần?", q3),

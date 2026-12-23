@@ -1,0 +1,2 @@
+Đổi file này rồi push lên main để chạy lượt đo Index ngay (index-weekly.yml).
+lần gần nhất: 2026-12-23 — Chú: "cứ làm tháng 12, web phải luôn cập nhật mới nhất"

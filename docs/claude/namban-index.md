@@ -57,7 +57,11 @@ Ban mới nhất". Đã bỏ: TL;DR, cta-strip 5 nút clay, hai mục trống "T
   rồi dẫn `#tin-hieu`. Nguồn/cách tính chỉ ở mục 03. Mục 07 chỉ còn ô trích dẫn + một dòng "Mọi trích dẫn vui lòng ghi nguồn Namban Panorama." (Chú chốt 25/9: bỏ dòng link json/csv hiển thị; file dữ liệu vẫn khai trong Dataset schema). Thẻ "Đọc gì tiếp" cuối
   trang không lặp ô đã có trong hub mục 06. FAQ được phép nhắc số (AI trích FAQ độc lập), nhưng hai câu
   FAQ không dùng chung câu văn. Thêm khối mới thì quét lại cụm 6 chữ lặp trong thân trang.
-- **"Kỳ này" chỉ đổi sang tháng mới khi tháng đó đủ 3/4 ô từ 10 tin (vá 5/10/2026).** Lượt đo 4/10 lấy tháng 10
+- **SỬA 22/12/2026 (Chú: "cứ làm tháng 12 — web phải luôn cập nhật mới nhất"): tháng mới nhất làm kỳ chính ngay khi MỌI loại
+  đất có từ 5 tin** — loại 5–9 tin in trung vị "mẫu nhỏ" của chính tháng đó (ô ghi "N tin rao, mẫu nhỏ", mục 02 "chưa so", không vào
+  câu kết chung), KHÔNG mượn số tháng trước. Còn loại dưới 5 tin thì mới quay về luật cũ dưới đây. Chạy lượt đo ngay từ phiên Claude:
+  đổi `data/index/run-request.txt` rồi push (workflow `index-weekly.yml` có trigger push theo file này).
+- **(Luật cũ, nay chỉ còn là phương án lùi) "Kỳ này" chỉ đổi sang tháng mới khi tháng đó đủ 3/4 ô từ 10 tin (vá 5/10/2026).** Lượt đo 4/10 lấy tháng 10
   mới 4 ngày làm kỳ chính → mục 01 còn 1/4 ô, mục 02 kết luận "mềm đi −29 %" từ 20 tin. Giờ tháng đang đo chưa đủ thì
   giữ tháng trước làm kỳ chính; tháng mới vẫn hiện trong bảng là cột "đang đo". Bảng mobile dùng `minmax(0,1fr)` cho cả
   hàng tên tháng lẫn hàng số — bảng có 5 tháng thì hai hàng mới thẳng cột ở 360.
