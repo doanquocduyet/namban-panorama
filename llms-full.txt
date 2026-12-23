@@ -1206,7 +1206,7 @@ Tín hiệu thị trường đất Nam Ban tháng 12/2026
 
 Theo ghi nhận thực địa của chúng tôi, tháng 12/2026 số giao dịch thật ở Nam Ban tương đương tháng 11, và giá không còn giảm nữa. Sau tháng 9 và 10, hai tháng người bán phải bớt sâu mới ra được hàng, mặt bằng giá đã đứng lại ở mức chúng tôi ghi nhận hồi tháng 11.
 
-Tin rao cũng đi ngang. Ba lượt đo hằng tuần liền nhau, ngày 30/11, 7/12 và 14/12, trung vị giá rao của mọi tin đất nền tách thửa 150–300 m² còn đang rao giữ quanh 3,47–3,48 triệu/m² , trên 127–131 tin; tổng số tin còn đang rao quanh 655–667 tin. Tin đăng mới trong tháng 12, đo tới 14/12: đất nền tách thửa 3,60 triệu/m² (13 tin), ngang tháng 11 (3,57). Đất trên 1.000 m² lên 1,70 nhưng mới có 11 tin, chưa đọc thành xu hướng; lô khoảng 500 m² và lô view còn là mẫu nhỏ, chưa so tăng giảm.
+Tin rao cũng đi ngang. Bốn lượt đo hằng tuần liền nhau, ngày 30/11, 7/12, 14/12 và 23/12, trung vị giá rao của mọi tin đất nền tách thửa 150–300 m² còn đang rao giữ quanh 3,47–3,48 triệu/m² , trên 127–136 tin; tổng số tin còn đang rao quanh 655–673 tin. Tin đăng mới trong tháng 12, đo tới 23/12: đất nền tách thửa 3,60 triệu/m² (23 tin), ngang tháng 11 (3,57); đất trên 1.000 m² 1,39 (36 tin), cao hơn tháng 11 (1,28); lô khoảng 500 m² 2,58 (16 tin) và lô view 3,07 (10 tin) còn ít tin, chưa đọc thành xu hướng.
 
 Đứng lại chưa phải là tăng. Theo cách chúng tôi đọc, giao dịch giữ được nhịp và giá thôi tụt là hai trong những tín hiệu cần có trước, nhưng chưa đủ để nói thị trường đã phục hồi; sáu tín hiệu cần chờ nằm ở bài nhà đất Nam Ban 2027: khi nào thị trường phục hồi .
 
@@ -1248,7 +1248,7 @@ Báo cáo theo quý
 
 Mỗi quý có một bài phân tích riêng. Dưới đây là mấy con số chính, triệu đồng/m², trung vị giá rao; bảng đầy đủ, lý do và bối cảnh nằm trong từng bài.
 
-Quý 4/2026 · đang đo. Tháng 10: đất nền tách thửa 3,43 (40 tin), lô khoảng 500 m² có thổ cư 2,28 (49 tin), đất trên 1.000 m² 1,47 (38 tin), lô view 2,95 (23 tin); cung nhiều cầu ít. Tháng 11 (đã đóng): đất nền tách thửa 3,57 (53 tin), lô khoảng 500 m² có thổ cư 2,25 (51 tin), đất trên 1.000 m² 1,28 (59 tin), lô view 3,02 (32 tin); theo ghi nhận thực địa, giao dịch đất nền nhiều lên so với tháng 9–10. Tháng 12, đo tới 14/12: đất nền tách thửa 3,60 (13 tin), đất trên 1.000 m² 1,70 (11 tin), lô khoảng 500 m² và lô view còn là mẫu nhỏ; theo ghi nhận thực địa, giao dịch tương đương tháng 11 và giá không còn giảm. Báo cáo quý 4 ra đầu tháng 1/2027.
+Quý 4/2026 · đang đo. Tháng 10: đất nền tách thửa 3,43 (40 tin), lô khoảng 500 m² có thổ cư 2,28 (49 tin), đất trên 1.000 m² 1,47 (38 tin), lô view 2,95 (23 tin); cung nhiều cầu ít. Tháng 11 (đã đóng): đất nền tách thửa 3,57 (53 tin), lô khoảng 500 m² có thổ cư 2,25 (51 tin), đất trên 1.000 m² 1,28 (59 tin), lô view 3,02 (32 tin); theo ghi nhận thực địa, giao dịch đất nền nhiều lên so với tháng 9–10. Tháng 12, đo tới 23/12: đất nền tách thửa 3,60 (23 tin), lô khoảng 500 m² có thổ cư 2,58 (16 tin), đất trên 1.000 m² 1,39 (36 tin), lô view 3,07 (10 tin); theo ghi nhận thực địa, giao dịch tương đương tháng 11 và giá không còn giảm. Báo cáo quý 4 ra đầu tháng 1/2027.
 
 Quý 3/2026. Tháng 9 so với tháng 6: đất nền tách thửa 3,82 → 3,67, nhích xuống; lô khoảng 500 m² có thổ cư 2,88 → 2,24, giảm rõ nhất; lô view 2,95 → 2,32 nhưng tháng 9 ít tin; đất trên 1.000 m² mẫu hai kỳ khác hẳn nên không so. Từ tháng 9 giá rao mềm đi: mùa mưa bão, cung nhiều hơn cầu. Chi tiết ở báo cáo thị trường đất Nam Ban quý 3/2026 .
 
@@ -20254,3 +20254,177 @@ Măng Đen có dòng khách du lịch lớn (trên 1,5 triệu lượt năm 2025
 Nên mua đất Nam Ban hay Măng Đen?
 
 Không có câu trả lời chung cho hai cái tên; phải so từng lô. Đất Nam Ban được đỡ bởi người ở thật và lực kéo của Đà Lạt; đất Măng Đen được đỡ nhiều hơn bởi du lịch và các dự án lớn đang làm. Ở cả hai nơi, nếu lý do duy nhất là sắp có sân bay hay cao tốc thì đừng mua; tra đúng ranh, loại đất và chức năng của chính thửa đất.
+
+---
+
+## Nam Ban hay Cầu Đất: nên sống, nghỉ dưỡng hay mua đất ở đâu gần Đà Lạt?
+
+URL: https://nambanpanorama.com/nam-ban-hay-cau-dat
+
+Về Đất · Tháng 12, 2026
+
+Nếu hỏi nhanh: Nam Ban và Cầu Đất cùng cách trung tâm Đà Lạt chừng 25 km, nhưng ở hai phía ngược nhau và ở hai độ cao khác hẳn. Cầu Đất ở phía đông nam, khu đồi chè cao khoảng 1.650 m, từ 1/7/2025 thuộc phường Xuân Trường – Đà Lạt: lạnh hơn, cảnh đồi chè và mây, vẫn nằm trong Đà Lạt. Nam Ban ở phía tây nam, khoảng 800–1.000 m, là xã Nam Ban Lâm Hà với khoảng 33.000 người: ấm hơn, đồi cà phê, đời sống xã sẵn có, sân bay Liên Khương khoảng 20 km. Thích mát lạnh và cảnh vùng trà để nghỉ thì nghiêng Cầu Đất; cần ở lâu với chợ, trường, sân bay gần thì nghiêng Nam Ban. Mua đất thì so từng lô, không so hai cái tên.
+
+Người tìm nhà vườn hay second home gần Đà Lạt thường dừng lại ở hai cái tên này. Một nơi có đồi chè gần trăm năm tuổi và những buổi sáng mây trắng. Một nơi có đồi cà phê, những thung lũng đông người ở và một con đèo nối lên phố. Nhìn ảnh thì cả hai đều đẹp; sống thật thì hai nơi khác nhau từ độ cao, cái lạnh, cho tới cách người ta kiếm sống.
+
+Chúng tôi ở Nam Ban và đo giá đất Nam Ban mỗi tuần. Về Cầu Đất, bài chỉ dùng số đã được công bố (Báo Lâm Đồng, báo chí chính thống, tài liệu ngành chè) và các bài đã kiểm của chúng tôi, có ghi mốc. Chúng tôi không đo giá đất Cầu Đất, nên bài không đặt hai mức giá cạnh nhau.
+
+Nam Ban và Cầu Đất khác nhau thế nào, trong một bảng?
+
+ | Nam Ban | Cầu Đất
+
+Đơn vị hành chính (từ 1/7/2025) | Xã Nam Ban Lâm Hà, tỉnh Lâm Đồng | Thuộc phường Xuân Trường – Đà Lạt, tỉnh Lâm Đồng
+
+Gộp từ | Thị trấn Nam Ban cũ, Đông Thanh, Mê Linh, Gia Lâm | Phường 11, xã Xuân Thọ, Xuân Trường, Trạm Hành cũ
+
+Vị trí so với Đà Lạt | Phía tây nam, khoảng 25 km qua đèo Tà Nung, chừng 45 phút | Phía đông nam, chừng 25 km qua Trại Mát
+
+Độ cao | Khoảng 800–1.000 m, thấp hơn Đà Lạt chừng 500 m | Khu đồi chè khoảng 1.650 m, cao hơn Đà Lạt
+
+Nhiệt độ | Trung bình năm khoảng 19–21°C | Lạnh hơn Nam Ban rõ rệt, theo độ cao
+
+Cây chủ lực | Cà phê Robusta (có cả Arabica), dâu tằm, rau | Chè, cà phê Arabica, rau hoa
+
+Cảnh đặc trưng | Đồi cà phê, thung lũng, hồ thủy lợi, biển mây Đông Thanh | Đồi chè khoảng 230 ha, nhà máy chè xưa, mây sớm
+
+Đời sống quanh mình | Một xã khoảng 33.000 người, chợ, trường đủ cấp, trạm y tế | Vùng vườn, nông trại của một phường Đà Lạt; dịch vụ đầy đủ ở trung tâm Đà Lạt
+
+Số đo giá đất | Nam Ban Index, đo mỗi tuần | Chúng tôi không đo
+
+Khoảng cách Cầu Đất – trung tâm Đà Lạt các nguồn ghi 23–27 km tùy điểm tính; số Nam Ban theo các bài đã kiểm của Nam Ban Panorama (nhiệt độ theo Báo cáo ĐMC Quy hoạch tỉnh Lâm Đồng). Bảng tả đặc điểm, không xếp hạng nơi nào tốt hơn.
+
+Cầu Đất ở đâu, thuộc phường nào?
+
+Cầu Đất là tên vùng, không phải tên một đơn vị hành chính. Đó là vùng đồi chè và cà phê ở phía đông nam Đà Lạt, quen gọi theo tên làng Cầu Đất cũ. Từ 1/7/2025, khu vực này thuộc phường Xuân Trường – Đà Lạt, tỉnh Lâm Đồng. Phường được gộp từ Phường 11 và ba xã Xuân Thọ, Xuân Trường, Trạm Hành của Đà Lạt cũ; theo Báo Lâm Đồng, phường rộng khoảng 169 km², hơn 36.000 người.
+
+Vì vậy khi xem một tin đất "Cầu Đất", nên hỏi rõ thửa đất thuộc tổ dân phố nào của phường Xuân Trường, trên sổ cũ ghi xã Xuân Trường, Trạm Hành hay Xuân Thọ. Cùng mang tên Cầu Đất trên tin rao, hai lô có thể cách nhau cả chục cây số và nằm ở hai khu quy hoạch khác nhau.
+
+Nam Ban thì là một xã đầy đủ: từ 1/7/2025, xã Nam Ban Lâm Hà gồm thị trấn Nam Ban cũ cùng Đông Thanh, Mê Linh, Gia Lâm, rộng khoảng 117 km². Sổ cũ có thể còn ghi "thị trấn Nam Ban, huyện Lâm Hà". Nam Hà bên cạnh là xã khác, không phải Nam Ban.
+
+Cầu Đất cao bao nhiêu, lạnh hơn Nam Ban bao nhiêu?
+
+Khu đồi chè Cầu Đất cao khoảng 1.650 m, cao hơn cả trung tâm Đà Lạt (khoảng 1.500 m). Độ cao Nam Ban khoảng 800–1.000 m. Tức là từ Đà Lạt, đi một phía thì lên Cầu Đất, đi phía kia thì xuống Nam Ban, và hai nơi chênh nhau chừng 650–850 m.
+
+Trung bình cứ lên cao 100 m trời mát đi chừng 0,6°C. Theo cách tính đó, Cầu Đất lạnh hơn Nam Ban cỡ 4–5°C; đây là ước tính theo độ cao, không phải số đo của một trạm nào. Khí hậu Nam Ban có nhiệt độ trung bình năm khoảng 19–21°C, theo tài liệu quy hoạch của tỉnh. Cả hai vùng đều có sương và biển mây; ở Cầu Đất mây nằm ngang đồi chè, ở Nam Ban mây thường đọng dưới các thung lũng như ở Đông Thanh.
+
+Lạnh hơn thì dễ chịu khi đi nghỉ vài ngày, nhưng sống quanh năm thì đổi lại chuyện ẩm, sưởi, nhà cửa mau xuống cấp, và những buổi sáng sương mù đường đèo. Ai định ở lâu nên lên ở thử cả mùa mưa ở nơi mình chọn, đừng quyết bằng một chuyến đi ngày nắng.
+
+Đồi chè Cầu Đất có gì mà người ta tìm tới?
+
+Cầu Đất là một vùng trà có lịch sử. Người Pháp chọn vùng này để trồng chè thử từ giữa những năm 1910; năm 1927, Sở trà Cầu Đất ra đời cùng nhà máy chè đầu tiên ở Lâm Đồng, làm chè đen xuất sang châu Âu, và thời hoàng kim vùng chè từng rộng hơn 600 ha. Ngày nay, khu đồi chè được nhắc tới rộng khoảng 230 ha, ở độ cao khoảng 1.650 m, gắn với nhà máy chè xưa vẫn còn đứng.
+
+Cầu Đất còn là vùng cà phê Arabica nổi tiếng, được xem là thủ phủ Arabica của Việt Nam, với khoảng 3.500 ha Arabica. Người tìm tới Cầu Đất thường vì ba thứ: đồi chè và mây sớm, câu chuyện trà và cà phê vùng cao, và cảm giác ở hẳn trong không khí lạnh của Đà Lạt mà không giữa phố xá.
+
+Nhưng chính vì là cảnh quan nông nghiệp có giá trị, không phải chỗ nào nhìn ra đồi chè cũng xây được nhà nghỉ dưỡng. Đồi chè là vùng sản xuất; phần lớn đất quanh đó là đất nông nghiệp, và đang nằm trong một đồ án quy hoạch đô thị đang được rà soát (xem phần quy hoạch bên dưới).
+
+Nam Ban sống bằng gì, khác Cầu Đất ở đâu?
+
+Nếu Cầu Đất là vùng trà và Arabica ở độ cao lớn, thì Nam Ban là vùng cà phê Robusta ở khoảng chuyển tiếp. Cà phê Nam Ban trồng quanh 1.100 m, cao hơn mức thường của Robusta và thấp hơn vùng Arabica thuần như Cầu Đất, nên trồng được cả hai loài. Hai vùng còn bổ cho nhau: nhiều doanh nghiệp phối Robusta Nam Ban với Arabica Cầu Đất, có loại 90/10, có loại 50/50.
+
+Khác lớn hơn nằm ở người ở. Nam Ban có khoảng 33.000 người, phần lớn là gia đình đã ở đây mấy chục năm, từ vùng kinh tế mới năm 1976. Xã sống bằng cà phê, dâu tằm (khoảng 686 ha dâu, số địa phương công bố năm 2026), rau, và chuỗi dịch vụ dân cư dọc ĐT.725: chợ, cây xăng, phòng khám, trường đủ cấp tới trung học phổ thông. Ở Nam Ban, nhu cầu nhà ở, sửa chữa, ăn uống đến từ chính người ở đây, không chỉ từ khách.
+
+Cầu Đất thì là vùng nông nghiệp của một phường Đà Lạt: quanh đồi chè chủ yếu là vườn và nông trại, còn bệnh viện, trường lớn, dịch vụ đầy đủ thì phải ra trung tâm Đà Lạt. Đổi lại, Cầu Đất có cái mà Nam Ban không có: đã là Đà Lạt, với tên tuổi du lịch của Đà Lạt đi kèm.
+
+Đi lại: Nam Ban hay Cầu Đất gần Đà Lạt và sân bay hơn?
+
+Gần Đà Lạt thì hai nơi ngang nhau, chừng 25 km mỗi bên. Từ Nam Ban lên Đà Lạt qua đèo Tà Nung chừng 45 phút; từ Đà Lạt đi Cầu Đất theo hướng Trại Mát về phía đông nam. Hai nơi nằm ở hai phía của Đà Lạt, nên đi từ Nam Ban sang Cầu Đất là đi xuyên qua thành phố, cộng hai quãng lại chừng 50 km.
+
+Khác nhau ở sân bay. Nam Ban cách sân bay Liên Khương khoảng 20 km, 35–45 phút, không phải qua đèo Tà Nung; sân bay khai thác trở lại từ 19/8/2026, chuyến từ TP.HCM chừng 50 phút. Ai hay bay đi bay về Sài Gòn, Hà Nội thì đây là điểm cộng rõ của Nam Ban. Các lối lên Nam Ban có ở bài đường đi Nam Ban.
+
+Quy hoạch Cầu Đất và Nam Ban: cái nào đã duyệt, cái nào đang rà soát?
+
+Cách đọc của chúng tôi vẫn như mọi bài: tách cái đã duyệt, cái đang rà soát và cái mới là đề xuất. Ba thứ đó có giá trị khác hẳn nhau.
+
+Ở Cầu Đất
+
+- Đang rà soát: Lâm Đồng đang lập đồ án điều chỉnh quy hoạch chung đô thị cho năm phường của Đà Lạt, phạm vi khoảng 68.089 ha; phường Xuân Trường được định hướng cho nông nghiệp công nghệ cao, chế biến nông sản và du lịch đồi chè Cầu Đất.
+
+- Đã khảo sát thực địa: ngày 7/9/2026, đoàn của UBND tỉnh khảo sát các vị trí định hướng ở phường Xuân Trường, gồm đồi chè Cầu Đất, khu đô thị cửa ngõ phía đông nam, dự án điện gió Cầu Đất và một số khu đô thị, tái định cư khác, với yêu cầu tính kỹ cao độ nền và thoát nước để tránh sạt trượt.
+
+- Chưa thấy duyệt: tới tháng 12/2026 chúng tôi chưa thấy đồ án điều chỉnh này được phê duyệt. Báo Lâm Đồng cũng ghi nhận nhiều hộ dân còn khó xác định vị trí đất của mình trên bản vẽ chuyên ngành.
+
+Ở Nam Ban
+
+- Đã duyệt: quy hoạch chung xã Nam Ban Lâm Hà được duyệt ngày 30/6/2026; từ năm 2014 Nam Ban đã là một trong bốn đô thị vệ tinh của Đà Lạt (Quyết định 704/QĐ-TTg). Chi tiết ở bài quy hoạch chung xã Nam Ban.
+
+- Mới là đề xuất: tuyến đường động lực Nam Ban nối thác Voi ra quốc lộ và cao tốc Liên Khương – Prenn. Tới 14/12/2026 chưa thấy chủ trương đầu tư hay hướng tuyến chi tiết được công bố, dù ngoài thực địa mặt bằng đang được giải phóng nhanh.
+
+Một khu vực "đang được khảo sát quy hoạch" không có nghĩa thửa đất của mình sẽ được chuyển mục đích hay xây được nhiều hơn. Ở cả hai nơi, chỉ tin vào văn bản đã duyệt và bản đồ có vị trí đúng thửa đất của mình.
+
+Làm homestay, farmstay ở Cầu Đất hay Nam Ban hợp hơn?
+
+Cầu Đất có câu chuyện để kể sẵn: đồi chè, trà, Arabica, mây sớm, và cái tên Đà Lạt. Khách du lịch Đà Lạt tìm lên Cầu Đất để ngắm đồi chè, săn mây, uống trà. Đổi lại, nhiều khách lên trong ngày rồi về phố, và cạnh tranh với cả hệ lưu trú dày đặc của Đà Lạt.
+
+Nam Ban hợp kiểu lưu trú nhỏ, khách ở lâu hơn: người đi lẻ từ Đà Lạt xuống tìm chỗ yên, người thuê dài để làm việc từ xa, khách nước ngoài ở vài tháng. Điểm đến lớn nhất là chùa Linh Ẩn; khu du lịch thác Voi đóng cửa từ năm 2021, tới tháng 9/2026 tỉnh đang chọn nhà đầu tư, chưa có mốc mở lại. Con số thật về lưu trú ở bài homestay Nam Ban có lãi không.
+
+Ở cả hai nơi có một điều giống hệt nhau: mua đất nông nghiệp rồi dựng vài căn bungalow không phải là làm farmstay hợp pháp. Đất vườn Nam Ban xây được gì có giới hạn rất cụ thể theo quy định của Lâm Đồng; ngưỡng tách thửa ở phường và ở xã cũng khác nhau theo Quyết định 54/2026/QĐ-UBND, nên đừng lấy kinh nghiệm một nơi áp cho nơi kia.
+
+Mua đất Nam Ban hay Cầu Đất?
+
+Bài này không đặt bảng giá hai nơi cạnh nhau, và đó là chủ ý. Ở Nam Ban, chúng tôi đo giá rao mỗi tuần ở Nam Ban Index, và cả Index cũng chỉ là giá rao, chưa phải giá chốt. Ở Cầu Đất, chúng tôi không có số đo nào đủ tin. Lấy vài tin rao trên mạng đặt cạnh nhau, khác loại đất, khác pháp lý, khác thời điểm, là so sai từ đầu.
+
+Câu nên hỏi là mảnh đất đó được đỡ bởi nhu cầu nào. Đất Cầu Đất được đỡ bởi cái tên Đà Lạt, cảnh quan vùng trà và người tìm nơi nghỉ lạnh. Đất Nam Ban được đỡ bởi người ở thật, nông nghiệp và lực kéo của Đà Lạt cùng sân bay. Cả hai đều có thể đúng, tùy mình mua để làm gì.
+
+Mấy điều chúng tôi nói thẳng, cho cả hai nơi:
+
+- Nếu lý do duy nhất là "sắp lên đô thị" hay "sắp có đường lớn", đừng mua.
+
+- View đồi chè hay view thung lũng đẹp không có nghĩa xây được. Phải tra đúng loại đất, quy hoạch và quyền xây của chính thửa đó.
+
+- Đất dốc cần tính tiền taluy, thoát nước và đường vào mùa mưa trước khi tính tiền cảnh.
+
+- Không mua đất nông nghiệp vì người bán hứa "sẽ lên thổ cư".
+
+Những việc phải kiểm trước khi xuống tiền nằm ở bài mua đất Nam Ban cần lưu ý gì; phần lớn dùng được cho Cầu Đất luôn.
+
+Nam Ban hợp với ai, Cầu Đất hợp với ai?
+
+Cầu Đất hợp hơn nếu
+
+- Mê khí hậu lạnh, đồi chè, mây sớm, và muốn ở hẳn trong Đà Lạt.
+
+- Tìm second home để nghỉ, lên vài dịp mỗi năm.
+
+- Muốn làm lưu trú kể chuyện trà, cà phê Arabica cho khách Đà Lạt.
+
+- Chấp nhận dân thưa, dịch vụ phải ra trung tâm, và đường sương mù những sáng mùa mưa.
+
+Nam Ban hợp hơn nếu
+
+- Muốn ở lâu, có hàng xóm, chợ, trường, phòng khám quanh mình.
+
+- Hay bay, cần sân bay Liên Khương gần.
+
+- Thích ấm hơn Đà Lạt một chút, nắng nhiều hơn, vẫn mát kiểu cao nguyên.
+
+- Muốn kết hợp nhà ở với vườn cà phê, nông nghiệp hay một dịch vụ nhỏ cho người địa phương.
+
+Không có nơi đẹp nhất, chỉ có nơi hợp nhất với cách mình định sống. Chọn nơi mình muốn sống trước, hiểu mảnh đất mình định mua sau, và chỉ xuống tiền khi cả hai đều đã rõ.
+
+Cầu Đất thuộc phường nào?
+
+Từ 1/7/2025, vùng Cầu Đất thuộc phường Xuân Trường – Đà Lạt, tỉnh Lâm Đồng. Phường gộp từ Phường 11 và ba xã Xuân Thọ, Xuân Trường, Trạm Hành cũ. Cầu Đất là tên vùng, không phải tên phường, nên khi xem đất cần hỏi rõ thửa đất thuộc tổ dân phố nào và sổ cũ ghi xã nào.
+
+Cầu Đất cao bao nhiêu mét?
+
+Khu đồi chè Cầu Đất cao khoảng 1.650 m, cao hơn trung tâm Đà Lạt (khoảng 1.500 m). Đó là độ cao của vùng đồi chè, không phải của mọi vị trí trong phường Xuân Trường – Đà Lạt.
+
+Nam Ban hay Cầu Đất lạnh hơn?
+
+Cầu Đất lạnh hơn. Khu đồi chè Cầu Đất cao khoảng 1.650 m, Nam Ban khoảng 800–1.000 m, chênh chừng 650–850 m; theo mức giảm trung bình 0,6°C mỗi 100 m thì Cầu Đất lạnh hơn cỡ 4–5°C (ước tính theo độ cao). Nam Ban có nhiệt độ trung bình năm khoảng 19–21°C.
+
+Từ Nam Ban đi Cầu Đất bao xa?
+
+Hai nơi ở hai phía của Đà Lạt: Nam Ban phía tây nam, Cầu Đất phía đông nam, mỗi nơi cách trung tâm Đà Lạt chừng 25 km. Đi từ Nam Ban sang Cầu Đất là đi xuyên qua Đà Lạt, cộng hai quãng chừng 50 km.
+
+Nên làm second home ở Nam Ban hay Cầu Đất?
+
+Lên nghỉ vài dịp mỗi năm, mê đồi chè và khí hậu lạnh thì Cầu Đất hợp hơn. Ở dài ngày, làm việc từ xa, cần chợ, trường, phòng khám và sân bay Liên Khương gần (khoảng 20 km) thì Nam Ban hợp hơn. Ở cả hai nơi, phải kiểm loại đất và quyền xây của từng thửa trước.
+
+Có nên mua đất Cầu Đất vì quy hoạch đô thị Đà Lạt?
+
+Không nên chỉ dựa vào quy hoạch đang rà soát. Đồ án điều chỉnh quy hoạch chung đô thị năm phường Đà Lạt (khoảng 68.089 ha) định hướng Xuân Trường cho nông nghiệp công nghệ cao, chế biến nông sản và du lịch đồi chè; tới tháng 12/2026 chưa thấy đồ án được duyệt. Chỉ tin vào văn bản đã duyệt và bản đồ có đúng vị trí thửa đất.
+
+Nên mua đất Nam Ban hay Cầu Đất?
+
+Không có câu trả lời chung; phải so từng lô cùng loại đất, pháp lý và thời điểm. Đất Cầu Đất được đỡ bởi tên tuổi Đà Lạt và cảnh quan vùng trà; đất Nam Ban được đỡ bởi người ở thật, nông nghiệp và sân bay gần. Giá rao đất Nam Ban có ở Nam Ban Index; Nam Ban Panorama không đo giá đất Cầu Đất.
