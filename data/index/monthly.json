@@ -9,9 +9,9 @@
   "area": "Xã Nam Ban Lâm Hà, Lâm Đồng (thị trấn Nam Ban cũ, Đông Thanh, Mê Linh, Gia Lâm — từ 1/7/2025)",
   "method": "Tin rao công khai trên guland.vn, datnenlamdong.com.vn, thuviennhadat.vn, muaban.net, mogi.vn, nambanvillas.vn (và batdongsanonline.vn tới lượt đo 15/11/2026 — trang này dừng hoạt động sau đó); kiểm robots.txt và điều khoản từng nguồn; lọc đúng xã; loại tin thiếu giá hoặc diện tích; khử trùng theo khu + diện tích ±2% + giá ±3%; trung vị chỉ tính khi nhóm có từ 10 tin. \"posted\" = xếp theo ngày đăng ghi trên trang nguồn; \"refreshed_guland\" = tin Guland xếp theo ngày cập nhật (không phải ngày đăng). Bảng tháng (không phải mốc nền) bổ sung tin rao qua video môi giới và sàn (có ngày đăng, đã đối chiếu nguồn gốc): bỏ tin ngoài xã, bỏ tin diện tích/giá lệch nhau, gộp trùng với tin tự đo theo diện tích ±2% + giá ±3% không xét khu; không tính vào số tin đang treo. Giá rao, chưa phải giá đã chốt. Không lưu tựa, mô tả, ảnh, số điện thoại, tên người đăng.",
   "min_n": 10,
-  "generated_at": "2026-12-14T15:49+07:00",
-  "measured_on": "2026-12-14",
-  "digest_n": 148,
+  "generated_at": "2026-12-23T23:11+07:00",
+  "measured_on": "2026-12-23",
+  "digest_n": 163,
   "rebuilt": {
    "months": [
     "2026-09",
@@ -22,80 +22,79 @@
   }
  },
  "baseline": {
-  "measured_on": "2026-12-14",
-  "label": "Mốc nền: toàn bộ tin đang treo ngày 14/12/2026, sau khử trùng",
-  "n": 659,
+  "measured_on": "2026-12-23",
+  "label": "Mốc nền: toàn bộ tin đang treo ngày 23/12/2026, sau khử trùng",
+  "n": 673,
   "groups": {
    "tach_thua_150_300": {
     "label": "Đất nền tách thửa 150–300 m²",
-    "n": 130,
-    "median_vnd_m2": 3471473,
-    "p10_vnd_m2": 2320559,
-    "p90_vnd_m2": 5555555,
+    "n": 136,
+    "median_vnd_m2": 3467001,
+    "p10_vnd_m2": 2327102,
+    "p90_vnd_m2": 5727777,
     "median_small_vnd_m2": null
    },
    "lo_500_tho_cu": {
     "label": "Lô khoảng 500 m² có thổ cư",
-    "n": 160,
-    "median_vnd_m2": 2280063,
-    "p10_vnd_m2": 1426664,
-    "p90_vnd_m2": 3944541,
+    "n": 165,
+    "median_vnd_m2": 2279792,
+    "p10_vnd_m2": 1431040,
+    "p90_vnd_m2": 3904022,
     "median_small_vnd_m2": null
    },
    "dat_tren_1000": {
     "label": "Đất trên 1.000 m²",
-    "n": 145,
-    "median_vnd_m2": 1397081,
-    "p10_vnd_m2": 549875,
-    "p90_vnd_m2": 3059760,
+    "n": 150,
+    "median_vnd_m2": 1378877,
+    "p10_vnd_m2": 548979,
+    "p90_vnd_m2": 2655349,
     "median_small_vnd_m2": null
    },
    "view": {
     "label": "Lô có view hồ, đồi, toàn cảnh",
-    "n": 146,
-    "median_vnd_m2": 3008044,
+    "n": 145,
+    "median_vnd_m2": 2975000,
     "p10_vnd_m2": 1500000,
-    "p90_vnd_m2": 5350111,
+    "p90_vnd_m2": 5400778,
     "median_small_vnd_m2": null
    },
    "nha": {
     "label": "Nhà / biệt thự (m² đất)",
-    "n": 108,
-    "median_vnd_m2": 6198643,
-    "p10_vnd_m2": 2244271,
-    "p90_vnd_m2": 12366704,
+    "n": 102,
+    "median_vnd_m2": 5878647,
+    "p10_vnd_m2": 2105263,
+    "p90_vnd_m2": 12451057,
     "median_small_vnd_m2": null
    }
   },
   "by_khu": {
    "Nam Ban": {
-    "n": 438,
-    "median_vnd_m2": 3000000
+    "n": 445,
+    "median_vnd_m2": 2927927
    },
    "Đông Thanh": {
-    "n": 97,
-    "median_vnd_m2": 2248520
+    "n": 96,
+    "median_vnd_m2": 2236764
    },
    "Mê Linh": {
-    "n": 103,
-    "median_vnd_m2": 3291666
+    "n": 108,
+    "median_vnd_m2": 3295833
    },
    "Gia Lâm": {
-    "n": 21,
-    "median_vnd_m2": 1518324
+    "n": 24,
+    "median_vnd_m2": 1607376
    },
    "chưa rõ khu": {
     "n": 0,
     "median_vnd_m2": null
    }
   },
-  "villas_n": 174,
+  "villas_n": 181,
   "sources": {
-   "thuviennhadat.vn": 21,
-   "nambanvillas.vn": 174,
-   "guland.vn": 248,
-   "muaban.net": 7,
-   "datnenlamdong.com.vn": 209
+   "nambanvillas.vn": 181,
+   "guland.vn": 274,
+   "muaban.net": 5,
+   "datnenlamdong.com.vn": 213
   }
  },
  "monthly": [
@@ -1885,64 +1884,64 @@
    "month": "2026-12",
    "status": "partial",
    "ghi_nhan": {
-    "n": 51,
+    "n": 105,
     "groups": {
      "tach_thua_150_300": {
       "label": "Đất nền tách thửa 150–300 m²",
-      "n": 13,
+      "n": 23,
       "median_vnd_m2": 3600000,
-      "p10_vnd_m2": 2281626,
-      "p90_vnd_m2": 8414646,
+      "p10_vnd_m2": 2416027,
+      "p90_vnd_m2": 8320788,
       "median_small_vnd_m2": null
      },
      "lo_500_tho_cu": {
       "label": "Lô khoảng 500 m² có thổ cư",
-      "n": 9,
-      "median_vnd_m2": null,
-      "p10_vnd_m2": null,
-      "p90_vnd_m2": null,
-      "median_small_vnd_m2": 2730109
+      "n": 16,
+      "median_vnd_m2": 2578689,
+      "p10_vnd_m2": 1321869,
+      "p90_vnd_m2": 3584342,
+      "median_small_vnd_m2": null
      },
      "dat_tren_1000": {
       "label": "Đất trên 1.000 m²",
-      "n": 11,
-      "median_vnd_m2": 1699794,
-      "p10_vnd_m2": 1092592,
-      "p90_vnd_m2": 2441314,
+      "n": 36,
+      "median_vnd_m2": 1390350,
+      "p10_vnd_m2": 706566,
+      "p90_vnd_m2": 2340617,
       "median_small_vnd_m2": null
      },
      "view": {
       "label": "Lô có view hồ, đồi, toàn cảnh",
-      "n": 6,
-      "median_vnd_m2": null,
-      "p10_vnd_m2": null,
-      "p90_vnd_m2": null,
-      "median_small_vnd_m2": 3385294
+      "n": 10,
+      "median_vnd_m2": 3066775,
+      "p10_vnd_m2": 1197484,
+      "p90_vnd_m2": 3991545,
+      "median_small_vnd_m2": null
      },
      "nha": {
       "label": "Nhà / biệt thự (m² đất)",
-      "n": 9,
-      "median_vnd_m2": null,
-      "p10_vnd_m2": null,
-      "p90_vnd_m2": null,
-      "median_small_vnd_m2": 6993006
+      "n": 14,
+      "median_vnd_m2": 6939899,
+      "p10_vnd_m2": 2794984,
+      "p90_vnd_m2": 12877335,
+      "median_small_vnd_m2": null
      }
     },
     "by_khu": {
      "Nam Ban": {
-      "n": 32,
-      "median_vnd_m2": 3354432
+      "n": 71,
+      "median_vnd_m2": 2651880
      },
      "Đông Thanh": {
-      "n": 6,
+      "n": 8,
       "median_vnd_m2": null
      },
      "Mê Linh": {
-      "n": 11,
+      "n": 19,
       "median_vnd_m2": 3170588
      },
      "Gia Lâm": {
-      "n": 2,
+      "n": 7,
       "median_vnd_m2": null
      },
      "chưa rõ khu": {
@@ -1950,25 +1949,24 @@
       "median_vnd_m2": null
      }
     },
-    "villas_n": 15,
+    "villas_n": 25,
     "sources": {
-     "thuviennhadat.vn": 2,
-     "nambanvillas.vn": 15,
-     "guland.vn": 27,
-     "muaban.net": 3,
-     "video môi giới + sàn (tổng hợp)": 4
+     "guland.vn": 64,
+     "nambanvillas.vn": 25,
+     "muaban.net": 5,
+     "video môi giới + sàn (tổng hợp)": 11
     }
    },
    "posted": {
-    "n": 20,
+    "n": 38,
     "groups": {
      "tach_thua_150_300": {
       "label": "Đất nền tách thửa 150–300 m²",
-      "n": 4,
+      "n": 6,
       "median_vnd_m2": null,
       "p10_vnd_m2": null,
       "p90_vnd_m2": null,
-      "median_small_vnd_m2": null
+      "median_small_vnd_m2": 3943219
      },
      "lo_500_tho_cu": {
       "label": "Lô khoảng 500 m² có thổ cư",
@@ -1980,44 +1978,44 @@
      },
      "dat_tren_1000": {
       "label": "Đất trên 1.000 m²",
+      "n": 14,
+      "median_vnd_m2": 1453844,
+      "p10_vnd_m2": 992777,
+      "p90_vnd_m2": 2534828,
+      "median_small_vnd_m2": null
+     },
+     "view": {
+      "label": "Lô có view hồ, đồi, toàn cảnh",
       "n": 5,
       "median_vnd_m2": null,
       "p10_vnd_m2": null,
       "p90_vnd_m2": null,
-      "median_small_vnd_m2": 1600897
-     },
-     "view": {
-      "label": "Lô có view hồ, đồi, toàn cảnh",
-      "n": 2,
-      "median_vnd_m2": null,
-      "p10_vnd_m2": null,
-      "p90_vnd_m2": null,
-      "median_small_vnd_m2": null
+      "median_small_vnd_m2": 1521984
      },
      "nha": {
       "label": "Nhà / biệt thự (m² đất)",
-      "n": 3,
+      "n": 7,
       "median_vnd_m2": null,
       "p10_vnd_m2": null,
       "p90_vnd_m2": null,
-      "median_small_vnd_m2": null
+      "median_small_vnd_m2": 8645833
      }
     },
     "by_khu": {
      "Nam Ban": {
-      "n": 11,
+      "n": 25,
       "median_vnd_m2": 2923076
      },
      "Đông Thanh": {
-      "n": 3,
-      "median_vnd_m2": null
-     },
-     "Mê Linh": {
       "n": 5,
       "median_vnd_m2": null
      },
+     "Mê Linh": {
+      "n": 6,
+      "median_vnd_m2": null
+     },
      "Gia Lâm": {
-      "n": 1,
+      "n": 2,
       "median_vnd_m2": null
      },
      "chưa rõ khu": {
@@ -2025,72 +2023,72 @@
       "median_vnd_m2": null
      }
     },
-    "villas_n": 14,
+    "villas_n": 25,
     "sources": {
-     "thuviennhadat.vn": 2,
-     "nambanvillas.vn": 14,
-     "video môi giới + sàn (tổng hợp)": 4
+     "nambanvillas.vn": 25,
+     "muaban.net": 2,
+     "video môi giới + sàn (tổng hợp)": 11
     }
    },
    "refreshed_guland": {
-    "n": 31,
+    "n": 67,
     "groups": {
      "tach_thua_150_300": {
       "label": "Đất nền tách thửa 150–300 m²",
-      "n": 9,
+      "n": 17,
+      "median_vnd_m2": 3248945,
+      "p10_vnd_m2": 2565156,
+      "p90_vnd_m2": 7184587,
+      "median_small_vnd_m2": null
+     },
+     "lo_500_tho_cu": {
+      "label": "Lô khoảng 500 m² có thổ cư",
+      "n": 13,
+      "median_vnd_m2": 2683615,
+      "p10_vnd_m2": 1269488,
+      "p90_vnd_m2": 3602967,
+      "median_small_vnd_m2": null
+     },
+     "dat_tren_1000": {
+      "label": "Đất trên 1.000 m²",
+      "n": 22,
+      "median_vnd_m2": 1277546,
+      "p10_vnd_m2": 558001,
+      "p90_vnd_m2": 2094512,
+      "median_small_vnd_m2": null
+     },
+     "view": {
+      "label": "Lô có view hồ, đồi, toàn cảnh",
+      "n": 5,
       "median_vnd_m2": null,
       "p10_vnd_m2": null,
       "p90_vnd_m2": null,
       "median_small_vnd_m2": 3170588
      },
-     "lo_500_tho_cu": {
-      "label": "Lô khoảng 500 m² có thổ cư",
-      "n": 6,
-      "median_vnd_m2": null,
-      "p10_vnd_m2": null,
-      "p90_vnd_m2": null,
-      "median_small_vnd_m2": 3214587
-     },
-     "dat_tren_1000": {
-      "label": "Đất trên 1.000 m²",
-      "n": 6,
-      "median_vnd_m2": null,
-      "p10_vnd_m2": null,
-      "p90_vnd_m2": null,
-      "median_small_vnd_m2": 1758988
-     },
-     "view": {
-      "label": "Lô có view hồ, đồi, toàn cảnh",
-      "n": 4,
-      "median_vnd_m2": null,
-      "p10_vnd_m2": null,
-      "p90_vnd_m2": null,
-      "median_small_vnd_m2": null
-     },
      "nha": {
       "label": "Nhà / biệt thự (m² đất)",
-      "n": 6,
+      "n": 7,
       "median_vnd_m2": null,
       "p10_vnd_m2": null,
       "p90_vnd_m2": null,
-      "median_small_vnd_m2": 5597095
+      "median_small_vnd_m2": 4201183
      }
     },
     "by_khu": {
      "Nam Ban": {
-      "n": 21,
-      "median_vnd_m2": 3493975
+      "n": 46,
+      "median_vnd_m2": 2560410
      },
      "Đông Thanh": {
       "n": 3,
       "median_vnd_m2": null
      },
      "Mê Linh": {
-      "n": 6,
-      "median_vnd_m2": null
+      "n": 13,
+      "median_vnd_m2": 3214890
      },
      "Gia Lâm": {
-      "n": 1,
+      "n": 5,
       "median_vnd_m2": null
      },
      "chưa rõ khu": {
@@ -2098,11 +2096,10 @@
       "median_vnd_m2": null
      }
     },
-    "villas_n": 1,
+    "villas_n": 0,
     "sources": {
-     "guland.vn": 27,
-     "muaban.net": 3,
-     "nambanvillas.vn": 1
+     "guland.vn": 64,
+     "muaban.net": 3
     }
    }
   }
@@ -3073,6 +3070,85 @@
      "guland.vn": 248,
      "muaban.net": 7,
      "datnenlamdong.com.vn": 209
+    }
+   }
+  },
+  {
+   "week": "2026-W52",
+   "measured_on": "2026-12-23",
+   "new_listings": 42,
+   "snapshot": {
+    "n": 673,
+    "groups": {
+     "tach_thua_150_300": {
+      "label": "Đất nền tách thửa 150–300 m²",
+      "n": 136,
+      "median_vnd_m2": 3467001,
+      "p10_vnd_m2": 2327102,
+      "p90_vnd_m2": 5727777,
+      "median_small_vnd_m2": null
+     },
+     "lo_500_tho_cu": {
+      "label": "Lô khoảng 500 m² có thổ cư",
+      "n": 165,
+      "median_vnd_m2": 2279792,
+      "p10_vnd_m2": 1431040,
+      "p90_vnd_m2": 3904022,
+      "median_small_vnd_m2": null
+     },
+     "dat_tren_1000": {
+      "label": "Đất trên 1.000 m²",
+      "n": 150,
+      "median_vnd_m2": 1378877,
+      "p10_vnd_m2": 548979,
+      "p90_vnd_m2": 2655349,
+      "median_small_vnd_m2": null
+     },
+     "view": {
+      "label": "Lô có view hồ, đồi, toàn cảnh",
+      "n": 145,
+      "median_vnd_m2": 2975000,
+      "p10_vnd_m2": 1500000,
+      "p90_vnd_m2": 5400778,
+      "median_small_vnd_m2": null
+     },
+     "nha": {
+      "label": "Nhà / biệt thự (m² đất)",
+      "n": 102,
+      "median_vnd_m2": 5878647,
+      "p10_vnd_m2": 2105263,
+      "p90_vnd_m2": 12451057,
+      "median_small_vnd_m2": null
+     }
+    },
+    "by_khu": {
+     "Nam Ban": {
+      "n": 445,
+      "median_vnd_m2": 2927927
+     },
+     "Đông Thanh": {
+      "n": 96,
+      "median_vnd_m2": 2236764
+     },
+     "Mê Linh": {
+      "n": 108,
+      "median_vnd_m2": 3295833
+     },
+     "Gia Lâm": {
+      "n": 24,
+      "median_vnd_m2": 1607376
+     },
+     "chưa rõ khu": {
+      "n": 0,
+      "median_vnd_m2": null
+     }
+    },
+    "villas_n": 181,
+    "sources": {
+     "nambanvillas.vn": 181,
+     "guland.vn": 274,
+     "muaban.net": 5,
+     "datnenlamdong.com.vn": 213
     }
    }
   }
