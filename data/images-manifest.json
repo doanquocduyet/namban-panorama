@@ -8,7 +8,7 @@
   "css": "nền qua url() trong CSS",
   "unused": "chưa trỏ ở đâu — dự trữ trong kho"
  },
- "total_images": 558,
+ "total_images": 559,
  "unused_count": 120,
  "unused": [
   "anh-ve-tinh-thua-dat-nam-ban-gis.webp",
@@ -543,6 +543,9 @@
    "used_in": {
     "nam-ban-hay-mang-den.html": [
      "display"
+    ],
+    "image-sitemap.xml": [
+     "ref"
     ]
    }
   },
@@ -1074,6 +1077,9 @@
     1066
    ],
    "used_in": {
+    "nam-ban-hay-cau-dat.html": [
+     "display"
+    ],
     "gia-ca-phe-va-gia-dat-nam-ban.html": [
      "display"
     ],
@@ -4041,6 +4047,9 @@
     1021
    ],
    "used_in": {
+    "nam-ban-hay-cau-dat.html": [
+     "display"
+    ],
     "view-panorama-nam-ban.html": [
      "display"
     ],
@@ -5496,6 +5505,20 @@
     ]
    }
   },
+  "nam-ban-hay-cau-dat.jpg": {
+   "kb": 186,
+   "dims": [
+    1200,
+    630
+   ],
+   "used_in": {
+    "nam-ban-hay-cau-dat.html": [
+     "og",
+     "schema",
+     "twitter"
+    ]
+   }
+  },
   "nam-ban-hay-don-duong.jpg": {
    "kb": 140,
    "dims": [
@@ -5561,6 +5584,9 @@
      "og",
      "schema",
      "twitter"
+    ],
+    "image-sitemap.xml": [
+     "ref"
     ]
    }
   },
@@ -7776,6 +7802,9 @@
    "used_in": {
     "nam-ban-hay-mang-den.html": [
      "display"
+    ],
+    "image-sitemap.xml": [
+     "ref"
     ]
    }
   },

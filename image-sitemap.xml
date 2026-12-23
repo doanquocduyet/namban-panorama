@@ -817,6 +817,12 @@
     <image:image><image:loc>https://nambanpanorama.com/images/nam-ban-giong-vung-nao-tren-the-gioi.jpg</image:loc></image:image>
   </url>
   <url>
+    <loc>https://nambanpanorama.com/nam-ban-hay-cau-dat</loc>
+    <image:image><image:loc>https://nambanpanorama.com/images/hoa-sao-nhai-doi-nhin-thung-lung-nam-ban.webp</image:loc></image:image>
+    <image:image><image:loc>https://nambanpanorama.com/images/ca-phe-trai-chin-do-nam-ban.webp</image:loc></image:image>
+    <image:image><image:loc>https://nambanpanorama.com/images/nam-ban-hay-cau-dat.jpg</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://nambanpanorama.com/nam-ban-hay-di-linh</loc>
     <image:image><image:loc>https://nambanpanorama.com/images/dong-thanh-camping-san-go.webp</image:loc></image:image>
     <image:image><image:loc>https://nambanpanorama.com/images/og-nam-ban-hay-di-linh.jpg</image:loc></image:image>
