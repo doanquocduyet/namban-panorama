@@ -1,0 +1,29 @@
+---
+source: baolamdong
+source_name: Báo Lâm Đồng (lọc theo đường dẫn bài, rồi kiểm thân bài)
+url: https://baolamdong.vn/pho-chu-tich-ubnd-tinh-dinh-van-tuan-du-hoi-nghi-tong-ket-cong-tac-van-hoc-nghe-thuat-nam-2026-480993.html
+title: Phó Chủ tịch UBND tỉnh Đinh Văn Tuấn dự Hội nghị tổng kết công tác văn học nghệ thuật năm 2026
+published: 2026-12-23T12:35:01+07:00
+first_seen: 2026-12-24
+match: vung · Đinh Văn
+---
+
+Văn hóa - Giải trí Phó Chủ tịch UBND tỉnh Đinh Văn Tuấn dự Hội nghị tổng kết công tác văn học nghệ thuật năm 2026
+Hữu Phúc • 23/12/2026 12:35
+Sáng 23/12, Hội Văn học nghệ thuật tỉnh Lâm Đồng tổ chức Hội nghị tổng kết công tác năm 2026, triển khai nhiệm vụ năm 2027 và trao Giải thưởng Văn học nghệ thuật lần thứ I - năm 2026. Đồng chí Đinh Văn Tuấn, Tỉnh ủy viên, Phó Chủ tịch UBND tỉnh dự và chỉ đạo hội nghị.
+Quang cảnh hội nghị Năm 2026, trong bối cảnh kiện toàn tổ chức sau sáp nhập, Hội Văn học nghệ thuật tỉnh đã nỗ lực ổn định bộ máy, kết nối đội ngũ văn nghệ sĩ và duy trì các hoạt động sáng tạo. Qua đó, hội hoàn thành 6/7 nhiệm vụ trọng tâm, đạt 86% kế hoạch đề ra.
+Đồng chí Đinh Văn Tuấn, Tỉnh ủy viên, Phó Chủ tịch UBND tỉnh Lâm Đồng (bên phải) và đại biểu dự hội nghị Nổi bật, hội đã tổ chức thành công Giải thưởng sáng tác Văn học nghệ thuật lần thứ I, với 136 tác phẩm của 76 tác giả, nhóm tác giả thuộc các chuyên ngành văn học, văn nghệ dân gian, nhiếp ảnh, mỹ thuật và âm nhạc - biểu diễn. Kết quả, 43 tác phẩm của 43 tác giả, nhóm tác giả được trao giải, gồm 3 giải Nhất, 9 giải Nhì, 15 giải Ba và 16 giải Khuyến khích.
+Phó Chủ tịch Ủy ban MTTQ Việt Nam tỉnh Lâm Đồng Đỗ Thị Quế Phương trao đổi, chia sẻ hoạt động của Hội Văn học nghệ thuật tỉnh tại hội nghị Hoạt động sáng tác, quảng bá văn học nghệ thuật tiếp tục được mở rộng thông qua các trại sáng tác và chuyến đi thực tế. Hội phối hợp với Hội Văn học nghệ thuật các tỉnh Cao Bằng, Tuyên Quang và Lạng Sơn tổ chức Trại sáng tác chuyên sâu về Công viên Địa chất toàn cầu UNESCO Đắk Nông, quy tụ 25 văn nghệ sĩ. Qua 7 ngày hoạt động, các văn nghệ sĩ sáng tác 75 tác phẩm thuộc nhiều chuyên ngành, góp phần giới thiệu những giá trị địa chất, cảnh quan thiên nhiên, văn hóa và con người vùng đất Lâm Đồng.
+Phó Chủ tịch Hội Văn học nghệ thuật tỉnh Lâm Đồng Nguyễn Cảnh Phương báo cáo kết quả hoạt động của hội năm 2026 Trong lĩnh vực mỹ thuật, Lâm Đồng có 32 tác phẩm của 27 tác giả được chọn trưng bày tại Triển lãm Mỹ thuật khu vực VII (Đông Nam Bộ) lần thứ 30. Trong đó, tác phẩm “Mùa lên rẫy” của tác giả Nguyễn Văn Hoàn đoạt giải Khuyến khích, tác phẩm “Di Linh” của tác giả Nguyễn Trần Uyển Nhi được trao giải dành cho nghệ sĩ tạo hình triển vọng dưới 35 tuổi.
+Phó Chủ tịch Ủy ban MTTQ Việt Nam tỉnh Lâm Đồng Đỗ Thị Quế Phương và Chủ tịch Hội Văn học nghệ thuật tỉnh Đặng Bá Canh trao giấy chứng nhận, tặng hoa cho các tác giả đoạt giải Nhất 4 tác phẩm của 4 tác giả được Hội Mỹ thuật Việt Nam giới thiệu tham dự Giải thưởng của Liên hiệp các Hội Văn học nghệ thuật Việt Nam năm 2026.
+Phong trào sáng tác tại các chi hội tiếp tục ghi nhận nhiều kết quả tích cực. Riêng Chi hội Văn học có 298 hội viên, sáng tác hơn 1.300 tác phẩm, trong đó hơn 660 tác phẩm được đăng tải trên các ấn phẩm báo chí, phát thanh, truyền hình của Trung ương và địa phương.
+Chi hội Mỹ thuật sáng tác 150 tác phẩm, Chi hội Nhiếp ảnh có nhiều tác phẩm đoạt giải tại các cuộc thi trong nước và quốc tế. Các hoạt động biểu diễn, sáng tác âm nhạc, văn nghệ dân gian cũng được duy trì, góp phần làm phong phú đời sống tinh thần của Nhân dân.
+Phát biểu tại hội nghị, Phó Chủ tịch UBND tỉnh Đinh Văn Tuấn chúc mừng những nỗ lực và kết quả đạt được của Hội Văn học nghệ thuật trong năm 2026. Đồng chí ghi nhận và biểu dương những đóng góp của đội ngũ văn nghệ sĩ, hội viên Hội Văn học Nghệ thuật tỉnh thời gian qua.
+Đồng chí Đinh Văn Tuấn, Tỉnh ủy viên, Phó Chủ tịch UBND tỉnh Lâm Đồng phát biểu chỉ đạo tại hội nghị “
+Với tinh thần trách nhiệm và niềm đam mê sáng tạo, đội ngũ văn nghệ sĩ đã sáng tác nhiều tác phẩm, sản phẩm văn hóa, nghệ thuật có giá trị tinh thần, nội dung phong phú, góp phần phản ánh sinh động đời sống xã hội và phát huy những giá trị văn hóa đặc sắc của địa phương.
+Tỉnh ủy viên, Phó Chủ tịch UBND tỉnh Lâm Đồng Đinh Văn Tuấn
+Hội Văn học nghệ thuật tỉnh trao giấy chứng nhận, tặng hoa cho các tác giả đoạt giải Ba Đồng chí Đinh Văn Tuấn cũng thông tin khái quát về tình hình phát triển kinh tế - xã hội của tỉnh năm 2026. Theo đó, với sự nỗ lực, đoàn kết và quyết tâm của Đảng bộ, chính quyền và Nhân dân, tỉnh Lâm Đồng đã đạt được kết quả toàn diện trên các lĩnh vực, tốc độ tăng trưởng kinh tế ước đạt 9,39%.
+Nhấn mạnh vai trò của văn học, nghệ thuật trong đời sống xã hội, đồng chí Đinh Văn Tuấn đề nghị thời gian tới, Hội Văn học Nghệ thuật tỉnh tiếp tục phát huy tinh thần đoàn kết, đổi mới và sáng tạo, khuyến khích văn nghệ sĩ sáng tác nhiều tác phẩm có giá trị tư tưởng và nghệ thuật, hướng đến các giá trị chân - thiện - mỹ.
+Ban Tổ chức trao giải Khuyến khích cho nhóm tác giả, tác giả Đồng thời, bám sát đường lối, chủ trương của Đảng, chính sách, pháp luật của Nhà nước, phản ánh sinh động công cuộc xây dựng và phát triển quê hương, đất nước; tập trung xây dựng những tác phẩm có chất lượng cao, mang đậm dấu ấn vùng đất và con người Lâm Đồng mới.
+Chủ tịch Hội Văn học nghệ thuật tỉnh Đặng Bá Canh trao quyết định, tặng hoa kết nạp hội viên mới tại hội nghị Đồng chí Đinh Văn Tuấn kỳ vọng và tin tưởng hội tiếp tục khẳng định vị trí, vai trò trên mặt trận tư tưởng, văn hóa, phát huy sức mạnh của văn học, nghệ thuật trong bồi đắp tinh thần nhân ái, củng cố khối đại đoàn kết toàn dân tộc, lan tỏa những giá trị tốt đẹp trong cộng đồng. Qua đó, góp phần xây dựng nền văn hóa Việt Nam tiên tiến, đậm đà bản sắc dân tộc, đóng góp thiết thực vào sự phát triển chung của tỉnh.
+Hội Văn học nghệ thuật tỉnh Lâm Đồng khen thưởng cho các tập thể, cá nhân có nhiều thành tích năm 2026
