@@ -146,7 +146,7 @@
   <url><loc>https://nambanpanorama.com/do-cao-nam-ban</loc><lastmod>2026-09-25</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://nambanpanorama.com/nam-ban-tap-huan-chuyen-doi-so-2026</loc><lastmod>2026-09-25</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://nambanpanorama.com/mua-lon-nam-ban</loc><lastmod>2026-11-26</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://nambanpanorama.com/nam-ban-hay-dran</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://nambanpanorama.com/nam-ban-hay-dran</loc><lastmod>2026-12-25</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://nambanpanorama.com/mua-dat-nam-ban-500-trieu-1-ty</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://nambanpanorama.com/thue-nha-nam-ban</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://nambanpanorama.com/o-thu-nam-ban-truoc-khi-mua-dat</loc><lastmod>2026-08-27</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
@@ -192,7 +192,7 @@
   <url><loc>https://nambanpanorama.com/dieu-de-lai-cho-con</loc><lastmod>2026-09-02</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://nambanpanorama.com/mua-bo-nam-ban</loc><lastmod>2026-09-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://nambanpanorama.com/vuon-bo-loi-bao-nhieu</loc><lastmod>2026-09-27</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://nambanpanorama.com/nam-ban-hay-ta-dung</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://nambanpanorama.com/nam-ban-hay-ta-dung</loc><lastmod>2026-12-25</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://nambanpanorama.com/nam-ban-hay-da-lat</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://nambanpanorama.com/dat-nen-hay-dat-vuon-nam-ban</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://nambanpanorama.com/dat-lam-farmstay-nam-ban</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
@@ -200,9 +200,9 @@
     <xhtml:link rel="alternate" hreflang="vi" href="https://nambanpanorama.com/chi-phi-song-nam-ban"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://nambanpanorama.com/en/cost-of-living-nam-ban-da-lat"/>
   </url>
-  <url><loc>https://nambanpanorama.com/nam-ban-hay-cau-dat</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://nambanpanorama.com/nam-ban-hay-mang-den</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://nambanpanorama.com/nam-ban-hay-di-linh</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://nambanpanorama.com/nam-ban-hay-cau-dat</loc><lastmod>2026-12-25</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://nambanpanorama.com/nam-ban-hay-mang-den</loc><lastmod>2026-12-25</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://nambanpanorama.com/nam-ban-hay-di-linh</loc><lastmod>2026-12-25</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <!-- Cụm "Sống ở Nam Ban" (đa ngữ) -->
   <url>
     <loc>https://nambanpanorama.com/nam-ban-co-dang-song</loc><lastmod>2026-12-16</lastmod>
