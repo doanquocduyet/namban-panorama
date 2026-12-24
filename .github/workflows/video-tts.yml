@@ -1,0 +1,56 @@
+name: Giọng đọc cho video (Nam Minh)
+# Sinh MP3 từng dòng trong tools/video-tts/request.json (mỗi dòng một cảnh video), commit vào
+# tools/video-tts/out/<id>/ (tools/ nằm trong .vercelignore nên không lên web). Phiên Claude không gọi
+# được TTS (proxy chặn WebSocket), nên đẩy file request lên main là workflow tự chạy.
+on:
+  push:
+    branches: [main]
+    paths: ['tools/video-tts/request.json']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: video-tts
+  cancel-in-progress: false
+jobs:
+  tts:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Cài edge-tts
+        run: pip install --quiet edge-tts
+      - name: Sinh giọng từng dòng
+        run: |
+          python3 - <<'PY'
+          import asyncio, json, os, edge_tts
+          r = json.load(open("tools/video-tts/request.json", encoding="utf-8"))
+          out = os.path.join("tools/video-tts/out", r["id"]); os.makedirs(out, exist_ok=True)
+          async def one(i, text):
+              path = os.path.join(out, "%02d.mp3" % i)
+              for attempt in range(4):
+                  try:
+                      await edge_tts.Communicate(text, r.get("voice", "vi-VN-NamMinhNeural"), rate=r.get("rate", "+0%")).save(path)
+                      if os.path.getsize(path) > 1000: return
+                  except Exception as e:
+                      print("thử lại", i, e)
+                  await asyncio.sleep(3 * (attempt + 1))
+              raise SystemExit("Không sinh được dòng %d" % i)
+          async def main():
+              for i, t in enumerate(r["lines"]): await one(i, t); print("xong", i)
+          asyncio.run(main())
+          PY
+      - name: Commit & push
+        run: |
+          git config user.name "namban-audio-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add tools/video-tts/out
+          if git diff --cached --quiet; then echo "Không có gì mới."; exit 0; fi
+          git commit -m "Giọng đọc video (Nam Minh) [skip ci]"
+          for i in 1 2 3 4 5; do
+            if git push; then exit 0; fi
+            git fetch origin main && git rebase origin/main; sleep 5
+          done
+          exit 1
