@@ -8,7 +8,7 @@
   "css": "nền qua url() trong CSS",
   "unused": "chưa trỏ ở đâu — dự trữ trong kho"
  },
- "total_images": 559,
+ "total_images": 560,
  "unused_count": 120,
  "unused": [
   "anh-ve-tinh-thua-dat-nam-ban-gis.webp",
@@ -3959,6 +3959,9 @@
     912
    ],
    "used_in": {
+    "nam-ban-hay-ta-dung.html": [
+     "display"
+    ],
     "ho-tu-liem-nam-ban.html": [
      "display"
     ],
@@ -5516,6 +5519,9 @@
      "og",
      "schema",
      "twitter"
+    ],
+    "image-sitemap.xml": [
+     "ref"
     ]
    }
   },
@@ -5587,6 +5593,20 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ]
+   }
+  },
+  "nam-ban-hay-ta-dung.jpg": {
+   "kb": 127,
+   "dims": [
+    1200,
+    630
+   ],
+   "used_in": {
+    "nam-ban-hay-ta-dung.html": [
+     "og",
+     "schema",
+     "twitter"
     ]
    }
   },
