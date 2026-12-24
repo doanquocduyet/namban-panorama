@@ -8,7 +8,7 @@
       "khu-nao-o-nam-ban","doc-the-dat-nam-ban","len-tho-cu-het-bao-nhieu-tien","ban-dat-nam-ban",
       "mua-dat-nam-ban","mua-dat-co-vuon-ca-phe","mua-dat-co-vuon-bo","mua-dat-duong-gia-nam-ban",
       "mua-vuon-ca-phe-nam-ban","vua-mua-dat-nam-ban-lam-gi","sap-nhap-nam-ban-dat","nam-ban-thuoc-xa-nao",
-      "dat-gan-da-lat","nam-ban-hay-di-linh","nam-ban-hay-mang-den","nam-ban-hay-cau-dat","dau-tam-nam-ban","cau-tong-doi-nam-ban",
+      "dat-gan-da-lat","nam-ban-hay-di-linh","nam-ban-hay-mang-den","nam-ban-hay-cau-dat","nam-ban-hay-ta-dung","dau-tam-nam-ban","cau-tong-doi-nam-ban",
       "cay-xang-petro-moi-o-nam-ban","san-bay-lien-khuong-mo-lai","homestay-nam-ban-co-lai-khong",
       "vuon-bo-loi-bao-nhieu","dat-nam-ban-trong-cay-gi","rau-hoa-cay-do-la-nam-ban",
       "ho-bai-cong-nam-ban","nam-ban-hay-don-duong","duong-ha-bac-nam-ban","nam-ban-va-nam-ha",
