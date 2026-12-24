@@ -2,6 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://nambanpanorama.com/10-10-1975-nam-ban</loc>
+    <image:image><image:loc>https://nambanpanorama.com/images/binh-minh-suong-thung-lung-nam-ban.webp</image:loc></image:image>
     <image:image><image:loc>https://nambanpanorama.com/images/10-10-1975-nam-ban.jpg</image:loc></image:image>
   </url>
   <url>
@@ -40,6 +41,7 @@
   </url>
   <url>
     <loc>https://nambanpanorama.com/bang-gia-dat-nam-ban</loc>
+    <image:image><image:loc>https://nambanpanorama.com/images/duong-dat-giua-vuon-nam-ban.webp</image:loc></image:image>
     <image:image><image:loc>https://nambanpanorama.com/images/bang-gia-dat-nam-ban.jpg</image:loc></image:image>
   </url>
   <url>
@@ -663,6 +665,7 @@
   </url>
   <url>
     <loc>https://nambanpanorama.com/len-tho-cu-het-bao-nhieu-tien</loc>
+    <image:image><image:loc>https://nambanpanorama.com/images/nha-moi-dang-hoan-thien-nam-ban.webp</image:loc></image:image>
     <image:image><image:loc>https://nambanpanorama.com/images/len-tho-cu-het-bao-nhieu-tien.jpg</image:loc></image:image>
   </url>
   <url>
@@ -760,6 +763,7 @@
   </url>
   <url>
     <loc>https://nambanpanorama.com/mua-dat-nam-ban-hop-dong-uy-quyen</loc>
+    <image:image><image:loc>https://nambanpanorama.com/images/duong-be-tong-giua-vuon-nam-ban.webp</image:loc></image:image>
     <image:image><image:loc>https://nambanpanorama.com/images/mua-dat-nam-ban-hop-dong-uy-quyen.jpg</image:loc></image:image>
   </url>
   <url>
@@ -799,7 +803,7 @@
   </url>
   <url>
     <loc>https://nambanpanorama.com/nam-ban-50-nam</loc>
-    <image:image><image:loc>https://nambanpanorama.com/images/me-linh-vuon-doi-cao.webp</image:loc></image:image>
+    <image:image><image:loc>https://nambanpanorama.com/images/flycam-lo-dat-nha-dang-xay-nam-ban.webp</image:loc></image:image>
     <image:image><image:loc>https://nambanpanorama.com/images/may-phu-doi-thung-lung-nha-kinh.webp</image:loc></image:image>
     <image:image><image:loc>https://nambanpanorama.com/images/nam-ban-50-nam.jpg</image:loc></image:image>
   </url>
@@ -850,7 +854,7 @@
   </url>
   <url>
     <loc>https://nambanpanorama.com/nam-ban-hay-da-lat</loc>
-    <image:image><image:loc>https://nambanpanorama.com/images/duong-deo-mua-suong-mo.webp</image:loc></image:image>
+    <image:image><image:loc>https://nambanpanorama.com/images/duong-nhua-moi-nhin-thung-lung-nam-ban.webp</image:loc></image:image>
     <image:image><image:loc>https://nambanpanorama.com/images/nam-ban-hay-da-lat.jpg</image:loc></image:image>
   </url>
   <url>
@@ -1013,6 +1017,7 @@
   </url>
   <url>
     <loc>https://nambanpanorama.com/pickleball-nam-ban</loc>
+    <image:image><image:loc>https://nambanpanorama.com/images/giai-pickleball-xa-nam-ban-2026.webp</image:loc></image:image>
     <image:image><image:loc>https://nambanpanorama.com/images/nam-ban-toan-canh-og.jpg</image:loc></image:image>
   </url>
   <url>
@@ -1116,6 +1121,7 @@
   </url>
   <url>
     <loc>https://nambanpanorama.com/thu-tuc-len-tho-cu-nam-ban</loc>
+    <image:image><image:loc>https://nambanpanorama.com/images/lo-dat-co-cay-nam-ban.webp</image:loc></image:image>
     <image:image><image:loc>https://nambanpanorama.com/images/thu-tuc-len-tho-cu-nam-ban.jpg</image:loc></image:image>
   </url>
   <url>
@@ -1154,6 +1160,7 @@
   </url>
   <url>
     <loc>https://nambanpanorama.com/tra-cuu-dat-nam-ban</loc>
+    <image:image><image:loc>https://nambanpanorama.com/images/flycam-lo-dat-nha-dang-xay-nam-ban.webp</image:loc></image:image>
     <image:image><image:loc>https://nambanpanorama.com/images/tra-cuu-dat-nam-ban.jpg</image:loc></image:image>
   </url>
   <url>
