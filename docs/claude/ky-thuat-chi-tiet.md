@@ -112,3 +112,9 @@
   sitemap, hub, mà người đọc và Google không bao giờ tới được. Đặt slug mới hoặc dựng lại slug cũ thì
   `grep '"/<slug>"' vercel.json`; có luật thì gỡ. Sau deploy, `curl -sI` từng link mới phải ra **200**, không phải 308.
 - Xong: `git add -A && git commit && git push origin main` → chờ Vercel → **báo link**.
+
+### Ảnh trong bài so sánh vùng (Chú chốt 25/12/2026)
+- Mỗi bài so sánh vùng (`nam-ban-hay-*`, `so-sanh-*`, `vung-ven-da-lat-nao-tot-nhat`, `dat-gan-da-lat`) có **một ảnh ngay trước H2 đầu tiên**
+  (sau khối trả lời nhanh / đoạn mở), gắn `fetchpriority="high"`, không `loading="lazy"`. Ưu tiên ảnh của vùng được so (Cầu Đất, Măng Đen…),
+  ảnh Nam Ban đặt sâu trong bài. Rà 25/12/2026: 12/12 bài đã có.
+- Ảnh vùng khác Chú up đều là **ảnh team Chú chụp** (Chú xác nhận 25/12/2026) — dùng được, không ghi credit; vẫn bỏ tấm có logo/watermark/chữ ký bên thứ ba.
