@@ -783,6 +783,12 @@
     <image:image><image:loc>https://nambanpanorama.com/images/mua-vuon-ca-phe-nam-ban.jpg</image:loc></image:image>
   </url>
   <url>
+    <loc>https://nambanpanorama.com/nam-ban-50-nam</loc>
+    <image:image><image:loc>https://nambanpanorama.com/images/me-linh-vuon-doi-cao.webp</image:loc></image:image>
+    <image:image><image:loc>https://nambanpanorama.com/images/may-phu-doi-thung-lung-nha-kinh.webp</image:loc></image:image>
+    <image:image><image:loc>https://nambanpanorama.com/images/nam-ban-50-nam.jpg</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://nambanpanorama.com/nam-ban-chua-lanh</loc>
     <image:image><image:loc>https://nambanpanorama.com/images/nam-ban-vista.webp</image:loc></image:image>
     <image:image><image:loc>https://nambanpanorama.com/images/nam-ban-chua-lanh.jpg</image:loc></image:image>

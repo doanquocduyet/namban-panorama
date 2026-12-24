@@ -8,8 +8,8 @@
   "css": "nền qua url() trong CSS",
   "unused": "chưa trỏ ở đâu — dự trữ trong kho"
  },
- "total_images": 561,
- "unused_count": 119,
+ "total_images": 562,
+ "unused_count": 117,
  "unused": [
   "anh-ve-tinh-thua-dat-nam-ban-gis.webp",
   "ban-an-trang-tri-giang-sinh.webp",
@@ -83,8 +83,6 @@
   "loi-di-da-ben-nha-kinh-rung-thong.webp",
   "mam-com-toi-nam-ban.webp",
   "may-bay-tren-san-do-san-bay.webp",
-  "may-phu-doi-thung-lung-nha-kinh.webp",
-  "me-linh-vuon-doi-cao.webp",
   "mon-nuoc-rau-song.webp",
   "nam-ban-toan-canh-chua.jpg",
   "nam-ban-vista.jpg",
@@ -4982,8 +4980,11 @@
     1600,
     1200
    ],
-   "used_in": {},
-   "status": "unused"
+   "used_in": {
+    "nam-ban-50-nam.html": [
+     "display"
+    ]
+   }
   },
   "may-xuc-san-lap-mat-bang.webp": {
    "kb": 270,
@@ -5042,8 +5043,11 @@
     1600,
     1200
    ],
-   "used_in": {},
-   "status": "unused"
+   "used_in": {
+    "nam-ban-50-nam.html": [
+     "display"
+    ]
+   }
   },
   "mon-nuoc-rau-song.webp": {
    "kb": 196,
@@ -5338,6 +5342,20 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ]
+   }
+  },
+  "nam-ban-50-nam.jpg": {
+   "kb": 143,
+   "dims": [
+    1200,
+    630
+   ],
+   "used_in": {
+    "nam-ban-50-nam.html": [
+     "og",
+     "schema",
+     "twitter"
     ]
    }
   },
