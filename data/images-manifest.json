@@ -4919,6 +4919,9 @@
    "used_in": {
     "en/nam-ban-vs-chiang-mai.html": [
      "display"
+    ],
+    "image-sitemap.xml": [
+     "ref"
     ]
    }
   },
@@ -5968,6 +5971,9 @@
      "og",
      "ref",
      "twitter"
+    ],
+    "image-sitemap.xml": [
+     "ref"
     ]
    }
   },
@@ -7348,7 +7354,6 @@
     "so-sanh-nam-ban-bao-loc-da-lat.html": [
      "og",
      "ref",
-     "schema",
      "twitter"
     ],
     "image-sitemap.xml": [
