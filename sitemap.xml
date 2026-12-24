@@ -23,6 +23,7 @@
   </url>
   <url><loc>https://nambanpanorama.com/en/cost-of-living-nam-ban-da-lat</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://nambanpanorama.com/en/cost-of-living-nam-ban-da-lat"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://nambanpanorama.com/chi-phi-song-nam-ban"/>
   </url>
   <url><loc>https://nambanpanorama.com/en/nam-ban-vs-chiang-mai</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://nambanpanorama.com/en/nam-ban-vs-chiang-mai"/>
@@ -193,6 +194,12 @@
   <url><loc>https://nambanpanorama.com/vuon-bo-loi-bao-nhieu</loc><lastmod>2026-09-27</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://nambanpanorama.com/nam-ban-hay-ta-dung</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://nambanpanorama.com/nam-ban-hay-da-lat</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://nambanpanorama.com/dat-nen-hay-dat-vuon-nam-ban</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://nambanpanorama.com/dat-lam-farmstay-nam-ban</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://nambanpanorama.com/chi-phi-song-nam-ban</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://nambanpanorama.com/chi-phi-song-nam-ban"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nambanpanorama.com/en/cost-of-living-nam-ban-da-lat"/>
+  </url>
   <url><loc>https://nambanpanorama.com/nam-ban-hay-cau-dat</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://nambanpanorama.com/nam-ban-hay-mang-den</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://nambanpanorama.com/nam-ban-hay-di-linh</loc><lastmod>2026-10-02</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
