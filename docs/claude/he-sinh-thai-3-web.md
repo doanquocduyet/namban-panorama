@@ -29,7 +29,8 @@ trùng chỉ để SEO · không ép link khi người đọc không cần bư�
 học · không PBN, backlink rác, link ẩn, review giả, giao dịch giả, AI bơm bài hàng loạt, doorway · không sửa trang đang có
 thứ hạng chỉ để "đồng bộ" khi chưa có dữ liệu chứng minh · không mở URL mới khi chưa kiểm ý định + cannibalization + IA ·
 không mở section/hub để cân layout · không dùng dữ kiện chưa kiểm · **dữ kiện giữa 3 web lệch nhau → BÁO TRƯỚC, không tự
-sửa theo suy đoán** · **không tự chấm điểm kiểu 8/10 khi không có số đo** · không đề xuất hàng loạt, chỉ chọn việc tác động rõ nhất.
+sửa theo suy đoán** (Chú chốt 24/12/2026: "Mỗi web khác nhau" — số ước tính, quan sát mỗi web tự đo theo cách riêng, như chi phí
+sống, không cần khớp nhau và không cần báo; chỉ báo khi lệch dữ kiện cứng: văn bản, mốc pháp lý, địa giới, khoảng cách, độ cao) · **không tự chấm điểm kiểu 8/10 khi không có số đo** · không đề xuất hàng loạt, chỉ chọn việc tác động rõ nhất.
 
 **Nguyên tắc:** DATA → SEARCH INTENT → DECISION → EXECUTE → MEASURE. Trước khi sửa: xác định vấn đề → kiểm dữ liệu hiện có
 → kiểm URL liên quan → kiểm cannibalization → xác định web nào xử lý → chỉ sửa khi có lý do rõ → QA sau khi sửa.
