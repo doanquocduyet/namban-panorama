@@ -8,8 +8,8 @@
   "css": "nền qua url() trong CSS",
   "unused": "chưa trỏ ở đâu — dự trữ trong kho"
  },
- "total_images": 563,
- "unused_count": 116,
+ "total_images": 567,
+ "unused_count": 114,
  "unused": [
   "anh-ve-tinh-thua-dat-nam-ban-gis.webp",
   "ban-an-trang-tri-giang-sinh.webp",
@@ -61,9 +61,7 @@
   "duong-dat-cot-dien-doi-thong.webp",
   "duong-ta-nung-nam-ban-dt725.webp",
   "flycam-biet-thu-mai-xanh-san-co.webp",
-  "flycam-lo-dat-moi-san-ui-giua-vuon.webp",
   "flycam-lo-dat-xe-trang-duong-dat.webp",
-  "ga-tha-vuon-dat-do-nam-ban.webp",
   "gia-lam-biet-thu-o-to.webp",
   "hang-rao-luoi-tren-doi-nhin-thung-lung.webp",
   "hanh-lang-go-chua-linh-an-nam-ban.webp",
@@ -1374,6 +1372,32 @@
     ]
    }
   },
+  "chi-phi-song-nam-ban.jpg": {
+   "kb": 98,
+   "dims": [
+    1200,
+    630
+   ],
+   "used_in": {
+    "chi-phi-song-nam-ban.html": [
+     "og",
+     "schema",
+     "twitter"
+    ]
+   }
+  },
+  "chi-phi-song-nam-ban.webp": {
+   "kb": 64,
+   "dims": [
+    1200,
+    900
+   ],
+   "used_in": {
+    "chi-phi-song-nam-ban.html": [
+     "display"
+    ]
+   }
+  },
   "chi-phi-trong-ca-phe-nam-ban.jpg": {
    "kb": 272,
    "dims": [
@@ -1966,6 +1990,20 @@
     ]
    }
   },
+  "dat-lam-farmstay-nam-ban.jpg": {
+   "kb": 252,
+   "dims": [
+    1200,
+    630
+   ],
+   "used_in": {
+    "dat-lam-farmstay-nam-ban.html": [
+     "og",
+     "schema",
+     "twitter"
+    ]
+   }
+  },
   "dat-me-linh-nam-ban.jpg": {
    "kb": 147,
    "dims": [
@@ -2117,6 +2155,20 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ]
+   }
+  },
+  "dat-nen-hay-dat-vuon-nam-ban.jpg": {
+   "kb": 127,
+   "dims": [
+    1200,
+    630
+   ],
+   "used_in": {
+    "dat-nen-hay-dat-vuon-nam-ban.html": [
+     "og",
+     "schema",
+     "twitter"
     ]
    }
   },
@@ -2998,6 +3050,9 @@
    "used_in": {
     "nam-ban-hay-da-lat.html": [
      "display"
+    ],
+    "image-sitemap.xml": [
+     "ref"
     ]
    }
   },
@@ -3297,8 +3352,11 @@
     1138,
     729
    ],
-   "used_in": {},
-   "status": "unused"
+   "used_in": {
+    "dat-nen-hay-dat-vuon-nam-ban.html": [
+     "display"
+    ]
+   }
   },
   "flycam-lo-dat-xe-trang-duong-dat.webp": {
    "kb": 199,
@@ -3416,8 +3474,11 @@
     1150,
     863
    ],
-   "used_in": {},
-   "status": "unused"
+   "used_in": {
+    "dat-lam-farmstay-nam-ban.html": [
+     "display"
+    ]
+   }
   },
   "ga-vuon-san-nam-ban.webp": {
    "kb": 283,
@@ -5570,6 +5631,9 @@
      "og",
      "schema",
      "twitter"
+    ],
+    "image-sitemap.xml": [
+     "ref"
     ]
    }
   },

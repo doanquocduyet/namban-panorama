@@ -112,6 +112,11 @@
     <image:image><image:loc>https://nambanpanorama.com/images/chi-phi-san-lap-ha-tang-nam-ban.jpg</image:loc></image:image>
   </url>
   <url>
+    <loc>https://nambanpanorama.com/chi-phi-song-nam-ban</loc>
+    <image:image><image:loc>https://nambanpanorama.com/images/chi-phi-song-nam-ban.webp</image:loc></image:image>
+    <image:image><image:loc>https://nambanpanorama.com/images/chi-phi-song-nam-ban.jpg</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://nambanpanorama.com/chi-phi-trong-ca-phe-nam-ban</loc>
     <image:image><image:loc>https://nambanpanorama.com/images/doi-ca-phe-nhin-ra-thung-lung-troi-xanh.webp</image:loc></image:image>
     <image:image><image:loc>https://nambanpanorama.com/images/ca-phe-qua-xanh-macro-nam-ban.webp</image:loc></image:image>
@@ -205,6 +210,11 @@
     <image:image><image:loc>https://nambanpanorama.com/images/dat-giap-suoi-nam-ban.jpg</image:loc></image:image>
   </url>
   <url>
+    <loc>https://nambanpanorama.com/dat-lam-farmstay-nam-ban</loc>
+    <image:image><image:loc>https://nambanpanorama.com/images/ga-tha-vuon-dat-do-nam-ban.webp</image:loc></image:image>
+    <image:image><image:loc>https://nambanpanorama.com/images/dat-lam-farmstay-nam-ban.jpg</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://nambanpanorama.com/dat-me-linh-nam-ban</loc>
     <image:image><image:loc>https://nambanpanorama.com/images/dat-me-linh-nam-ban.jpg</image:loc></image:image>
   </url>
@@ -258,6 +268,11 @@
     <loc>https://nambanpanorama.com/dat-nam-ban-xuong-gia-ban-hay-giu</loc>
     <image:image><image:loc>https://nambanpanorama.com/images/duong-be-tong-doc-lo-co-coc-ranh.webp</image:loc></image:image>
     <image:image><image:loc>https://nambanpanorama.com/images/dat-nam-ban-xuong-gia-ban-hay-giu.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://nambanpanorama.com/dat-nen-hay-dat-vuon-nam-ban</loc>
+    <image:image><image:loc>https://nambanpanorama.com/images/flycam-lo-dat-moi-san-ui-giua-vuon.webp</image:loc></image:image>
+    <image:image><image:loc>https://nambanpanorama.com/images/dat-nen-hay-dat-vuon-nam-ban.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://nambanpanorama.com/dat-nen-nam-ban-ngang-5m</loc>
