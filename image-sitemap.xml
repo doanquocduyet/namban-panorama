@@ -428,6 +428,11 @@
     <image:image><image:loc>https://nambanpanorama.com/images/nam-ban-toan-canh-og.jpg</image:loc></image:image>
   </url>
   <url>
+    <loc>https://nambanpanorama.com/en/nam-ban-vs-chiang-mai</loc>
+    <image:image><image:loc>https://nambanpanorama.com/images/mai-ngoi-nhin-doi-ca-phe.webp</image:loc></image:image>
+    <image:image><image:loc>https://nambanpanorama.com/images/nam-ban-vs-chiang-mai.jpg</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://nambanpanorama.com/en/nam-ban</loc>
     <image:image><image:loc>https://nambanpanorama.com/images/thac-voi.jpg</image:loc></image:image>
     <image:image><image:loc>https://nambanpanorama.com/images/og-nam-ban.jpg</image:loc></image:image>

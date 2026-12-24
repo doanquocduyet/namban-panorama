@@ -8,8 +8,8 @@
   "css": "nền qua url() trong CSS",
   "unused": "chưa trỏ ở đâu — dự trữ trong kho"
  },
- "total_images": 560,
- "unused_count": 120,
+ "total_images": 561,
+ "unused_count": 119,
  "unused": [
   "anh-ve-tinh-thua-dat-nam-ban-gis.webp",
   "ban-an-trang-tri-giang-sinh.webp",
@@ -81,7 +81,6 @@
   "lien-khuong-mo-lai.webp",
   "lo-dat-moi-rao-coc-trang-ven-duong.webp",
   "loi-di-da-ben-nha-kinh-rung-thong.webp",
-  "mai-ngoi-nhin-doi-ca-phe.webp",
   "mam-com-toi-nam-ban.webp",
   "may-bay-tren-san-do-san-bay.webp",
   "may-phu-doi-thung-lung-nha-kinh.webp",
@@ -4917,8 +4916,11 @@
     1157,
     1600
    ],
-   "used_in": {},
-   "status": "unused"
+   "used_in": {
+    "en/nam-ban-vs-chiang-mai.html": [
+     "display"
+    ]
+   }
   },
   "mam-com-toi-nam-ban.webp": {
    "kb": 144,
@@ -5607,6 +5609,9 @@
      "og",
      "schema",
      "twitter"
+    ],
+    "image-sitemap.xml": [
+     "ref"
     ]
    }
   },
@@ -5949,6 +5954,20 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ]
+   }
+  },
+  "nam-ban-vs-chiang-mai.jpg": {
+   "kb": 118,
+   "dims": [
+    1200,
+    630
+   ],
+   "used_in": {
+    "en/nam-ban-vs-chiang-mai.html": [
+     "og",
+     "ref",
+     "twitter"
     ]
    }
   },
