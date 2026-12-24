@@ -5,8 +5,15 @@
 <link>https://nambanpanorama.com</link>
 <description>Phan tich doc lap ve bat dong san va doi song vung Nam Ban, Lam Ha, Lam Dong. Doc rui ro, khong ban giac mo.</description>
 <language>vi</language>
-<lastBuildDate>Thu, 24 Dec 2026 03:40:08 +0000</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 03:45:54 +0000</lastBuildDate>
 <atom:link href="https://nambanpanorama.com/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Đất Nam Ban — Nam Ban Panorama</title>
+<link>https://nambanpanorama.com/dat</link>
+<guid isPermaLink="true">https://nambanpanorama.com/dat</guid>
+<pubDate>Thu, 24 Dec 2026 19:00:00 +0700</pubDate>
+<description>Giá theo từng loại đất, pháp lý, đọc từng lô — mọi thứ về đất Nam Ban trước khi xuống tiền.</description>
+</item>
 <item>
 <title>Về Nam Ban — Nam Ban Panorama</title>
 <link>https://nambanpanorama.com/nam-ban</link>
@@ -27,6 +34,13 @@
 <guid isPermaLink="true">https://nambanpanorama.com/nam-ban-hay-cau-dat</guid>
 <pubDate>Thu, 24 Dec 2026 08:00:00 +0700</pubDate>
 <description>Nam Ban hay Cầu Đất? Hai vùng cùng cách Đà Lạt chừng 25 km ở hai phía: so độ cao, khí hậu, đồi chè và cà phê, đi lại, sân bay, quy hoạch, homestay và đất đai, số có nguồn tới tháng 12/2026.</description>
+</item>
+<item>
+<title>Nam Ban hay Đà Lạt? So sánh nơi sống, khí hậu, chi phí và tiện ích</title>
+<link>https://nambanpanorama.com/nam-ban-hay-da-lat</link>
+<guid isPermaLink="true">https://nambanpanorama.com/nam-ban-hay-da-lat</guid>
+<pubDate>Thu, 24 Dec 2026 08:00:00 +0700</pubDate>
+<description>So sánh Nam Ban và Đà Lạt về độ cao, khí hậu, chi phí thuê nhà, giao thông, y tế, trường học, tiện ích và đất, số liệu tới 12/2026. Nơi nào hợp để sống lâu dài?</description>
 </item>
 <item>
 <title>Nam Ban hay Tà Đùng: nên sống, nghỉ dưỡng hay mua đất ở đâu?</title>
@@ -90,13 +104,6 @@
 <guid isPermaLink="true">https://nambanpanorama.com/50-nam-vung-kinh-te-moi-nam-ban</guid>
 <pubDate>Sat, 17 Oct 2026 13:30:00 +0700</pubDate>
 <description>Lễ kỷ niệm 50 năm Vùng kinh tế mới Hà Nội tại Lâm Đồng đã diễn ra 24–25/10/2026 ở Nam Ban: lễ chính sáng 25/10, văn nghệ tối 24/10, hội trại 17 thôn, gắn biển công trình hồ Ba Đình.</description>
-</item>
-<item>
-<title>Đất Nam Ban — Nam Ban Panorama</title>
-<link>https://nambanpanorama.com/dat</link>
-<guid isPermaLink="true">https://nambanpanorama.com/dat</guid>
-<pubDate>Mon, 12 Oct 2026 21:30:00 +0700</pubDate>
-<description>Giá theo từng loại đất, pháp lý, đọc từng lô — mọi thứ về đất Nam Ban trước khi xuống tiền.</description>
 </item>
 <item>
 <title>Mua đất Nam Ban cần kiểm tra gì? 10 việc nên làm trước khi đặt cọc</title>
@@ -1387,11 +1394,11 @@
 <description>Nam Ban nằm gần sân bay. Sân bay mở lại thay đổi được gì thực sự — và kỳ vọng nào đang bị thổi phồng. Đọc trước khi nghe môi giới phân tích thêm.</description>
 </item>
 <item>
-<title>Nam Ban hay Đà Lạt, Bảo Lộc? So sánh nơi sống, khí hậu, chi phí và tiện ích</title>
+<title>Nam Ban hay Bảo Lộc hay Đà Lạt — so sánh thẳng, không thiên vị</title>
 <link>https://nambanpanorama.com/so-sanh-nam-ban-bao-loc-da-lat</link>
 <guid isPermaLink="true">https://nambanpanorama.com/so-sanh-nam-ban-bao-loc-da-lat</guid>
 <pubDate>Sun, 14 Jun 2026 08:00:00 +0700</pubDate>
-<description>Nam Ban hay Đà Lạt, Bảo Lộc? So sánh độ cao, khí hậu, giá thuê nhà, giao thông, y tế, trường học và đất, có số liệu 12/2026, để chọn nơi sống lâu dài ở Lâm Đồng.</description>
+<description>Không phải chỗ nào đẹp hơn — mà chỗ nào hợp điều bạn thực sự muốn. Giá, hạ tầng, nhịp sống khác nhau ra sao giữa ba vùng cao nguyên gần nhau.</description>
 </item>
 <item>
 <title>Mua đất Nam Ban cần lưu ý gì: 6 điều người ở đây thấy, người mới không thấy</title>

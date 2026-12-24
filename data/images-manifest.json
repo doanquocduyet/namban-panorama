@@ -8,8 +8,8 @@
   "css": "nền qua url() trong CSS",
   "unused": "chưa trỏ ở đâu — dự trữ trong kho"
  },
- "total_images": 562,
- "unused_count": 117,
+ "total_images": 563,
+ "unused_count": 116,
  "unused": [
   "anh-ve-tinh-thua-dat-nam-ban-gis.webp",
   "ban-an-trang-tri-giang-sinh.webp",
@@ -59,7 +59,6 @@
   "du-khac-nam-ban-panorama-tren-duong-dat.webp",
   "duong-be-tong-hang-thong-rao-trang.webp",
   "duong-dat-cot-dien-doi-thong.webp",
-  "duong-deo-mua-suong-mo.webp",
   "duong-ta-nung-nam-ban-dt725.webp",
   "flycam-biet-thu-mai-xanh-san-co.webp",
   "flycam-lo-dat-moi-san-ui-giua-vuon.webp",
@@ -2996,8 +2995,11 @@
     1600,
     909
    ],
-   "used_in": {},
-   "status": "unused"
+   "used_in": {
+    "nam-ban-hay-da-lat.html": [
+     "display"
+    ]
+   }
   },
   "duong-di-nam-ban.jpg": {
    "kb": 196,
@@ -4983,6 +4985,9 @@
    "used_in": {
     "nam-ban-50-nam.html": [
      "display"
+    ],
+    "image-sitemap.xml": [
+     "ref"
     ]
    }
   },
@@ -5046,6 +5051,9 @@
    "used_in": {
     "nam-ban-50-nam.html": [
      "display"
+    ],
+    "image-sitemap.xml": [
+     "ref"
     ]
    }
   },
@@ -5356,6 +5364,9 @@
      "og",
      "schema",
      "twitter"
+    ],
+    "image-sitemap.xml": [
+     "ref"
     ]
    }
   },
@@ -5545,6 +5556,20 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ]
+   }
+  },
+  "nam-ban-hay-da-lat.jpg": {
+   "kb": 35,
+   "dims": [
+    1200,
+    630
+   ],
+   "used_in": {
+    "nam-ban-hay-da-lat.html": [
+     "og",
+     "schema",
+     "twitter"
     ]
    }
   },

@@ -834,6 +834,11 @@
     <image:image><image:loc>https://nambanpanorama.com/images/nam-ban-hay-cau-dat.jpg</image:loc></image:image>
   </url>
   <url>
+    <loc>https://nambanpanorama.com/nam-ban-hay-da-lat</loc>
+    <image:image><image:loc>https://nambanpanorama.com/images/duong-deo-mua-suong-mo.webp</image:loc></image:image>
+    <image:image><image:loc>https://nambanpanorama.com/images/nam-ban-hay-da-lat.jpg</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://nambanpanorama.com/nam-ban-hay-di-linh</loc>
     <image:image><image:loc>https://nambanpanorama.com/images/dong-thanh-camping-san-go.webp</image:loc></image:image>
     <image:image><image:loc>https://nambanpanorama.com/images/og-nam-ban-hay-di-linh.jpg</image:loc></image:image>
