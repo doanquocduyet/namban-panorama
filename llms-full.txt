@@ -21208,7 +21208,7 @@ URL: https://nambanpanorama.com/dat-nen-hay-dat-vuon-nam-ban
 
 Về Đất · Tháng 12, 2026
 
-Nếu hỏi nhanh: Định xây nhà ở trong vài năm tới thì chọn đất nền: lô đã có thổ cư, đã tách thửa, có sổ riêng. Trung vị giá rao tháng 12/2026 cho đất nền tách thửa 150–300 m² là 3,60 triệu/m² (Nam Ban Index). Mua để giữ lâu, trồng cây, cần khoảng rộng thì chọn đất vườn: đất trên 1.000 m² có trung vị 1,39 triệu/m². Đất vườn là đất nông nghiệp, không được xây nhà ở; từ 20/8/2026, khu đất 500–5.000 m² chỉ được làm công trình phục vụ sản xuất tối đa 25 m². Đừng mua đất vườn chỉ vì mong sau này lên được thổ cư.
+Nếu hỏi nhanh: Định xây nhà ở trong vài năm tới thì chọn đất nền: lô đã có thổ cư, đã tách thửa, có sổ riêng. Trung vị giá rao của 23 tin đất nền tách thửa 150–300 m² đăng mới trong tháng 12/2026 là 3,60 triệu/m² (Nam Ban Index, tính tới 23/12). Mua để giữ lâu, trồng cây, cần khoảng rộng thì chọn đất vườn: 36 tin đất trên 1.000 m² có trung vị 1,39 triệu/m². Đất vườn là đất nông nghiệp, không được xây nhà ở; từ 20/8/2026, khu đất 500–5.000 m² chỉ được làm công trình phục vụ sản xuất tối đa 25 m². Đừng mua đất vườn chỉ vì mong sau này lên được thổ cư.
 
 Người lên xem đất Nam Ban lần đầu thường bị hai con số kéo về hai phía: đất nền đơn giá cao gấp hơn hai lần, đất vườn rẻ trên từng mét vuông nhưng tổng tiền không hề nhỏ. Câu hỏi đúng không phải loại nào rẻ hơn, mà là mình mua để làm gì trong năm năm tới. Bài này so hai loại theo những thứ quyết định chuyện đó: giá, pháp lý, xây được gì, tách được không, bán lại có dễ không.
 
@@ -21232,19 +21232,35 @@ Bán lại | Lô tổng giá 400–500 triệu dễ ra hàng nhất | Đất nô
 
 Thu từ đất | Không, trừ khi xây để ở hoặc cho thuê | Có thể có thu cà phê, bơ; thường khiêm tốn so với vốn
 
-Giá: trung vị giá rao tháng 12/2026 theo Nam Ban Index, tính tới 23/12, không phải giá giao dịch. Quy định xây dựng trên đất nông nghiệp và tách thửa: áp dụng ở Lâm Đồng từ 20/8/2026.
+Giá: trung vị giá rao của các tin đăng mới trong tháng 12/2026 theo Nam Ban Index, tính tới 23/12 (đất nền tách thửa 150–300 m²: 23 tin; đất trên 1.000 m²: 36 tin; lô khoảng 500 m² có thổ cư: 16 tin), không phải giá giao dịch. Hai nhóm là hai tập tin rao khác nhau về vị trí, đường vào, địa hình và tỷ lệ thổ cư, nên chênh lệch giữa chúng là chênh của hai tập mẫu, không phải giá của cùng một lô khi đổi loại đất. Quy định xây dựng trên đất nông nghiệp và tách thửa: áp dụng ở Lâm Đồng từ 20/8/2026.
 
 Đơn giá thấp chưa chắc tổng tiền thấp
 
-Đây là chỗ người mua hay đọc nhầm. Tính theo trung vị tháng 12/2026:
+Đây là chỗ người mua hay đọc nhầm. Ba phép tính minh họa dưới đây nhân diện tích với trung vị tháng 12/2026; đó không phải giá của ba lô cụ thể đang rao:
 
 - Một lô đất nền 200 m²: khoảng 720 triệu.
 
 - Một lô khoảng 500 m² có thổ cư (trung vị 2,58 triệu/m²): khoảng 1,29 tỷ.
 
-- Một mảnh vườn 1.500 m² (1,39 triệu/m²): khoảng 2,1 tỷ.
+- Một mảnh vườn 1.500 m² (1,39 triệu/m²): khoảng 2,09 tỷ.
 
 Đất vườn rẻ trên từng mét vuông, nhưng vì phải mua cả nghìn mét, tổng tiền thường lớn hơn một lô nền. Muốn biết mỗi tầm tiền mua được gì, xem bài 500 triệu đến 1 tỷ mua được đất gì ở Nam Ban; số ở đó cập nhật theo Index mỗi tuần.
+
+Mua xong còn tốn những gì?
+
+Không nên chọn đất chỉ bằng đơn giá trên mỗi mét vuông, cũng không nên dừng ở tổng tiền mua. Đất nền thường hợp người cần diện tích vừa phải, ưu tiên xây và ở, nếu thửa đáp ứng đủ điều kiện pháp lý. Đất vườn hợp người cần khoảng rộng, muốn làm vườn hay khai thác nông nghiệp; đổi lại phải tính thêm hạ tầng, chăm sóc và trông coi. Mặt bằng một số khoản ở Nam Ban mà chúng tôi đã ghi:
+
+- Cắm mốc ranh: khoảng 250–400 nghìn đồng một mốc (9/2026).
+
+- San lấp: thuê máy múc khoảng 400–800 nghìn đồng một giờ, gồm công và dầu; số giờ tùy địa hình lô.
+
+- Kéo điện: trồng cột điện bê tông khoảng 2,4–3 triệu đồng một cây; lô càng sâu càng nhiều cây.
+
+- Đường vào: 100 m đường bê tông rộng 3 m, dày 15 cm cần khoảng 45 m³ bê tông, riêng tiền bê tông khoảng 71 triệu đồng, chưa gồm chở, công đổ, lót nền.
+
+- Chăm vườn: công nhật khoảng 400–600 nghìn đồng một ngày, mùa hái cà phê 600–800 nghìn.
+
+Lô nền trong khu đã làm sẵn đường, điện thường đã gánh phần lớn các khoản này trong giá; mảnh vườn sâu trong đồi thì chưa. Trước khi so hai lô, đặt chúng vào cùng một bài toán: mua để làm gì, tổng vốn ban đầu, chi phí sau khi mua, và lô đó có làm được đúng việc mình định làm không. Từng khoản chi tiết ở bài chi phí san lấp, làm hạ tầng đất Nam Ban.
 
 Đất vườn có xây nhà được không?
 
@@ -21310,7 +21326,7 @@ Với 1 tỷ, theo trung vị giá rao tháng 12/2026 có thể nhắm một lô
 
 Đất vườn Nam Ban rẻ hơn đất nền bao nhiêu?
 
-Trên từng mét vuông, trung vị giá rao tháng 12/2026 của đất nền tách thửa 150–300 m² (3,60 triệu) cao gấp khoảng 2,6 lần đất trên 1.000 m² (1,39 triệu). Nhưng vì phải mua cả nghìn mét, tổng tiền một mảnh vườn thường lớn hơn một lô nền: lô nền 200 m² khoảng 720 triệu, vườn 1.500 m² khoảng 2,1 tỷ.
+Trên từng mét vuông, trung vị giá rao tháng 12/2026 của 23 tin đất nền tách thửa 150–300 m² (3,60 triệu) cao gấp khoảng 2,6 lần trung vị của 36 tin đất trên 1.000 m² (1,39 triệu); đó là chênh của hai tập tin rao khác nhau về vị trí, đường vào và pháp lý. Vì phải mua cả nghìn mét, tổng tiền một mảnh vườn thường lớn hơn một lô nền: tính minh họa, lô nền 200 m² khoảng 720 triệu, vườn 1.500 m² khoảng 2,09 tỷ.
 
 Mua đất vườn rồi lên thổ cư có lợi hơn mua đất nền không?
 
@@ -21442,9 +21458,9 @@ URL: https://nambanpanorama.com/chi-phi-song-nam-ban
 
 Về Nam Ban · Tháng 12, 2026
 
-Nếu hỏi nhanh: Sống như người ở đây sống, ăn uống, xăng xe và chi tiêu thường ngày khoảng 200 nghìn một người một ngày, tức chừng 6 triệu một tháng. Tiền thuê nhà tính riêng: nhà thường khoảng 4–8 triệu một tháng, villa mới xây 8–15 triệu (9/2026), nhà nguyên căn mới xây khoảng 5–13 triệu (11/2026). Cộng lại, một người ở nhà thường chừng 10–14 triệu một tháng, hai vợ chồng chừng 16–20 triệu. Đây là số Nam Ban Panorama quan sát tại chỗ, không phải chỉ số chính thức.
+Nếu hỏi nhanh: Không có một con số chung: chi phí phụ thuộc nhiều nhất vào việc đã có nhà hay phải thuê. Sống như người ở đây sống, ăn uống, xăng xe và chi tiêu thường ngày khoảng 200 nghìn một người một ngày, tức chừng 6 triệu một tháng. Tiền thuê nhà tính riêng: nhà thường khoảng 4–8 triệu một tháng, villa mới xây 8–15 triệu (9/2026), nhà nguyên căn mới xây khoảng 5–13 triệu (11/2026). Cộng lại, một người ở nhà thường chừng 10–14 triệu một tháng, hai vợ chồng chừng 16–20 triệu. Đây là số Nam Ban Panorama quan sát tại chỗ, không phải chỉ số chính thức.
 
-Người tính chuyện lên Nam Ban ở lâu thường hỏi một con số: một tháng ở đây tốn bao nhiêu? Câu trả lời phụ thuộc nhiều vào cách sống, nhưng vẫn có những khoản đo được. Chúng tôi ở Nam Ban, và bài này ghi lại những con số mình thấy, kèm những khoản người mới hay quên.
+Người tính chuyện lên Nam Ban ở lâu thường hỏi một con số: một tháng ở đây tốn bao nhiêu? Câu trả lời phụ thuộc vào việc bạn đã có nhà hay phải thuê, có xe riêng không, ăn ở nhà hay ăn ngoài. Nên thay vì một con số duy nhất, bài này chia theo vài kịch bản để bạn tự tính, nói rõ con số lấy từ đâu và chưa gồm những gì.
 
 Một tháng ở Nam Ban tốn bao nhiêu?
 
@@ -21465,6 +21481,34 @@ Một người ở nhà thường | Chừng 10–14 triệu/tháng
 Hai vợ chồng ở nhà thường | Chừng 16–20 triệu/tháng
 
 Số quan sát tại chỗ của Nam Ban Panorama năm 2026. Con số thật tùy cách sống: ăn như hộ địa phương, tự nấu bằng rau chợ thì ở mức trên; ăn ngoài mọi bữa hay nấu đồ nhập thì cao hơn.
+
+Chúng tôi tính những con số này thế nào?
+
+Đây là số quan sát tại chỗ của Nam Ban Panorama năm 2026, không phải khảo sát nhiều hộ và không phải chỉ số chính thức.
+
+- 200 nghìn một người một ngày gồm: ăn theo kiểu hộ địa phương (đi chợ, tự nấu), xăng xe đi lại trong vùng và chi tiêu lặt vặt hằng ngày. Ghi nhận tháng 9/2026.
+
+- Tiền thuê nhà: các mức chúng tôi ghi nhận tháng 9 và tháng 11/2026 cho nhà thường, nhà nguyên căn mới xây và villa.
+
+- Chưa gồm: khám chữa bệnh, học phí, bảo hiểm, giải trí ngoài, ăn ngoài thường xuyên, những chuyến lên Đà Lạt hay về thành phố.
+
+- Không gộp chi phí chuyển đến: mua xe, chuyển đồ, sửa nhà, sắm đồ đạc là khoản một lần, không tính vào chi tiêu hằng tháng.
+
+Bạn rơi vào kịch bản nào?
+
+Kịch bản | Chi tiêu mỗi tháng
+
+Một người, đã có nhà | Khoảng 6 triệu, cộng điện và internet (internet khoảng 180–200 nghìn)
+
+Hai vợ chồng, đã có nhà | Khoảng 12 triệu, cộng điện và internet
+
+Một người, thuê nhà thường | Chừng 10–14 triệu (6 triệu sinh hoạt + 4–8 triệu tiền nhà)
+
+Hai vợ chồng, thuê nhà thường | Chừng 16–20 triệu (12 triệu sinh hoạt + 4–8 triệu tiền nhà)
+
+Gia đình có con, thuê nhà | Chưa đo riêng. Cộng thêm phần ăn của con, học phí, đưa đón; thường cần nhà rộng hơn nên tiền thuê nghiêng về mức cao
+
+Các mức trên là sống tiết kiệm đến trung bình, ăn như hộ địa phương. Ăn ngoài mọi bữa, nấu đồ nhập hay lên Đà Lạt thường xuyên thì cao hơn; mức đó chúng tôi chưa đo nên không in số.
 
 Ăn uống và đi chợ ở Nam Ban tốn bao nhiêu?
 
@@ -21495,6 +21539,8 @@ Những khoản hay bị quên
 - Người làm vườn: có vườn thì công nhật khoảng 400–600 nghìn một ngày, mùa hái cà phê (tháng 11–12) khoảng 600–800 nghìn.
 
 - Trường cho con: học trường công trong xã thì không phải đi xa; trường tư hay quốc tế thì lên Đà Lạt.
+
+- Chi phí chuyển đến: xe máy hoặc ô tô nếu chưa có, chuyển đồ, sửa nhà, sắm đồ cho mùa mưa. Đây là khoản một lần, nên tính riêng với chi tiêu hằng tháng.
 
 Sống ở Nam Ban có rẻ hơn Đà Lạt không?
 
