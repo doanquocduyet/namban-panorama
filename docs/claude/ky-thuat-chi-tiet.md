@@ -118,3 +118,7 @@
   (sau khối trả lời nhanh / đoạn mở), gắn `fetchpriority="high"`, không `loading="lazy"`. Ưu tiên ảnh của vùng được so (Cầu Đất, Măng Đen…),
   ảnh Nam Ban đặt sâu trong bài. Rà 25/12/2026: 12/12 bài đã có.
 - Ảnh vùng khác Chú up đều là **ảnh team Chú chụp** (Chú xác nhận 25/12/2026) — dùng được, không ghi credit; vẫn bỏ tấm có logo/watermark/chữ ký bên thứ ba.
+- **Kho ảnh Villas dùng được cho Panorama (Chú cho phép 25/12/2026: "có thể lấy kho ảnh của namban villas dùng"):** chỉ lấy ẢNH, không lấy giá, số liệu, thông tin lô.
+  `images/nam-ban` + `images/articles` bên đó gần như trùng ảnh Panorama; ảnh mới nằm ở `images/listings/<lô>/`. Bỏ sổ đỏ, sơ đồ lô, vạch/khung tô màu, ảnh làm mờ,
+  ảnh chỉnh màu gắt. Đổi tên file theo cảnh + nơi chụp, không để tên lô/tên cụm; chú thích không nhắc lô đang bán. Ảnh không đúng chủ thể của bài thì ghi "ảnh minh họa".
+- Trước khi nhập ảnh mới phải so trùng với TOÀN BỘ `/images/` (ca thật 24/12/2026: nhập lại ảnh thác đã có). Đợt 25/12/2026: thêm 49 ảnh vào 40 bài.
