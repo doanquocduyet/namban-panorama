@@ -8,8 +8,8 @@
   "css": "nền qua url() trong CSS",
   "unused": "chưa trỏ ở đâu — dự trữ trong kho"
  },
- "total_images": 618,
- "unused_count": 149,
+ "total_images": 623,
+ "unused_count": 150,
  "unused": [
   "anh-ve-tinh-thua-dat-nam-ban-gis.webp",
   "ban-an-trang-tri-giang-sinh.webp",
@@ -72,7 +72,6 @@
   "gia-lam-biet-thu-o-to.webp",
   "giai-cau-long-xa-nam-ban-2026-poster-2.webp",
   "giai-cau-long-xa-nam-ban-2026-poster.webp",
-  "giai-pickleball-xa-nam-ban-2026-trao-giai.webp",
   "hai-che-doi-cau-dat.webp",
   "hang-rao-luoi-tren-doi-nhin-thung-lung.webp",
   "hanh-lang-go-chua-linh-an-nam-ban.webp",
@@ -84,6 +83,7 @@
   "ho-trung-tam-bao-loc-tu-tren-cao.webp",
   "ho-va-nha-tranh-mang-den.webp",
   "ho-va-vuon-ca-phe-di-linh.webp",
+  "ho-xuan-huong-dao-thanh-nien-da-lat.webp",
   "hoa-hong-cam-tu-cau-truoc-biet-thu.webp",
   "hoa-hong-leo-tuong-trang.webp",
   "hoa-vien-tiec-cuoi-ba-dinh-nam-ban.webp",
@@ -118,6 +118,7 @@
   "nha-mai-ngoi-hoang-hon-hoa-tim.webp",
   "nha-ong-mai-doc-san-trong.webp",
   "nha-tho-giao-xu-nam-ban.webp",
+  "nha-vuon-ao-ca-hang-cau-nhin-tu-tren-cao.webp",
   "noi-that-biet-thu-ban-dao-bep.webp",
   "nuoc-uong-binh-lon-tren-nen-gach.webp",
   "og-san-bay-lien-khuong-mo-lai.jpg",
@@ -3827,8 +3828,14 @@
     1600,
     900
    ],
-   "used_in": {},
-   "status": "unused"
+   "used_in": {
+    "pickleball-nam-ban.html": [
+     "display"
+    ],
+    "image-sitemap.xml": [
+     "ref"
+    ]
+   }
   },
   "giai-pickleball-xa-nam-ban-2026.webp": {
    "kb": 144,
@@ -4427,6 +4434,30 @@
    ],
    "used_in": {},
    "status": "unused"
+  },
+  "ho-xuan-huong-dao-thanh-nien-da-lat.webp": {
+   "kb": 180,
+   "dims": [
+    1600,
+    900
+   ],
+   "used_in": {},
+   "status": "unused"
+  },
+  "ho-xuan-huong-quang-truong-lam-vien-da-lat.webp": {
+   "kb": 239,
+   "dims": [
+    1290,
+    889
+   ],
+   "used_in": {
+    "nam-ban-hay-da-lat.html": [
+     "display"
+    ],
+    "image-sitemap.xml": [
+     "ref"
+    ]
+   }
   },
   "hoa-ca-phe-no-trang.jpg": {
    "kb": 285,
@@ -6871,6 +6902,15 @@
    "used_in": {},
    "status": "unused"
   },
+  "nha-vuon-ao-ca-hang-cau-nhin-tu-tren-cao.webp": {
+   "kb": 58,
+   "dims": [
+    720,
+    415
+   ],
+   "used_in": {},
+   "status": "unused"
+  },
   "nha-vuon-hoang-hon-nam-ban.webp": {
    "kb": 297,
    "dims": [
@@ -6925,6 +6965,21 @@
      "ref",
      "schema",
      "twitter"
+    ],
+    "image-sitemap.xml": [
+     "ref"
+    ]
+   }
+  },
+  "nui-rchai-duc-trong.webp": {
+   "kb": 48,
+   "dims": [
+    739,
+    415
+   ],
+   "used_in": {
+    "nam-ban-hay-duc-trong.html": [
+     "display"
     ],
     "image-sitemap.xml": [
      "ref"
@@ -8990,6 +9045,21 @@
      "ref",
      "schema",
      "twitter"
+    ],
+    "image-sitemap.xml": [
+     "ref"
+    ]
+   }
+  },
+  "truong-hoc-khu-dan-cu-duc-trong-tu-tren-cao.webp": {
+   "kb": 227,
+   "dims": [
+    1600,
+    978
+   ],
+   "used_in": {
+    "nam-ban-hay-duc-trong.html": [
+     "display"
     ],
     "image-sitemap.xml": [
      "ref"
