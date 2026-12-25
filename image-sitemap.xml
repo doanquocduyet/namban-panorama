@@ -855,6 +855,7 @@
   </url>
   <url>
     <loc>https://nambanpanorama.com/nam-ban-hay-da-lat</loc>
+    <image:image><image:loc>https://nambanpanorama.com/images/ho-xuan-huong-quang-truong-lam-vien-da-lat.webp</image:loc></image:image>
     <image:image><image:loc>https://nambanpanorama.com/images/duong-nhua-moi-nhin-thung-lung-nam-ban.webp</image:loc></image:image>
     <image:image><image:loc>https://nambanpanorama.com/images/da-lat-suong-som-toan-canh.webp</image:loc></image:image>
     <image:image><image:loc>https://nambanpanorama.com/images/nam-ban-hay-da-lat.jpg</image:loc></image:image>
@@ -879,6 +880,8 @@
   </url>
   <url>
     <loc>https://nambanpanorama.com/nam-ban-hay-duc-trong</loc>
+    <image:image><image:loc>https://nambanpanorama.com/images/nui-rchai-duc-trong.webp</image:loc></image:image>
+    <image:image><image:loc>https://nambanpanorama.com/images/truong-hoc-khu-dan-cu-duc-trong-tu-tren-cao.webp</image:loc></image:image>
     <image:image><image:loc>https://nambanpanorama.com/images/toan-canh-nam-ban-nhin-tu-tren-cao-lam-ha-lam-dong.webp</image:loc></image:image>
     <image:image><image:loc>https://nambanpanorama.com/images/nam-ban-hay-duc-trong.jpg</image:loc></image:image>
   </url>
@@ -1026,6 +1029,7 @@
   <url>
     <loc>https://nambanpanorama.com/pickleball-nam-ban</loc>
     <image:image><image:loc>https://nambanpanorama.com/images/giai-pickleball-xa-nam-ban-2026.webp</image:loc></image:image>
+    <image:image><image:loc>https://nambanpanorama.com/images/giai-pickleball-xa-nam-ban-2026-trao-giai.webp</image:loc></image:image>
     <image:image><image:loc>https://nambanpanorama.com/images/nam-ban-toan-canh-og.jpg</image:loc></image:image>
   </url>
   <url>
