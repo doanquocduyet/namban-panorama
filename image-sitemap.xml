@@ -33,16 +33,19 @@
   <url>
     <loc>https://nambanpanorama.com/ban-dat-nam-ban</loc>
     <image:image><image:loc>https://nambanpanorama.com/images/nam-ban-khu-phan-lo-flycam.webp</image:loc></image:image>
+    <image:image><image:loc>https://nambanpanorama.com/images/dat-ven-duong-dong-thanh-nam-ban.webp</image:loc></image:image>
     <image:image><image:loc>https://nambanpanorama.com/images/ban-dat-nam-ban.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://nambanpanorama.com/ban-do-quy-hoach-nam-ban</loc>
     <image:image><image:loc>https://nambanpanorama.com/images/quy-hoach-2050.webp</image:loc></image:image>
+    <image:image><image:loc>https://nambanpanorama.com/images/vuon-va-duong-dong-thanh-tu-tren-cao.webp</image:loc></image:image>
     <image:image><image:loc>https://nambanpanorama.com/images/quy-hoach-2050.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://nambanpanorama.com/bang-gia-dat-nam-ban</loc>
     <image:image><image:loc>https://nambanpanorama.com/images/duong-dat-giua-vuon-nam-ban.webp</image:loc></image:image>
+    <image:image><image:loc>https://nambanpanorama.com/images/duong-nhua-khu-ba-dinh-nam-ban.webp</image:loc></image:image>
     <image:image><image:loc>https://nambanpanorama.com/images/bang-gia-dat-nam-ban.jpg</image:loc></image:image>
   </url>
   <url>
@@ -113,11 +116,13 @@
   <url>
     <loc>https://nambanpanorama.com/chi-phi-san-lap-ha-tang-nam-ban</loc>
     <image:image><image:loc>https://nambanpanorama.com/images/duong-dat-song-doi-nam-ban.webp</image:loc></image:image>
+    <image:image><image:loc>https://nambanpanorama.com/images/den-nang-luong-mat-troi-duong-be-tong-me-linh.webp</image:loc></image:image>
     <image:image><image:loc>https://nambanpanorama.com/images/chi-phi-san-lap-ha-tang-nam-ban.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://nambanpanorama.com/chi-phi-song-nam-ban</loc>
     <image:image><image:loc>https://nambanpanorama.com/images/chi-phi-song-nam-ban.webp</image:loc></image:image>
+    <image:image><image:loc>https://nambanpanorama.com/images/phong-khach-nha-o-nam-ban.webp</image:loc></image:image>
     <image:image><image:loc>https://nambanpanorama.com/images/chi-phi-song-nam-ban.jpg</image:loc></image:image>
   </url>
   <url>
@@ -143,6 +148,7 @@
   <url>
     <loc>https://nambanpanorama.com/chuan-bi-truoc-khi-ban-dat-nam-ban</loc>
     <image:image><image:loc>https://nambanpanorama.com/images/lo-dat-nam-ban-coc-ranh.webp</image:loc></image:image>
+    <image:image><image:loc>https://nambanpanorama.com/images/dat-co-ram-ven-duong-nhua-dong-thanh.webp</image:loc></image:image>
     <image:image><image:loc>https://nambanpanorama.com/images/chuan-bi-truoc-khi-ban-dat-nam-ban.jpg</image:loc></image:image>
   </url>
   <url>
@@ -162,11 +168,13 @@
   <url>
     <loc>https://nambanpanorama.com/co-nen-mua-dat-nam-ban-o-xa</loc>
     <image:image><image:loc>https://nambanpanorama.com/images/duong-vao-khu-dat-xa-nam-ban.webp</image:loc></image:image>
+    <image:image><image:loc>https://nambanpanorama.com/images/nha-mai-chu-a-san-co-nam-ban.webp</image:loc></image:image>
     <image:image><image:loc>https://nambanpanorama.com/images/hien-nha-thung-lung.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://nambanpanorama.com/coc-dat-nam-ban</loc>
     <image:image><image:loc>https://nambanpanorama.com/images/coc-dat-nam-ban.jpg</image:loc></image:image>
+    <image:image><image:loc>https://nambanpanorama.com/images/duong-dat-coc-ranh-dat-do-nam-ban.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://nambanpanorama.com/da-lat-di-nam-ban</loc>
@@ -210,10 +218,13 @@
   <url>
     <loc>https://nambanpanorama.com/dat-giap-rung-thong-nam-ban</loc>
     <image:image><image:loc>https://nambanpanorama.com/images/me-linh-doi-thong.webp</image:loc></image:image>
+    <image:image><image:loc>https://nambanpanorama.com/images/dat-co-duoi-hang-thong-me-linh.webp</image:loc></image:image>
+    <image:image><image:loc>https://nambanpanorama.com/images/rung-thong-canh-san-nha-nam-ban.webp</image:loc></image:image>
     <image:image><image:loc>https://nambanpanorama.com/images/dat-giap-rung-thong-nam-ban.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://nambanpanorama.com/dat-giap-suoi-nam-ban</loc>
+    <image:image><image:loc>https://nambanpanorama.com/images/suoi-da-nho-dong-thanh-nam-ban.webp</image:loc></image:image>
     <image:image><image:loc>https://nambanpanorama.com/images/suoi-sau-mua-nuoc-duc.webp</image:loc></image:image>
     <image:image><image:loc>https://nambanpanorama.com/images/dat-giap-suoi-nam-ban.jpg</image:loc></image:image>
   </url>
@@ -237,6 +248,7 @@
   </url>
   <url>
     <loc>https://nambanpanorama.com/dat-nam-ban-cuoi-tuan</loc>
+    <image:image><image:loc>https://nambanpanorama.com/images/loi-vao-nha-cuoi-tuan-nam-ban.webp</image:loc></image:image>
     <image:image><image:loc>https://nambanpanorama.com/images/san-vuon-bon-lua-nam-ban.webp</image:loc></image:image>
     <image:image><image:loc>https://nambanpanorama.com/images/dat-nam-ban-cuoi-tuan.jpg</image:loc></image:image>
   </url>
@@ -248,6 +260,7 @@
   <url>
     <loc>https://nambanpanorama.com/dat-nam-ban-gia-re</loc>
     <image:image><image:loc>https://nambanpanorama.com/images/lo-dat-do-thuc-te.jpg</image:loc></image:image>
+    <image:image><image:loc>https://nambanpanorama.com/images/dat-doi-doc-co-rau-dong-thanh.webp</image:loc></image:image>
     <image:image><image:loc>https://nambanpanorama.com/images/dat-nam-ban-gia-re.jpg</image:loc></image:image>
   </url>
   <url>
@@ -307,6 +320,7 @@
   </url>
   <url>
     <loc>https://nambanpanorama.com/dat-the-am-the-duong</loc>
+    <image:image><image:loc>https://nambanpanorama.com/images/dat-cao-hon-mat-duong-dong-thanh.webp</image:loc></image:image>
     <image:image><image:loc>https://nambanpanorama.com/images/dat-doi-ven-rung-nam-ban.webp</image:loc></image:image>
     <image:image><image:loc>https://nambanpanorama.com/images/dat-the-am-the-duong.jpg</image:loc></image:image>
   </url>
@@ -317,6 +331,7 @@
   </url>
   <url>
     <loc>https://nambanpanorama.com/dat-vuon-nam-ban-xay-duoc-gi</loc>
+    <image:image><image:loc>https://nambanpanorama.com/images/nha-nho-giua-vuon-rau-nam-ban-tu-tren-cao.webp</image:loc></image:image>
     <image:image><image:loc>https://nambanpanorama.com/images/flycam-duong-dat-giua-vuon-nha-kinh.webp</image:loc></image:image>
     <image:image><image:loc>https://nambanpanorama.com/images/dat-vuon-nam-ban-xay-duoc-gi.jpg</image:loc></image:image>
   </url>
@@ -328,6 +343,7 @@
   <url>
     <loc>https://nambanpanorama.com/dau-gia-dat-nam-ban</loc>
     <image:image><image:loc>https://nambanpanorama.com/images/lo-dat-do-vua-san-phang-nam-ban.webp</image:loc></image:image>
+    <image:image><image:loc>https://nambanpanorama.com/images/hang-rao-luoi-doc-loi-be-tong-nam-ban.webp</image:loc></image:image>
     <image:image><image:loc>https://nambanpanorama.com/images/dau-gia-dat-nam-ban.jpg</image:loc></image:image>
   </url>
   <url>
@@ -345,6 +361,7 @@
   <url>
     <loc>https://nambanpanorama.com/deo-ca-nam-ban</loc>
     <image:image><image:loc>https://nambanpanorama.com/images/nam-ban-aerial.webp</image:loc></image:image>
+    <image:image><image:loc>https://nambanpanorama.com/images/may-tren-day-nui-nam-ban.webp</image:loc></image:image>
     <image:image><image:loc>https://nambanpanorama.com/images/nam-ban-aerial-og.jpg</image:loc></image:image>
   </url>
   <url>
@@ -355,11 +372,13 @@
   <url>
     <loc>https://nambanpanorama.com/dinh-gia-dat-nam-ban</loc>
     <image:image><image:loc>https://nambanpanorama.com/images/lo-dat-san-xong-bo-via-cho-lap-nam-ban.webp</image:loc></image:image>
+    <image:image><image:loc>https://nambanpanorama.com/images/view-doi-xanh-nha-dan-nam-ban.webp</image:loc></image:image>
     <image:image><image:loc>https://nambanpanorama.com/images/dinh-gia-dat-nam-ban.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://nambanpanorama.com/do-cao-nam-ban</loc>
     <image:image><image:loc>https://nambanpanorama.com/images/doi-ca-phe-suong-nam-ban.webp</image:loc></image:image>
+    <image:image><image:loc>https://nambanpanorama.com/images/suong-som-duoi-thung-lung-trung-tam-nam-ban.webp</image:loc></image:image>
     <image:image><image:loc>https://nambanpanorama.com/images/do-cao-nam-ban.jpg</image:loc></image:image>
   </url>
   <url>
@@ -547,6 +566,7 @@
   </url>
   <url>
     <loc>https://nambanpanorama.com/ho-o-nam-ban</loc>
+    <image:image><image:loc>https://nambanpanorama.com/images/ho-tu-liem-mat-nuoc-lang-nam-ban.webp</image:loc></image:image>
     <image:image><image:loc>https://nambanpanorama.com/images/ho-bai-cong-ven-ho.jpg</image:loc></image:image>
     <image:image><image:loc>https://nambanpanorama.com/images/ho-o-nam-ban.jpg</image:loc></image:image>
   </url>
@@ -588,6 +608,7 @@
   </url>
   <url>
     <loc>https://nambanpanorama.com/hop-tac-canh-tac-dat-nam-ban</loc>
+    <image:image><image:loc>https://nambanpanorama.com/images/khoanh-dat-trong-mau-dong-thanh.webp</image:loc></image:image>
     <image:image><image:loc>https://nambanpanorama.com/images/flycam-ho-nuoc-giua-doi-ca-phe.webp</image:loc></image:image>
     <image:image><image:loc>https://nambanpanorama.com/images/hop-tac-canh-tac-dat-nam-ban.jpg</image:loc></image:image>
   </url>
@@ -632,11 +653,13 @@
   <url>
     <loc>https://nambanpanorama.com/kinh-nghiem-mua-dat-nam-ban</loc>
     <image:image><image:loc>https://nambanpanorama.com/images/lo-dat-me-linh-lam-mong.webp</image:loc></image:image>
+    <image:image><image:loc>https://nambanpanorama.com/images/xe-ban-tai-tren-duong-vao-vuon-nam-ban.webp</image:loc></image:image>
     <image:image><image:loc>https://nambanpanorama.com/images/nam-ban-toan-canh-og.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://nambanpanorama.com/kinh-te-so-nam-ban</loc>
     <image:image><image:loc>https://nambanpanorama.com/images/bo-booth-vao-vu-vua-nam-ban.webp</image:loc></image:image>
+    <image:image><image:loc>https://nambanpanorama.com/images/vuon-cay-non-suong-som-trung-tam-nam-ban.webp</image:loc></image:image>
     <image:image><image:loc>https://nambanpanorama.com/images/kinh-te-so-nam-ban.jpg</image:loc></image:image>
   </url>
   <url>
@@ -669,6 +692,7 @@
   <url>
     <loc>https://nambanpanorama.com/lam-ha-truoc-va-sau-sap-nhap</loc>
     <image:image><image:loc>https://nambanpanorama.com/images/so-do-sap-xep-dvhc-huyen-lam-dong.webp</image:loc></image:image>
+    <image:image><image:loc>https://nambanpanorama.com/images/day-nui-va-vuon-lam-ha.webp</image:loc></image:image>
     <image:image><image:loc>https://nambanpanorama.com/images/lam-ha-truoc-va-sau-sap-nhap.jpg</image:loc></image:image>
   </url>
   <url>
@@ -679,11 +703,13 @@
   <url>
     <loc>https://nambanpanorama.com/len-lam-dong-nen-song-o-dau</loc>
     <image:image><image:loc>https://nambanpanorama.com/images/vuon-rau-nha-vuon-nam-ban.webp</image:loc></image:image>
+    <image:image><image:loc>https://nambanpanorama.com/images/nha-vuon-hai-tang-nho-me-linh.webp</image:loc></image:image>
     <image:image><image:loc>https://nambanpanorama.com/images/len-lam-dong-nen-song-o-dau.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://nambanpanorama.com/len-lam-dong-song-lam-gi</loc>
     <image:image><image:loc>https://nambanpanorama.com/images/ca-phe-phan-loai-qua-nam-ban.webp</image:loc></image:image>
+    <image:image><image:loc>https://nambanpanorama.com/images/luong-cay-moi-trong-nam-ban.webp</image:loc></image:image>
     <image:image><image:loc>https://nambanpanorama.com/images/len-lam-dong-song-lam-gi.jpg</image:loc></image:image>
   </url>
   <url>
@@ -706,6 +732,7 @@
   </url>
   <url>
     <loc>https://nambanpanorama.com/loi-di-chung-dat-nam-ban</loc>
+    <image:image><image:loc>https://nambanpanorama.com/images/loi-mon-vao-vuon-ca-phe-me-linh.webp</image:loc></image:image>
     <image:image><image:loc>https://nambanpanorama.com/images/duong-be-tong-moi-coc-moc-nam-ban.webp</image:loc></image:image>
     <image:image><image:loc>https://nambanpanorama.com/images/loi-di-chung-dat-nam-ban.jpg</image:loc></image:image>
   </url>
@@ -741,6 +768,7 @@
   <url>
     <loc>https://nambanpanorama.com/mua-chung-dat-nam-ban</loc>
     <image:image><image:loc>https://nambanpanorama.com/images/duong-be-tong-doc-lo-co-coc-ranh.webp</image:loc></image:image>
+    <image:image><image:loc>https://nambanpanorama.com/images/duong-be-tong-coc-tieu-dong-thanh.webp</image:loc></image:image>
     <image:image><image:loc>https://nambanpanorama.com/images/mua-chung-dat-nam-ban.jpg</image:loc></image:image>
   </url>
   <url>
@@ -765,11 +793,13 @@
   <url>
     <loc>https://nambanpanorama.com/mua-dat-duong-gia-nam-ban</loc>
     <image:image><image:loc>https://nambanpanorama.com/images/me-linh-rung-thong-duong-dat.webp</image:loc></image:image>
+    <image:image><image:loc>https://nambanpanorama.com/images/san-vuon-bang-phang-nhieu-hoa-nam-ban.webp</image:loc></image:image>
     <image:image><image:loc>https://nambanpanorama.com/images/mua-dat-duong-gia-nam-ban.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://nambanpanorama.com/mua-dat-nam-ban-500-trieu-1-ty</loc>
     <image:image><image:loc>https://nambanpanorama.com/images/khu-dan-cu-moi-me-linh.webp</image:loc></image:image>
+    <image:image><image:loc>https://nambanpanorama.com/images/lo-goc-nga-ba-be-tong-gan-ho-bai-cong.webp</image:loc></image:image>
     <image:image><image:loc>https://nambanpanorama.com/images/ban-dat-nam-ban.jpg</image:loc></image:image>
   </url>
   <url>
@@ -781,6 +811,7 @@
   <url>
     <loc>https://nambanpanorama.com/mua-dat-nam-ban-co-nguoi-dang-canh-tac</loc>
     <image:image><image:loc>https://nambanpanorama.com/images/vuon-xen-canh-du-du-ca-phe-nam-ban.webp</image:loc></image:image>
+    <image:image><image:loc>https://nambanpanorama.com/images/vuon-cay-non-coc-be-tong-lam-ha.webp</image:loc></image:image>
     <image:image><image:loc>https://nambanpanorama.com/images/mua-dat-nam-ban-co-nguoi-dang-canh-tac.jpg</image:loc></image:image>
   </url>
   <url>
@@ -804,6 +835,8 @@
   <url>
     <loc>https://nambanpanorama.com/mua-lon-nam-ban</loc>
     <image:image><image:loc>https://nambanpanorama.com/images/may-den-truoc-mua-thung-lung.webp</image:loc></image:image>
+    <image:image><image:loc>https://nambanpanorama.com/images/nuoc-mua-keo-dat-do-tren-duong-nam-ban.webp</image:loc></image:image>
+    <image:image><image:loc>https://nambanpanorama.com/images/con-mua-tren-thung-lung-dong-thanh.webp</image:loc></image:image>
     <image:image><image:loc>https://nambanpanorama.com/images/mua-lon-nam-ban.jpg</image:loc></image:image>
   </url>
   <url>
@@ -814,6 +847,7 @@
   </url>
   <url>
     <loc>https://nambanpanorama.com/mua-nha-nam-ban-khong-o</loc>
+    <image:image><image:loc>https://nambanpanorama.com/images/nha-go-mai-ngoi-san-hoa-nam-ban.webp</image:loc></image:image>
     <image:image><image:loc>https://nambanpanorama.com/images/hoa-vuon-nam-ban-04.webp</image:loc></image:image>
     <image:image><image:loc>https://nambanpanorama.com/images/mua-nha-nam-ban-khong-o.jpg</image:loc></image:image>
   </url>
@@ -832,12 +866,14 @@
   <url>
     <loc>https://nambanpanorama.com/nam-ban-50-nam</loc>
     <image:image><image:loc>https://nambanpanorama.com/images/flycam-lo-dat-nha-dang-xay-nam-ban.webp</image:loc></image:image>
+    <image:image><image:loc>https://nambanpanorama.com/images/khu-dan-cu-gia-lam-tu-tren-cao.webp</image:loc></image:image>
     <image:image><image:loc>https://nambanpanorama.com/images/may-phu-doi-thung-lung-nha-kinh.webp</image:loc></image:image>
     <image:image><image:loc>https://nambanpanorama.com/images/nam-ban-50-nam.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://nambanpanorama.com/nam-ban-chua-lanh</loc>
     <image:image><image:loc>https://nambanpanorama.com/images/nam-ban-vista.webp</image:loc></image:image>
+    <image:image><image:loc>https://nambanpanorama.com/images/ban-cong-nhin-xuong-thung-lung-nam-ban.webp</image:loc></image:image>
     <image:image><image:loc>https://nambanpanorama.com/images/nam-ban-chua-lanh.jpg</image:loc></image:image>
   </url>
   <url>
@@ -936,6 +972,7 @@
   <url>
     <loc>https://nambanpanorama.com/nam-ban-la-gi</loc>
     <image:image><image:loc>https://nambanpanorama.com/images/nam-ban-toan-canh-tuong-quan-am-thac-voi.webp</image:loc></image:image>
+    <image:image><image:loc>https://nambanpanorama.com/images/doi-vuon-cay-nam-ban-ngay-nang.webp</image:loc></image:image>
     <image:image><image:loc>https://nambanpanorama.com/images/nam-ban-la-gi.jpg</image:loc></image:image>
   </url>
   <url>
@@ -1015,6 +1052,7 @@
   <url>
     <loc>https://nambanpanorama.com/nha-go-nam-ban</loc>
     <image:image><image:loc>https://nambanpanorama.com/images/nha-go-farmstay-nam-ban.webp</image:loc></image:image>
+    <image:image><image:loc>https://nambanpanorama.com/images/nha-go-do-trong-vuon-me-linh.webp</image:loc></image:image>
     <image:image><image:loc>https://nambanpanorama.com/images/nha-go-nam-ban.jpg</image:loc></image:image>
   </url>
   <url>
@@ -1037,6 +1075,7 @@
   </url>
   <url>
     <loc>https://nambanpanorama.com/nuoc-o-nam-ban</loc>
+    <image:image><image:loc>https://nambanpanorama.com/images/ao-ho-giua-vuon-dong-thanh-tu-tren-cao.webp</image:loc></image:image>
     <image:image><image:loc>https://nambanpanorama.com/images/flycam-ho-nuoc-giua-doi-ca-phe.webp</image:loc></image:image>
     <image:image><image:loc>https://nambanpanorama.com/images/nuoc-o-nam-ban.jpg</image:loc></image:image>
   </url>
@@ -1049,6 +1088,7 @@
   <url>
     <loc>https://nambanpanorama.com/o-thu-nam-ban-truoc-khi-mua-dat</loc>
     <image:image><image:loc>https://nambanpanorama.com/images/nha-cho-thue-me-linh.webp</image:loc></image:image>
+    <image:image><image:loc>https://nambanpanorama.com/images/nha-sau-mua-len-den-nam-ban.webp</image:loc></image:image>
     <image:image><image:loc>https://nambanpanorama.com/images/nam-ban-thung-lung.jpg</image:loc></image:image>
   </url>
   <url>
@@ -1082,6 +1122,7 @@
   </url>
   <url>
     <loc>https://nambanpanorama.com/quy-trinh-mua-dat-nam-ban</loc>
+    <image:image><image:loc>https://nambanpanorama.com/images/dung-xe-xem-dat-do-dong-thanh.webp</image:loc></image:image>
     <image:image><image:loc>https://nambanpanorama.com/images/doi-ca-phe-nguoi-lam-vuon-thung-lung.webp</image:loc></image:image>
     <image:image><image:loc>https://nambanpanorama.com/images/quy-trinh-mua-dat-nam-ban.jpg</image:loc></image:image>
   </url>
@@ -1100,6 +1141,7 @@
   <url>
     <loc>https://nambanpanorama.com/roi-sai-gon-len-nam-ban</loc>
     <image:image><image:loc>https://nambanpanorama.com/images/duong-vao-nam-ban.webp</image:loc></image:image>
+    <image:image><image:loc>https://nambanpanorama.com/images/hoang-hon-nhin-tu-dong-thanh-nam-ban.webp</image:loc></image:image>
     <image:image><image:loc>https://nambanpanorama.com/images/roi-sai-gon-len-nam-ban.jpg</image:loc></image:image>
   </url>
   <url>
@@ -1112,10 +1154,12 @@
   <url>
     <loc>https://nambanpanorama.com/sap-nhap-nam-ban-dat</loc>
     <image:image><image:loc>https://nambanpanorama.com/images/cong-an-xa-nam-ban-me-linh.webp</image:loc></image:image>
+    <image:image><image:loc>https://nambanpanorama.com/images/duong-khu-dong-anh-nam-ban.webp</image:loc></image:image>
     <image:image><image:loc>https://nambanpanorama.com/images/og-sap-nhap-nam-ban-dat.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://nambanpanorama.com/so-hoa-nam-ban</loc>
+    <image:image><image:loc>https://nambanpanorama.com/images/nam-ban-duong-va-vuon-tu-tren-cao.webp</image:loc></image:image>
     <image:image><image:loc>https://nambanpanorama.com/images/flycam-vuon-ca-phe-lo-dat-do.webp</image:loc></image:image>
     <image:image><image:loc>https://nambanpanorama.com/images/so-hoa-nam-ban.jpg</image:loc></image:image>
   </url>
@@ -1185,6 +1229,7 @@
   <url>
     <loc>https://nambanpanorama.com/thue-nguoi-lam-vuon-nam-ban</loc>
     <image:image><image:loc>https://nambanpanorama.com/images/tay-gang-hai-ca-phe-xanh.webp</image:loc></image:image>
+    <image:image><image:loc>https://nambanpanorama.com/images/trien-hoa-truoc-nha-nam-ban.webp</image:loc></image:image>
     <image:image><image:loc>https://nambanpanorama.com/images/thue-nguoi-lam-vuon-nam-ban.jpg</image:loc></image:image>
   </url>
   <url>
@@ -1252,15 +1297,18 @@
   <url>
     <loc>https://nambanpanorama.com/tuyen-duong-dong-luc-nam-ban</loc>
     <image:image><image:loc>https://nambanpanorama.com/images/flycam-thac-voi-trung-tam-nam-ban.webp</image:loc></image:image>
+    <image:image><image:loc>https://nambanpanorama.com/images/xe-lu-tham-nhua-duong-trung-tam-nam-ban.webp</image:loc></image:image>
     <image:image><image:loc>https://nambanpanorama.com/images/tuyen-duong-dong-luc-nam-ban.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://nambanpanorama.com/tuyen-tranh-nam-ban</loc>
     <image:image><image:loc>https://nambanpanorama.com/images/pho-nam-ban-dem-hang-dong-cua.webp</image:loc></image:image>
+    <image:image><image:loc>https://nambanpanorama.com/images/duong-nhua-moi-ranh-thoat-nuoc-nam-ban.webp</image:loc></image:image>
     <image:image><image:loc>https://nambanpanorama.com/images/tuyen-tranh-nam-ban.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://nambanpanorama.com/ve-nam-ban-lam-gi</loc>
+    <image:image><image:loc>https://nambanpanorama.com/images/phong-lam-viec-ke-sach-nha-nam-ban.webp</image:loc></image:image>
     <image:image><image:loc>https://nambanpanorama.com/images/bien-may-dem-trang-dong-thanh.webp</image:loc></image:image>
     <image:image><image:loc>https://nambanpanorama.com/images/ve-nam-ban-lam-gi.jpg</image:loc></image:image>
   </url>
@@ -1278,12 +1326,14 @@
   </url>
   <url>
     <loc>https://nambanpanorama.com/vua-mua-dat-nam-ban-lam-gi</loc>
+    <image:image><image:loc>https://nambanpanorama.com/images/may-xuc-san-dat-do-nam-ban.webp</image:loc></image:image>
     <image:image><image:loc>https://nambanpanorama.com/images/thua-vua-xuong-giong-nam-ban.webp</image:loc></image:image>
     <image:image><image:loc>https://nambanpanorama.com/images/vua-mua-dat-nam-ban-lam-gi.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://nambanpanorama.com/vung-ven-da-lat-nao-tot-nhat</loc>
     <image:image><image:loc>https://nambanpanorama.com/images/toan-canh-nam-ban-thac-voi-tuong-phat.webp</image:loc></image:image>
+    <image:image><image:loc>https://nambanpanorama.com/images/thung-lung-nam-ban-ngay-nang-may.webp</image:loc></image:image>
     <image:image><image:loc>https://nambanpanorama.com/images/vung-ven-da-lat-nao-tot-nhat.jpg</image:loc></image:image>
   </url>
   <url>
@@ -1295,6 +1345,7 @@
   <url>
     <loc>https://nambanpanorama.com/xa-nam-ban-lam-ha</loc>
     <image:image><image:loc>https://nambanpanorama.com/images/tuong-quan-am-ban-ngay-nam-ban.webp</image:loc></image:image>
+    <image:image><image:loc>https://nambanpanorama.com/images/xa-nam-ban-lam-ha-nhin-ve-trung-tam.webp</image:loc></image:image>
     <image:image><image:loc>https://nambanpanorama.com/images/xa-nam-ban-lam-ha.jpg</image:loc></image:image>
   </url>
   <url>
@@ -1311,6 +1362,7 @@
   <url>
     <loc>https://nambanpanorama.com/xay-nha-giap-rung-thong-nam-ban</loc>
     <image:image><image:loc>https://nambanpanorama.com/images/nha-moi-xay-duoi-doi-thong.webp</image:loc></image:image>
+    <image:image><image:loc>https://nambanpanorama.com/images/nha-hai-tang-op-da-giua-doi-thong-nam-ban.webp</image:loc></image:image>
     <image:image><image:loc>https://nambanpanorama.com/images/xay-nha-giap-rung-thong-nam-ban.jpg</image:loc></image:image>
   </url>
   <url>
@@ -1321,6 +1373,7 @@
   <url>
     <loc>https://nambanpanorama.com/xay-nha-nho-nam-ban-bao-nhieu-tien</loc>
     <image:image><image:loc>https://nambanpanorama.com/images/cong-trinh-dang-xay-me-linh.webp</image:loc></image:image>
+    <image:image><image:loc>https://nambanpanorama.com/images/nha-pho-hai-tang-dong-thanh-nam-ban.webp</image:loc></image:image>
     <image:image><image:loc>https://nambanpanorama.com/images/xay-nha-nho-nam-ban-bao-nhieu-tien.jpg</image:loc></image:image>
   </url>
   <url>

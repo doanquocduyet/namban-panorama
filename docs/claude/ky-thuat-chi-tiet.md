@@ -122,3 +122,5 @@
   `images/nam-ban` + `images/articles` bên đó gần như trùng ảnh Panorama; ảnh mới nằm ở `images/listings/<lô>/`. Bỏ sổ đỏ, sơ đồ lô, vạch/khung tô màu, ảnh làm mờ,
   ảnh chỉnh màu gắt. Đổi tên file theo cảnh + nơi chụp, không để tên lô/tên cụm; chú thích không nhắc lô đang bán. Ảnh không đúng chủ thể của bài thì ghi "ảnh minh họa".
 - Trước khi nhập ảnh mới phải so trùng với TOÀN BỘ `/images/` (ca thật 24/12/2026: nhập lại ảnh thác đã có). Đợt 25/12/2026: thêm 49 ảnh vào 40 bài.
+- **Kho tin đăng của Villas là kho dùng chung (Chú nhắc lại 25/12/2026: "Villas đăng bán nhà đất rất nhiều, dùng chung kho đó").** Bài mới hoặc bài thiếu hình thì tìm ở đó
+  trước, khỏi chờ Chú up. Đợt 2 ngày 25/12/2026: rà 689 ảnh, còn 529 tấm không trùng Panorama, đã gắn 53 ảnh vào 51 bài. Ảnh nội thất và nhà còn nhiều, dùng dần.
