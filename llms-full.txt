@@ -4585,13 +4585,13 @@ Nhưng nhiệt độ thật ở một nơi còn phụ thuộc địa hình, hư�
 
 Nơi | Độ cao | Nhiệt độ trung bình năm
 
-Nam Ban | khoảng 800–1.000 m | khoảng 19–21°C (số của cả vùng cao 800–1.100 m)
+Nam Ban | khoảng 800⁠–⁠1.000 m | khoảng 19⁠–⁠21°C
 
 Trạm Liên Khương | 957 m | khoảng 21,4°C
 
 Đà Lạt | khoảng 1.500 m | khoảng 18°C
 
-Nam Ban chưa có trạm đo riêng, nên dải 19–21°C là số của vùng, không phải của một khu vườn cụ thể. Phần này tôi ghi kỹ ở bài khí hậu Nam Ban.
+Nam Ban chưa có trạm đo riêng, nên dải 19–21°C là số của cả vùng cao 800–1.100 m, không phải của một khu vườn cụ thể. Phần này tôi ghi kỹ ở bài khí hậu Nam Ban.
 
 Cái nói được là: đừng dùng một chữ "cao nguyên" rồi mặc định hai nơi giống nhau. Cùng là vùng cao, mà 800–1.000 mét và gần 1.500 mét là hai câu chuyện khác.
 
