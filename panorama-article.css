@@ -208,3 +208,29 @@ footer .meta{font-size:11px;letter-spacing:.8px;opacity:.66;}
    inline thì inline vẫn thắng (đứng sau <link>), giá trị y hệt nên không đổi gì. */
 .quick-answer{border-left:3px solid var(--clay-soft);background:rgba(157,93,56,.05);padding:14px 18px;margin:18px 0 26px;border-radius:0 4px 4px 0;font-size:16px;line-height:1.72;color:#2b2822;}
 .quick-answer strong{color:var(--forest);}
+
+/* ===== Giao diện B1 + số mục (Chú duyệt 27/12/2026). Màu chỉ trong bảng đã khoá. Chữ trên nền nhấn dùng xanh rừng (≥8:1), đất nung chỉ làm viền/gạch/nền ô số. ===== */
+.art-body{counter-reset:muc}
+.art-body > h2:not(.faq-h){counter-increment:muc}
+.art-body > h2::before{content:counter(muc,decimal-leading-zero);display:table;font-family:'Be Vietnam Pro',sans-serif;font-size:12px;font-weight:700;font-style:normal;letter-spacing:1.5px;line-height:1.4;color:var(--card);background:var(--clay);padding:3px 8px;border-radius:2px;margin:0 0 12px}
+.art-body > h2.faq-h::before{content:"Hỏi nhanh";letter-spacing:1px}
+html[lang="en"] .art-body > h2.faq-h::before{content:"Quick answers"}
+.art-header .standfirst{background:var(--card);padding:14px 18px}
+.art-body .quick-answer,.art-body .tldr{background:#ece2d5;border-left:4px solid var(--clay);border-radius:0 4px 4px 0}
+.art-body .tldr{padding:20px 22px}
+.art-body .tldr .tldr-label{color:var(--forest);font-weight:600}
+.art-body .tldr strong,.art-body .quick-answer strong{color:var(--forest);font-weight:700}
+.art-body .tldr strong,.art-body .quick-answer strong:not(:first-child){border-bottom:2px solid var(--clay)}
+.art-body table thead tr{background:var(--forest)}
+.art-body table thead th{background:var(--forest)!important;color:var(--paper)!important}
+.art-body table tbody tr:nth-child(even){background:var(--card)}
+.art-body table tbody td:first-child{font-weight:600;color:var(--forest)}
+.art-body p a{border-bottom-color:var(--clay-soft)}
+.art-body .quick-answer a,.art-body .tldr a{color:var(--forest);border-bottom:1px solid var(--clay)}
+.art-body > .faq-h ~ h3:not(.faq-h ~ h2 ~ h3){background:var(--card);border-left:3px solid var(--clay-soft);padding:14px 18px 6px;margin:12px 0 0}
+.art-body > .faq-h ~ h3:not(.faq-h ~ h2 ~ h3) + p,.art-body > .faq-h ~ h3:not(.faq-h ~ h2 ~ h3) + p + p{background:var(--card);border-left:3px solid var(--clay-soft);padding:0 18px 14px;margin:0}
+.art-body > .faq-h ~ p:has(> strong:first-child):not(.faq-h ~ h2 ~ p){background:var(--card);border-left:3px solid var(--clay-soft);padding:14px 18px;margin:0 0 10px}
+.art-body > .faq-h ~ p:has(> strong:first-child):not(.faq-h ~ h2 ~ p) > strong:first-child{color:var(--forest)}
+.art-body table :is(th,td):first-child{padding-left:12px!important}
+.art-body table :is(th,td):last-child{padding-right:12px!important}
+@media (max-width:720px){.art-body table:is(.cmp-table,.cost-tbl) :is(th,td){padding-left:12px!important;padding-right:12px!important}}
