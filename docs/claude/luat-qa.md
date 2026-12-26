@@ -257,6 +257,10 @@ xảy ra. Đọc trước khi tin bất kỳ con số nào do script sinh ra.
     Panorama" hay homestay nào (§5 kill-list luật 2). Câu "giá phòng một đêm" nhà ở `/homestay-nam-ban-co-lai-khong`, bài mới
     chỉ dẫn link. Đã thêm câu "Đi Nam Ban chữa lành thì đi đâu?" vào `/hoi-nhanh`. **Khóa tựa tới hết 27/10/2026.**
     **3/10/2026 — cụm key "ven Đà Lạt" (Chú dán 7 trang kết quả).** Nhà của từng key, đừng mở trang thứ hai:
+    **CẬP NHẬT 27/12/2026 (Chú: "mình làm 2 keys, ven đà lạt và gần đà lạt"):** `/dat-gan-da-lat` là nhà của CẢ HAI key "đất ven Đà Lạt" và "đất gần Đà Lạt";
+    tựa mới "Đất ven Đà Lạt, đất gần Đà Lạt: ở đâu, giá bao nhiêu?" (khoá). "Nhà ven Đà Lạt", "nhà gần Đà Lạt" → mục riêng trong `/mua-nha-xay-san-nam-ban`,
+    KHÔNG có giá nhà vì Panorama chưa đo. Đối thủ datvendalat.vn thắng nhờ tên miền trùng key + tin rao; phần tin rao là việc của Villas, trụ cả vùng là GreenSpacers.
+    Mốc đo: xem vị trí hai key ở báo cáo GSC khoảng 25/1/2027, trước đó không đổi tựa. Địa giới theo NQ 1671: D'Ran, Đơn Dương, Ka Đô, Quảng Lập là BỐN xã riêng.
     "đất nam ban giá rẻ" → `/dat-nam-ban-gia-re` (đã có, tựa đang khóa) · "đất ven đà lạt giá rẻ" → `/dat-gan-da-lat`
     (tựa đổi 3/10: "Đất ven Đà Lạt giá rẻ ở đâu? Vì sao nhiều người tìm đất gần Đà Lạt ở Nam Ban" — giữ cả key cũ "đất gần
     Đà Lạt") · "vùng ven đà lạt nào tốt nhất", "ven đà lạt nên chọn ở đâu", "đất ven đà lạt nên mua/chọn ở đâu", "vì sao nam

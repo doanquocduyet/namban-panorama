@@ -20,7 +20,8 @@ MONTH = TODAY.strftime("%Y-%m")
 
 # Key quan trọng: tháng nào cũng có mặt dù số Google thấp.
 CORE = """mua-dat-nam-ban ban-dat-nam-ban dat-gan-da-lat tiem-nang-dau-tu tach-thua-dat-nam-ban bang-gia-dat-nam-ban
-nam-ban-la-gi thac-voi-nam-ban duong-di-nam-ban san-bay-lien-khuong-mo-lai xa-nam-ban-lam-ha cho-nam-ban""".split()
+nam-ban-la-gi thac-voi-nam-ban duong-di-nam-ban san-bay-lien-khuong-mo-lai xa-nam-ban-lam-ha cho-nam-ban
+vung-ven-da-lat-nao-tot-nhat mua-nha-xay-san-nam-ban""".split()
 # Máy đã tự cập nhật, giao diện khoá, hoặc trang không có nội dung cần kiểm.
 SKIP = {"index", "namban-index", "nam-ban-co-gi-moi", "nam-ban", "dat", "dau-tu", "brief", "brief-01", "doc-nhanh",
         "hoi-nhanh", "trao-doi", "ra", "doc-lo-dat"}
