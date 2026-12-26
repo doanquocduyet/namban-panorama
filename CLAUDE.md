@@ -62,6 +62,8 @@ Sửa bài chỉ cần: **sửa HTML + `dateModified` (+ llms nếu đổi dữ 
 - **`audio-auto.yml`**: bài mới thiếu MP3 (như cũ) **và bài cũ đổi lời đọc** (`tools/audio-stale.py` so `narration()` với bản tại commit sinh MP3,
   Luật 21b) → sinh lại. Phiên Claude KHÔNG tự chạy TTS nữa, trừ khi run báo `::warning::` (dịch vụ TTS chặn máy GitHub) — lúc đó mới sinh trong phiên.
 - Bộ đọc nguồn giữ 6.000 ký tự thân bài mỗi tin (trước 20.000) để phiên đọc inbox đỡ tốn.
+- **`gsc-report.yml`** thứ Hai đầu tháng lập hàng đợi làm mới (`tools/refresh/queue.json`); phiên lịch ngày 8, 14, 20, 26 làm mỗi đợt 8 trang.
+  Luật: `docs/claude/lam-moi-hang-thang.md`. **Chỉ thêm/đổi ảnh thì KHÔNG đổi `dateModified`** (Chú duyệt 26/12/2026).
 Chạy tay các script trên trong phiên vẫn được (kết quả giống hệt nên bot không commit lại), nhưng không bắt buộc. Cần xem ngay trên máy (QA
 Playwright) thì chạy `sync-updated-date.py` trước khi QA; còn lại để bot.
 
@@ -178,7 +180,7 @@ Lâm Đồng. **KHÔNG phải web bán hàng.**
   ngay khi dựng. Sinh/sinh lại do `audio-auto.yml` lo (mục GitHub tự làm ở trên).
 - **Index `/namban-index`:** mọi số do `tools/gen-index-history.py` sinh, đừng sửa tay trong marker; năm bài `LIVE` tự đổi số. Đọc
   `docs/claude/namban-index.md` trước khi đụng Index hay số giá.
-- Slug mới → `grep '"/<slug>"' vercel.json`, sau deploy `curl -sI` phải 200. `dateModified` chỉ đổi khi sửa thân bài/dữ liệu/schema/link.
+- Slug mới → `grep '"/<slug>"' vercel.json`, sau deploy `curl -sI` phải 200. `dateModified` chỉ đổi khi sửa thân bài/dữ liệu/schema/link (thêm ảnh không tính).
 - Ô tìm kiếm chỉ trang chủ + icon nav; hỏi–đáp chạy client-side (`docs/claude/tim-kiem-hoi-dap.md`). Lớp chặn copy giữ nguyên (`?copy=1` cho Chú).
 - CSS trùng giữa các trang: để yên. `nav.css`: giữ (hệ nav A cần).
 
@@ -225,3 +227,4 @@ Lâm Đồng. **KHÔNG phải web bán hàng.**
 | FAQ trùng/thiếu schema, `/trao-doi`, trang chủ, pillar | `dinh-chinh-luat.md`, `trang-va-quyet-dinh.md` |
 | Ô tìm kiếm, hỏi–đáp | `tim-kiem-hoi-dap.md` |
 | Sửa hub | `hub.md` |
+| Làm mới trang hằng tháng | `lam-moi-hang-thang.md` |

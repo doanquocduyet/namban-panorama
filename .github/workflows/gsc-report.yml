@@ -47,12 +47,14 @@ jobs:
           GSC_OUT: ${{ runner.temp }}/gsc-out
         run: |
           python3 scripts/gsc_queries.py
+          # Hàng đợi làm mới tháng này (chỉ slug); số Google nằm trong lam-moi.md, được mã hoá cùng báo cáo.
+          python3 tools/refresh/pick.py "$GSC_OUT" || echo "::warning::Không lập được hàng đợi làm mới"
           bash tools/gsc-encrypt.sh "$GSC_OUT"
       - name: Commit báo cáo nếu đổi
         run: |
           git config user.name "namban-gsc-bot"
           git config user.email "actions@users.noreply.github.com"
-          for f in docs/gsc-status.md docs/gsc-sitemaps.md docs/gsc-private; do [ -e "$f" ] && git add "$f"; done
+          for f in docs/gsc-status.md docs/gsc-sitemaps.md docs/gsc-private tools/refresh/queue.json; do [ -e "$f" ] && git add "$f"; done
           if git diff --cached --quiet; then echo "Không đổi / chưa cấu hình secret."; else
             git commit -m "GSC: cập nhật báo cáo index + từ khoá [skip ci]"
             for i in 1 2 3 4 5; do git push && break; git pull --rebase origin main; sleep $((i*3)); done
