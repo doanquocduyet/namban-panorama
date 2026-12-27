@@ -111,3 +111,12 @@ Thêm bài mới: theo hệ A thì **nhớ nạp `nav.css`**.
   NamMinh + tự chèn `<meta name="pm-audio">`). Không cần Chú thu âm tay.
 
 ---
+
+### Trang chủ E1 · một nét đất nung (Chú duyệt 27/12/2026: "Làm e1", số và chữ 01–04 đậm hơn)
+- Khối CSS "E1 · một nét đất nung" ở cuối `<style>` của `index.html` và `en/index.html`: chữ nghiêng slogan + gạch nhỏ màu `--clay-text`;
+  số mục `.sechead .idx` đất nung, đậm 600, 18px, tên mục đậm 700, gạch mảnh 40px sau tên mục (≥700px); 4 thẻ hành trình viền trên
+  1px `--clay-soft`, số 01–04 đất nung đậm 600; mũi tên danh sách đất nung. Không đổi bố cục, ảnh, video, cỡ chữ khác.
+- Chú dặn: thay đổi ÍT, điểm nhấn ít mà sang — đã từ chối các bản đổi nhiều (khối nền đậm, dải số liệu to, ô số nền cam).
+- **Đường rơi `.drop-line`** (trên quiz "Chúng tôi sẽ giúp bạn nhanh hơn"): màu cam nổi `#f26e22` kiểu "cam vũ trụ" theo ý Chú
+  (ảnh điện thoại 27/12/2026). **Ngoại lệ duy nhất ngoài bảng màu, chỉ cho nét trang trí này** — không dùng `#f26e22` cho chữ
+  (tương phản trên nền giấy chỉ khoảng 2,6).
