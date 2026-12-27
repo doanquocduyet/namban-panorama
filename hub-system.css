@@ -260,3 +260,22 @@ main{padding:var(--s2) 0 var(--s6);}
 :is(.hub-guide,.hub-story,.hub-dossier) main .hgroup .kb a .kb-t{display:block;text-wrap:balance;}
 :is(.hub-guide,.hub-story,.hub-dossier) main .hgroup .kb a br{display:none;}
 :is(.hub-guide,.hub-story,.hub-dossier) main .hgroup .kb:not(.small) a .kb-s{display:block;margin-top:3px;text-wrap:pretty;}
+
+/* ===== H2 · số chương lớn (Chú duyệt 27/12/2026: "làm H2, nhưng các nét thanh gạch ngang đổi cam trầm sang cam sáng").
+   Chỉ đổi thị giác phần đầu chương; bố cục, cỡ chữ bài, IA giữ nguyên. Cam sáng #f26e22 = ngoại lệ bảng màu chỉ cho NÉT trang trí, không cho chữ. */
+:is(.hub-guide,.hub-story) main .hgroup>.heye::before,.hub-dossier main .hgroup>.heye .gnum{
+  font-family:'Fraunces',serif;font-style:italic;font-weight:500;font-size:38px;letter-spacing:-.5px;line-height:1;
+  color:var(--clay-text,#9a5b37);margin-bottom:8px;
+}
+:is(.hub-guide,.hub-story,.hub-dossier) main .hgroup>.heye{position:relative;}
+:is(.hub-guide,.hub-story,.hub-dossier) main .hgroup>.heye:not(:has(+ .g-intro))::after,
+.hub-dossier main .hgroup>.g-intro::after{
+  content:"";display:block;position:absolute;left:0;bottom:-1px;width:44px;height:2px;background:#f26e22;
+}
+.hub-dossier main .hgroup>.g-intro{position:relative;}
+:is(.hub-guide,.hub-story,.hub-dossier) main .kb a .kb-n{color:var(--clay-text,#9a5b37);}
+:is(.hub-guide,.hub-story,.hub-dossier) main details.more>summary{color:var(--clay-text,#9a5b37);font-weight:600;}
+:is(.hub-guide,.hub-story,.hub-dossier) main .kb a:hover .kb-t{color:var(--clay-text,#9a5b37);}
+@media(max-width:780px){
+  :is(.hub-guide,.hub-story) main .hgroup>.heye::before,.hub-dossier main .hgroup>.heye .gnum{font-size:32px;}
+}

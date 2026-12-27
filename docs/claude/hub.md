@@ -64,3 +64,9 @@ ngắt dòng khác hẳn) · không tràn ngang · neo nhảy không bị thanh 
 ≥ 44px · tương phản · link, title, schema, H1 KHÔNG đổi so với trước.
 Nguyên tắc cuối: làm hub đẹp bằng **bớt nhiễu + tạo cấp bậc + tạo khoảng trống + làm rõ bước tiếp theo**,
 không bằng thêm UI.
+
+### 8.x Đổi 27/12/2026 — H2 số chương lớn (Chú duyệt: "làm H2, nhưng các nét thanh gạch ngang đổi cam trầm sang cam sáng")
+- Khối "H2 · số chương lớn" ở cuối `hub-system.css`: số chương Fraunces nghiêng 38px (mobile 32) màu `--clay-text`; gạch ngắn 44×2px
+  **cam sáng `#f26e22`** đè đầu vạch mực dưới tên chương (chương /dau-tu có câu dẫn thì gạch nằm dưới câu dẫn); mũi tên `.kb-n`,
+  "Thêm N bài", tên bài khi rê chuột màu `--clay-text`. Áp cho /dat, /nam-ban, /dau-tu; `en/nam-ban` không có `.hgroup` nên không đổi.
+- `#f26e22` chỉ cho NÉT trang trí (cùng đường rơi trang chủ), không dùng cho chữ. Giao diện hub lại KHÓA ở bản này.
