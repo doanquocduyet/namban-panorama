@@ -128,7 +128,7 @@
 ### Giao diện bài viết B1 + số mục (Chú duyệt 27/12/2026: "Làm B1" + "Thêm số mục như B2")
 - Nằm ở cuối `panorama-article.css` (khối "Giao diện B1 + số mục"), áp cho mọi trang có `.art-body`; trang chủ và 3 hub không dùng `.art-body` nên không đổi.
 - Mỗi `.art-body > h2` có ô số 01, 02… nền đất nung (CSS counter). H2 hỏi đáp phải mang **`class="faq-h"`**: ô ghi "Hỏi nhanh" (trang `lang="en"`: "Quick answers"), không tính số, và các cặp `h3 + p` (hoặc `p > strong` đầu đoạn) sau nó thành thẻ nền kem viền đất nung. **Bài mới có mục hỏi đáp → nhớ gắn `class="faq-h"`.**
-- Ô Trả lời nhanh (`.quick-answer`, `.tldr`) nền kem pha đất nung `#ece2d5`; chữ, số, link trong ô dùng xanh rừng (đất nung trên nền này chỉ đạt khoảng 4:1, không đạt chuẩn 4,5). Số in đậm có gạch đất nung.
+- Ô Trả lời nhanh (`.quick-answer`, `.tldr`) nền kem sáng `#f7eee3`, viền trái đất nung. **Chữ in đậm = màu cam đất nung `--clay-text` #9a5b37, không gạch chân** (Chú chốt 27/12/2026 qua ảnh điện thoại: "các chữ đậm gạch dưới đổi thành các chữ màu cam đậm"); tương phản 4,66. Đừng làm nền ô đậm hơn `#f7eee3` — đậm hơn thì chữ cam rớt dưới 4,5 (ở `#ece2d5` chỉ còn 4,18). Nhãn "Nếu hỏi nhanh:" (strong đầu ô) và link trong ô giữ xanh rừng.
 - Bảng: hàng tiêu đề nền xanh rừng chữ giấy (`!important` vì nhiều bảng có màu chữ inline), hàng chẵn nền kem, cột đầu xanh rừng đậm, lề trong 12px; `.cmp-table`/`.cost-tbl` ở khổ ≤720px dàn đều 12px.
 - Gắn `faq-h` không đổi lời đọc audio (đã so `narration()` cả 176 bài) và không đổi `dateModified`.
 - Kiểm: `scratchpad/gs/audit.js` kiểu — 189 trang × 390/1440, tràn khổ + tương phản mọi th/td đầu/strong/link/h3/p trong `.art-body` ≥ 4,5: 0 lỗi.

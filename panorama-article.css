@@ -216,11 +216,11 @@ footer .meta{font-size:11px;letter-spacing:.8px;opacity:.66;}
 .art-body > h2.faq-h::before{content:"Hỏi nhanh";letter-spacing:1px}
 html[lang="en"] .art-body > h2.faq-h::before{content:"Quick answers"}
 .art-header .standfirst{background:var(--card);padding:14px 18px}
-.art-body .quick-answer,.art-body .tldr{background:#ece2d5;border-left:4px solid var(--clay);border-radius:0 4px 4px 0}
+.art-body .quick-answer,.art-body .tldr{background:#f7eee3;border-left:4px solid var(--clay);border-radius:0 4px 4px 0}
 .art-body .tldr{padding:20px 22px}
 .art-body .tldr .tldr-label{color:var(--forest);font-weight:600}
-.art-body .tldr strong,.art-body .quick-answer strong{color:var(--forest);font-weight:700}
-.art-body .tldr strong,.art-body .quick-answer strong:not(:first-child){border-bottom:2px solid var(--clay)}
+.art-body .tldr strong,.art-body .quick-answer strong:not(:first-child){color:var(--clay-text,#9a5b37);font-weight:700}
+.art-body .quick-answer strong:first-child{color:var(--forest);font-weight:700}
 .art-body table thead tr{background:var(--forest)}
 .art-body table thead th{background:var(--forest)!important;color:var(--paper)!important}
 .art-body table tbody tr:nth-child(even){background:var(--card)}
