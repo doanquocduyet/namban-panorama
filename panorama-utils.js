@@ -1021,3 +1021,23 @@
   }catch(e){}
 })();
 
+
+/* NÚT "BỎ QUA TỚI NỘI DUNG" (Chú duyệt 28/12/2026, học GreenSpacers) — cho người dùng bàn phím và trình đọc màn hình.
+   Ẩn hẳn, chỉ hiện khi bấm Tab lần đầu; nhảy qua menu tới phần nội dung chính. Không đổi giao diện khi dùng chuột/chạm. */
+(function(){
+  try{
+    if(document.querySelector('.pm-skip'))return;
+    var t=document.querySelector('main, article, .art-body, .art-header, h1');
+    if(!t)return;
+    if(!t.id)t.id='noi-dung';
+    if(!t.hasAttribute('tabindex'))t.setAttribute('tabindex','-1');
+    var en=(document.documentElement.lang||'').toLowerCase().indexOf('en')===0;
+    var st=document.createElement('style');
+    st.textContent='.pm-skip{position:fixed;left:12px;top:-60px;z-index:10000;background:#1a1815;color:#f1ece2;font:500 14px/1.2 "Be Vietnam Pro",sans-serif;padding:12px 16px;border-radius:2px;text-decoration:none;transition:top .15s}'+
+      '.pm-skip:focus{top:12px;outline:2px solid #bb8862;outline-offset:2px}#'+t.id+':focus{outline:none}';
+    document.head.appendChild(st);
+    var a=document.createElement('a');
+    a.className='pm-skip';a.href='#'+t.id;a.textContent=en?'Skip to content':'Bỏ qua tới nội dung';
+    document.body.insertBefore(a,document.body.firstChild);
+  }catch(e){}
+})();

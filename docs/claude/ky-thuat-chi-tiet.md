@@ -132,3 +132,16 @@
 - Bảng: hàng tiêu đề nền xanh rừng chữ giấy (`!important` vì nhiều bảng có màu chữ inline), hàng chẵn nền kem, cột đầu xanh rừng đậm, lề trong 12px; `.cmp-table`/`.cost-tbl` ở khổ ≤720px dàn đều 12px.
 - Gắn `faq-h` không đổi lời đọc audio (đã so `narration()` cả 176 bài) và không đổi `dateModified`.
 - Kiểm: `scratchpad/gs/audit.js` kiểu — 189 trang × 390/1440, tràn khổ + tương phản mọi th/td đầu/strong/link/h3/p trong `.art-body` ≥ 4,5: 0 lỗi.
+
+### Học GreenSpacers 28/12/2026 (Chú duyệt việc 1, 2, 3, 5; việc 4 mục lục đang chờ chọn demo)
+- **Tải trước trang:** đã có từ trước trong `panorama-utils.js` (speculation rules **prefetch**, moderate). Giữ prefetch, KHÔNG đổi sang
+  prerender (lý do ghi ngay trong file: tốn dữ liệu 4G, GA4 dễ đếm lệch).
+- **Header bảo mật** (`vercel.json`, nguồn `/(.*)`): `X-Content-Type-Options: nosniff`, `Referrer-Policy: strict-origin-when-cross-origin`,
+  `X-Frame-Options: SAMEORIGIN`, `Permissions-Policy` tắt camera/mic/vị trí/thanh toán. **Chưa đặt CSP** — dễ làm gãy GA, audio, script nội tuyến;
+  muốn đặt thì chạy `Content-Security-Policy-Report-Only` trước.
+- **Nút "Bỏ qua tới nội dung"**: `panorama-utils.js` tự chèn đầu `<body>`, nhảy tới `main, article, .art-body, .art-header, h1` đầu tiên
+  (gán `id="noi-dung"` nếu chưa có id). Chỉ hiện khi bấm Tab. Trang EN chữ "Skip to content".
+- **Bản quyền ảnh:** mọi `ImageObject` có `creditText` thì thêm `"license"` và `"acquireLicensePage"` cùng trỏ
+  `https://nambanpanorama.com/trao-doi#ban-quyen-anh` (đoạn "Bản quyền ảnh." trên /trao-doi, dưới dòng facts). Bài mới có ImageObject phải kèm
+  hai trường này. KHÔNG gắn vào `Dataset` của /namban-index (đó là giấy phép dữ liệu, khác ảnh). Thêm hai trường này không đổi `dateModified`.
+- Ô nhiệt độ lúc này (Open-Meteo) đã có trên trang chủ và /khi-hau-nam-ban từ 3/12/2026 — đừng dựng lại.
