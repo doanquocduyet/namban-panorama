@@ -264,12 +264,6 @@ a,button{touch-action:manipulation;}
 }
 
 /* ==== Hub /dat Phase 1 (bố cục B như /nam-ban): 3 bài lớn + bài nhỏ + <details>; link thu gọn nằm sẵn trong HTML ==== */
-.dat-steps{padding:30px 0 4px;}
-.dat-steps .ds-k{display:block;font-size:11px;letter-spacing:2.5px;text-transform:uppercase;color:var(--clay-text,#9a5b37);font-weight:500;margin-bottom:12px;}
-.dat-steps .ds-row{display:flex;flex-wrap:wrap;gap:8px 10px;}
-.dat-steps .ds-row a{display:inline-block;padding:9px 16px;border:1px solid var(--line);border-radius:999px;font-size:13px;letter-spacing:.2px;color:var(--ink);text-decoration:none;white-space:nowrap;transition:border-color .3s,color .3s;}
-.dat-steps .ds-row a:hover{border-color:var(--clay-text,#9a5b37);color:var(--clay-text,#9a5b37);}
-@media(max-width:640px){.dat-steps .ds-row{flex-wrap:nowrap;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none;margin:0 -24px;padding:0 24px 4px;}.dat-steps .ds-row::-webkit-scrollbar{display:none;}}
 .hgroup[id],.lead-art{scroll-margin-top:96px;}
 .lead-art+.hgroup{margin-top:36px;}
 .feat3{display:grid;grid-template-columns:repeat(3,1fr);column-gap:40px;border-top:1px solid var(--line);margin:0 0 4px;}
@@ -400,10 +394,20 @@ var PM={get:function(k){try{return JSON.parse(localStorage.getItem('pm_'+k));}ca
 <main>
   <div class="wrap">
 
-    <div class="dat-steps" role="navigation" aria-label="Bạn đang ở bước nào">
-      <span class="ds-k">Bạn đang ở đâu?</span>
-      <div class="ds-row"><a href="#gia">Chưa biết giá</a><a href="#chon-khu">Đang chọn khu</a><a href="#muc-dich">Mua để làm gì</a><a href="#doc-lo">Đang xem một lô</a><a href="#phap-ly">Sắp đặt cọc</a><a href="#sau-khi-mua">Đã có đất</a></div>
+    <!-- HUB-TOC:START (sinh bởi tools/add-hub-toc.py, đừng sửa tay) -->
+    <div class="hub-toc" role="navigation" aria-label="Các phần trong trang">
+      <p class="hub-toc-k"><b>Bạn đang ở đâu?</b><span>7 phần · 78 bài</span></p>
+      <div class="hub-toc-g" data-n="7">
+        <a href="#gia" data-u="5 bài" data-s="Giá đất"><span class="ph"><img src="/images/hub/dat-gia.webp" width="400" height="500" alt="Một lô đất đỏ bên đường bê tông mới, phía sau là vườn cà phê" loading="lazy" decoding="async"></span><span class="n">01</span><span class="t">Giá đất Nam&nbsp;Ban</span><span class="c">Chưa biết giá</span></a>
+        <a href="#chon-khu" data-u="6 bài" data-s="Chọn khu"><span class="ph"><img src="/images/hub/dat-chon-khu.webp" width="400" height="500" alt="Một xóm nhà dọc con đường đất, bao quanh là vườn cà phê" loading="lazy" decoding="async"></span><span class="n">02</span><span class="t">Chọn khu trước khi chọn lô</span><span class="c">Đang chọn khu</span></a>
+        <a href="#muc-dich" data-u="20 bài" data-s="Mua để làm gì"><span class="ph"><img src="/images/hub/dat-muc-dich.webp" width="400" height="500" alt="Căn nhà gỗ sơn đỏ trong vườn cây ở Mê Linh, Nam Ban" loading="lazy" decoding="async"></span><span class="n">03</span><span class="t">Mua để làm gì, lô kiểu nào</span><span class="c">Chưa rõ mục đích</span></a>
+        <a href="#doc-lo" data-u="11 bài" data-s="Đọc mảnh đất"><span class="ph"><img src="/images/hub/dat-doc-lo.webp" width="400" height="500" alt="Khoảnh vườn bên đường bê tông dưới chân đồi, nhìn từ trên cao" loading="lazy" decoding="async"></span><span class="n">04</span><span class="t">Đọc một mảnh đất</span><span class="c">Đang xem một lô</span></a>
+        <a href="#phap-ly" data-u="13 bài" data-s="Pháp lý, đặt cọc"><span class="ph"><img src="/images/hub/dat-phap-ly.webp" width="400" height="500" alt="Bản đồ thửa đất và đường ở Nam Ban trên màn hình" loading="lazy" decoding="async"></span><span class="n">05</span><span class="t">Pháp lý và trước khi đặt cọc</span><span class="c">Sắp đặt cọc</span></a>
+        <a href="#sau-khi-mua" data-u="13 bài" data-s="Mua xong"><span class="ph"><img src="/images/hub/dat-sau-khi-mua.webp" width="400" height="500" alt="Căn nhà mái chữ A có sân cỏ ở Nam Ban" loading="lazy" decoding="async"></span><span class="n">06</span><span class="t">Mua xong, hoặc đang có đất</span><span class="c">Đã có đất</span></a>
+        <a href="#so-sanh" data-u="10 bài" data-s="So sánh"><span class="ph"><img src="/images/hub/dat-so-sanh.webp" width="400" height="500" alt="Người hái chè trên đồi chè Cầu Đất, Đà Lạt" loading="lazy" decoding="async"></span><span class="n">07</span><span class="t">So sánh và câu hỏi liên quan</span><span class="c">Đang so sánh</span></a>
+      </div>
     </div>
+    <!-- HUB-TOC:END -->
 
     <section class="lead-art">
       <div class="kicker">Nên đọc trước</div>
@@ -631,5 +635,6 @@ function panoramaShare(btn){
 document.addEventListener('keydown',function(e){if(e.key==='Escape'){var m=document.getElementById('mobileMenu');if(m&&m.classList.contains('open'))toggleMenu();}});
 </script>
 <script defer src="/panorama-utils.js"></script>
+<script defer src="/hub-toc.js"></script>
 </body>
 </html>

@@ -23,6 +23,13 @@ có lý do IA thật (Chú duyệt). Việc từ đây: chất lượng bài, ý
 - Tên bài trong danh sách là khối riêng + `text-wrap:balance`; dòng mô tả `pretty`. Đo bằng font thật 6 khổ:
   từ ~50 chỗ rớt một chữ còn 0.
 - Chưa làm, muốn làm phải hỏi Chú: mục lục số chương chạy dọc lề (cần JS), câu dẫn cho mọi chương.
+- **Mục lục ảnh PA5 (Chú duyệt 29/12/2026: "Làm pa5 3 hub, chọn hình đẹp, rõ, hợp nội dung cho từng chủ đề").** Khối ngay dưới hero, giữa
+  marker `HUB-TOC`, do `tools/add-hub-toc.py` sinh (site-sync tự chạy, tự đếm lại số bài) — đừng sửa tay. Đây là ngoại lệ duy nhất với
+  luật "không card, không ảnh thumbnail" ở 8.2/8.6; không nhân ra chỗ khác. Mỗi phần một ảnh, 18 ảnh không lặp giữa ba hub, cắt sẵn
+  400×500 ở `images/hub/` (đổi ảnh: sửa `CFG` rồi chạy `--anh`). Chương mới mà chưa có dòng trong `CFG` thì script dừng báo lỗi.
+  Hàng nút `.dat-steps` cũ của `/dat`, `/dau-tu` đã gộp vào đây: "Bạn đang ở đâu?" + dòng phụ "Chưa biết giá, Đang chọn khu…" và "Đọc theo
+  thứ tự". Số ở mục lục = số chương trên trang; hai phần không số của `/nam-ban` ghi dấu gạch. Khi cuộn (`hub-toc.js`): điện thoại có nút
+  tên phần góc trái dưới + bảng trượt, máy tính có hàng tên phần dính dưới menu.
 
 ### 8.2 Cấp bậc mỗi hub phải đọc ra được bằng mắt
 HUB (H1) → CHƯƠNG → (cụm con, chỉ khi thật cần) → BÀI CHÍNH → BÀI PHỤ → THU GỌN (`<details>`).

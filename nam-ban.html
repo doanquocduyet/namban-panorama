@@ -478,6 +478,20 @@ var PM={get:function(k){try{return JSON.parse(localStorage.getItem('pm_'+k));}ca
 <main>
   <div class="wrap">
 
+    <!-- HUB-TOC:START (sinh bởi tools/add-hub-toc.py, đừng sửa tay) -->
+    <div class="hub-toc" role="navigation" aria-label="Các phần trong trang">
+      <p class="hub-toc-k"><b>Trong trang này</b><span>6 phần · 76 bài</span></p>
+      <div class="hub-toc-g" data-n="6">
+        <a href="#co-gi-moi" data-u="3 tin"><span class="ph"><img src="/images/hub/nam-ban-co-gi-moi.webp" width="400" height="500" alt="Xe lu trên mặt đường nhựa mới thảm ở trung tâm Nam Ban" loading="lazy" decoding="async"></span><span class="n">—</span><span class="t">Nam&nbsp;Ban có gì mới</span><span class="c">3 tin</span></a>
+        <a href="#chon-loc" data-u="23 bài"><span class="ph"><img src="/images/hub/nam-ban-chon-loc.webp" width="400" height="500" alt="Mái ngói một căn nhà ở Nam Ban nhìn ra đồi cà phê" loading="lazy" decoding="async"></span><span class="n">—</span><span class="t">Đọc chọn lọc</span><span class="c">23 bài</span></a>
+        <a href="#doi-song" data-u="34 bài"><span class="ph"><img src="/images/hub/nam-ban-doi-song.webp" width="400" height="500" alt="Thung lũng Nam Ban với ao hồ xen giữa ruộng vườn" loading="lazy" decoding="async"></span><span class="n">01</span><span class="t">Vùng đất &amp; đời sống</span><span class="c">34 bài</span></a>
+        <a href="#du-lich" data-u="8 bài"><span class="ph"><img src="/images/hub/nam-ban-du-lich.webp" width="400" height="500" alt="Thác Voi và trung tâm Nam Ban nhìn từ trên cao" loading="lazy" decoding="async"></span><span class="n">02</span><span class="t">Du lịch &amp; đặc sản</span><span class="c">8 bài</span></a>
+        <a href="#con-nguoi" data-u="4 bài"><span class="ph"><img src="/images/hub/nam-ban-con-nguoi.webp" width="400" height="500" alt="Người làm bánh cuốn trong gian bếp ở Nam Ban" loading="lazy" decoding="async"></span><span class="n">03</span><span class="t">Con người</span><span class="c">4 bài</span></a>
+        <a href="#so-sanh" data-u="7 bài"><span class="ph"><img src="/images/hub/nam-ban-so-sanh.webp" width="400" height="500" alt="Hồ Xuân Hương và quảng trường Lâm Viên, Đà Lạt" loading="lazy" decoding="async"></span><span class="n">04</span><span class="t">So sánh &amp; câu hỏi</span><span class="c">7 bài</span></a>
+      </div>
+    </div>
+    <!-- HUB-TOC:END -->
+
     <section class="lead-art">
       <div class="kicker">Nên đọc trước</div>
       <a href="/nam-ban-co-dang-song">
@@ -487,7 +501,7 @@ var PM={get:function(k){try{return JSON.parse(localStorage.getItem('pm_'+k));}ca
       </a>
     </section>
 
-    <section class="pick-sec" aria-label="Nam Ban có gì mới">
+    <section class="pick-sec" id="co-gi-moi" aria-label="Nam Ban có gì mới">
       <div class="heye">Nam Ban có gì mới</div>
       <div style="margin-top:2px;">
         <!-- HUB-NEWS:START (sinh bởi tools/sync-hub-news.py từ /nam-ban-co-gi-moi — đừng sửa tay) -->
@@ -508,7 +522,7 @@ var PM={get:function(k){try{return JSON.parse(localStorage.getItem('pm_'+k));}ca
       <a href="/nam-ban-co-gi-moi" style="display:inline-block;margin-top:18px;font-family:'Fraunces',serif;font-size:15px;color:var(--forest);text-decoration:none;border-bottom:1px solid var(--clay-soft);padding:4px 0;">Xem tất cả cập nhật →</a>
     </section>
 
-        <section class="pick-sec">
+        <section class="pick-sec" id="chon-loc">
       <div class="heye">Đọc chọn lọc</div>
       <div class="pick-grid">
         <a href="/nam-ban-la-gi" class="lead"><span class="pk-k">Bắt đầu từ đây</span><span class="pk-t">Nam Ban là gì, ở đâu</span><span class="pk-s">Bản giới thiệu nhanh: vị trí, độ cao, khí hậu, vùng đất này là gì.</span></a>
@@ -550,7 +564,7 @@ var PM={get:function(k){try{return JSON.parse(localStorage.getItem('pm_'+k));}ca
 
     <figure class="hub-band"><img fetchpriority="high" src="/images/hoa-ca-phe-no-trang.jpg" width="1400" height="788" decoding="async" alt="Hoa cà phê nở trắng phủ kín đồi ở Nam Ban, Lâm Hà, nền là dãy núi xanh"><figcaption>Cà phê nở — mỗi năm vài ngày, cả vùng trắng xoá rồi tắt.</figcaption></figure>
 
-        <section class="hgroup">
+        <section class="hgroup" id="doi-song">
       <h2 class="heye">Vùng đất &amp; đời sống</h2>
       <div class="feat3">
       <a href="/5km-o-nam-ban"><span><span class="kb-t">Ở Nam Ban, 5&nbsp;km có gần không</span><br><span class="kb-s">Khoảng cách trên bản đồ và khoảng cách để sống là hai chuyện khác nhau.</span></span><span class="kb-n">→</span></a>
@@ -596,7 +610,7 @@ var PM={get:function(k){try{return JSON.parse(localStorage.getItem('pm_'+k));}ca
     </section>
     <figure class="hub-band"><img src="/images/thac-voi.jpg" width="900" height="600" loading="lazy" decoding="async" alt="Thác Voi đổ giữa thị tứ Nam Ban, nhìn từ trên cao"><figcaption>Thác Voi — thác lớn đổ ngay giữa thị tứ, cách Đà Lạt ~25km; lý do nhiều người ghé Nam Ban lần đầu.</figcaption></figure>
 
-        <section class="hgroup">
+        <section class="hgroup" id="du-lich">
       <h2 class="heye">Du lịch &amp; đặc sản</h2>
       <div class="feat3">
       <a href="/nam-ban-co-gi"><span><span class="kb-t">Nam Ban có gì — thác Voi, chùa Linh Ẩn, săn mây</span><br><span class="kb-s">Những điểm đáng ghé của vùng.</span></span><span class="kb-n">→</span></a>
@@ -614,7 +628,7 @@ var PM={get:function(k){try{return JSON.parse(localStorage.getItem('pm_'+k));}ca
       <a href="/an-gi-o-nam-ban"><span><span class="kb-t">Ăn gì ở Nam Ban</span><br><span class="kb-s">Ẩm thực đậm chất Bắc — quán quen của người ở đây.</span></span><span class="kb-n">→</span></a>
       </div></details>
     </section>
-        <section class="hgroup">
+        <section class="hgroup" id="con-nguoi">
       <h2 class="heye">Con người</h2>
       <div class="feat3">
       <a href="/cau-chuyen-nam-ban"><span><span class="kb-t">Câu chuyện Nam Ban</span><br><span class="kb-s">Những con người thật ở một vùng đất thật.</span></span><span class="kb-n">→</span></a>
@@ -625,7 +639,7 @@ var PM={get:function(k){try{return JSON.parse(localStorage.getItem('pm_'+k));}ca
       <a href="/nguoi-nam-ban-chi-trang"><span><span class="kb-t">Chị Trang — đưa cả gia đình rời phố</span><br><span class="kb-s">Vì sao một gia đình chọn Nam Ban.</span></span><span class="kb-n">→</span></a>
       </div>
     </section>
-    <section class="hgroup">
+    <section class="hgroup" id="so-sanh">
       <h2 class="heye">So sánh &amp; câu hỏi</h2>
       <div class="kb">
       <a href="/so-sanh-nam-ban-bao-loc-da-lat"><span><span class="kb-t">Nam Ban hay Bảo Lộc, Đà Lạt</span><br><span class="kb-s">So sánh thẳng về giá, khí hậu, hạ tầng.</span></span><span class="kb-n">→</span></a>
@@ -720,5 +734,6 @@ function panoramaShare(btn){
 document.addEventListener('keydown',function(e){if(e.key==='Escape'){var m=document.getElementById('mobileMenu');if(m&&m.classList.contains('open'))toggleMenu();}});
 </script>
 <script defer src="/panorama-utils.js"></script>
+<script defer src="/hub-toc.js"></script>
 </body>
 </html>

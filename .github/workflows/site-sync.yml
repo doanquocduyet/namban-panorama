@@ -15,7 +15,7 @@ name: Đồng bộ site sau khi trang đổi
 on:
   push:
     branches: [main]
-    paths: ['**/*.html', 'images/**', 'tools/gen-search-index.py', 'tools/gen-chat-index.py', 'tools/add-toc.py', 'gen_feed.py']
+    paths: ['**/*.html', 'images/**', 'tools/gen-search-index.py', 'tools/gen-chat-index.py', 'tools/add-toc.py', 'tools/add-hub-toc.py', 'gen_feed.py']
   workflow_dispatch:
 permissions:
   contents: write
@@ -43,7 +43,9 @@ jobs:
           # feed chỉ đổi dòng lastBuildDate (giờ chạy) thì bỏ, khỏi commit thừa
           if [ "$(git diff --numstat -- feed.xml | cut -f1)" = "1" ] && git diff -- feed.xml | grep -q '^+<lastBuildDate>'; then git checkout -- feed.xml; fi
       - name: Mục lục trong bài
-        run: python3 tools/add-toc.py --all
+        run: |
+          python3 tools/add-toc.py --all
+          python3 tools/add-hub-toc.py
       - name: Kho tìm kiếm + kho hỏi–đáp
         run: |
           python3 tools/gen-search-index.py

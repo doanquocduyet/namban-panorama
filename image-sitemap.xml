@@ -337,6 +337,13 @@
   </url>
   <url>
     <loc>https://nambanpanorama.com/dat</loc>
+    <image:image><image:loc>https://nambanpanorama.com/images/hub/dat-gia.webp</image:loc></image:image>
+    <image:image><image:loc>https://nambanpanorama.com/images/hub/dat-chon-khu.webp</image:loc></image:image>
+    <image:image><image:loc>https://nambanpanorama.com/images/hub/dat-muc-dich.webp</image:loc></image:image>
+    <image:image><image:loc>https://nambanpanorama.com/images/hub/dat-doc-lo.webp</image:loc></image:image>
+    <image:image><image:loc>https://nambanpanorama.com/images/hub/dat-phap-ly.webp</image:loc></image:image>
+    <image:image><image:loc>https://nambanpanorama.com/images/hub/dat-sau-khi-mua.webp</image:loc></image:image>
+    <image:image><image:loc>https://nambanpanorama.com/images/hub/dat-so-sanh.webp</image:loc></image:image>
     <image:image><image:loc>https://nambanpanorama.com/images/ho-bai-cong-hoang-hon.jpg</image:loc></image:image>
     <image:image><image:loc>https://nambanpanorama.com/images/og-dat.jpg</image:loc></image:image>
   </url>
@@ -355,6 +362,11 @@
   </url>
   <url>
     <loc>https://nambanpanorama.com/dau-tu</loc>
+    <image:image><image:loc>https://nambanpanorama.com/images/hub/dau-tu-thesis.webp</image:loc></image:image>
+    <image:image><image:loc>https://nambanpanorama.com/images/hub/dau-tu-quy-hoach.webp</image:loc></image:image>
+    <image:image><image:loc>https://nambanpanorama.com/images/hub/dau-tu-ha-tang.webp</image:loc></image:image>
+    <image:image><image:loc>https://nambanpanorama.com/images/hub/dau-tu-gia-von.webp</image:loc></image:image>
+    <image:image><image:loc>https://nambanpanorama.com/images/hub/dau-tu-thuong-vu.webp</image:loc></image:image>
     <image:image><image:loc>https://nambanpanorama.com/images/nam-ban-toan-canh.webp</image:loc></image:image>
     <image:image><image:loc>https://nambanpanorama.com/images/og-dau-tu.jpg</image:loc></image:image>
   </url>
@@ -1010,6 +1022,12 @@
   </url>
   <url>
     <loc>https://nambanpanorama.com/nam-ban</loc>
+    <image:image><image:loc>https://nambanpanorama.com/images/hub/nam-ban-co-gi-moi.webp</image:loc></image:image>
+    <image:image><image:loc>https://nambanpanorama.com/images/hub/nam-ban-chon-loc.webp</image:loc></image:image>
+    <image:image><image:loc>https://nambanpanorama.com/images/hub/nam-ban-doi-song.webp</image:loc></image:image>
+    <image:image><image:loc>https://nambanpanorama.com/images/hub/nam-ban-du-lich.webp</image:loc></image:image>
+    <image:image><image:loc>https://nambanpanorama.com/images/hub/nam-ban-con-nguoi.webp</image:loc></image:image>
+    <image:image><image:loc>https://nambanpanorama.com/images/hub/nam-ban-so-sanh.webp</image:loc></image:image>
     <image:image><image:loc>https://nambanpanorama.com/images/hoa-ca-phe-no-trang.jpg</image:loc></image:image>
     <image:image><image:loc>https://nambanpanorama.com/images/thac-voi.jpg</image:loc></image:image>
     <image:image><image:loc>https://nambanpanorama.com/images/og-nam-ban.jpg</image:loc></image:image>

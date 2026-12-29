@@ -471,14 +471,8 @@ a,button{touch-action:manipulation;}
 .dt-more{font-size:15.5px;line-height:1.68;color:var(--ink);margin:18px 0 0;text-wrap:pretty;}
 @media(max-width:640px){.dt-answer{margin-top:30px;}.dt-list li{padding-left:30px;font-size:15px;}}
 .dt-intro{font-family:'Fraunces',serif;font-weight:300;font-size:clamp(19px,2.2vw,22px);line-height:1.5;color:var(--ink);max-width:720px;margin:46px 0 0;}
-.dat-steps{padding:26px 0 4px;}
-.dat-steps .ds-k{display:block;font-size:11px;letter-spacing:2.5px;text-transform:uppercase;color:var(--clay-text,#9a5b37);font-weight:500;margin-bottom:12px;}
-.dat-steps .ds-row{display:flex;flex-wrap:wrap;gap:8px 10px;}
-.dat-steps .ds-row a{display:inline-block;padding:9px 16px;border:1px solid var(--line);border-radius:999px;font-size:13px;letter-spacing:.2px;color:var(--ink);white-space:nowrap;transition:border-color .3s,color .3s;}
-.dat-steps .ds-row a:hover{border-color:var(--clay-text,#9a5b37);color:var(--clay-text,#9a5b37);}
-@media(max-width:640px){.dt-intro{margin-top:34px;}.dat-steps .ds-row{flex-wrap:nowrap;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none;margin:0 -24px;padding:0 24px 4px;}.dat-steps .ds-row::-webkit-scrollbar{display:none;}}
+@media(max-width:640px){.dt-intro{margin-top:34px;}}
 .hgroup[id]{scroll-margin-top:96px;}
-.dat-steps+.hgroup{margin-top:44px;}
 .hgroup>h2.heye{font-family:'Be Vietnam Pro',sans-serif;font-size:12px;line-height:1.4;letter-spacing:1.8px;text-wrap:nowrap;margin-bottom:14px;}
 .hgroup>.heye .gnum{order:0;font-family:'Fraunces',serif;font-size:13px;letter-spacing:.5px;color:var(--stone-text,#726a5c);}
 .hgroup>.heye::before{display:none;}
@@ -610,6 +604,19 @@ var PM={get:function(k){try{return JSON.parse(localStorage.getItem('pm_'+k));}ca
 
     <p class="dt-intro">Nếu đang đánh giá Nam&nbsp;Ban như một thị trường để bỏ vốn, hãy bắt đầu từ dữ liệu và quy hoạch, sau đó tính giá vốn thực và cuối cùng mới đọc từng thương&nbsp;vụ&nbsp;cụ&nbsp;thể.</p>
 
+    <!-- HUB-TOC:START (sinh bởi tools/add-hub-toc.py, đừng sửa tay) -->
+    <div class="hub-toc" role="navigation" aria-label="Các phần trong trang">
+      <p class="hub-toc-k"><b>Đọc theo thứ tự</b><span>5 phần · 35 bài</span></p>
+      <div class="hub-toc-g" data-n="5">
+        <a href="#thesis" data-u="7 bài"><span class="ph"><img src="/images/hub/dau-tu-thesis.webp" width="400" height="500" alt="Khu đất chia nền có đường nhựa mới giữa vườn cà phê vùng Nam Ban" loading="lazy" decoding="async"></span><span class="n">01</span><span class="t">Thị trường &amp; dữ liệu</span><span class="c">7 bài</span></a>
+        <a href="#quy-hoach" data-u="8 bài"><span class="ph"><img src="/images/hub/dau-tu-quy-hoach.webp" width="400" height="500" alt="Bản đồ quy hoạch Nam Ban với các mảng màu phân khu" loading="lazy" decoding="async"></span><span class="n">02</span><span class="t">Quy hoạch &amp; không gian</span><span class="c">8 bài</span></a>
+        <a href="#ha-tang" data-u="7 bài"><span class="ph"><img src="/images/hub/dau-tu-ha-tang.webp" width="400" height="500" alt="Đường nhựa mới thảm có rãnh thoát nước ở trung tâm Nam Ban" loading="lazy" decoding="async"></span><span class="n">03</span><span class="t">Hạ tầng &amp; kết nối</span><span class="c">7 bài</span></a>
+        <a href="#gia-von" data-u="9 bài"><span class="ph"><img src="/images/hub/dau-tu-gia-von.webp" width="400" height="500" alt="Cành cà phê sai trái chín vàng ở Nam Ban" loading="lazy" decoding="async"></span><span class="n">04</span><span class="t">Giá vốn, pháp lý &amp; dòng tiền</span><span class="c">9 bài</span></a>
+        <a href="#thuong-vu" data-u="4 bài"><span class="ph"><img src="/images/hub/dau-tu-thuong-vu.webp" width="400" height="500" alt="Ô tô dừng bên đường đất trước một lô đất ở vùng Nam Ban" loading="lazy" decoding="async"></span><span class="n">05</span><span class="t">Đọc một thương vụ</span><span class="c">4 bài</span></a>
+      </div>
+    </div>
+    <!-- HUB-TOC:END -->
+
     <section class="dt-answer" aria-labelledby="dt-q">
       <h2 id="dt-q" class="dt-q">Đầu tư bất động sản ở Nam&nbsp;Ban là làm&nbsp;gì?</h2>
       <div class="quick-answer"><strong>Nếu hỏi nhanh.</strong> Là bỏ vốn vào một mảnh đất hay căn nhà ở Nam&nbsp;Ban rồi chờ nó tăng giá trị hoặc cho ra dòng tiền. Phần việc thật nằm ở năm chuyện làm trước khi xuống tiền: chọn loại tài sản, định giá, tính chi phí giữ, tính thời gian thủ tục, và biết trước ai sẽ mua&nbsp;lại.</div>
@@ -624,11 +631,6 @@ var PM={get:function(k){try{return JSON.parse(localStorage.getItem('pm_'+k));}ca
     </section>
 
 
-
-    <div class="dat-steps" role="navigation" aria-label="Đi tới từng phần">
-      <span class="ds-k">Đọc theo thứ tự</span>
-      <div class="ds-row"><a href="#thesis">Thị trường</a><a href="#quy-hoach">Quy hoạch</a><a href="#ha-tang">Hạ tầng</a><a href="#gia-von">Giá vốn &amp; dòng tiền</a><a href="#thuong-vu">Đọc một thương vụ</a></div>
-    </div>
 
     <section class="hgroup" id="thesis">
       <h2 class="heye"><span class="gnum">01</span>Thị trường &amp; dữ liệu</h2>
@@ -790,5 +792,6 @@ function panoramaShare(btn){
 document.addEventListener('keydown',function(e){if(e.key==='Escape'){var m=document.getElementById('mobileMenu');if(m&&m.classList.contains('open'))toggleMenu();}});
 </script>
 <script defer src="/panorama-utils.js"></script>
+<script defer src="/hub-toc.js"></script>
 </body>
 </html>
