@@ -60,6 +60,7 @@ def body_text(raw):
     end = raw.find('<div class="share-row')
     seg = raw[m.end():end if end > 0 else len(raw)]
     seg = re.sub(r'<figure.*?</figure>', ' ', seg, flags=re.S)
+    seg = re.sub(r'<nav class="pm-toc".*?</nav>', ' ', seg, flags=re.S)  # mục lục lặp lại tên H2
     seg = re.sub(r'<(script|style)[^>]*>.*?</\1>', ' ', seg, flags=re.S)
     # thẻ khối -> dấu chấm, để câu không dính nhau qua ranh thẻ
     seg = re.sub(r'</(p|h2|h3|li|div|blockquote|figcaption)>', ' . ', seg)

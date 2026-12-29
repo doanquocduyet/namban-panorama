@@ -442,14 +442,28 @@ var PM={get:function(k){try{return JSON.parse(localStorage.getItem('pm_'+k));}ca
 </div>
 
 <div class="art-body">
-
+<nav class="pm-toc" aria-label="Trong bài này">
+  <div class="pm-toc-h"><span class="pm-toc-k">Trong bài này</span><span class="pm-toc-c">9 mục · 12 phút đọc</span></div>
+  <ol>
+  <li><a href="#hai-giong-hai-mua"><span class="tn">01</span><span class="tt">Hai giống, hai mùa</span><span class="tm">1&nbsp;phút</span></a></li>
+  <li><a href="#mua-nay-nam-ban-con-bo-khong"><span class="tn">02</span><span class="tt">Mùa này Nam&nbsp;Ban còn bơ&nbsp;không?</span><span class="tm">1&nbsp;phút</span></a></li>
+  <li><a href="#bo-o-day-moc-trong-vuon-ca-phe"><span class="tn">03</span><span class="tt">Bơ ở đây mọc trong vườn cà phê</span><span class="tm">1&nbsp;phút</span></a></li>
+  <li><a href="#mua-bo-nam-ban-o-dau"><span class="tn">04</span><span class="tt">Mua bơ Nam Ban ở đâu</span><span class="tm">1&nbsp;phút</span></a></li>
+  <li><a href="#ban-bo-cho-ai-neu-ban-co-vuon"><span class="tn">05</span><span class="tt">Bán bơ cho ai — nếu bạn có vườn</span><span class="tm">1&nbsp;phút</span></a></li>
+  <li><a href="#ba-thang-gia-vi-sao-bo-o-day-re-ma-ngoai-pho-lai-dat"><span class="tn">06</span><span class="tt">Ba thang giá — vì sao bơ ở đây rẻ mà ngoài phố lại đắt</span><span class="tm">1&nbsp;phút</span></a></li>
+  <li><a href="#mot-chuyen-nguoi-di-xem-dat-hay-hoi-vao-mua-bo"><span class="tn">07</span><span class="tt">Một chuyện người đi xem đất hay hỏi vào mùa bơ</span><span class="tm">1&nbsp;phút</span></a></li>
+  <li><a href="#mua-bo-nhin-tu-trong-vung"><span class="tn">08</span><span class="tt">Mùa bơ, nhìn từ trong vùng</span><span class="tm">1&nbsp;phút</span></a></li>
+  <li><a href="#cau-hoi-thuong-gap"><span class="tn">Hỏi</span><span class="tt">Câu hỏi thường gặp</span><span class="tm">4&nbsp;phút</span></a></li>
+  </ol>
+  <button type="button" class="pm-toc-more" hidden>Xem đủ 9 mục</button>
+</nav>
 <div class="tldr"><span class="tldr-label">Trả lời nhanh</span><p>Mùa bơ Nam Ban: hai giống, hai mùa, cách nhau ba tháng. Bơ 034 có trái từ tháng 4 đến tháng 6, rộ nhất cuối tháng 5 đầu tháng&nbsp;6. Bơ Booth chín muộn hơn — tháng 8 đến tháng 12. Cộng lại, vùng này có bơ từ khoảng tháng 4 tới tháng 12. Nhưng "có bơ" và "vào mùa" là hai chuyện khác nhau. Ai muốn thấy mùa bơ đúng nghĩa — sọt chất ven đường, vườn đỏ người hái — thì đi cuối tháng 5 đầu tháng 6.</p></div>
 <p>Câu hỏi này nghe đơn giản, nhưng tra trên mạng thì mỗi nơi một đáp án. Có trang ghi tháng 3 tới tháng 9. Có trang ghi tháng 4 tới tháng 8. Có trang ghi tháng 9 tới tháng 11.</p>
 <p>Không trang nào sai hẳn. Chúng chỉ đang nói về những giống khác nhau, ở những vùng khác nhau, rồi gộp chung lại thành một câu.</p>
 <p>Nam Ban là một xã vùng ven Đà Lạt, cách thành phố chừng bốn mươi lăm phút xe qua đèo Tà Nung. Đây là vùng trồng bơ thật, không phải vùng bán bơ.</p>
 <p>Nên chúng tôi tách ra.</p>
 
-<h2>Hai giống, hai mùa</h2>
+<h2 id="hai-giong-hai-mua">Hai giống, hai mùa</h2>
 <p>Ở Nam Ban và cả vùng Lâm Hà, bơ chủ yếu là hai giống.</p>
 <p><strong>Bơ 034</strong> — giống nội địa, gốc Lâm Đồng. Tên đặt theo mã số cây mẹ trong một cuộc thi tuyển chọn giống bơ ngon của tỉnh. Quả thuôn dài, có trái tới hơn hai gang tay, nặng ngót một ký. Cơm vàng dẻo, hạt nhỏ xíu, gần như không xơ. Đây là giống làm nên tên tuổi bơ vùng này.</p>
 <p>Có trái từ <strong>tháng 4 đến tháng 6</strong>, rộ nhất cuối tháng 5 đầu tháng&nbsp;6.</p>
@@ -460,7 +474,7 @@ var PM={get:function(k){try{return JSON.parse(localStorage.getItem('pm_'+k));}ca
 <p>Nên nếu bạn tới Nam Ban vào tháng 9, tháng 10, và thấy người ta vẫn đang hái bơ — không phải bạn nhớ nhầm mùa. Đó là Booth.</p>
 
 <figure style="margin:38px auto;max-width:460px;"><img fetchpriority="high" src="/images/mua-bo-thu-hoach.jpg" width="900" height="1200" decoding="async" alt="Bơ Nam Ban thu hoạch mùa vụ, xếp đầy sọt nhựa và bao tải" style="width:100%;height:auto;display:block;border-radius:2px;"><figcaption style="font-family:'Fraunces',serif;font-style:italic;font-weight:300;font-size:13px;color:#6e6759;text-align:center;margin-top:11px;letter-spacing:.2px;line-height:1.5;">Mùa bơ: bơ hái về xếp sọt ngay bên vườn — giống bơ sáp và bơ nước, thu rộ giữa năm.</figcaption></figure>
-<h2>Mùa này Nam&nbsp;Ban còn bơ&nbsp;không?</h2>
+<h2 id="mua-nay-nam-ban-con-bo-khong">Mùa này Nam&nbsp;Ban còn bơ&nbsp;không?</h2>
 <p>Xem hôm nay là tháng mấy rồi dò bảng&nbsp;là&nbsp;ra.</p>
 <div style="overflow-x:auto;margin:26px 0;">
 <table style="width:100%;border-collapse:collapse;font-size:15px;line-height:1.5;">
@@ -475,14 +489,14 @@ var PM={get:function(k){try{return JSON.parse(localStorage.getItem('pm_'+k));}ca
 </div>
 <p>Lúc cập nhật bảng này là cuối tháng 12/2026, tức đoạn cuối của vụ Booth. Để có một mốc giá: bảng của Sở Công Thương Đắk&nbsp;Lắk ngày 25/12/2026 ghi bơ Booth bán lẻ 25.000–45.000 đồng một ký. Đó là giá bên Đắk&nbsp;Lắk, không phải giá tại vườn Nam&nbsp;Ban.</p>
 
-<h2>Bơ ở đây mọc trong vườn cà phê</h2>
+<h2 id="bo-o-day-moc-trong-vuon-ca-phe">Bơ ở đây mọc trong vườn cà phê</h2>
 <p>Bơ ở Nam Ban hiếm khi mọc thành đồn điền thẳng tắp.</p>
 <p>Nó đứng xen trong vườn cà phê — một tầng tán cao hơn, che nắng cho cà phê bên dưới, tới hè thì cho trái. Nhà nào cũng có vài chục gốc. Đây là cách canh tác của cả vùng: bơ là cây xen, cà phê là cây chính.</p>
 <p>Có vườn chuyên bơ, không xen cà phê — khu Buôn Chuối có nhiều vườn kiểu đó. Nhưng phần lớn vẫn nhỏ, ba sào tới hai héc-ta, của các hộ gia đình, rải quanh Đông Anh, Chi Lăng, Ba Đình và vùng Đông Thanh. Không có trang trại lớn. Vườn ở đây là vườn nhà.</p>
 <p>Điều đó giải thích một chuyện bạn sẽ thấy nếu tới vào mùa: bơ không bán trong cửa hàng. Nó bán ven đường, chất từng sọt, ngay trước cổng vườn.</p>
 <p>Một chuyện nữa, ít khi được nói ra khi rao bán đất: cây bơ trồng mới phải năm năm trở lên mới cho thu mạnh. Trước đó có trái nhưng ít, chưa đủ tính vào thu nhập. Đây là chỗ người mua đất có sẵn vườn bơ nên hỏi trước — cây bao nhiêu&nbsp;tuổi.</p>
 
-<h2>Mua bơ Nam Ban ở đâu</h2>
+<h2 id="mua-bo-nam-ban-o-dau">Mua bơ Nam Ban ở đâu</h2>
 <p>Ba cách, tùy bạn đang ở đâu và cần bao nhiêu.</p>
 <p><strong>Mua tại vườn.</strong> Đi dọc đường trong vùng vào mùa, bơ bày ngay trước cổng. Đây là cách rẻ nhất và tươi nhất — trái vừa hái buổi sáng. Nhược điểm: phải tới tận nơi, và phải đúng mùa.</p>
 <p><strong>Mua ở <a href="/cho-nam-ban">chợ Nam Ban</a>.</strong> Vào mùa thì lúc nào cũng có. Giá nhỉnh hơn tại vườn một chút, đổi lại là có nhiều loại để chọn.</p>
@@ -490,7 +504,7 @@ var PM={get:function(k){try{return JSON.parse(localStorage.getItem('pm_'+k));}ca
 <p>Một lưu ý nhỏ: bơ chín cây khác bơ ủ. Trái hái đúng độ già, để tự chín, cơm dẻo và thơm hơn hẳn. Trong vùng thì gần như bơ nào cũng là bơ chín cây — vì nó không phải đi xa.</p>
 
 <figure style="margin:38px auto;max-width:460px;"><img src="/images/bo-dong-lanh-tui.jpg" width="900" height="1200" loading="lazy" decoding="async" alt="Bơ Nam Ban tách múi, hút chân không đóng túi cấp đông" style="width:100%;height:auto;display:block;border-radius:2px;"><figcaption style="font-family:'Fraunces',serif;font-style:italic;font-weight:300;font-size:13px;color:#6e6759;text-align:center;margin-top:11px;letter-spacing:.2px;line-height:1.5;">Bơ tách múi, hút chân không, cấp đông — cách một số nhà vườn giữ giá khi bơ tươi rớt lúc rộ mùa.</figcaption></figure>
-<h2>Bán bơ cho ai — nếu bạn có vườn</h2>
+<h2 id="ban-bo-cho-ai-neu-ban-co-vuon">Bán bơ cho ai — nếu bạn có vườn</h2>
 <p>Câu này dành cho người đã có đất ở đây.</p>
 <p>Ở Nam Ban, chủ vườn không tự mang bơ đi bán lẻ. Cách phổ biến là <strong>chở tới vựa cân</strong>. Vựa thu, phân loại, rồi đưa đi tiếp.</p>
 <p>Cũng có thương lái vào tận vườn cắt, nhưng ít hơn. Phần lớn là dân chở ra.</p>
@@ -498,7 +512,7 @@ var PM={get:function(k){try{return JSON.parse(localStorage.getItem('pm_'+k));}ca
 <p>Trong vùng có những đơn vị làm cấp đông với quy mô đáng kể — kho lạnh, nhà sơ chế, liên kết với hàng chục hộ trồng. Đây là chuyện mới mấy năm gần đây, và nó đang thay đổi cách bơ vùng này ra khỏi vườn.</p>
 <p>Nhưng phần lớn bơ Nam Ban vẫn đi con đường cũ: hái, chở ra vựa, cân, xong.</p>
 
-<h2>Ba thang giá — vì sao bơ ở đây rẻ mà ngoài phố lại đắt</h2>
+<h2 id="ba-thang-gia-vi-sao-bo-o-day-re-ma-ngoai-pho-lai-dat">Ba thang giá — vì sao bơ ở đây rẻ mà ngoài phố lại đắt</h2>
 <p>Người từ thành phố lên, đi ngang một sọt bơ ven đường ở Nam Ban, nghe giá xong thường ngờ mình nghe nhầm.</p>
 <p>Không nhầm đâu. Bơ có ít nhất ba thang giá, và chúng cách nhau khá xa.</p>
 <div style="overflow-x:auto;margin:26px 0;">
@@ -521,7 +535,7 @@ var PM={get:function(k){try{return JSON.parse(localStorage.getItem('pm_'+k));}ca
 <p>Cùng một cây. Cùng một vườn. Khác nhau ở năm.</p>
 <p>Chuyện được mùa mất giá này, và điều nó nói với người tính mua đất trồng cây, chúng tôi viết riêng ở bài <a href="/vuon-bo-loi-bao-nhieu">Một sào bơ cho bao nhiêu tiền</a>.</p>
 
-<h2>Một chuyện người đi xem đất hay hỏi vào mùa bơ</h2>
+<h2 id="mot-chuyen-nguoi-di-xem-dat-hay-hoi-vao-mua-bo">Một chuyện người đi xem đất hay hỏi vào mùa bơ</h2>
 <p>Mùa bơ là lúc Nam Ban đông khách lạ nhất trong năm. Người lên chơi, người lên xem đất, người lên vì bạn bè kể.</p>
 <p>Và câu hỏi hay được đặt ra giữa một vườn bơ đầy trái là: <strong>mảnh đất này, với hai trăm gốc bơ đang cho thu — đáng bao nhiêu?</strong></p>
 <p>Câu trả lời ngắn: đất tính theo đất. Vườn bơ là phần cộng thêm.</p>
@@ -529,13 +543,13 @@ var PM={get:function(k){try{return JSON.parse(localStorage.getItem('pm_'+k));}ca
 <p>Cùng một vườn bơ. Mấy người mua, mấy con số.</p>
 <p>Chúng tôi viết riêng chuyện này ở bài <a href="/mua-dat-co-vuon-bo">Mua đất có sẵn vườn bơ: cây bơ tính thế nào</a> — vườn bơ cộng thêm bao nhiêu, một cây bơ đáng bao nhiêu, và mười câu nên hỏi trước khi xuống tiền.</p>
 
-<h2>Mùa bơ, nhìn từ trong vùng</h2>
+<h2 id="mua-bo-nhin-tu-trong-vung">Mùa bơ, nhìn từ trong vùng</h2>
 <p>Gạt phần kinh tế sang một bên, mùa bơ ở Nam Ban vẫn là một trong những khoảng dễ chịu nhất của năm.</p>
 <p>Mưa chiều làm không khí sạch và mát. Bơ rẻ đến mức ăn thoải mái — dầm đường, xay sinh tố, hay chỉ bổ đôi ăn với chút muối. Nhà nào có vườn thì chia cho hàng xóm. Phần già không kịp hái thì để cây tự trả về đất.</p>
 <p>Người ở đây không xem đó là chuyện phải xót. Bơ rẻ thì ăn nhiều. Đó là cách một vùng đất sống bằng cây trái đối xử với một mùa hậu hĩnh.</p>
 <p>Và nếu bạn đang tìm một lý do để lên Nam Ban vào cuối tháng 5 — thì đó là một lý do đủ tốt.</p>
 <p>Nhiều người lên đây lần đầu vì một mùa bơ. Rồi quay lại vì một chuyện khác.</p>
-<h2 class="faq-h">Câu hỏi thường gặp</h2>
+<h2 id="cau-hoi-thuong-gap" class="faq-h">Câu hỏi thường gặp</h2>
 <h3>Mùa bơ Nam Ban tháng mấy?</h3>
 <p>Bơ 034 có trái từ tháng 4 đến tháng 6, rộ nhất cuối tháng 5 đầu tháng&nbsp;6. Bơ Booth chín muộn hơn, từ tháng 8 đến tháng 12. Cộng lại, vùng này có bơ từ khoảng tháng 4 tới tháng 12 — nhưng mùa rộ đúng nghĩa vẫn là cuối tháng 5 đầu tháng 6.</p>
 <h3>Mùa bơ 034 tháng mấy?</h3>

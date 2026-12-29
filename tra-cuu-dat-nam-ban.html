@@ -384,14 +384,25 @@ var PM={get:function(k){try{return JSON.parse(localStorage.getItem('pm_'+k));}ca
 </div>
 
 <div class="art-body">
-
+<nav class="pm-toc" aria-label="Trong bài này">
+  <div class="pm-toc-h"><span class="pm-toc-k">Trong bài này</span><span class="pm-toc-c">6 mục · 7 phút đọc</span></div>
+  <ol>
+  <li><a href="#tra-cuu-thong-tin-thua-dat-nam-ban-o-dau"><span class="tn">01</span><span class="tt">Tra cứu thông tin thửa đất Nam Ban ở đâu?</span><span class="tm">1&nbsp;phút</span></a></li>
+  <li><a href="#tra-cuu-dat-nam-ban-online-duoc-toi-dau"><span class="tn">02</span><span class="tt">Tra cứu đất Nam Ban online được tới đâu?</span><span class="tm">1&nbsp;phút</span></a></li>
+  <li><a href="#so-do-nam-ban-co-tra-duoc-tren-vneid-khong"><span class="tn">03</span><span class="tt">Sổ đỏ Nam Ban có tra được trên VNeID không?</span><span class="tm">1&nbsp;phút</span></a></li>
+  <li><a href="#tra-cuu-quy-hoach-va-thong-tin-phap-ly-cua-thua-dat-khac-nha"><span class="tn">04</span><span class="tt">Tra cứu quy hoạch và thông tin pháp lý của thửa đất khác nhau thế nào?</span><span class="tm">1&nbsp;phút</span></a></li>
+  <li><a href="#tra-cuu-online-roi-co-can-kiem-tra-nua-khong"><span class="tn">05</span><span class="tt">Tra cứu online rồi có cần kiểm tra nữa không?</span><span class="tm">1&nbsp;phút</span></a></li>
+  <li><a href="#cau-hoi-thuong-gap"><span class="tn">Hỏi</span><span class="tt">Câu hỏi thường gặp</span><span class="tm">2&nbsp;phút</span></a></li>
+  </ol>
+  <button type="button" class="pm-toc-more" hidden>Xem đủ 6 mục</button>
+</nav>
 <div class="quick-answer"><strong>Nếu hỏi nhanh:</strong> Tra cứu thông tin một thửa đất Nam Ban giờ có mấy đường: cổng dữ liệu đất đai của tỉnh, ứng dụng VNeID (cho chính chủ), và hỏi trực tiếp cơ quan quản lý đất đai. <strong>Nhưng chưa phải thửa nào cũng tra ra online</strong> — cơ sở dữ liệu đất đai đã được xây dựng, còn việc chuẩn hóa và đồng bộ thì vẫn đang tiếp tục, nên có thửa đã đầy đủ, có thửa chưa. Và điều quan trọng nhất: cái tra online chỉ để tham khảo. Muốn chắc trước khi xuống tiền thì vẫn phải xem sổ gốc và ra tận thửa.</div>
 
 <p>Đi coi đất với khách, kiểu gì cũng có người vừa đứng ở lô vừa rút điện thoại ra: &ldquo;thửa này tra được thông tin gì không anh?&rdquo;. Ngày trước câu đó phải cầm giấy đi hỏi mới ra. Bây giờ một phần tra được ngay tại chỗ — nhưng chỉ một phần, và cần hiểu đúng nó tra được cái gì.</p>
 
 <figure style="margin:38px 0;"><img src="/images/flycam-lo-dat-nha-dang-xay-nam-ban.webp" width="1566" height="1044" loading="lazy" decoding="async" alt="Ảnh chụp từ trên cao các lô đất đã chia ranh ở Nam Ban, vài căn nhà đang xây giữa vườn cà phê" style="width:100%;height:auto;display:block;border-radius:2px;"><figcaption style="font-family:'Fraunces',serif;font-style:italic;font-weight:300;font-size:13px;color:#6e6759;text-align:center;margin-top:11px;letter-spacing:.2px;line-height:1.5;">Các lô đã chia ranh, nhà đang lên giữa vườn. Mỗi ô trên mặt đất là một thửa nên tra trước khi&nbsp;xuống&nbsp;tiền.</figcaption></figure>
 
-<h2>Tra cứu thông tin thửa đất Nam Ban ở đâu?</h2>
+<h2 id="tra-cuu-thong-tin-thua-dat-nam-ban-o-dau">Tra cứu thông tin thửa đất Nam Ban ở đâu?</h2>
 
 <p>Có ba đường chính, mỗi đường cho biết một kiểu thông tin khác nhau — và không đường nào một mình trả lời hết.</p>
 
@@ -399,7 +410,7 @@ var PM={get:function(k){try{return JSON.parse(localStorage.getItem('pm_'+k));}ca
 
 <p>Ba đường này bổ nhau, không thay nhau. Cái tra nhanh trên mạng để nắm sơ; cái cần chắc thì vẫn phải tới nơi.</p>
 
-<h2>Tra cứu đất Nam Ban online được tới đâu?</h2>
+<h2 id="tra-cuu-dat-nam-ban-online-duoc-toi-dau">Tra cứu đất Nam Ban online được tới đâu?</h2>
 
 <p>Được một phần, và tùy từng thửa — đây là chỗ cần hiểu cho đúng.</p>
 
@@ -407,7 +418,7 @@ var PM={get:function(k){try{return JSON.parse(localStorage.getItem('pm_'+k));}ca
 
 <p>Vậy nên nếu tra online mà chưa thấy thửa mình cần, chưa nên kết luận ngay là đất có vấn đề. Có thể dữ liệu của thửa đó chưa được cập nhật hoặc chưa đồng bộ đầy đủ. Ngược lại, tra thấy rồi cũng chưa có nghĩa là đã kiểm xong một thửa đất. Đây là câu chuyện đang thay đổi dần, hôm nay khác hôm&nbsp;qua. Việc số hóa ở vùng này đang đi tới đâu tôi kể riêng ở <a href="/so-hoa-nam-ban">số hóa Nam&nbsp;Ban</a>.</p>
 
-<h2>Sổ đỏ Nam Ban có tra được trên VNeID không?</h2>
+<h2 id="so-do-nam-ban-co-tra-duoc-tren-vneid-khong">Sổ đỏ Nam Ban có tra được trên VNeID không?</h2>
 
 <p>Cái này giờ nhiều người hỏi, vì ai cũng nghe &ldquo;sổ đỏ lên VNeID rồi&rdquo;. Đúng là có, nhưng có điều kiện: thông tin giấy chứng nhận của bạn phải đã được chuẩn hóa, xác thực và đồng bộ lên hệ thống.</p>
 
@@ -415,13 +426,13 @@ var PM={get:function(k){try{return JSON.parse(localStorage.getItem('pm_'+k));}ca
 
 <p>Và nhớ: VNeID là để <strong>chính chủ</strong> xem thông tin của mình. Nó không phải chỗ để mở sổ của một thửa người khác đang rao bán. Muốn kiểm một thửa mình định mua thì đó là chuyện khác.</p>
 
-<h2>Tra cứu quy hoạch và thông tin pháp lý của thửa đất khác nhau thế nào?</h2>
+<h2 id="tra-cuu-quy-hoach-va-thong-tin-phap-ly-cua-thua-dat-khac-nha">Tra cứu quy hoạch và thông tin pháp lý của thửa đất khác nhau thế nào?</h2>
 
 <p>Khác hẳn, và tra ở hai chỗ khác nhau.</p>
 
 <p>Thông tin quy hoạch — thửa nằm trong khu chức năng gì, có dính đường mở không — thường xem ở phần bản đồ quy hoạch. Còn thông tin pháp lý — ai đứng tên, có đang thế chấp, có bị ngăn chặn không — thì phần lớn <strong>không</strong> hiện trên mấy trang quy hoạch, mà phải hỏi cơ quan quản lý đất đai. Hai lớp này khác nhau, nên tra quy hoạch xong chưa có nghĩa là đã biết hết pháp lý của thửa đất. Chuyện bản đồ quy hoạch Nam Ban tôi để riêng ở <a href="/ban-do-quy-hoach-nam-ban">bản đồ quy hoạch Nam Ban</a>.</p>
 
-<h2>Tra cứu online rồi có cần kiểm tra nữa không?</h2>
+<h2 id="tra-cuu-online-roi-co-can-kiem-tra-nua-khong">Tra cứu online rồi có cần kiểm tra nữa không?</h2>
 
 <p>Có. Đây là chỗ tôi muốn nói kỹ nhất.</p>
 
@@ -429,7 +440,7 @@ var PM={get:function(k){try{return JSON.parse(localStorage.getItem('pm_'+k));}ca
 
 <p>Nói gọn: tra online giúp mình biết đường trước. Còn xuống tiền là chuyện của hồ sơ, thực địa và những thứ phải kiểm chứng trực tiếp. Mấy thứ cần kiểm tận nơi trước khi xuống tiền tôi liệt kê ở <a href="/truoc-khi-xuong-tien">trước khi xuống tiền</a>.</p>
 
-<h2 class="faq-h">Câu hỏi thường gặp</h2>
+<h2 id="cau-hoi-thuong-gap" class="faq-h">Câu hỏi thường gặp</h2>
 
 <h3>Tra cứu thông tin thửa đất Nam Ban ở đâu?</h3>
 <p>Có ba đường chính: cổng dữ liệu đất đai của tỉnh (tùy nơi tra theo số thửa, tờ bản đồ), ứng dụng VNeID cho chính chủ xem sổ của mình, và hỏi trực tiếp cơ quan quản lý đất đai. Ba đường cho các loại thông tin khác nhau.</p>

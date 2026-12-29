@@ -323,14 +323,25 @@ var PM={get:function(k){try{return JSON.parse(localStorage.getItem('pm_'+k));}ca
 </div>
 
 <div class="art-body">
-
+<nav class="pm-toc" aria-label="Trong bài này">
+  <div class="pm-toc-h"><span class="pm-toc-k">Trong bài này</span><span class="pm-toc-c">6 mục · 6 phút đọc</span></div>
+  <ol>
+  <li><a href="#nam-ban-co-tram-sac-vinfast-khong"><span class="tn">01</span><span class="tt">Nam Ban có trạm sạc VinFast không?</span><span class="tm">1&nbsp;phút</span></a></li>
+  <li><a href="#tram-sac-vinfast-o-nam-ban-nam-o-dau"><span class="tn">02</span><span class="tt">Trạm sạc VinFast ở Nam Ban nằm ở đâu?</span><span class="tm">1&nbsp;phút</span></a></li>
+  <li><a href="#vi-sao-nhieu-tram-la-cua-nguoi-dan-tu-lap"><span class="tn">03</span><span class="tt">Vì sao nhiều trạm là của người dân tự lắp?</span><span class="tm">1&nbsp;phút</span></a></li>
+  <li><a href="#nhieu-tram-sac-noi-gi-ve-nam-ban"><span class="tn">04</span><span class="tt">Nhiều trạm sạc nói gì về Nam Ban?</span><span class="tm">1&nbsp;phút</span></a></li>
+  <li><a href="#nam-ban-dang-thay-doi-theo-kieu-nao"><span class="tn">05</span><span class="tt">Nam Ban đang thay đổi theo kiểu nào?</span><span class="tm">1&nbsp;phút</span></a></li>
+  <li><a href="#cau-hoi-thuong-gap"><span class="tn">Hỏi</span><span class="tt">Câu hỏi thường gặp</span><span class="tm">1&nbsp;phút</span></a></li>
+  </ol>
+  <button type="button" class="pm-toc-more" hidden>Xem đủ 6 mục</button>
+</nav>
 <div class="quick-answer"><strong>Nếu hỏi nhanh:</strong> Nam Ban hiện có khá nhiều điểm sạc VinFast, từ trạm nhỏ tới điểm công suất lớn, mở 24/7, rải khắp các thôn. Số lượng đổi theo thời gian vì trạm mới liên tục được thêm. Điều đáng để ý: nhìn danh sách, khá nhiều điểm mang tên cá nhân hoặc cơ sở tư nhân — người ở đây tự bỏ tiền làm trạm. Mở app EVCS hay VinFast, gõ Nam Ban là ra một loạt.</div>
 
 <p>Vài năm trước, nói tới xe điện ở Nam Ban chắc nhiều người cười — vùng đồi, đường đất, xăng còn phải tính chỗ đổ.</p>
 
 <p>Giờ thì khác. Chạy một vòng, thỉnh thoảng lại thấy một trụ sạc dựng bên đường. Mở app tra thử, mới giật mình: quanh đây trạm sạc không còn hiếm.</p>
 
-<h2>Nam Ban có trạm sạc VinFast không?</h2>
+<h2 id="nam-ban-co-tram-sac-vinfast-khong">Nam Ban có trạm sạc VinFast không?</h2>
 
 <p>Có, và nhiều hơn người ta tưởng.</p>
 
@@ -340,7 +351,7 @@ var PM={get:function(k){try{return JSON.parse(localStorage.getItem('pm_'+k));}ca
 
 <figure style="margin:38px 0;"><img fetchpriority="high" src="/images/tram-sac-vinfast-nam-ban-chieu-mua.webp" width="1600" height="1200" decoding="async" alt="Trạm sạc VinFast nhiều trụ ở Nam Ban lúc chiều mưa, sân bê tông còn đọng nước, đồi phía sau" style="width:100%;height:auto;display:block;border-radius:2px;"><figcaption style="font-family:'Fraunces',serif;font-style:italic;font-weight:300;font-size:13px;color:#6e6759;text-align:center;margin-top:11px;letter-spacing:.2px;line-height:1.5;">Một trạm nhiều trụ ở Nam Ban, chiều mưa cuối tháng&nbsp;8. Quy mô này khác hẳn một trụ đơn dựng trước quán.</figcaption></figure>
 
-<h2>Trạm sạc VinFast ở Nam Ban nằm ở đâu?</h2>
+<h2 id="tram-sac-vinfast-o-nam-ban-nam-o-dau">Trạm sạc VinFast ở Nam Ban nằm ở đâu?</h2>
 
 <p>Rải khá đều, và dễ nhận ra nếu đi theo landmark quen.</p>
 
@@ -348,7 +359,7 @@ var PM={get:function(k){try{return JSON.parse(localStorage.getItem('pm_'+k));}ca
 
 <p>Muốn tra chính xác chỗ nào còn cổng trống thì mở app EVCS hoặc app VinFast, gõ Nam Ban là hiện hết, kèm khoảng cách và tình trạng từng trụ.</p>
 
-<h2>Vì sao nhiều trạm là của người dân tự lắp?</h2>
+<h2 id="vi-sao-nhieu-tram-la-cua-nguoi-dan-tu-lap">Vì sao nhiều trạm là của người dân tự lắp?</h2>
 
 <p>Đây mới là chỗ đáng nghĩ.</p>
 
@@ -358,7 +369,7 @@ var PM={get:function(k){try{return JSON.parse(localStorage.getItem('pm_'+k));}ca
 
 <figure style="margin:34px 0;"><img src="/images/tram-sac-vinfast-quan-an-nam-ban.webp" width="1500" height="1142" loading="lazy" decoding="async" alt="Trụ sạc VinFast đặt trước một quán ăn ở Nam Ban" style="width:100%;height:auto;display:block;border-radius:2px;"><figcaption style="font-family:'Fraunces',serif;font-style:italic;font-weight:300;font-size:13px;color:#6e6759;text-align:center;margin-top:11px;letter-spacing:.2px;line-height:1.5;">Một trụ sạc VinFast đặt ngay trước quán ăn ở Nam Ban — phần nhiều điểm sạc quanh đây là của cơ sở tư nhân tự lắp.</figcaption></figure>
 
-<h2>Nhiều trạm sạc nói gì về Nam Ban?</h2>
+<h2 id="nhieu-tram-sac-noi-gi-ve-nam-ban">Nhiều trạm sạc nói gì về Nam Ban?</h2>
 
 <p>Một chuyện nhỏ mà thật: vùng này đang sống, đang có người ở, có xe chạy, có tiêu dùng.</p>
 
@@ -366,7 +377,7 @@ var PM={get:function(k){try{return JSON.parse(localStorage.getItem('pm_'+k));}ca
 
 <figure style="margin:38px 0;"><img src="/images/tram-sac-nam-ban-dang-lap-tru.webp" width="1500" height="844" loading="lazy" decoding="async" alt="Một trạm sạc xe điện ở Nam Ban đang lắp: hàng trụ sạc đã dựng dọc sân bê tông, tủ điện còn bọc nylon, vạch kẻ ô đỗ mới sơn" style="width:100%;height:auto;display:block;border-radius:2px;"><figcaption style="font-family:'Fraunces',serif;font-style:italic;font-weight:300;font-size:13px;color:#6e6759;text-align:center;margin-top:11px;letter-spacing:.2px;line-height:1.5;">Một trạm đang lắp: trụ đã dựng thành hàng, tủ điện còn nguyên bọc, vạch ô đỗ mới&nbsp;sơn. Người ta không dựng chừng này trụ cho một vùng không có ai đi&nbsp;qua.</figcaption></figure>
 
-<h2>Nam Ban đang thay đổi theo kiểu nào?</h2>
+<h2 id="nam-ban-dang-thay-doi-theo-kieu-nao">Nam Ban đang thay đổi theo kiểu nào?</h2>
 
 <p>Không ồn ào. Cứ lặng lẽ thêm vào.</p>
 
@@ -378,7 +389,7 @@ var PM={get:function(k){try{return JSON.parse(localStorage.getItem('pm_'+k));}ca
 
 <p>Không phải để nói mấy cái đó làm đất tăng giá — đọc vậy là vội. Chỉ là khi nhìn một vùng đất, mấy dấu vết đời thường này đáng để ý: nơi này có đang sống hay không.</p>
 
-<h2 class="faq-h">Câu hỏi thường gặp</h2>
+<h2 id="cau-hoi-thuong-gap" class="faq-h">Câu hỏi thường gặp</h2>
 
 <h3>Nam Ban có trạm sạc VinFast không?</h3>
 <p>Có. Quanh Nam Ban hiện có khá nhiều điểm sạc VinFast công cộng, mở 24/7, từ trạm nhỏ 7–11kW tới trạm lớn 60–120kW, rải khắp các thôn.</p>

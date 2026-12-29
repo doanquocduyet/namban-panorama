@@ -183,6 +183,7 @@ Lâm Đồng. **KHÔNG phải web bán hàng.**
 - Slug mới → `grep '"/<slug>"' vercel.json`, sau deploy `curl -sI` phải 200. `dateModified` chỉ đổi khi sửa thân bài/dữ liệu/schema/link (thêm ảnh không tính).
 - Ô tìm kiếm chỉ trang chủ + icon nav; hỏi–đáp chạy client-side (`docs/claude/tim-kiem-hoi-dap.md`). Lớp chặn copy giữ nguyên (`?copy=1` cho Chú).
 - CSS trùng giữa các trang: để yên. `nav.css`: giữ (hệ nav A cần).
+- **Mục lục "Trong bài này"** (mọi bài ≥ 4 mục, dưới tiêu đề, sau "Nghe bài") do `site-sync.yml` tự viết lại sau mỗi push (`tools/add-toc.py --all`) — đừng sửa tay khối `<nav class="pm-toc">`. Chi tiết `docs/claude/ky-thuat-chi-tiet.md`.
 
 ## 4. DEPLOY — bản lõi (đầy đủ: `docs/claude/deploy-gsc.md`)
 - Push `main` → Vercel tự deploy; **100 lượt/ngày** → gom sửa vào ít commit; nhánh `claude/*` không deploy. Chưa thấy `success` ở

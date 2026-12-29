@@ -389,14 +389,27 @@ var PM={get:function(k){try{return JSON.parse(localStorage.getItem('pm_'+k));}ca
 </div>
 
 <div class="art-body">
-
+<nav class="pm-toc" aria-label="Trong bài này">
+  <div class="pm-toc-h"><span class="pm-toc-k">Trong bài này</span><span class="pm-toc-c">8 mục · 10 phút đọc</span></div>
+  <ol>
+  <li><a href="#dat-vuon-xay-duoc-bao-nhieu-met"><span class="tn">01</span><span class="tt">Đất vườn xây được bao nhiêu mét?</span><span class="tm">1&nbsp;phút</span></a></li>
+  <li><a href="#dat-1-ha-xay-duoc-bao-nhieu"><span class="tn">02</span><span class="tt">Đất 1 ha xây được bao nhiêu?</span><span class="tm">1&nbsp;phút</span></a></li>
+  <li><a href="#can-dieu-kien-gi-moi-duoc-xay"><span class="tn">03</span><span class="tt">Cần điều kiện gì mới được xây?</span><span class="tm">1&nbsp;phút</span></a></li>
+  <li><a href="#co-duoc-xay-nha-o-tren-dat-nong-nghiep-khong"><span class="tn">04</span><span class="tt">Có được xây nhà ở trên đất nông nghiệp không?</span><span class="tm">1&nbsp;phút</span></a></li>
+  <li><a href="#dat-trong-ca-phe-bo-co-duoc-lam-cong-trinh-khong"><span class="tn">05</span><span class="tt">Đất trồng cà phê, bơ có được làm công trình không?</span><span class="tm">1&nbsp;phút</span></a></li>
+  <li><a href="#mua-dat-vuon-lam-cho-cuoi-tuan-thi-tinh-sao"><span class="tn">06</span><span class="tt">Mua đất vườn làm chỗ cuối tuần thì tính sao?</span><span class="tm">1&nbsp;phút</span></a></li>
+  <li><a href="#mieng-dat-minh-dang-xem-phu-hop-de-lam-gi"><span class="tn">07</span><span class="tt">Miếng đất mình đang xem phù hợp để làm gì?</span><span class="tm">1&nbsp;phút</span></a></li>
+  <li><a href="#cau-hoi-thuong-gap"><span class="tn">Hỏi</span><span class="tt">Câu hỏi thường gặp</span><span class="tm">3&nbsp;phút</span></a></li>
+  </ol>
+  <button type="button" class="pm-toc-more" hidden>Xem đủ 8 mục</button>
+</nav>
 <div class="quick-answer"><strong>Nếu hỏi nhanh:</strong> Đất nông nghiệp ở Nam Ban có thể làm <strong>công trình phục vụ trực tiếp sản xuất nông nghiệp</strong> — không phải nhà ở. Từ <strong>20/8/2026</strong>, khu đất từ <strong>500 m²</strong> trở lên được tính diện tích công trình theo bậc, từ <strong>25 m²</strong> tới tối đa <strong>500 m²</strong> tùy quy mô khu đất.</div>
 
 <p>Đứng trong vườn, câu anh em hỏi tôi nhiều nhất là: <em>"Miếng này làm cái chòi được không anh?"</em></p>
 
 <p>Trước giờ trả lời cụt, vì con số cũ hẹp. Giờ thì rõ hơn.</p>
 
-<h2>Đất vườn xây được bao nhiêu mét?</h2>
+<h2 id="dat-vuon-xay-duoc-bao-nhieu-met">Đất vườn xây được bao nhiêu mét?</h2>
 
 <p>Từ 20/8/2026, tính theo bảy bậc:</p>
 
@@ -421,7 +434,7 @@ var PM={get:function(k){try{return JSON.parse(localStorage.getItem('pm_'+k));}ca
 
 <p><strong>Công trình đặt được ở nhiều vị trí</strong> trong khu đất, miễn tổng không vượt. Không bắt dồn vào một chỗ.</p>
 
-<h2>Đất 1 ha xây được bao nhiêu?</h2>
+<h2 id="dat-1-ha-xay-duoc-bao-nhieu">Đất 1 ha xây được bao nhiêu?</h2>
 
 <p><strong>1 ha là 10.000 m² chẵn, nên rơi vào bậc "trên 5.000 đến 10.000 m²" — tối đa 50 m².</strong></p>
 
@@ -443,7 +456,7 @@ var PM={get:function(k){try{return JSON.parse(localStorage.getItem('pm_'+k));}ca
 
 <figure style="margin:38px 0;"><img src="/images/nha-nho-giua-vuon-rau-nam-ban-tu-tren-cao.webp" width="1280" height="720" loading="lazy" decoding="async" alt="Căn nhà nhỏ giữa vườn rau và vườn cà phê ở Nam Ban nhìn từ trên cao" style="width:100%;height:auto;display:block;border-radius:2px;"><figcaption style="font-family:'Fraunces',serif;font-style:italic;font-weight:300;font-size:13px;color:#6e6759;text-align:center;margin-top:11px;letter-spacing:.2px;line-height:1.5;">Một căn nhà nhỏ giữa vườn, nhìn từ trên&nbsp;cao.</figcaption></figure>
 
-<h2>Cần điều kiện gì mới được xây?</h2>
+<h2 id="can-dieu-kien-gi-moi-duoc-xay">Cần điều kiện gì mới được xây?</h2>
 
 <p>Không phải cứ có 500 m² đất nông nghiệp là xây được.</p>
 
@@ -461,7 +474,7 @@ var PM={get:function(k){try{return JSON.parse(localStorage.getItem('pm_'+k));}ca
 
 <p>Hai chuyện không giống nhau.</p>
 
-<h2>Có được xây nhà ở trên đất nông nghiệp không?</h2>
+<h2 id="co-duoc-xay-nha-o-tren-dat-nong-nghiep-khong">Có được xây nhà ở trên đất nông nghiệp không?</h2>
 
 <p>Không. Chỗ này dễ hiểu lệch nhất.</p>
 
@@ -473,7 +486,7 @@ var PM={get:function(k){try{return JSON.parse(localStorage.getItem('pm_'+k));}ca
 
 <p>Muốn ở thật thì đi đường khác — chuyển mục đích, xin phép xây dựng, tính tiền sử dụng đất. Cái đó tôi viết ở <a href="/len-tho-cu-het-bao-nhieu-tien">lên thổ cư hết bao nhiêu tiền</a>.</p>
 
-<h2>Đất trồng cà phê, bơ có được làm công trình không?</h2>
+<h2 id="dat-trong-ca-phe-bo-co-duoc-lam-cong-trinh-khong">Đất trồng cà phê, bơ có được làm công trình không?</h2>
 
 <p>Có thể, nếu thửa đất đáp ứng các điều kiện của quy định.</p>
 
@@ -484,7 +497,7 @@ var PM={get:function(k){try{return JSON.parse(localStorage.getItem('pm_'+k));}ca
 <p>Đi một vòng Nam Ban gặp đủ kiểu vườn — cà phê, bơ, dâu tằm, xen canh. Nhìn ngoài đường có khi chẳng khác nhau mấy. Mở sổ ra mới biết mỗi miếng một chuyện.</p>
 <figure style="margin:38px 0;"><img src="/images/flycam-duong-dat-giua-vuon-nha-kinh.webp" width="1600" height="900" loading="lazy" decoding="async" alt="Ảnh flycam vùng vườn: đường bê tông và đường đất uốn qua vườn cây, các lô đất đỏ mới trồng cây con, một lô có rào, nhà kính và nhà màng mái trắng" style="width:100%;height:auto;display:block;border-radius:2px;"><figcaption style="font-family:'Fraunces',serif;font-style:italic;font-weight:300;font-size:13px;color:#6e6759;text-align:center;margin-top:11px;letter-spacing:.2px;line-height:1.5;">Từ trên cao, vườn cây, lô mới trồng và nhà kính nằm sát nhau; nhìn vậy chưa biết thửa nào là loại đất&nbsp;gì.</figcaption></figure>
 
-<h2>Mua đất vườn làm chỗ cuối tuần thì tính sao?</h2>
+<h2 id="mua-dat-vuon-lam-cho-cuoi-tuan-thi-tinh-sao">Mua đất vườn làm chỗ cuối tuần thì tính sao?</h2>
 
 <p>Nhóm này tôi gặp nhiều — người dưới phố, muốn một miếng vườn, cuối tuần chạy lên trồng vài cây, có chỗ ngồi uống cà phê.</p>
 
@@ -500,7 +513,7 @@ var PM={get:function(k){try{return JSON.parse(localStorage.getItem('pm_'+k));}ca
 
 <p>Mua đất trước, nghĩ mục đích sau thì hơi ngược.</p>
 
-<h2>Miếng đất mình đang xem phù hợp để làm gì?</h2>
+<h2 id="mieng-dat-minh-dang-xem-phu-hop-de-lam-gi">Miếng đất mình đang xem phù hợp để làm gì?</h2>
 
 <p>Ở Nam Ban đất vườn không chỉ một kiểu.</p>
 
@@ -516,7 +529,7 @@ var PM={get:function(k){try{return JSON.parse(localStorage.getItem('pm_'+k));}ca
 
 <p>Còn nếu đang xem một miếng cụ thể, những thứ tôi kiểm trước có ở <a href="/truoc-khi-xuong-tien">mua đất Nam Ban cần lưu ý gì</a>. Ai tính chuyện chia thửa về sau thì đọc thêm <a href="/tach-thua-dat-nam-ban">tách thửa đất Nam Ban</a>.</p>
 
-<h2 class="faq-h">Câu hỏi thường gặp</h2>
+<h2 id="cau-hoi-thuong-gap" class="faq-h">Câu hỏi thường gặp</h2>
 
 <h3>Đất vườn Nam Ban xây được bao nhiêu m²?</h3>
 <p>Từ 20/8/2026, khu đất nông nghiệp từ 500 m² trở lên được tính diện tích công trình theo bảy bậc, từ 25 m² đến tối đa 500 m² tùy diện tích khu đất.</p>

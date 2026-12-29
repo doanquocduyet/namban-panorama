@@ -342,10 +342,22 @@ var PM={get:function(k){try{return JSON.parse(localStorage.getItem('pm_'+k));}ca
 </div>
 
 <div class="art-body">
-
+<nav class="pm-toc" aria-label="Trong bài này">
+  <div class="pm-toc-h"><span class="pm-toc-k">Trong bài này</span><span class="pm-toc-c">7 mục · 7 phút đọc</span></div>
+  <ol>
+  <li><a href="#cau-toi-hay-duoc-hoi-nhat"><span class="tn">01</span><span class="tt">Câu tôi hay được hỏi nhất</span><span class="tm">1&nbsp;phút</span></a></li>
+  <li><a href="#mot-manh-dat-bon-nguoi-xem"><span class="tn">02</span><span class="tt">Một mảnh đất, bốn người xem</span><span class="tm">1&nbsp;phút</span></a></li>
+  <li><a href="#nguoi-mua-dat-nam-ban-that-ra-dang-mua-gi"><span class="tn">03</span><span class="tt">Người mua đất Nam&nbsp;Ban thật ra đang mua gì?</span><span class="tm">1&nbsp;phút</span></a></li>
+  <li><a href="#vi-sao-tin-rao-khong-giup-duoc-chuyen-nay"><span class="tn">04</span><span class="tt">Vì sao tin rao không giúp được chuyện này</span><span class="tm">1&nbsp;phút</span></a></li>
+  <li><a href="#dat-nay-dep-nhung-toi-khong-mua"><span class="tn">05</span><span class="tt">Đất này đẹp. Nhưng tôi không mua.</span><span class="tm">1&nbsp;phút</span></a></li>
+  <li><a href="#chua-biet-mua-dat-nam-ban-de-lam-gi-thi-bat-dau-tu-dau"><span class="tn">06</span><span class="tt">Chưa biết mua đất Nam&nbsp;Ban để làm gì thì bắt đầu từ đâu?</span><span class="tm">1&nbsp;phút</span></a></li>
+  <li><a href="#cau-hoi-thuong-gap"><span class="tn">Hỏi</span><span class="tt">Câu hỏi thường gặp</span><span class="tm">1&nbsp;phút</span></a></li>
+  </ol>
+  <button type="button" class="pm-toc-more" hidden>Xem đủ 7 mục</button>
+</nav>
 <div class="quick-answer"><strong>Nếu hỏi nhanh:</strong> trả lời câu này trước khi đi xem lô nào. Người mua để ở, người mua làm vườn, người mua để dành và người mua lên cuối tuần chấm cùng một mảnh đất ra bốn điểm khác nhau. Không có đất tốt chung chung, chỉ có đất hợp hay không hợp với việc mình định làm trên đó.</div>
 
-<h2>Câu tôi hay được hỏi nhất</h2>
+<h2 id="cau-toi-hay-duoc-hoi-nhat">Câu tôi hay được hỏi nhất</h2>
 
 <p>"Lô này ổn không anh?"</p>
 
@@ -353,7 +365,7 @@ var PM={get:function(k){try{return JSON.parse(localStorage.getItem('pm_'+k));}ca
 
 <p>Cùng một miếng, tôi có thể nói ổn với người này và nói đừng mua với người kia, mà cả hai lần đều thật&nbsp;lòng.</p>
 
-<h2>Một mảnh đất, bốn người xem</h2>
+<h2 id="mot-manh-dat-bon-nguoi-xem">Một mảnh đất, bốn người xem</h2>
 
 <p>Giả sử một lô: view đẹp, có cà phê đang thu, đường vào hơi khó, cách khu dân cư một đoạn, pháp lý sạch, có nước nhưng phải kiểm.</p>
 
@@ -369,7 +381,7 @@ var PM={get:function(k){try{return JSON.parse(localStorage.getItem('pm_'+k));}ca
 
 <p>Không ai sai. Bốn người đang mua bốn thứ khác&nbsp;nhau.</p>
 
-<h2>Người mua đất Nam&nbsp;Ban thật ra đang mua gì?</h2>
+<h2 id="nguoi-mua-dat-nam-ban-that-ra-dang-mua-gi">Người mua đất Nam&nbsp;Ban thật ra đang mua gì?</h2>
 
 <p>Người mua để ở đang mua một đời sống, không mua một mảnh đất. Thứ phải xem là đường về nhà lúc trời tối, nước mùa khô, hàng xóm là ai. Chuyện <a href="/chuyen-len-nam-ban-song">chuyển hẳn lên đây sống</a> là một quyết định riêng, nên tính xong rồi mới chọn đất.</p>
 
@@ -379,7 +391,7 @@ var PM={get:function(k){try{return JSON.parse(localStorage.getItem('pm_'+k));}ca
 
 <p>Người mua để dành đang mua khả năng bán lại. Pháp lý, đường vào, và <a href="/co-nen-mua-dat-nam-ban-o-xa">ai trông giùm khi mình ở xa</a>.</p>
 
-<h2>Vì sao tin rao không giúp được chuyện này</h2>
+<h2 id="vi-sao-tin-rao-khong-giup-duoc-chuyen-nay">Vì sao tin rao không giúp được chuyện này</h2>
 
 <p>Một tin rao thường gắn cùng lúc năm mục đích: ở được, nghỉ dưỡng được, làm farmstay được, trồng cà phê được, đầu tư được.</p>
 
@@ -389,7 +401,7 @@ var PM={get:function(k){try{return JSON.parse(localStorage.getItem('pm_'+k));}ca
 
 <p>Nên đừng hỏi người bán lô này hợp với ai. Tự trả lời trước, rồi mới đi&nbsp;xem.</p>
 
-<h2>Đất này đẹp. Nhưng tôi không mua.</h2>
+<h2 id="dat-nay-dep-nhung-toi-khong-mua">Đất này đẹp. Nhưng tôi không mua.</h2>
 
 <p>Có lô tôi thấy đẹp thật, mà vẫn không mua.</p>
 
@@ -397,7 +409,7 @@ var PM={get:function(k){try{return JSON.parse(localStorage.getItem('pm_'+k));}ca
 
 <p>Đây là chỗ dễ nhầm nhất khi nghe người khác khen chê một mảnh đất — kể cả nghe tôi. Người ta đang chấm theo mục đích của họ, không phải của&nbsp;mình.</p>
 
-<h2>Chưa biết mua đất Nam&nbsp;Ban để làm gì thì bắt đầu từ đâu?</h2>
+<h2 id="chua-biet-mua-dat-nam-ban-de-lam-gi-thi-bat-dau-tu-dau">Chưa biết mua đất Nam&nbsp;Ban để làm gì thì bắt đầu từ đâu?</h2>
 
 <p>Thì đừng vội chọn lô. Đi một vòng <a href="/nen-xem-khu-nao-o-nam-ban">xem bốn vùng</a> trước, và <a href="/o-thu-nam-ban-truoc-khi-mua-dat">ở thử vài ngày</a>.</p>
 
@@ -406,7 +418,7 @@ var PM={get:function(k){try{return JSON.parse(localStorage.getItem('pm_'+k));}ca
 <p>Trước khi hỏi một mảnh đất có tốt không, nói được nó phải làm việc gì cho mình đã. Không nói được thì rất dễ mua trúng mảnh đất hoàn hảo — của người&nbsp;khác.</p>
 
 
-<h2 class="faq-h">Câu hỏi thường gặp</h2>
+<h2 id="cau-hoi-thuong-gap" class="faq-h">Câu hỏi thường gặp</h2>
 
 <h3>Người mua đất Nam Ban để ở nên xem gì trước?</h3>
 <p>Đường về nhà lúc trời tối và mùa mưa, nguồn nước mùa khô, và hàng xóm xung quanh. Những thứ này quan trọng hơn view với người sống ở đó mỗi ngày.</p>

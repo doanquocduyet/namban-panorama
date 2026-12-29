@@ -360,7 +360,19 @@ var PM={get:function(k){try{return JSON.parse(localStorage.getItem('pm_'+k));}ca
 </div>
 
 <div class="art-body">
-
+<nav class="pm-toc" aria-label="Trong bài này">
+  <div class="pm-toc-h"><span class="pm-toc-k">Trong bài này</span><span class="pm-toc-c">7 mục · 9 phút đọc</span></div>
+  <ol>
+  <li><a href="#trong-mau-o-nam-ban"><span class="tn">01</span><span class="tt">Trồng màu ở Nam Ban</span><span class="tm">1&nbsp;phút</span></a></li>
+  <li><a href="#hoa-va-nha-kinh-o-nam-ban"><span class="tn">02</span><span class="tt">Hoa và nhà kính ở Nam Ban</span><span class="tm">1&nbsp;phút</span></a></li>
+  <li><a href="#chuoi-va-chanh-day-tren-dat-moi-khai"><span class="tn">03</span><span class="tt">Chuối và chanh dây trên đất mới khai</span><span class="tm">1&nbsp;phút</span></a></li>
+  <li><a href="#cay-do-la-trong-o-nam-ban"><span class="tn">04</span><span class="tt">Cây đô la trồng ở Nam Ban</span><span class="tm">1&nbsp;phút</span></a></li>
+  <li><a href="#nhung-cay-nay-noi-gi-ve-dat"><span class="tn">05</span><span class="tt">Những cây này nói gì về đất</span><span class="tm">1&nbsp;phút</span></a></li>
+  <li><a href="#dat-khong-hop-cay-cu-thi-tim-cay-moi"><span class="tn">06</span><span class="tt">Đất không hợp cây cũ thì tìm cây mới</span><span class="tm">1&nbsp;phút</span></a></li>
+  <li><a href="#cau-hoi-thuong-gap"><span class="tn">Hỏi</span><span class="tt">Câu hỏi thường gặp</span><span class="tm">3&nbsp;phút</span></a></li>
+  </ol>
+  <button type="button" class="pm-toc-more" hidden>Xem đủ 7 mục</button>
+</nav>
 <div class="quick-answer"><strong>Nói ngắn gọn:</strong> ngoài <a href="/dat-nam-ban-trong-cay-gi">cà phê, bơ và dâu tằm</a>, đất Nam Ban còn trồng rau màu, hoa nhà kính, chuối, chanh dây và cây đô la lấy cành bán cho shop hoa. Nhà kính ở đây chưa nhiều, khung cảnh còn giống Đà Lạt hồi xưa. Đây là những cây cho vòng quay nhanh, hợp với người ở tại chỗ hơn là người mua đất để dành.</div>
 
 <p>Nam Ban giáp Đà Lạt, chỉ cách 25 cây số qua đèo Tà Nung. Nam Ban cao tám trăm tới một ngàn mét, thấp hơn Đà Lạt chừng năm trăm; nhưng cùng kiểu khí hậu cao nguyên, cùng nền đất đỏ bazan.</p>
@@ -369,7 +381,7 @@ var PM={get:function(k){try{return JSON.parse(localStorage.getItem('pm_'+k));}ca
 
 <figure style="margin:38px 0;"><img fetchpriority="high" src="/images/vuon-rau-nha-vuon-nam-ban.webp" width="1400" height="788" decoding="async" alt="Luống cải bắp, xà lách và cải cầu vồng trên đất đỏ trong một vườn nhà ở Nam Ban, lối đi lát ván gỗ, phía sau là thảm cỏ dốc, nhà gạch và hàng tùng" style="width:100%;height:auto;display:block;border-radius:2px;"><figcaption style="font-family:'Fraunces',serif;font-style:italic;font-weight:300;font-size:13px;color:#6e6759;text-align:center;margin-top:11px;letter-spacing:.2px;line-height:1.5;">Một vườn rau nhà ở Nam Ban — cải bắp, xà lách, cải cầu vồng lên luống trên nền đất&nbsp;đỏ.</figcaption></figure>
 
-<h2>Trồng màu ở Nam Ban</h2>
+<h2 id="trong-mau-o-nam-ban">Trồng màu ở Nam Ban</h2>
 
 <p>Có người lên Nam Ban hỏi ngoài cà phê ra thì đất này trồng được gì. Người ở đây ít khi kể tên từng loại. Thường chỉ nói gọn: đất này làm màu được.</p>
 
@@ -389,7 +401,7 @@ var PM={get:function(k){try{return JSON.parse(localStorage.getItem('pm_'+k));}ca
 
 <p>Đi trong xã sẽ thấy nhiều khoảnh làm màu nằm xen giữa vườn cà phê, thường ở chỗ đất bằng hơn, gần nước hơn. Có nhà làm cả sào, có nhà chỉ chừa một góc vườn trồng ăn và bán chợ.</p>
 
-<h2>Hoa và nhà kính ở Nam Ban</h2>
+<h2 id="hoa-va-nha-kinh-o-nam-ban">Hoa và nhà kính ở Nam Ban</h2>
 
 <p>Trong xã có những cụm nhà kính trồng hoa cắt cành — cúc, đồng tiền, hồng môn, ly, sao tím. Có cụm nhỏ vài sào, có cụm làm ra tấm ra món. Người ngoài hay mặc định Nam Ban chỉ có cà phê với dâu tằm, đi một vòng rồi mới biết không phải&nbsp;vậy.</p>
 
@@ -407,7 +419,7 @@ var PM={get:function(k){try{return JSON.parse(localStorage.getItem('pm_'+k));}ca
 
 <figure style="margin:38px 0;"><img src="/images/vuon-rau-luong-go-nam-ban.webp" width="1250" height="703" loading="lazy" decoding="async" alt="Vườn rau ở Nam Ban chia luống nhỏ, lối đi lát gỗ giữa các luống, rau cải và cây cảnh trồng xen, đồi thông phía sau" style="width:100%;height:auto;display:block;border-radius:2px;"><figcaption style="font-family:'Fraunces',serif;font-style:italic;font-weight:300;font-size:13px;color:#6e6759;text-align:center;margin-top:11px;letter-spacing:.2px;line-height:1.5;">Rau trồng theo luống nhỏ, lối đi lát gỗ — kiểu vườn nhà chứ không phải ruộng&nbsp;lớn.</figcaption></figure>
 
-<h2>Chuối và chanh dây trên đất mới khai</h2>
+<h2 id="chuoi-va-chanh-day-tren-dat-moi-khai">Chuối và chanh dây trên đất mới khai</h2>
 
 <p>Hai cây này thấy nhiều ở những khoảnh đất mới khai, hoặc chỗ chủ vườn còn đang tính chưa biết trồng gì lâu dài.</p>
 
@@ -415,7 +427,7 @@ var PM={get:function(k){try{return JSON.parse(localStorage.getItem('pm_'+k));}ca
 
 <p>Người ta hay trồng chuối ven bờ, ven suối, hoặc trồng che gió cho cây con. Nên nhiều lô đất ở Nam Ban có chuối không phải vì chủ đất tính làm kinh tế bằng chuối, mà vì nó tiện.</p>
 
-<h2>Cây đô la trồng ở Nam Ban</h2>
+<h2 id="cay-do-la-trong-o-nam-ban">Cây đô la trồng ở Nam Ban</h2>
 
 <p>Đây là cây lạ nhất trong nhóm.</p>
 
@@ -431,7 +443,7 @@ var PM={get:function(k){try{return JSON.parse(localStorage.getItem('pm_'+k));}ca
 
 <p>Đây là cây mới, chưa phổ biến rộng. Giống còn khan, và người trồng thường được khuyên nên có mối tiêu thụ trước rồi hãy mở rộng. Ai tính làm nghiêm túc thì nên hỏi kỹ đầu ra trước khi xuống giống.</p>
 
-<h2>Những cây này nói gì về đất</h2>
+<h2 id="nhung-cay-nay-noi-gi-ve-dat">Những cây này nói gì về đất</h2>
 
 <p>Nhìn chung, nhóm cây trong bài này có mấy điểm giống nhau.</p>
 
@@ -447,7 +459,7 @@ var PM={get:function(k){try{return JSON.parse(localStorage.getItem('pm_'+k));}ca
 
 <p><strong>Mua để ở lâu dài.</strong> Cách người ở đây hay làm là gối nhau: <a href="/ca-phe-nam-ban">cà phê</a> hoặc <a href="/dau-tam-nam-ban">dâu</a> làm nền, chừa một khoảnh trồng màu ăn quanh năm, ven bờ trồng chuối.</p>
 
-<h2>Đất không hợp cây cũ thì tìm cây mới</h2>
+<h2 id="dat-khong-hop-cay-cu-thi-tim-cay-moi">Đất không hợp cây cũ thì tìm cây mới</h2>
 
 <p>Điểm chung của những cây kể trên là chúng đều tới sau. Cà phê và dâu tằm đã ở Nam Ban từ thời kinh tế mới. Rau hoa nhà kính, chanh dây, cây đô la là chuyện của mười năm, năm năm trở lại đây.</p>
 
@@ -457,7 +469,7 @@ var PM={get:function(k){try{return JSON.parse(localStorage.getItem('pm_'+k));}ca
 
 <p>Chiều ở Nam Ban, đi từ đèo Tà Nung xuống, sẽ thấy đủ thứ trên cùng một triền đồi: cà phê, mấy luống rau, một giàn chanh dây, và ở đâu đó một khoảnh lá bạc lấp lánh khi có gió.</p>
 
-<h2 class="faq-h">Câu hỏi thường gặp</h2>
+<h2 id="cau-hoi-thuong-gap" class="faq-h">Câu hỏi thường gặp</h2>
 <h3>Nam Ban trồng rau màu được không?</h3>
 <p>Được. Đất đỏ bazan tơi xốp, nhiệt độ trung bình năm khoảng 19–21°C, cùng điều kiện với vùng Đà Lạt. Cần lên luống cao 20–30cm để thoát nước, vì mùa mưa ở Nam Ban kéo dài khoảng tháng 4 đến tháng 11.</p>
 <h3>Trồng màu là gì?</h3>

@@ -427,7 +427,22 @@ var PM={get:function(k){try{return JSON.parse(localStorage.getItem('pm_'+k));}ca
 </div>
 
 <div class="art-body">
-
+<nav class="pm-toc" aria-label="Trong bài này">
+  <div class="pm-toc-h"><span class="pm-toc-k">Trong bài này</span><span class="pm-toc-c">10 mục · 12 phút đọc</span></div>
+  <ol>
+  <li><a href="#nam-ban-va-ta-dung-khac-nhau-the-nao-trong-mot-bang"><span class="tn">01</span><span class="tt">Nam&nbsp;Ban và Tà Đùng khác nhau thế nào, trong một&nbsp;bảng?</span><span class="tm">1&nbsp;phút</span></a></li>
+  <li><a href="#ta-dung-o-dau-thuoc-tinh-nao"><span class="tn">02</span><span class="tt">Tà Đùng ở đâu, thuộc tỉnh&nbsp;nào?</span><span class="tm">1&nbsp;phút</span></a></li>
+  <li><a href="#ho-ta-dung-co-gi-ma-nguoi-ta-tim-toi"><span class="tn">03</span><span class="tt">Hồ Tà Đùng có gì mà người ta tìm&nbsp;tới?</span><span class="tm">1&nbsp;phút</span></a></li>
+  <li><a href="#du-lich-ta-dung-da-phat-trien-toi-dau"><span class="tn">04</span><span class="tt">Du lịch Tà Đùng đã phát triển tới&nbsp;đâu?</span><span class="tm">1&nbsp;phút</span></a></li>
+  <li><a href="#nam-ban-song-bang-gi-khac-ta-dung-o-dau"><span class="tn">05</span><span class="tt">Nam&nbsp;Ban sống bằng gì, khác Tà Đùng ở&nbsp;đâu?</span><span class="tm">1&nbsp;phút</span></a></li>
+  <li><a href="#di-lai-nam-ban-hay-ta-dung-thuan-tien-hon"><span class="tn">06</span><span class="tt">Đi lại: Nam&nbsp;Ban hay Tà Đùng thuận tiện&nbsp;hơn?</span><span class="tm">1&nbsp;phút</span></a></li>
+  <li><a href="#lam-homestay-farmstay-o-ta-dung-hay-nam-ban-hop-hon"><span class="tn">07</span><span class="tt">Làm homestay, farmstay ở Tà Đùng hay Nam&nbsp;Ban hợp&nbsp;hơn?</span><span class="tm">1&nbsp;phút</span></a></li>
+  <li><a href="#mua-dat-nam-ban-hay-ta-dung"><span class="tn">08</span><span class="tt">Mua đất Nam&nbsp;Ban hay Tà Đùng?</span><span class="tm">1&nbsp;phút</span></a></li>
+  <li><a href="#nam-ban-hop-voi-ai-ta-dung-hop-voi-ai"><span class="tn">09</span><span class="tt">Nam&nbsp;Ban hợp với ai, Tà Đùng hợp với&nbsp;ai?</span><span class="tm">1&nbsp;phút</span></a></li>
+  <li><a href="#cau-hoi-thuong-gap"><span class="tn">Hỏi</span><span class="tt">Câu hỏi thường&nbsp;gặp</span><span class="tm">3&nbsp;phút</span></a></li>
+  </ol>
+  <button type="button" class="pm-toc-more" hidden>Xem đủ 10 mục</button>
+</nav>
 <div class="quick-answer"><strong>Nếu hỏi nhanh:</strong> Nam&nbsp;Ban là một vùng sống, Tà Đùng là một vùng cảnh quan. Nam&nbsp;Ban là xã Nam&nbsp;Ban Lâm Hà, khoảng 33.000 người trên khoảng 117&nbsp;km², cách Đà&nbsp;Lạt khoảng 25&nbsp;km và sân bay Liên Khương khoảng 20&nbsp;km, sống bằng cà phê, dâu tằm và dịch vụ dân cư. Tà Đùng là xã rộng hơn 531&nbsp;km² ở phía tây Lâm Đồng mới, nổi tiếng với hồ hơn 40 đảo và Vườn quốc gia Tà Đùng; du lịch đã có (11.988 lượt khách sáu tháng đầu năm 2026, 17 cơ sở lưu trú với 231 phòng), nhưng tuyến du lịch chính thức trong rừng chưa hình thành. Cần ở lâu, gần đô thị và sân bay thì Nam&nbsp;Ban hợp hơn; muốn một chỗ nghỉ giữa hồ và rừng thì Tà Đùng đáng khảo sát, với điều kiện kiểm rất kỹ quyền xây của từng&nbsp;thửa.</div>
 
 <p>Tà Đùng hay được gọi là "Hạ Long trên cao nguyên": mặt hồ rộng giữa núi, những hòn đảo xanh nhô lên, sương buổi sáng. Nam&nbsp;Ban thì không có cảnh như thế; Nam&nbsp;Ban có đồi cà phê, những thung lũng đông người ở và một con đèo nối lên Đà&nbsp;Lạt. Đặt hai nơi cạnh nhau, người mua dễ bị kéo theo tấm ảnh đẹp hơn. Bài này đặt chúng cạnh nhau theo một câu hỏi khác: mình định sống ở đó, nghỉ ở đó, hay khai thác một mảnh đất ở&nbsp;đó?</p>
@@ -436,7 +451,7 @@ var PM={get:function(k){try{return JSON.parse(localStorage.getItem('pm_'+k));}ca
 
 <figure style="margin:38px 0;"><img src="/images/dao-nho-ho-ta-dung.webp" width="800" height="600" fetchpriority="high" decoding="async" alt="Hồ Tà Đùng nhìn từ trên cao với những hòn đảo nhỏ phủ cây xanh nổi giữa mặt nước" style="width:100%;max-width:800px;height:auto;display:block;margin:0 auto;border-radius:2px;"><figcaption style="font-family:'Fraunces',serif;font-style:italic;font-weight:300;font-size:13px;color:#6e6759;text-align:center;margin-top:11px;letter-spacing:.2px;line-height:1.5;">Những đảo nhỏ trên hồ Tà Đùng, thứ khiến người ta chạy xa tới&nbsp;đây.</figcaption></figure>
 
-<h2>Nam&nbsp;Ban và Tà Đùng khác nhau thế nào, trong một&nbsp;bảng?</h2>
+<h2 id="nam-ban-va-ta-dung-khac-nhau-the-nao-trong-mot-bang">Nam&nbsp;Ban và Tà Đùng khác nhau thế nào, trong một&nbsp;bảng?</h2>
 
 <div class="tbl-scroll">
 <table class="cmp-table">
@@ -457,7 +472,7 @@ var PM={get:function(k){try{return JSON.parse(localStorage.getItem('pm_'+k));}ca
 </div>
 <p class="tbl-note">Số Nam&nbsp;Ban theo các bài đã kiểm của Nam&nbsp;Ban Panorama. Số Tà Đùng theo Báo Lâm Đồng (20/7 và 13/12/2026), Đại biểu Nhân dân và VnExpress; khoảng cách đường bộ là số tham khảo. Bảng tả đặc điểm, không xếp hạng nơi nào tốt&nbsp;hơn.</p>
 
-<h2>Tà Đùng ở đâu, thuộc tỉnh&nbsp;nào?</h2>
+<h2 id="ta-dung-o-dau-thuoc-tinh-nao">Tà Đùng ở đâu, thuộc tỉnh&nbsp;nào?</h2>
 
 <p>Từ 1/7/2025, Tà Đùng là <strong>xã Tà Đùng, tỉnh Lâm Đồng</strong>, lập từ hai xã Đắk Som và Đắk R'Măng của tỉnh Đắk Nông cũ (Đắk Nông nhập vào Lâm Đồng). Xã rộng hơn 531&nbsp;km², gấp hơn bốn lần Nam&nbsp;Ban, địa hình núi và hồ chia cắt. Hồ Tà Đùng cách Gia Nghĩa khoảng 45&nbsp;km về phía đông nam theo quốc lộ 28, con đường vắt ngang khu vườn quốc gia và đi tiếp về phía Di&nbsp;Linh.</p>
 
@@ -471,7 +486,7 @@ var PM={get:function(k){try{return JSON.parse(localStorage.getItem('pm_'+k));}ca
 
 <p>Nam&nbsp;Ban thì là một xã đông người ở: từ 1/7/2025, <a href="/xa-nam-ban-lam-ha">xã Nam&nbsp;Ban Lâm Hà</a> gồm thị trấn Nam&nbsp;Ban cũ cùng Đông Thanh, Mê Linh, Gia Lâm, nằm ở phía tây nam Đà&nbsp;Lạt. Từ Đà&nbsp;Lạt qua đèo Tà Nung xuống là tới.</p>
 
-<h2>Hồ Tà Đùng có gì mà người ta tìm&nbsp;tới?</h2>
+<h2 id="ho-ta-dung-co-gi-ma-nguoi-ta-tim-toi">Hồ Tà Đùng có gì mà người ta tìm&nbsp;tới?</h2>
 
 <p>Hồ Tà Đùng là điểm nhấn của cả vùng. Mặt hồ rộng được bao bởi núi, với hơn 40 đảo lớn nhỏ; xa hơn là rừng nhiệt đới, thác nước và đỉnh Tà Đùng cao 1.982&nbsp;m. Người tới hồ thường để ngắm cảnh, chụp ảnh, đi thuyền quanh các đảo, săn mây buổi sáng. Với người muốn rời phố để nghỉ giữa thiên nhiên, đó là thứ Tà Đùng có mà nhiều vùng cao nguyên khác không&nbsp;có.</p>
 
@@ -481,7 +496,7 @@ var PM={get:function(k){try{return JSON.parse(localStorage.getItem('pm_'+k));}ca
 
 <p>Nam&nbsp;Ban không có mặt hồ lớn như vậy. <a href="/ho-o-nam-ban">Hồ ở Nam&nbsp;Ban</a> là những hồ thủy lợi nhỏ, nằm ngay giữa nhà dân và vườn: hồ Tròn ở trung tâm, hồ Từ Liêm, hồ Thanh Trì ở Đông Thanh. Cảnh Nam&nbsp;Ban là đồi cà phê, thung lũng, biển mây sớm, và đời sống của người ở đó. Hai kiểu cảnh dẫn tới hai kiểu dùng đất khác&nbsp;nhau.</p>
 
-<h2>Du lịch Tà Đùng đã phát triển tới&nbsp;đâu?</h2>
+<h2 id="du-lich-ta-dung-da-phat-trien-toi-dau">Du lịch Tà Đùng đã phát triển tới&nbsp;đâu?</h2>
 
 <p>Tà Đùng đã có khách thật. Theo Báo Lâm Đồng ngày 20/7/2026, sáu tháng đầu năm 2026 xã đón 11.988 lượt khách tham quan, nghỉ dưỡng; địa phương có 17 cơ sở lưu trú với 231 phòng, đủ cho khoảng 662 khách cùng lúc. Tức là không còn chỉ là một điểm tiềm năng trên bản&nbsp;đồ.</p>
 
@@ -491,19 +506,19 @@ var PM={get:function(k){try{return JSON.parse(localStorage.getItem('pm_'+k));}ca
 
 <p>Đọc theo cách của chúng tôi: đề án đã duyệt là có cơ sở, nhưng 13 tuyến, 13 điểm chưa phải 13 nơi đang đón khách. Một khu "đã có quy hoạch du lịch" và một khu đang có khách ở qua đêm là hai chuyện khác&nbsp;nhau.</p>
 
-<h2>Nam&nbsp;Ban sống bằng gì, khác Tà Đùng ở&nbsp;đâu?</h2>
+<h2 id="nam-ban-song-bang-gi-khac-ta-dung-o-dau">Nam&nbsp;Ban sống bằng gì, khác Tà Đùng ở&nbsp;đâu?</h2>
 
 <p>Nam&nbsp;Ban có khoảng 33.000 người, phần lớn là gia đình đã ở đây mấy chục năm, từ vùng kinh tế mới năm 1976. Xã sống bằng cà phê, dâu tằm (khoảng 686&nbsp;ha dâu, số địa phương công bố năm 2026), rau, và chuỗi dịch vụ dân cư dọc ĐT.725: chợ, cây xăng, phòng khám, trường đủ cấp tới trung học phổ thông. Nhu cầu nhà ở, sửa chữa, ăn uống đến từ chính người ở đây, không chỉ từ khách du&nbsp;lịch.</p>
 
 <p>Tà Đùng cũng sống chủ yếu bằng nông nghiệp, với cà phê, hồ tiêu và cây ăn trái, nhưng trên một vùng rộng gấp bốn và chia cắt bởi núi, hồ. Phần du lịch thì gắn chặt vào cái hồ và khu rừng, nên nhu cầu lưu trú, dịch vụ ở đó phụ thuộc nhiều vào dòng khách hơn ở Nam&nbsp;Ban.</p>
 
-<h2>Đi lại: Nam&nbsp;Ban hay Tà Đùng thuận tiện&nbsp;hơn?</h2>
+<h2 id="di-lai-nam-ban-hay-ta-dung-thuan-tien-hon">Đi lại: Nam&nbsp;Ban hay Tà Đùng thuận tiện&nbsp;hơn?</h2>
 
 <p>Nam&nbsp;Ban thuận tiện hơn rõ. Lên Đà&nbsp;Lạt khoảng 25&nbsp;km qua đèo Tà Nung, chừng 45 phút; ra sân bay Liên Khương khoảng 20&nbsp;km, 35–45 phút, sân bay khai thác trở lại từ 19/8/2026 và bay từ TP.HCM chừng 50 phút. Chi tiết từng lối ở bài <a href="/duong-di-nam-ban">đường đi Nam&nbsp;Ban</a>.</p>
 
 <p>Tà Đùng nằm trên quốc lộ 28, cách Gia Nghĩa khoảng 45&nbsp;km. Không có sân bay gần, và quốc lộ 28 là con đèo quanh co qua vùng rừng núi. Người ở Sài Gòn lên nghỉ thì phải tính một chặng đường bộ dài, nhất là mùa&nbsp;mưa.</p>
 
-<h2>Làm homestay, farmstay ở Tà Đùng hay Nam&nbsp;Ban hợp&nbsp;hơn?</h2>
+<h2 id="lam-homestay-farmstay-o-ta-dung-hay-nam-ban-hop-hon">Làm homestay, farmstay ở Tà Đùng hay Nam&nbsp;Ban hợp&nbsp;hơn?</h2>
 
 <p>Tà Đùng có câu chuyện sản phẩm rõ: hồ, đảo, rừng, đi thuyền, săn mây. Nhưng khách hiện phần lớn đi trong ngày, lưu trú qua đêm chủ yếu là homestay nhỏ ở vùng đệm, và các tuyến trong rừng còn chờ chọn đơn vị thuê môi trường rừng. Làm lưu trú ở đây là cược vào việc dòng khách ở lại qua đêm sẽ lớn lên; có thể đúng, nhưng chưa có số nào chứng minh&nbsp;cả.</p>
 
@@ -511,7 +526,7 @@ var PM={get:function(k){try{return JSON.parse(localStorage.getItem('pm_'+k));}ca
 
 <p>Ở cả hai nơi, mua đất nông nghiệp rồi dựng vài căn bungalow không phải là làm farmstay hợp pháp; <a href="/dat-vuon-nam-ban-xay-duoc-gi">đất vườn Nam&nbsp;Ban xây được gì</a> có giới hạn rất cụ thể theo quy định của Lâm Đồng. Ở Tà Đùng còn thêm một lớp: đất gần hồ hay nhìn ra hồ có thể vướng ranh vườn quốc gia, rừng phòng hộ, hành lang bảo vệ hồ chứa và công trình thủy điện. View hồ đẹp không có nghĩa là xây&nbsp;được.</p>
 
-<h2>Mua đất Nam&nbsp;Ban hay Tà Đùng?</h2>
+<h2 id="mua-dat-nam-ban-hay-ta-dung">Mua đất Nam&nbsp;Ban hay Tà Đùng?</h2>
 
 <p>Bài này không đặt bảng giá hai nơi cạnh nhau, và đó là chủ ý. Ở Nam&nbsp;Ban, chúng tôi đo giá rao mỗi tuần ở <a href="/namban-index">Nam&nbsp;Ban Index</a>, và cả Index cũng chỉ là giá rao. Ở Tà Đùng, chúng tôi không có số đo nào đủ tin. So hai mức giá không cùng cách đo là so sai từ&nbsp;đầu.</p>
 
@@ -526,7 +541,7 @@ var PM={get:function(k){try{return JSON.parse(localStorage.getItem('pm_'+k));}ca
 </ul>
 <p>Và cho cả hai nơi: nếu lý do duy nhất là "sắp thành khu du lịch" hay "sắp có đường lớn", đừng mua. Những việc phải kiểm ở Nam&nbsp;Ban nằm ở bài <a href="/truoc-khi-xuong-tien">mua đất Nam&nbsp;Ban cần lưu ý gì</a>; phần lớn dùng được cho Tà Đùng&nbsp;luôn.</p>
 
-<h2>Nam&nbsp;Ban hợp với ai, Tà Đùng hợp với&nbsp;ai?</h2>
+<h2 id="nam-ban-hop-voi-ai-ta-dung-hop-voi-ai">Nam&nbsp;Ban hợp với ai, Tà Đùng hợp với&nbsp;ai?</h2>
 
 <h3>Tà Đùng hợp hơn nếu</h3>
 <ul>
@@ -546,7 +561,7 @@ var PM={get:function(k){try{return JSON.parse(localStorage.getItem('pm_'+k));}ca
 
 <p>Không có nơi đẹp nhất, chỉ có nơi hợp nhất với cách mình định dùng nó. Một tài sản tốt cần lý do để được dùng và một nhóm người thật sự muốn có nó; cảnh đẹp chỉ là một phần của lý do&nbsp;đó.</p>
 
-<h2 class="faq-h">Câu hỏi thường&nbsp;gặp</h2>
+<h2 id="cau-hoi-thuong-gap" class="faq-h">Câu hỏi thường&nbsp;gặp</h2>
 
 <h3>Tà Đùng thuộc tỉnh nào?</h3>
 <p>Từ 1/7/2025, Tà Đùng thuộc tỉnh Lâm Đồng, vì Đắk Nông nhập vào Lâm Đồng. Xã Tà Đùng được lập từ hai xã Đắk Som và Đắk R'Măng cũ, rộng hơn 531&nbsp;km².</p>

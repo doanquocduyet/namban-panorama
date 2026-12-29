@@ -307,7 +307,7 @@
     var nodes=body.querySelectorAll('h2,h3,p,li,blockquote');
     for(var i=0;i<nodes.length;i++){
       var n=nodes[i];
-      if(n.closest('.pm-endcontact,.art-breadcrumb,.pm-audio,figure,[data-pm-weather]'))continue;   /* ô nhiệt độ không đọc (Chú chốt 3/12/2026) */
+      if(n.closest('.pm-endcontact,.art-breadcrumb,.pm-audio,.pm-toc,figure,[data-pm-weather]'))continue;   /* ô nhiệt độ không đọc (Chú chốt 3/12/2026) */
       if(n.tagName==='LI'&&n.querySelector('a'))continue;         /* bỏ list link "Đọc gì tiếp" */
       var t=(n.textContent||'').trim();
       if(!t||t==='Đọc gì tiếp:'||/^Đọc gì tiếp/i.test(t))continue;
@@ -1042,7 +1042,7 @@
   }catch(e){}
 })();
 
-/* MỤC LỤC T4 — dải "mục đang đọc" + bảng trượt (điện thoại) và mục lục bên lề (≥1280px). Chỉ chạy khi bài có <details class="pm-toc">
+/* MỤC LỤC "Trong bài này" (bản C, Chú chốt 29/12/2026) — thu gọn 3 mục + nút xem đủ; dải "mục đang đọc" + bảng trượt (điện thoại) và mục lục bên lề (≥1280px). Chỉ chạy khi bài có <nav class="pm-toc">
    (do tools/add-toc.py viết vào HTML). Máy tắt JS vẫn có mục lục gập trong bài. Chú duyệt thử 29/12/2026. */
 (function(){
   try{
@@ -1053,16 +1053,22 @@
       n:a.querySelector('.tn').textContent,t:a.querySelector('.tt').textContent,m:parseInt(a.querySelector('.tm').textContent,10)||1};}).filter(function(x){return x.h;});
     if(items.length<2) return;
     document.documentElement.classList.add('pm-has-toc');
-    var tot=items.reduce(function(s,x){return s+x.m;},0), ol=box.querySelector('ol').innerHTML;
+    var more=box.querySelector('.pm-toc-more'), en=(document.documentElement.lang||'').indexOf('en')===0;
+    if(more && items.length>4){
+      var openTxt=more.textContent, closeTxt=en?'Show fewer':'Thu gọn';
+      box.classList.add('peek'); more.hidden=false; more.setAttribute('aria-expanded','false');
+      more.addEventListener('click',function(){ var p=box.classList.toggle('peek'); more.textContent=p?openTxt:closeTxt; more.setAttribute('aria-expanded',p?'false':'true'); });
+    }
+    var tot=items.reduce(function(s,x){return s+x.m;},0), ol=box.querySelector('ol').innerHTML, K=box.querySelector('.pm-toc-k').textContent, RD=(document.documentElement.lang||'').indexOf('en')===0?' min read':' phút đọc';
     var bar=document.createElement('button'); bar.type='button'; bar.className='pm-toc-bar'; bar.setAttribute('aria-haspopup','dialog');
     bar.innerHTML='<span class="bn"></span><span class="bt"></span><span class="bc"></span><span class="pg"></span>';
-    var sheet=document.createElement('dialog'); sheet.className='pm-toc-sheet'; sheet.setAttribute('aria-label','Mục lục');
-    sheet.innerHTML='<div class="grip"></div><div class="pm-toc-sh"><span class="k">Trong bài này</span><span class="c">'+tot+' phút đọc</span></div><ol>'+ol+'</ol>';
-    var rail=document.createElement('nav'); rail.className='pm-toc-rail'; rail.setAttribute('aria-label','Mục lục');
-    rail.innerHTML='<div class="rk"><span class="pm-toc-k">Trong bài này</span><span class="rl"></span></div><ol>'+items.map(function(x){
-      return '<li><span class="fill"></span><a href="#'+x.id+'"><span class="tn">'+x.n+'</span><span>'+x.t+'</span></a></li>';}).join('')+'</ol><a class="up" href="#top">↑ Lên đầu bài</a>';
+    var sheet=document.createElement('dialog'); sheet.className='pm-toc-sheet'; sheet.setAttribute('aria-label',K);
+    sheet.innerHTML='<div class="grip"></div><div class="pm-toc-sh"><span class="k">'+K+'</span><span class="c">'+tot+RD+'</span></div><ol>'+ol+'</ol>';
+    var rail=document.createElement('nav'); rail.className='pm-toc-rail'; rail.setAttribute('aria-label',K);
+    rail.innerHTML='<div class="rk"><span class="pm-toc-k">'+K+'</span><span class="rl"></span></div><ol>'+items.map(function(x){
+      return '<li><span class="fill"></span><a href="#'+x.id+'"><span class="tn">'+x.n+'</span><span>'+x.t+'</span></a></li>';}).join('')+'</ol><a class="up" href="#top">'+(RD===' min read'?'↑ Back to top':'↑ Lên đầu bài')+'</a>';
     document.body.appendChild(bar); document.body.appendChild(sheet); document.body.appendChild(rail);
-    bar.addEventListener('click',function(){ if(sheet.showModal){ sheet.showModal(); var on=sheet.querySelector('li.on'); if(on) on.scrollIntoView({block:'center'}); } else box.open=true; });
+    bar.addEventListener('click',function(){ if(sheet.showModal){ sheet.showModal(); var on=sheet.querySelector('li.on'); if(on) on.scrollIntoView({block:'center'}); } else { box.classList.remove('peek'); box.scrollIntoView(); } });
     sheet.addEventListener('click',function(e){ if(e.target===sheet || e.target.closest('a')) sheet.close(); });
     rail.querySelector('.up').addEventListener('click',function(e){ e.preventDefault(); window.scrollTo({top:0,behavior:'smooth'}); history.replaceState(null,'',location.pathname); });
     var nav=document.querySelector('nav'), sLis=sheet.querySelectorAll('li'), rLis=rail.querySelectorAll('li');
@@ -1081,7 +1087,7 @@
       var start=box.getBoundingClientRect().bottom+scrollY, end=b.bottom+scrollY-innerHeight;
       pg.style.width=(Math.min(1,Math.max(0,(scrollY-start)/Math.max(1,end-start)))*100)+'%';
       var left=0; for(var q=k;q<items.length;q++) left+=items[q].m; left=Math.max(1,left-Math.round(items[k].m*frac));
-      rl.textContent='còn '+left+' phút';
+      rl.textContent=(RD===' min read'?left+' min left':'còn '+left+' phút');
       for(var r=0;r<rLis.length;r++){ var f=rLis[r].querySelector('.fill'); if(r===k) f.style.height=(frac*100)+'%'; else if(r>k) f.style.height='0'; }
       if(k===last) return; last=k;
       bn.textContent=items[k].n; bt.textContent=items[k].t; bc.textContent=(k+1)+'/'+items.length;

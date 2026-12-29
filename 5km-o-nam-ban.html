@@ -381,7 +381,20 @@ var PM={get:function(k){try{return JSON.parse(localStorage.getItem('pm_'+k));}ca
 </div>
 
 <div class="art-body">
-
+<nav class="pm-toc" aria-label="Trong bài này">
+  <div class="pm-toc-h"><span class="pm-toc-k">Trong bài này</span><span class="pm-toc-c">8 mục · 8 phút đọc</span></div>
+  <ol>
+  <li><a href="#5-km-o-nam-ban-di-mat-bao-lau"><span class="tn">01</span><span class="tt">5 km ở Nam Ban đi mất bao lâu?</span><span class="tm">1&nbsp;phút</span></a></li>
+  <li><a href="#vi-sao-cung-5-km-ma-cho-thay-gan-cho-thay-xa"><span class="tn">02</span><span class="tt">Vì sao cùng 5 km mà chỗ thấy gần, chỗ thấy xa?</span><span class="tm">1&nbsp;phút</span></a></li>
+  <li><a href="#do-khoang-cach-toi-mot-diem-co-du-khong"><span class="tn">03</span><span class="tt">Đo khoảng cách tới một điểm có đủ không?</span><span class="tm">1&nbsp;phút</span></a></li>
+  <li><a href="#dia-hinh-lam-khoang-cach-doi-the-nao"><span class="tn">04</span><span class="tt">Địa hình làm khoảng cách đổi thế nào?</span><span class="tm">1&nbsp;phút</span></a></li>
+  <li><a href="#mua-mua-co-lam-khoang-cach-thay-doi-khong"><span class="tn">05</span><span class="tt">Mùa mưa có làm khoảng cách thay đổi không?</span><span class="tm">1&nbsp;phút</span></a></li>
+  <li><a href="#vi-sao-nguoi-o-lau-thay-gan-hon-nguoi-moi-den"><span class="tn">06</span><span class="tt">Vì sao người ở lâu thấy gần hơn người mới đến?</span><span class="tm">1&nbsp;phút</span></a></li>
+  <li><a href="#nen-nhin-khoang-cach-o-nam-ban-the-nao"><span class="tn">07</span><span class="tt">Nên nhìn khoảng cách ở Nam Ban thế nào?</span><span class="tm">1&nbsp;phút</span></a></li>
+  <li><a href="#cau-hoi-thuong-gap"><span class="tn">Hỏi</span><span class="tt">Câu hỏi thường gặp</span><span class="tm">1&nbsp;phút</span></a></li>
+  </ol>
+  <button type="button" class="pm-toc-more" hidden>Xem đủ 8 mục</button>
+</nav>
 <div class="quick-answer"><strong>Nếu hỏi nhanh:</strong> Ở thành phố, 5 km là một con số. Ở vùng đồi, 5 km có thể là đoạn rất dễ đi — hoặc đoạn khiến mình phải nghĩ trước khi đi. <strong>Khoảng cách thật không nằm trên bản đồ, mà ở mặt đường, độ dốc, thời tiết, phương tiện và thứ mình cần tới.</strong></div>
 
 <p>Có một lỗi rất dễ mắc khi nhìn Nam Ban trên bản đồ.</p>
@@ -390,7 +403,7 @@ var PM={get:function(k){try{return JSON.parse(localStorage.getItem('pm_'+k));}ca
 
 <p>Sống ở vùng đồi một thời gian thì học được một chuyện — khoảng cách địa lý và khoảng cách sinh hoạt không phải một thứ.</p>
 
-<h2>5 km ở Nam Ban đi mất bao lâu?</h2>
+<h2 id="5-km-o-nam-ban-di-mat-bao-lau">5 km ở Nam Ban đi mất bao lâu?</h2>
 
 <p>Không có con số chung, và đó chính là điểm.</p>
 
@@ -400,7 +413,7 @@ var PM={get:function(k){try{return JSON.parse(localStorage.getItem('pm_'+k));}ca
 
 <p>Nên khi xem một miếng đất, câu đáng hỏi hơn <em>&ldquo;cách trung tâm bao nhiêu km&rdquo;</em> là: <strong>đi bằng đường nào, và ngày mưa thì sao.</strong></p>
 
-<h2>Vì sao cùng 5 km mà chỗ thấy gần, chỗ thấy xa?</h2>
+<h2 id="vi-sao-cung-5-km-ma-cho-thay-gan-cho-thay-xa">Vì sao cùng 5 km mà chỗ thấy gần, chỗ thấy xa?</h2>
 
 <p>Vì cái mình cảm nhận không phải quãng đường, mà là <strong>thời gian và công sức để xong một việc.</strong></p>
 
@@ -408,7 +421,7 @@ var PM={get:function(k){try{return JSON.parse(localStorage.getItem('pm_'+k));}ca
 
 <p>Lúc ấy con số 5 km không còn nghĩa. Cái có nghĩa là: mất bao lâu để giải quyết xong.</p>
 
-<h2>Đo khoảng cách tới một điểm có đủ không?</h2>
+<h2 id="do-khoang-cach-toi-mot-diem-co-du-khong">Đo khoảng cách tới một điểm có đủ không?</h2>
 
 <p>Chưa đủ.</p>
 
@@ -418,7 +431,7 @@ var PM={get:function(k){try{return JSON.parse(localStorage.getItem('pm_'+k));}ca
 
 <p><strong>Một khu đất có thể gần một thứ nhưng xa rất nhiều thứ khác.</strong></p>
 
-<h2>Địa hình làm khoảng cách đổi thế nào?</h2>
+<h2 id="dia-hinh-lam-khoang-cach-doi-the-nao">Địa hình làm khoảng cách đổi thế nào?</h2>
 
 <p>Nam Ban không phải mặt phẳng.</p>
 
@@ -428,7 +441,7 @@ var PM={get:function(k){try{return JSON.parse(localStorage.getItem('pm_'+k));}ca
 
 <p>Chuyện đọc địa hình xem ở <a href="/doc-the-dat-nam-ban">đọc thế đất Nam Ban</a>.</p>
 
-<h2>Mùa mưa có làm khoảng cách thay đổi không?</h2>
+<h2 id="mua-mua-co-lam-khoang-cach-thay-doi-khong">Mùa mưa có làm khoảng cách thay đổi không?</h2>
 
 <p>Khoảng cách thì không. Mọi thứ khác thì có.</p>
 
@@ -439,7 +452,7 @@ var PM={get:function(k){try{return JSON.parse(localStorage.getItem('pm_'+k));}ca
 
 <p>Cùng một đoạn đường, năm hoàn cảnh đó cho năm câu trả lời.</p>
 
-<h2>Vì sao người ở lâu thấy gần hơn người mới đến?</h2>
+<h2 id="vi-sao-nguoi-o-lau-thay-gan-hon-nguoi-moi-den">Vì sao người ở lâu thấy gần hơn người mới đến?</h2>
 
 <p>Có một nghịch lý thú vị.</p>
 
@@ -451,7 +464,7 @@ var PM={get:function(k){try{return JSON.parse(localStorage.getItem('pm_'+k));}ca
 
 <p>Sau một thời gian, cùng quãng đường mà cảm giác khác hẳn. <strong>Ở một nơi lâu thì nơi đó tự nhỏ lại.</strong></p>
 
-<h2>Nên nhìn khoảng cách ở Nam Ban thế nào?</h2>
+<h2 id="nen-nhin-khoang-cach-o-nam-ban-the-nao">Nên nhìn khoảng cách ở Nam Ban thế nào?</h2>
 
 <p>Nghĩ bằng <strong>bán kính sống</strong> thì hợp hơn vòng tròn kilomet.</p>
 
@@ -467,7 +480,7 @@ var PM={get:function(k){try{return JSON.parse(localStorage.getItem('pm_'+k));}ca
 
 <p>Đường đi lại quanh vùng tôi viết ở <a href="/duong-di-nam-ban">đường đi Nam Ban</a>.</p>
 
-<h2 class="faq-h">Câu hỏi thường gặp</h2>
+<h2 id="cau-hoi-thuong-gap" class="faq-h">Câu hỏi thường gặp</h2>
 
 <h3>5 km ở Nam Ban có xa không?</h3>
 <p>Không trả lời được chỉ bằng số kilomet. Địa hình, mặt đường, độ dốc, thời tiết, phương tiện và điểm đến thực tế đều ảnh hưởng tới cảm nhận khoảng cách.</p>

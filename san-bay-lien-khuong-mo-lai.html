@@ -422,7 +422,18 @@ var PM={get:function(k){try{return JSON.parse(localStorage.getItem('pm_'+k));}ca
 </div>
 
 <div class="art-body">
-
+<nav class="pm-toc" aria-label="Trong bài này">
+  <div class="pm-toc-h"><span class="pm-toc-k">Trong bài này</span><span class="pm-toc-c">6 mục · 8 phút đọc</span></div>
+  <ol>
+  <li><a href="#mot-duong-bay-mo-lai-khong-lam-nam-ban-doi-khac-trong-mot-de"><span class="tn">01</span><span class="tt">Một đường bay mở lại không làm Nam Ban đổi khác trong một đêm</span><span class="tm">1&nbsp;phút</span></a></li>
+  <li><a href="#san-bay-lien-khuong-co-bay-thang-singapore-chua"><span class="tn">02</span><span class="tt">Sân bay Liên Khương có bay thẳng Singapore chưa?</span><span class="tm">1&nbsp;phút</span></a></li>
+  <li><a href="#san-bay-lien-khuong-con-doc-loa-goi-khach-khong"><span class="tn">03</span><span class="tt">Sân bay Liên&nbsp;Khương còn đọc loa gọi khách&nbsp;không?</span><span class="tm">1&nbsp;phút</span></a></li>
+  <li><a href="#bay-flycam-o-nam-ban-co-bi-han-che-khong"><span class="tn">04</span><span class="tt">Bay flycam ở Nam&nbsp;Ban có bị hạn chế&nbsp;không?</span><span class="tm">2&nbsp;phút</span></a></li>
+  <li><a href="#nhung-cau-hay-duoc-hoi"><span class="tn">Hỏi</span><span class="tt">Những câu hay được hỏi</span><span class="tm">2&nbsp;phút</span></a></li>
+  <li><a href="#san-bay-lien-khuong-mo-lai-roi-con-cho-gi-tiep"><span class="tn">05</span><span class="tt">Sân bay Liên&nbsp;Khương mở lại rồi, còn chờ gì tiếp?</span><span class="tm">1&nbsp;phút</span></a></li>
+  </ol>
+  <button type="button" class="pm-toc-more" hidden>Xem đủ 6 mục</button>
+</nav>
   <div class="tldr"><span class="tldr-label">Trả lời nhanh</span><p>Sân bay Liên Khương khai thác trở lại từ <strong>00h00 ngày 19/8/2026</strong> (văn bản Tổng công ty Cảng hàng không Việt Nam ký 12/6/2026). Nam Ban cách sân bay khoảng <strong>20km</strong>, đi <strong>35–45 phút</strong>. Bay từ TP.HCM hoặc Hà Nội tới Liên Khương buổi sáng, tới Nam Ban trong ngày. Điều sân bay <strong>không làm</strong>: không có cơn sốt đất nào nổ ra vào sáng 19/8 — đất không đắt hơn vì một chuyến bay hạ cánh. Cái nó thật sự thay đổi là <strong>tần suất người ghé, không phải giá</strong>.</p></div>
 
   <p>Một dòng thông báo ngắn. Nhưng đáng dừng lại lâu hơn một chút.</p>
@@ -438,7 +449,7 @@ var PM={get:function(k){try{return JSON.parse(localStorage.getItem('pm_'+k));}ca
     <figcaption style="font-size:12.5px;color:var(--stone-text,#726a5c);text-align:center;margin-top:10px;font-style:italic;">Văn bản của Tổng công ty Cảng hàng không Việt Nam, ký ngày 12/6/2026.</figcaption>
   </figure>
 
-  <h2>Một đường bay mở lại không làm Nam Ban đổi khác trong một đêm</h2>
+  <h2 id="mot-duong-bay-mo-lai-khong-lam-nam-ban-doi-khac-trong-mot-de">Một đường bay mở lại không làm Nam Ban đổi khác trong một đêm</h2>
 
   <p>Sẽ không có cơn sốt nào nổ ra vào sáng 19/8. Đất không tự nhiên đắt hơn vì một chuyến bay hạ cánh — ai nói với bạn điều ngược lại thì đáng để bạn lưu ý.</p>
 
@@ -448,7 +459,7 @@ var PM={get:function(k){try{return JSON.parse(localStorage.getItem('pm_'+k));}ca
 
   <p>Người vui nhất có lẽ là những người vẫn đang chờ một lý do để quay lại cao nguyên.</p>
 
-  <h2>Sân bay Liên Khương có bay thẳng Singapore chưa?</h2>
+  <h2 id="san-bay-lien-khuong-co-bay-thang-singapore-chua">Sân bay Liên Khương có bay thẳng Singapore chưa?</h2>
 
   <p>Tính tới 2/11/2026 thì chưa, nhưng đã có lịch dự kiến. Scoot, hãng giá rẻ của Singapore, định mở đường bay <span style="white-space:nowrap">Đà Lạt – Singapore</span> từ ngày 25/1/2027, ba chuyến khứ hồi mỗi tuần vào thứ Hai, thứ Tư và thứ Sáu. Ngày 24/9/2026, sân bay Liên&nbsp;Khương đề xuất hãng đôn lên từ tháng 12/2026 cho kịp Festival Hoa Đà&nbsp;Lạt lần thứ XI (theo kế hoạch của tỉnh, khai mạc 19/12 và bế mạc 31/12/2026) và dịp&nbsp;Tết. Đề xuất này vẫn chưa có xác nhận.</p>
 
@@ -458,13 +469,13 @@ var PM={get:function(k){try{return JSON.parse(localStorage.getItem('pm_'+k));}ca
 
   <p>Với Nam Ban thì phép tính đơn giản: sân bay cách khoảng 20km, chừng 35–45 phút qua ngã ba Cửa Rừng, đi thế nào tôi ghi ở <a href="duong-di-nam-ban">đường đi Nam Ban từ sân bay</a>. Khi đường bay chạy, người ở Singapore muốn lên xem Nam Ban thì bay thẳng rồi đi thêm chưa tới một giờ. Còn một đường bay thì không làm một vùng đất đổi khác trong một&nbsp;đêm.</p>
 
-  <h2>Sân bay Liên&nbsp;Khương còn đọc loa gọi khách&nbsp;không?</h2>
+  <h2 id="san-bay-lien-khuong-con-doc-loa-goi-khach-khong">Sân bay Liên&nbsp;Khương còn đọc loa gọi khách&nbsp;không?</h2>
 
   <p>Không còn. Liên&nbsp;Khương đi theo kiểu "sân bay im lặng": từ 1/10/2026 tạm ngưng đọc loa mời làm thủ tục, mời ra cửa khởi hành và tìm khách; từ 5 giờ sáng 1/11/2026, toàn bộ thông báo phát thanh thường lệ ở nhà ga đã dừng hẳn. Loa chỉ còn dùng khi khẩn cấp, phòng cháy chữa cháy, an ninh và an toàn hàng không.</p>
 
   <p>Với người đi máy bay, nghĩa là tự để mắt tới màn hình thông tin chuyến bay: giờ bay, cửa khởi hành, giờ lên tàu. Nhà ga Liên&nbsp;Khương nhỏ, đi vài chục bước là tới cửa, nhưng ngồi quán cà phê mải chuyện thì vẫn có thể lỡ chuyến như thường. Ai đưa ông bà, cha mẹ lớn tuổi ra sân bay thì nên dặn kỹ chỗ này.</p>
 
-  <h2>Bay flycam ở Nam&nbsp;Ban có bị hạn chế&nbsp;không?</h2>
+  <h2 id="bay-flycam-o-nam-ban-co-bi-han-che-khong">Bay flycam ở Nam&nbsp;Ban có bị hạn chế&nbsp;không?</h2>
 
   <p>Có, ở một phần địa bàn xã. Ngày 14/10/2026, Bộ Chỉ huy Quân sự tỉnh Lâm&nbsp;Đồng cho biết 15 địa phương nằm trong khu vực cấm bay, hạn chế bay flycam, drone quanh sân bay Liên&nbsp;Khương, trong đó có xã Nam&nbsp;Ban Lâm&nbsp;Hà; xã Nam&nbsp;Hà Lâm&nbsp;Hà, một xã riêng cạnh Nam&nbsp;Ban, cũng có tên trong danh sách. Theo Tuổi Trẻ, phạm vi tính 10&nbsp;km từ hai đầu đường cất hạ cánh và 8&nbsp;km mỗi bên hành lang an toàn&nbsp;bay.</p>
 
@@ -482,7 +493,7 @@ var PM={get:function(k){try{return JSON.parse(localStorage.getItem('pm_'+k));}ca
     <p>Tuổi Trẻ, 14/10/2026 — cấm bay flycam, drone quanh sân bay Liên&nbsp;Khương; Báo Lâm&nbsp;Đồng, 28/10/2026 — văn bản 18597/UBND-NC ngày 27/10/2026; Báo Lâm&nbsp;Đồng — xây dựng bản đồ vùng cấm bay quanh hai cảng hàng không, đã có trên Google&nbsp;Earth tới 30/10/2026.</p>
   </div>
 
-  <h2 class="faq-h">Những câu hay được hỏi</h2>
+  <h2 id="nhung-cau-hay-duoc-hoi" class="faq-h">Những câu hay được hỏi</h2>
   <p><strong>Sân bay Liên Khương mở lại khi nào?</strong><br>Từ 00h00 ngày 19/8/2026.</p>
   <p><strong>Sân bay nào gần Nam Ban nhất?</strong><br>Liên Khương — gần hơn mọi sân bay khác.</p>
   <p><strong>Từ sân bay Liên Khương đi Nam Ban bao lâu?</strong><br>Nam Ban cách sân bay Liên Khương khoảng 20km, đi 35–45 phút xe.</p>
@@ -493,7 +504,7 @@ var PM={get:function(k){try{return JSON.parse(localStorage.getItem('pm_'+k));}ca
   <p><strong>Sân bay Liên&nbsp;Khương còn đọc loa gọi khách không?</strong><br>Không. Từ 5 giờ sáng 1/11/2026, sân bay Liên&nbsp;Khương đã dừng toàn bộ thông báo phát thanh thường lệ ở nhà ga; trước đó, từ 1/10/2026, sân bay tạm ngưng đọc loa mời làm thủ tục, mời ra cửa khởi hành và tìm khách. Loa chỉ còn dùng khi khẩn cấp, phòng cháy chữa cháy, an ninh và an toàn hàng không. Hành khách tự theo dõi giờ bay, cửa khởi hành trên màn hình thông tin chuyến bay.</p>
   <p><strong>Bay flycam ở Nam&nbsp;Ban có bị hạn chế không?</strong><br>Có, ở một phần địa bàn xã. Ngày 14/10/2026, Bộ Chỉ huy Quân sự tỉnh Lâm&nbsp;Đồng cho biết 15 địa phương nằm trong khu vực cấm bay, hạn chế bay flycam, drone quanh sân bay Liên&nbsp;Khương, trong đó có xã Nam&nbsp;Ban Lâm&nbsp;Hà. Theo Tuổi Trẻ, phạm vi tính 10&nbsp;km từ hai đầu đường cất hạ cánh và 8&nbsp;km mỗi bên hành lang an toàn bay. Trước khi bay, nên xem chỗ mình định bay nằm trong hay ngoài vùng, đăng ký thiết bị và hiệp đồng bay với cơ quan quân sự địa phương.</p>
 
-  <h2>Sân bay Liên&nbsp;Khương mở lại rồi, còn chờ gì tiếp?</h2>
+  <h2 id="san-bay-lien-khuong-mo-lai-roi-con-cho-gi-tiep">Sân bay Liên&nbsp;Khương mở lại rồi, còn chờ gì tiếp?</h2>
 
   <p>Phần lớn người ta đọc tin này, gật đầu, ờ, rồi lướt qua. Một phần sẽ rất vui vì việc di chuyển không còn là chuyện của cả ngày đường nữa. Từ TP.HCM hay Hà Nội bay đến Liên Khương trong buổi sáng, đi 35-45 phút là tới Nam Ban, làm những việc cần làm, rồi về lại thành phố trong ngày nếu cần.</p>
 

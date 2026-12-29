@@ -325,14 +325,25 @@ var PM={get:function(k){try{return JSON.parse(localStorage.getItem('pm_'+k));}ca
 </div>
 
 <div class="art-body">
-
+<nav class="pm-toc" aria-label="Trong bài này">
+  <div class="pm-toc-h"><span class="pm-toc-k">Trong bài này</span><span class="pm-toc-c">6 mục · 7 phút đọc</span></div>
+  <ol>
+  <li><a href="#dat-nam-ban-gia-re-la-bao-nhieu-tien"><span class="tn">01</span><span class="tt">Đất Nam&nbsp;Ban giá rẻ là bao nhiêu&nbsp;tiền?</span><span class="tm">1&nbsp;phút</span></a></li>
+  <li><a href="#hai-kieu-re-re-theo-tong-tien-va-re-theo-met-vuong"><span class="tn">02</span><span class="tt">Hai kiểu rẻ: rẻ theo tổng tiền và rẻ theo mét&nbsp;vuông</span><span class="tm">1&nbsp;phút</span></a></li>
+  <li><a href="#vi-sao-co-lo-dat-nam-ban-re-bat-thuong"><span class="tn">03</span><span class="tt">Vì sao có lô đất Nam&nbsp;Ban rẻ bất&nbsp;thường?</span><span class="tm">1&nbsp;phút</span></a></li>
+  <li><a href="#dat-nam-ban-gia-re-thuong-nam-o-dau"><span class="tn">04</span><span class="tt">Đất Nam&nbsp;Ban giá rẻ thường nằm ở&nbsp;đâu?</span><span class="tm">1&nbsp;phút</span></a></li>
+  <li><a href="#gia-rao-re-co-phai-gia-mua-duoc-khong"><span class="tn">05</span><span class="tt">Giá rao rẻ có phải giá mua được&nbsp;không?</span><span class="tm">1&nbsp;phút</span></a></li>
+  <li><a href="#cau-hoi-thuong-gap"><span class="tn">Hỏi</span><span class="tt">Câu hỏi thường gặp</span><span class="tm">2&nbsp;phút</span></a></li>
+  </ol>
+  <button type="button" class="pm-toc-more" hidden>Xem đủ 6 mục</button>
+</nav>
 <div class="tldr"><span class="tldr-label">Trả lời nhanh</span><p>Đất Nam Ban giá rẻ có hai kiểu. Rẻ theo tổng tiền là nền tách thửa 150–300 m²: trung vị giá rao tháng 12/2026 khoảng 3,30 triệu/m², một nền 150 m² ở mức giữa chừng 495 triệu; phần mười tin rao rẻ nhất (ngày 27/12/2026) dưới khoảng 2,3 triệu/m², tức nền 150 m² chừng 345 triệu. Rẻ theo mét vuông là đất trên 1.000 m²: trung vị khoảng 1,49 triệu/m², nhưng phần nhiều là đất nông nghiệp, muốn xây phải lên thổ cư. Lô rẻ hơn hẳn các mức này thường thiếu một thứ: thổ cư, đường, điện, sổ riêng, hoặc lời rao chưa thật. Số lấy từ Nam&nbsp;Ban Index, là giá rao, chưa phải giá chốt.</p></div>
 
 <p>Gõ "đất Nam Ban giá rẻ" thì ra toàn tin rao: 450 triệu, 590 triệu một nghìn mét, "ngộp", "cắt lỗ". Đọc một lúc sẽ thấy mỗi tin rẻ theo một kiểu, và không kiểu nào so được với kiểu nào.</p>
 
 <p>Bài này không rao lô nào. Nó trả lời hai câu: ở Nam Ban bây giờ bao nhiêu thì gọi là rẻ thật, và những kiểu rẻ nào là bẫy.</p>
 
-<h2>Đất Nam&nbsp;Ban giá rẻ là bao nhiêu&nbsp;tiền?</h2>
+<h2 id="dat-nam-ban-gia-re-la-bao-nhieu-tien">Đất Nam&nbsp;Ban giá rẻ là bao nhiêu&nbsp;tiền?</h2>
 
 <p>Chúng tôi đo giá rao hằng tuần trong <a href="/namban-index">Nam&nbsp;Ban Index</a>. Tới ngày 27/12/2026 có 674 tin đất còn đang rao sau khi gộp tin trùng. Chia theo loại đất thì ra như sau:</p>
 
@@ -349,7 +360,7 @@ var PM={get:function(k){try{return JSON.parse(localStorage.getItem('pm_'+k));}ca
 
 <p>Đổi ra tiền cả lô cho dễ hình dung (lấy giá mỗi mét vuông nhân diện tích): một nền 150 m² ở mức trung vị chừng 495 triệu; ở ngưỡng rẻ 2,3 triệu/m² thì chừng 345 triệu. Một lô 500 m² có thổ cư ở mức trung vị chừng 1,24 tỷ. Cách tính và nguồn đầy đủ ở mục "Về dữ liệu" của Index.</p>
 
-<h2>Hai kiểu rẻ: rẻ theo tổng tiền và rẻ theo mét&nbsp;vuông</h2>
+<h2 id="hai-kieu-re-re-theo-tong-tien-va-re-theo-met-vuong">Hai kiểu rẻ: rẻ theo tổng tiền và rẻ theo mét&nbsp;vuông</h2>
 
 <p>Người tìm đất giá rẻ hay trộn hai thứ này.</p>
 
@@ -359,7 +370,7 @@ var PM={get:function(k){try{return JSON.parse(localStorage.getItem('pm_'+k));}ca
 
 <p>Hai kiểu mua về làm được những việc khác hẳn nhau. Nên câu đầu tiên không phải "lô nào rẻ nhất", mà là "mình mua để làm gì". Nếu đang cầm 500 triệu đến 1 tỷ, bài <a href="/mua-dat-nam-ban-500-trieu-1-ty">500 triệu đến 1 tỷ mua được đất gì ở Nam Ban</a> đi từng tầm tiền.</p>
 
-<h2>Vì sao có lô đất Nam&nbsp;Ban rẻ bất&nbsp;thường?</h2>
+<h2 id="vi-sao-co-lo-dat-nam-ban-re-bat-thuong">Vì sao có lô đất Nam&nbsp;Ban rẻ bất&nbsp;thường?</h2>
 
 <p>Lô rao dưới hẳn các mức trên thường thiếu một thứ. Thiếu thứ gì thì sau này trả tiền cho thứ đó.</p>
 
@@ -374,7 +385,7 @@ var PM={get:function(k){try{return JSON.parse(localStorage.getItem('pm_'+k));}ca
 
 <figure style="margin:38px 0;"><img src="/images/lo-dat-do-thuc-te.jpg" width="1400" height="788" loading="lazy" decoding="async" alt="Một lô đất đồi vừa gạt nền đất đỏ, đá chẻ và cát tập kết sẵn, phía dưới là thung lũng với ruộng, vườn và một vũng nước" style="width:100%;height:auto;display:block;border-radius:2px;"><figcaption style="font-family:'Fraunces',serif;font-style:italic;font-weight:300;font-size:13px;color:#6e6759;text-align:center;margin-top:11px;letter-spacing:.2px;line-height:1.5;">Một lô đất đồi vừa gạt nền, đá chẻ và cát tập kết sẵn. Phần tiền này không nằm trong giá&nbsp;rao.</figcaption></figure>
 
-<h2>Đất Nam&nbsp;Ban giá rẻ thường nằm ở&nbsp;đâu?</h2>
+<h2 id="dat-nam-ban-gia-re-thuong-nam-o-dau">Đất Nam&nbsp;Ban giá rẻ thường nằm ở&nbsp;đâu?</h2>
 
 <p>Càng xa trục ĐT.725 và khu trung tâm, càng ít thổ cư, giá càng mềm. Lô sâu trong rẫy, đường nhỏ, xa đường điện thường nằm ở đầu dưới của khoảng giá.</p>
 
@@ -382,7 +393,7 @@ var PM={get:function(k){try{return JSON.parse(localStorage.getItem('pm_'+k));}ca
 
 <figure style="margin:38px 0;"><img src="/images/dat-doi-doc-co-rau-dong-thanh.webp" width="1000" height="667" loading="lazy" decoding="async" alt="Triền đồi dốc còn um tùm cỏ dại ở Đông Thanh, Nam Ban, đường bê tông phía dưới" style="width:100%;height:auto;display:block;border-radius:2px;"><figcaption style="font-family:'Fraunces',serif;font-style:italic;font-weight:300;font-size:13px;color:#6e6759;text-align:center;margin-top:11px;letter-spacing:.2px;line-height:1.5;">Đất đồi dốc ở Đông Thanh, còn nguyên cỏ&nbsp;dại.</figcaption></figure>
 
-<h2>Giá rao rẻ có phải giá mua được&nbsp;không?</h2>
+<h2 id="gia-rao-re-co-phai-gia-mua-duoc-khong">Giá rao rẻ có phải giá mua được&nbsp;không?</h2>
 
 <p>Chưa. Giá rao là giá người bán đưa ra. Giá chốt tùy từng lô và từng cuộc thương lượng, và không có nguồn công khai nào ghi lại. Một lô rao rẻ mà nằm lâu trên mạng thường có lý do — đọc lại danh sách ở trên.</p>
 
@@ -395,7 +406,7 @@ var PM={get:function(k){try{return JSON.parse(localStorage.getItem('pm_'+k));}ca
   <p>Số giá lấy từ Nam&nbsp;Ban Index: trung vị giá rao theo tháng đăng (tháng 12/2026, đo tới 27/12/2026, mục 01) và khoảng giá phổ biến của 674 tin còn đang rao ngày 27/12/2026 (mục 03). Số tháng 10 đã qua bộ lọc bỏ tin rao nơi khác lẫn vào nguồn đo (áp từ ngày 12/10/2026). Quan sát cung cầu tháng 10/2026 là quan sát thực địa của Panorama, không phải số đo. Đây là giá rao công khai, không phải giá đã giao dịch. Số được cập nhật mỗi tuần; con số trong bài là của thời điểm ghi.</p>
 </div>
 
-<h2 class="faq-h">Câu hỏi thường gặp</h2>
+<h2 id="cau-hoi-thuong-gap" class="faq-h">Câu hỏi thường gặp</h2>
 
 <h3>Đất Nam Ban giá rẻ là bao nhiêu tiền?</h3>
 <p>Theo Nam&nbsp;Ban Index, trung vị giá rao tháng 12/2026 (đo tới 27/12/2026): nền tách thửa 150–300 m² khoảng 3,30 triệu/m², lô khoảng 500 m² có thổ cư 2,47 triệu/m², đất trên 1.000 m² 1,49 triệu/m². Phần mười tin rao rẻ nhất (ngày 27/12/2026) nằm dưới khoảng 2,3 triệu/m² với nền tách thửa, 1,4 triệu/m² với lô 500 m², 0,55 triệu/m² với đất trên 1.000 m². Một nền 150 m² ở ngưỡng rẻ đó chừng 345 triệu. Đây là giá rao, chưa phải giá chốt.</p>

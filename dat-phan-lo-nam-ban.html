@@ -362,14 +362,26 @@ var PM={get:function(k){try{return JSON.parse(localStorage.getItem('pm_'+k));}ca
 </div>
 
 <div class="art-body">
-
+<nav class="pm-toc" aria-label="Trong bài này">
+  <div class="pm-toc-h"><span class="pm-toc-k">Trong bài này</span><span class="pm-toc-c">7 mục · 10 phút đọc</span></div>
+  <ol>
+  <li><a href="#vi-sao-nam-ban-co-nhieu-dat-phan-lo-cum-moi"><span class="tn">01</span><span class="tt">Vì sao Nam&nbsp;Ban có nhiều đất phân lô, cụm&nbsp;mới?</span><span class="tm">2&nbsp;phút</span></a></li>
+  <li><a href="#mot-cum-dat-moi-o-nam-ban-hinh-thanh-the-nao"><span class="tn">02</span><span class="tt">Một cụm đất mới ở Nam&nbsp;Ban hình thành thế&nbsp;nào?</span><span class="tm">1&nbsp;phút</span></a></li>
+  <li><a href="#vi-sao-lo-o-nam-ban-hay-chung-100-300-m-500-m-hay-1-000-m"><span class="tn">03</span><span class="tt">Vì sao lô ở Nam&nbsp;Ban hay chừng 100–300&nbsp;m², 500&nbsp;m² hay&nbsp;1.000&nbsp;m²?</span><span class="tm">1&nbsp;phút</span></a></li>
+  <li><a href="#dat-phan-lo-o-nam-ban-co-phai-du-an-phan-lo-ban-nen-khong"><span class="tn">04</span><span class="tt">Đất phân lô ở Nam&nbsp;Ban có phải dự án phân lô bán nền&nbsp;không?</span><span class="tm">1&nbsp;phút</span></a></li>
+  <li><a href="#dung-truoc-mot-cum-moi-o-nam-ban-nen-hoi-gi-truoc"><span class="tn">05</span><span class="tt">Đứng trước một cụm mới ở Nam&nbsp;Ban, nên hỏi gì&nbsp;trước?</span><span class="tm">1&nbsp;phút</span></a></li>
+  <li><a href="#nhieu-cum-moi-noi-gi-ve-nam-ban"><span class="tn">06</span><span class="tt">Nhiều cụm mới nói gì về&nbsp;Nam&nbsp;Ban?</span><span class="tm">2&nbsp;phút</span></a></li>
+  <li><a href="#hoi-nhanh-ve-dat-phan-lo-nam-ban"><span class="tn">Hỏi</span><span class="tt">Hỏi nhanh về đất phân lô&nbsp;Nam&nbsp;Ban</span><span class="tm">2&nbsp;phút</span></a></li>
+  </ol>
+  <button type="button" class="pm-toc-more" hidden>Xem đủ 7 mục</button>
+</nav>
 <div class="tldr"><span class="tldr-label">Nếu hỏi nhanh</span><p>Nam&nbsp;Ban có nhiều đất phân lô vì mấy thứ cộng lại. Thứ nhất, đất vườn diện tích lớn còn nhiều. Thứ hai, người mua cần lô vừa tiền. Thứ ba, quy định cho phép thửa có đất ở được tách theo điều kiện của đất ở: tại xã, từ 20/8/2026, mỗi lô từ 100&nbsp;m², giáp đường hoặc lối đi mở ra khi tách từ 5 m, sâu từ 10 m. Thứ tư, từ 1/7/2025 Nam&nbsp;Ban gồm cả Đông Thanh, Mê Linh, Gia Lâm, nên vùng được gọi là Nam&nbsp;Ban rộng hơn trước. Ngày 1/11/2026, Nam&nbsp;Ban Index đếm được 113&nbsp;tin đất nền tách thửa 150–300&nbsp;m² còn đang rao. "Cụm mới" là cách thị trường gọi: một cụm có thể là đất lớn được tách thửa, cũng có thể là dự án của doanh nghiệp, và mỗi loại kiểm một kiểu.</p></div>
 
 <p>Nếu bạn vừa đi xem đất Nam&nbsp;Ban về, chắc trong đầu còn một câu: sao chỗ nào cũng thấy phân lô vậy? Đi đường này gặp một cụm, rẽ qua đường kia lại gặp một cụm, lô nào cũng gọn gàng, đường bê tông mới tinh. Nghe thì giống có ai đó đang "làm" cả vùng.</p>
 
 <p>Thật ra chuyện này có cơ chế rõ ràng, và nắm được nó thì nhìn một cụm đất sẽ nhẹ đầu hơn nhiều.</p>
 
-<h2>Vì sao Nam&nbsp;Ban có nhiều đất phân lô, cụm&nbsp;mới?</h2>
+<h2 id="vi-sao-nam-ban-co-nhieu-dat-phan-lo-cum-moi">Vì sao Nam&nbsp;Ban có nhiều đất phân lô, cụm&nbsp;mới?</h2>
 
 <p>Vì bốn thứ gặp nhau cùng lúc: đất vườn lớn còn nhiều, người mua cần lô vừa tiền, quy định cho tách thửa có đất ở và cho mở lối đi khi tách, và chữ "Nam&nbsp;Ban" bây giờ phủ một vùng rộng hơn trước. Thiếu một trong bốn thì cụm mới đã không ra đều như vậy.</p>
 
@@ -385,7 +397,7 @@ var PM={get:function(k){try{return JSON.parse(localStorage.getItem('pm_'+k));}ca
 
 <figure style="margin:38px 0;"><img src="/images/khu-chia-lo-duong-nhua-ven-suoi-cam-ly.webp" width="1360" height="766" loading="lazy" decoding="async" alt="Khu đất chia lô có đường nhựa ven suối Cam Ly ở Nam Ban, nhìn từ trên cao" style="width:100%;height:auto;display:block;border-radius:2px;"><figcaption style="font-family:'Fraunces',serif;font-style:italic;font-weight:300;font-size:13px;color:#6e6759;text-align:center;margin-top:11px;letter-spacing:.2px;line-height:1.5;">Một khu chia lô ven suối Cam Ly, nhìn từ trên&nbsp;cao.</figcaption></figure>
 
-<h2>Một cụm đất mới ở Nam&nbsp;Ban hình thành thế&nbsp;nào?</h2>
+<h2 id="mot-cum-dat-moi-o-nam-ban-hinh-thanh-the-nao">Một cụm đất mới ở Nam&nbsp;Ban hình thành thế&nbsp;nào?</h2>
 
 <p>Thường đi qua mấy bước: từ một thửa vườn lớn, chuyển một phần sang đất ở nếu quy hoạch cho phép và còn chỉ tiêu, rồi chia thành các lô theo điều kiện của đất ở, mở lối đi, làm sổ cho từng lô. Bước nào cũng cần giấy, và mỗi bước có nhịp riêng.</p>
 
@@ -393,7 +405,7 @@ var PM={get:function(k){try{return JSON.parse(localStorage.getItem('pm_'+k));}ca
 
 <p>Còn ai đứng ra chia? Ở Nam&nbsp;Ban có cả hai: có cụm hình thành từ việc tách thửa một mảnh đất lớn thành nhiều lô sổ riêng, và cũng có dự án của doanh nghiệp. Loại nào nhiều hơn thì chưa có số đủ chắc để nói, nên tôi không đoán.</p>
 
-<h2>Vì sao lô ở Nam&nbsp;Ban hay chừng 100–300&nbsp;m², 500&nbsp;m² hay&nbsp;1.000&nbsp;m²?</h2>
+<h2 id="vi-sao-lo-o-nam-ban-hay-chung-100-300-m-500-m-hay-1-000-m">Vì sao lô ở Nam&nbsp;Ban hay chừng 100–300&nbsp;m², 500&nbsp;m² hay&nbsp;1.000&nbsp;m²?</h2>
 
 <p>Vì mỗi lô mang dấu của quy định vào lúc nó được tách. Cùng một con đường mà gặp lô 90&nbsp;m², lô 300&nbsp;m², lô 500&nbsp;m² rồi lô 1.000&nbsp;m², nhìn hơi lộn xộn, nhưng đó là mấy đời quy định nằm cạnh nhau.</p>
 
@@ -405,7 +417,7 @@ var PM={get:function(k){try{return JSON.parse(localStorage.getItem('pm_'+k));}ca
 
 <p>Riêng loại lô ngang 5 m, 500–700 triệu mua được cỡ nào và dạo này nhiều hàng ra sao, tôi viết ở bài <a href="/dat-nen-nam-ban-ngang-5m">đất nền Nam Ban ngang&nbsp;5m</a>.</p>
 
-<h2>Đất phân lô ở Nam&nbsp;Ban có phải dự án phân lô bán nền&nbsp;không?</h2>
+<h2 id="dat-phan-lo-o-nam-ban-co-phai-du-an-phan-lo-ban-nen-khong">Đất phân lô ở Nam&nbsp;Ban có phải dự án phân lô bán nền&nbsp;không?</h2>
 
 <p>Chưa chắc. "Phân lô" là cách thị trường gọi chung; trên giấy thì có hai chuyện khác nhau, đi hai kiểu hồ sơ.</p>
 
@@ -414,7 +426,7 @@ var PM={get:function(k){try{return JSON.parse(localStorage.getItem('pm_'+k));}ca
 
 <p>Nên câu đầu tiên đáng hỏi là "cụm này thuộc loại nào", trước cả câu "lô nào đẹp". Nếu là dự án: của ai, quy hoạch chi tiết duyệt bằng giấy gì. Nếu là tách thửa: tách từ thửa nào, sổ gốc ra sao.</p>
 
-<h2>Đứng trước một cụm mới ở Nam&nbsp;Ban, nên hỏi gì&nbsp;trước?</h2>
+<h2 id="dung-truoc-mot-cum-moi-o-nam-ban-nen-hoi-gi-truoc">Đứng trước một cụm mới ở Nam&nbsp;Ban, nên hỏi gì&nbsp;trước?</h2>
 
 <p>Hỏi về giấy và về đường trước, hỏi về view sau. Sáu câu dưới đây, hỏi xong thì một cụm đất thường tự lộ ra nó là gì.</p>
 
@@ -429,7 +441,7 @@ var PM={get:function(k){try{return JSON.parse(localStorage.getItem('pm_'+k));}ca
 
 <p>Danh sách đầy đủ hơn, cho mọi loại đất, nằm ở <a href="/truoc-khi-xuong-tien">trước khi xuống tiền</a>.</p>
 
-<h2>Nhiều cụm mới nói gì về&nbsp;Nam&nbsp;Ban?</h2>
+<h2 id="nhieu-cum-moi-noi-gi-ve-nam-ban">Nhiều cụm mới nói gì về&nbsp;Nam&nbsp;Ban?</h2>
 
 <p>Nói rằng đất ở đây đang được cắt thành những miếng vừa tay hơn, hợp với nhiều kiểu người: người dựng căn nhà nhỏ cuối tuần, người để dành, người tính chuyện về ở. Đất được chia nhỏ ra để gặp được nhiều người mua hơn.</p>
 
@@ -451,7 +463,7 @@ var PM={get:function(k){try{return JSON.parse(localStorage.getItem('pm_'+k));}ca
 </ul>
 </div>
 
-<h2 class="faq-h">Hỏi nhanh về đất phân lô&nbsp;Nam&nbsp;Ban</h2>
+<h2 id="hoi-nhanh-ve-dat-phan-lo-nam-ban" class="faq-h">Hỏi nhanh về đất phân lô&nbsp;Nam&nbsp;Ban</h2>
 <h3>Vì sao Nam&nbsp;Ban có nhiều đất phân&nbsp;lô?</h3>
 <p>Vì Nam&nbsp;Ban còn nhiều đất vườn diện tích lớn, người mua cần lô vừa tiền, và quy định cho phép thửa có đất ở được tách theo điều kiện của đất ở: tại xã, từ 20/8/2026, mỗi lô từ 100&nbsp;m², giáp đường hoặc lối đi mở ra khi tách từ 5 m, sâu từ 10 m. Từ 1/7/2025, xã Nam&nbsp;Ban&nbsp;Lâm&nbsp;Hà gồm cả Đông Thanh, Mê Linh, Gia Lâm, nên vùng được gọi là Nam&nbsp;Ban cũng rộng hơn trước.</p>
 <h3>Đất phân lô ở Nam&nbsp;Ban có phải dự án&nbsp;không?</h3>

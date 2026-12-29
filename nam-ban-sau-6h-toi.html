@@ -377,14 +377,27 @@ var PM={get:function(k){try{return JSON.parse(localStorage.getItem('pm_'+k));}ca
 </div>
 
 <div class="art-body">
-
+<nav class="pm-toc" aria-label="Trong bài này">
+  <div class="pm-toc-h"><span class="pm-toc-k">Trong bài này</span><span class="pm-toc-c">8 mục · 8 phút đọc</span></div>
+  <ol>
+  <li><a href="#nam-ban-toi-xuong-thi-thay-doi-the-nao"><span class="tn">01</span><span class="tt">Nam Ban tối xuống thì thay đổi thế nào?</span><span class="tm">1&nbsp;phút</span></a></li>
+  <li><a href="#buoi-toi-o-nam-ban-co-de-mua-do-khong"><span class="tn">02</span><span class="tt">Buổi tối ở Nam&nbsp;Ban có dễ mua đồ không?</span><span class="tm">1&nbsp;phút</span></a></li>
+  <li><a href="#ban-dem-o-nam-ban-co-yen-khong"><span class="tn">03</span><span class="tt">Ban đêm ở Nam Ban có yên không?</span><span class="tm">1&nbsp;phút</span></a></li>
+  <li><a href="#buoi-toi-yen-o-nam-ban-co-mat-trai-gi"><span class="tn">04</span><span class="tt">Buổi tối yên ở Nam&nbsp;Ban có mặt trái gì?</span><span class="tm">1&nbsp;phút</span></a></li>
+  <li><a href="#nguoi-moi-chuyen-den-can-chuan-bi-gi-cho-buoi-toi"><span class="tn">05</span><span class="tt">Người mới chuyển đến cần chuẩn bị gì cho buổi tối?</span><span class="tm">1&nbsp;phút</span></a></li>
+  <li><a href="#lam-sao-biet-minh-co-hop-voi-buoi-toi-o-day-khong"><span class="tn">06</span><span class="tt">Làm sao biết mình có hợp với buổi tối ở đây không?</span><span class="tm">1&nbsp;phút</span></a></li>
+  <li><a href="#vi-sao-buoi-toi-moi-cho-thay-nam-ban-that"><span class="tn">07</span><span class="tt">Vì sao buổi tối mới cho thấy Nam Ban thật?</span><span class="tm">1&nbsp;phút</span></a></li>
+  <li><a href="#cau-hoi-thuong-gap"><span class="tn">Hỏi</span><span class="tt">Câu hỏi thường gặp</span><span class="tm">1&nbsp;phút</span></a></li>
+  </ol>
+  <button type="button" class="pm-toc-more" hidden>Xem đủ 8 mục</button>
+</nav>
 <div class="quick-answer"><strong>Nếu hỏi nhanh:</strong> Nam Ban sau 6 giờ tối không phải &ldquo;không có gì&rdquo;. Nhịp sống chuyển sang trạng thái khác — ít người hơn, ít dịch vụ hơn, yên hơn. <strong>Và đây là lúc khoảng cách giữa một nơi để đi chơi với một nơi để sống hiện ra rõ nhất.</strong></div>
 
 <p>Ban ngày nhìn Nam Ban rất dễ. Chợ, quán, xe cộ, người ra vườn, người đi làm.</p>
 
 <p>Nhưng có một Nam Ban khác mà người đi xem đất ít khi thấy.</p>
 
-<h2>Nam Ban tối xuống thì thay đổi thế nào?</h2>
+<h2 id="nam-ban-toi-xuong-thi-thay-doi-the-nao">Nam Ban tối xuống thì thay đổi thế nào?</h2>
 
 <p>Ở thành phố, sáu giờ tối đôi khi mới là lúc một ngày bắt đầu. Ở đây thường là lúc nhịp ban ngày hạ xuống.</p>
 
@@ -396,7 +409,7 @@ var PM={get:function(k){try{return JSON.parse(localStorage.getItem('pm_'+k));}ca
 
 <p>Còn ban ngày ở đây thế nào, tôi kể riêng ở <a href="/mot-ngay-o-nam-ban">một ngày ở Nam Ban</a>.</p>
 
-<h2>Buổi tối ở Nam&nbsp;Ban có dễ mua đồ không?</h2>
+<h2 id="buoi-toi-o-nam-ban-co-de-mua-do-khong">Buổi tối ở Nam&nbsp;Ban có dễ mua đồ không?</h2>
 
 <p>Nên có thói quen mua sớm.</p>
 
@@ -408,7 +421,7 @@ var PM={get:function(k){try{return JSON.parse(localStorage.getItem('pm_'+k));}ca
 
 <p>Không phải vì Nam Ban thiếu. Mà vì nơi này vận hành theo một nhịp khác.</p>
 
-<h2>Ban đêm ở Nam Ban có yên không?</h2>
+<h2 id="ban-dem-o-nam-ban-co-yen-khong">Ban đêm ở Nam Ban có yên không?</h2>
 
 <p>Yên hơn nhiều người tưởng.</p>
 
@@ -422,7 +435,7 @@ var PM={get:function(k){try{return JSON.parse(localStorage.getItem('pm_'+k));}ca
 
 <p>Đây là một trong những khác biệt khó mô tả nhất giữa <em>đến</em> Nam Ban và <em>sống ở</em> Nam Ban.</p>
 
-<h2>Buổi tối yên ở Nam&nbsp;Ban có mặt trái gì?</h2>
+<h2 id="buoi-toi-yen-o-nam-ban-co-mat-trai-gi">Buổi tối yên ở Nam&nbsp;Ban có mặt trái gì?</h2>
 
 <p>Có. Nó đòi hỏi mình chủ động hơn.</p>
 
@@ -430,7 +443,7 @@ var PM={get:function(k){try{return JSON.parse(localStorage.getItem('pm_'+k));}ca
 
 <p>Không phải chuyện đáng sợ. Chỉ là <strong>một kiểu sống đòi hỏi tự lo nhiều hơn thành phố.</strong></p>
 
-<h2>Người mới chuyển đến cần chuẩn bị gì cho buổi tối?</h2>
+<h2 id="nguoi-moi-chuyen-den-can-chuan-bi-gi-cho-buoi-toi">Người mới chuyển đến cần chuẩn bị gì cho buổi tối?</h2>
 
 <p>Không phải nhiều đồ. Mà là <strong>một mạng lưới nhỏ.</strong></p>
 
@@ -440,7 +453,7 @@ var PM={get:function(k){try{return JSON.parse(localStorage.getItem('pm_'+k));}ca
 
 <p>Chuyện này tôi viết kỹ hơn ở <a href="/o-nam-ban-mot-nam-moi-biet">sống ở Nam Ban một năm rồi mới biết</a>.</p>
 
-<h2>Làm sao biết mình có hợp với buổi tối ở đây không?</h2>
+<h2 id="lam-sao-biet-minh-co-hop-voi-buoi-toi-o-day-khong">Làm sao biết mình có hợp với buổi tối ở đây không?</h2>
 
 <p>Có cách thử khá đơn giản: <strong>đừng chỉ đến vào chín giờ sáng. Thử ở lại tới tối.</strong></p>
 
@@ -454,7 +467,7 @@ var PM={get:function(k){try{return JSON.parse(localStorage.getItem('pm_'+k));}ca
 
 <p>Chuyện này tôi để ở <a href="/o-thu-nam-ban-truoc-khi-mua-dat">ở thử Nam Ban trước khi mua đất</a>.</p>
 
-<h2>Vì sao buổi tối mới cho thấy Nam Ban thật?</h2>
+<h2 id="vi-sao-buoi-toi-moi-cho-thay-nam-ban-that">Vì sao buổi tối mới cho thấy Nam Ban thật?</h2>
 
 <p>Ban ngày, Nam Ban là một nơi để đi xem. Ban đêm, nó là một nơi để sống.</p>
 
@@ -466,7 +479,7 @@ var PM={get:function(k){try{return JSON.parse(localStorage.getItem('pm_'+k));}ca
 
 <p><strong>Tối ở đây yên. Không phải buồn — yên. Hai thứ đó khác nhau.</strong></p>
 
-<h2 class="faq-h">Câu hỏi thường gặp</h2>
+<h2 id="cau-hoi-thuong-gap" class="faq-h">Câu hỏi thường gặp</h2>
 
 <h3>Nam Ban sau 6 giờ tối có gì?</h3>
 <p>Nhịp sống chậm lại so với ban ngày. Chợ và một số dịch vụ thưa dần, đường yên hơn, và hoạt động buổi tối không dày như ở thành phố lớn.</p>

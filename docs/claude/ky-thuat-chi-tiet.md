@@ -156,10 +156,12 @@
   Thêm các trường này không đổi `dateModified`.
 - Ô nhiệt độ lúc này (Open-Meteo) đã có trên trang chủ và /khi-hau-nam-ban từ 3/12/2026 — đừng dựng lại.
 
-### Mục lục T4 "Trong bài này" — ĐANG THỬ trên 2 bài (Chú duyệt thử 29/12/2026: "làm 4 cho 2 trang bất kỳ cho tôi trải nghiệm trước")
-- Đang có ở `/dat-gan-da-lat` và `/mua-dat-co-vuon-ca-phe`. Chờ Chú dùng thử rồi mới quyết áp cho 151 bài ≥ 6 mục — CHƯA tự rải.
-- HTML: `python3 tools/add-toc.py <slug>` (gắn id ASCII cho H2 con trực tiếp của `.art-body`, viết `<details class="pm-toc">` trước H2 đầu,
-  chạy lại thì thay khối cũ). Lời đọc audio không đổi (đã so `narration()`), nên không sinh lại MP3. Không đổi `dateModified`.
-- CSS: khối "Mục lục T4" cuối `panorama-article.css`. JS: khối "MỤC LỤC T4" cuối `panorama-utils.js` — dải mục đang đọc + bảng trượt (`<dialog>`)
-  dưới 1280px, mục lục bên lề từ 1280px; trang có mục lục thì ẩn thanh `#reading-progress` trên điện thoại (dải đã có vạch tiến độ).
-- Sửa H2 của bài đã có mục lục → chạy lại `tools/add-toc.py <slug>` để mục lục khớp.
+### Mục lục "Trong bài này" — bản C, MỌI BÀI ≥ 4 MỤC (Chú chốt 29/12/2026: "Làm c cho tất cả")
+- Vị trí (điện thoại là chuẩn): DƯỚI tiêu đề, ngay sau nút "Nghe bài", TRƯỚC ô Trả lời nhanh. KHÔNG đặt trên H1 (đã nghiên cứu, Chú duyệt).
+  Thẻ nền kem, vạch cam 44px, "Trong bài này · N mục · M phút đọc", hiện 3 mục đầu + nút "Xem đủ N mục" (bài ≤ 4 mục hiện đủ, không nút).
+  Cuộn qua thẻ: dưới 1280px có dải "mục đang đọc" + vạch tiến độ, chạm mở bảng trượt; từ 1280px có mục lục bên lề.
+- HTML do `tools/add-toc.py --all` viết (`<nav class="pm-toc">` là phần tử đầu `.art-body`, id ASCII cho H2). **`site-sync.yml` chạy bước này sau
+  mỗi push** → bài mới / sửa H2 tự có mục lục khớp, phiên Claude KHÔNG cần chạy tay. 29/12/2026: 181 bài (bài < 4 mục không có).
+- Giọng đọc không đổi (khối không có p/h*; li có link bị bỏ; JS đọc trên máy cũng loại `.pm-toc`) — đã so `narration()` 175 bài, 0 khác.
+  llms-full-refresh bỏ `<nav>`; gen-chat-index tách theo H2 nên nay có thêm neo #id; scan-faq-coverage bỏ khối mục lục.
+- Bài mới: H2 hỏi–đáp cuối bài phải có `class="faq-h"` (mục lục ghi "Hỏi", số mục không đếm nó). CSS ở `panorama-article.css`, JS ở `panorama-utils.js`.

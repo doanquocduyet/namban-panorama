@@ -358,13 +358,23 @@ var PM={get:function(k){try{return JSON.parse(localStorage.getItem('pm_'+k));}ca
 </div>
 
 <div class="art-body">
-
+<nav class="pm-toc" aria-label="Trong bài này">
+  <div class="pm-toc-h"><span class="pm-toc-k">Trong bài này</span><span class="pm-toc-c">5 mục · 5 phút đọc</span></div>
+  <ol>
+  <li><a href="#vi-sao-la-nam-ban-ma-khong-phai-da-lat"><span class="tn">01</span><span class="tt">Vì sao là Nam Ban, mà không phải Đà Lạt</span><span class="tm">1&nbsp;phút</span></a></li>
+  <li><a href="#nam-dau-tien-gan-nhu-anh-da-bo-cuoc"><span class="tn">02</span><span class="tt">Năm đầu tiên, gần như anh đã bỏ cuộc</span><span class="tm">1&nbsp;phút</span></a></li>
+  <li><a href="#dieu-khien-anh-o-lai"><span class="tn">03</span><span class="tt">Điều khiến anh ở lại</span><span class="tm">1&nbsp;phút</span></a></li>
+  <li><a href="#anh-noi-gi-voi-nguoi-dang-phan-van"><span class="tn">04</span><span class="tt">Anh nói gì với người đang phân vân</span><span class="tm">1&nbsp;phút</span></a></li>
+  <li><a href="#cau-hoi-thuong-gap"><span class="tn">Hỏi</span><span class="tt">Câu hỏi thường gặp</span><span class="tm">1&nbsp;phút</span></a></li>
+  </ol>
+  <button type="button" class="pm-toc-more" hidden>Xem đủ 5 mục</button>
+</nav>
   <p>Buổi sáng ở vườn của anh bắt đầu sớm hơn anh từng nghĩ một con người có thể tự nguyện thức dậy. Năm giờ rưỡi, sương còn nằm trên tán cà phê, anh đã ra tới hàng cây đầu tiên. Mười hai năm trước, giờ này anh còn đang ngủ trong một căn hộ ở quận Bình Thạnh, chuông báo thức đầu tiên trong ba cái chưa kêu.</p>
 
   <p>Anh từng làm trong ngành phần mềm. Một công việc mà nếu kể ra ở bàn tiệc, người ta sẽ gật gù: lương tốt, công ty tên tuổi, lộ trình rõ ràng. Anh không ghét nó. Đó là điều anh muốn nói rõ nhất, vì người ta hay nghĩ ai bỏ phố cũng vì chán ghét hay thất bại. Anh không thất bại. Anh chỉ đến một buổi chiều, ngồi trong phòng họp tầng mười tám nhìn xuống dòng xe kẹt cứng dưới đường, và nhận ra mình không nhớ nổi lần cuối cùng mình thấy một buổi sáng trọn vẹn là khi nào.</p>
 
   <figure style="margin:38px auto;max-width:460px;"><img fetchpriority="high" src="/images/duong-vao-nam-ban.webp" width="1050" height="1400" decoding="async" alt="Đường nhựa vào trung tâm Nam Ban, xa xa là tượng Phật chùa Linh Ẩn" style="width:100%;height:auto;display:block;border-radius:2px;"><figcaption style="font-family:'Fraunces',serif;font-style:italic;font-weight:300;font-size:13px;color:#6e6759;text-align:center;margin-top:11px;letter-spacing:.2px;line-height:1.5;">Đường vào Nam Ban — nhựa phẳng, trời xanh, tượng Phật chùa Linh Ẩn hiện dần cuối tầm mắt.</figcaption></figure>
-<h2>Vì sao là Nam Ban, mà không phải Đà Lạt</h2>
+<h2 id="vi-sao-la-nam-ban-ma-khong-phai-da-lat">Vì sao là Nam Ban, mà không phải Đà Lạt</h2>
 
   <p>Anh đã nghĩ đến Đà Lạt, như phần lớn người Sài Gòn nghĩ đến Đà Lạt. Nhưng những lần lên đó cuối tuần, anh thấy chính cái mình muốn trốn — đám đông, quán xá chật kín, giá một mảnh đất đã chạm tới con số khiến giấc mơ thành phép tính căng thẳng — đang dần xuất hiện ở Đà Lạt.</p>
 
@@ -372,7 +382,7 @@ var PM={get:function(k){try{return JSON.parse(localStorage.getItem('pm_'+k));}ca
 
   <p class="pull">"Tôi không tìm một nơi đẹp hơn. Tôi tìm một nơi mà buổi sáng là của mình."</p>
 
-  <h2>Năm đầu tiên, gần như anh đã bỏ cuộc</h2>
+  <h2 id="nam-dau-tien-gan-nhu-anh-da-bo-cuoc">Năm đầu tiên, gần như anh đã bỏ cuộc</h2>
 
   <p>Anh không lãng mạn hóa. Khi cháu — Panorama — hỏi điều gì khó nhất, anh không nói về tiền hay về đất. Anh nói về sự cô đơn của năm đầu tiên.</p>
 
@@ -382,7 +392,7 @@ var PM={get:function(k){try{return JSON.parse(localStorage.getItem('pm_'+k));}ca
 
   <figure style="margin:38px 0;"><img src="/images/hoang-hon-nhin-tu-dong-thanh-nam-ban.webp" width="1280" height="854" loading="lazy" decoding="async" alt="Mặt trời lặn trên thung lũng nhìn từ một khu vườn ở Đông Thanh, Nam Ban" style="width:100%;height:auto;display:block;border-radius:2px;"><figcaption style="font-family:'Fraunces',serif;font-style:italic;font-weight:300;font-size:13px;color:#6e6759;text-align:center;margin-top:11px;letter-spacing:.2px;line-height:1.5;">Chiều xuống, nhìn từ Đông&nbsp;Thanh.</figcaption></figure>
 
-<h2>Điều khiến anh ở lại</h2>
+<h2 id="dieu-khien-anh-o-lai">Điều khiến anh ở lại</h2>
 
   <p>Anh nói, thứ giữ anh lại không phải vườn cà phê, mà là một buổi sáng cụ thể. Khoảng tháng thứ tám, cây cà phê anh chăm bắt đầu ra hoa. Cả vườn trắng xóa trong ba ngày, mùi hương đặc đến mức anh nói anh đứng giữa vườn mà thấy nghẹn. Anh gọi video cho vợ, không nói gì nhiều, chỉ quay một vòng. Tuần sau cô xin nghỉ phép lên. Rồi cô không về nữa.</p>
 
@@ -390,7 +400,7 @@ var PM={get:function(k){try{return JSON.parse(localStorage.getItem('pm_'+k));}ca
 
   <p class="pull">"Người ta hỏi tôi lời được bao nhiêu. Tôi không biết trả lời. Tôi chỉ biết tôi ngủ ngon hơn trước rất nhiều."</p>
 
-  <h2>Anh nói gì với người đang phân vân</h2>
+  <h2 id="anh-noi-gi-voi-nguoi-dang-phan-van">Anh nói gì với người đang phân vân</h2>
 
   <p>Cháu hỏi anh, nếu có người đang ngồi ở Sài Gòn đọc câu chuyện này và nghĩ tới chuyện làm điều tương tự, anh sẽ nói gì.</p>
 
@@ -398,7 +408,7 @@ var PM={get:function(k){try{return JSON.parse(localStorage.getItem('pm_'+k));}ca
 
   <p>Và anh nói thêm, gần như cho chính mình: một mảnh đất sẽ không tự làm cuộc đời bạn tốt lên. Nó chỉ cho bạn một sân khấu trống. Bạn vẫn phải tự diễn vở của mình trên đó.</p>
 
-  <h2 class="faq-h">Câu hỏi thường gặp</h2>
+  <h2 id="cau-hoi-thuong-gap" class="faq-h">Câu hỏi thường gặp</h2>
   <h3>Người Sài Gòn bỏ phố lên Nam Ban sống được không?</h3>
   <p>Được, và có người đã làm. Nhưng năm đầu thường khó hơn hình dung — không phải vì tiền hay đất, mà vì sự cô đơn khi bạn bè thưa dần và gia đình chưa lên cùng.</p>
   <h3>Vì sao có người chọn Nam Ban thay vì Đà Lạt?</h3>

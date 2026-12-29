@@ -353,12 +353,27 @@ var PM={get:function(k){try{return JSON.parse(localStorage.getItem('pm_'+k));}ca
 </div>
 
 <div class="art-body">
-
+<nav class="pm-toc" aria-label="Trong bài này">
+  <div class="pm-toc-h"><span class="pm-toc-k">Trong bài này</span><span class="pm-toc-c">10 mục · 10 phút đọc</span></div>
+  <ol>
+  <li><a href="#mot-ngay-lam-vuon-o-day-co-giong-nhau-khong"><span class="tn">01</span><span class="tt">Một ngày làm vườn ở đây có giống nhau không?</span><span class="tm">1&nbsp;phút</span></a></li>
+  <li><a href="#vi-sao-nhieu-nguoi-day-rat-som"><span class="tn">02</span><span class="tt">Vì sao nhiều người dậy rất sớm?</span><span class="tm">1&nbsp;phút</span></a></li>
+  <li><a href="#nguoi-lam-vuon-ra-vuon-thi-lam-nhung-viec-gi"><span class="tn">03</span><span class="tt">Người làm vườn ra vườn thì làm những việc gì?</span><span class="tm">1&nbsp;phút</span></a></li>
+  <li><a href="#nha-co-nuoi-tam-thi-ngay-dai-hon-the-nao"><span class="tn">04</span><span class="tt">Nhà có nuôi tằm thì ngày dài hơn thế nào?</span><span class="tm">1&nbsp;phút</span></a></li>
+  <li><a href="#nguoi-lam-vuon-o-nam-ban-trua-co-nghi-khong"><span class="tn">05</span><span class="tt">Người làm vườn ở Nam&nbsp;Ban trưa có nghỉ không?</span><span class="tm">1&nbsp;phút</span></a></li>
+  <li><a href="#tai-sao-mot-nha-lam-nhieu-thu-cung-luc"><span class="tn">06</span><span class="tt">Tại sao một nhà làm nhiều thứ cùng lúc?</span><span class="tm">1&nbsp;phút</span></a></li>
+  <li><a href="#mot-ngay-lam-vuon-may-gio-thi-xong-viec"><span class="tn">07</span><span class="tt">Một ngày làm vườn mấy giờ thì xong việc?</span><span class="tm">1&nbsp;phút</span></a></li>
+  <li><a href="#mot-ngay-lam-vuon-o-nam-ban-co-buon-khong"><span class="tn">08</span><span class="tt">Một ngày làm vườn ở Nam&nbsp;Ban có buồn không?</span><span class="tm">1&nbsp;phút</span></a></li>
+  <li><a href="#nguoi-moi-len-co-song-duoc-kieu-nay-khong"><span class="tn">09</span><span class="tt">Người mới lên có sống được kiểu này không?</span><span class="tm">1&nbsp;phút</span></a></li>
+  <li><a href="#cau-hoi-thuong-gap"><span class="tn">Hỏi</span><span class="tt">Câu hỏi thường gặp</span><span class="tm">1&nbsp;phút</span></a></li>
+  </ol>
+  <button type="button" class="pm-toc-more" hidden>Xem đủ 10 mục</button>
+</nav>
 <div class="quick-answer"><strong>Nếu hỏi nhanh:</strong> không có ngày nào giống ngày nào. Nhà nuôi tằm dậy từ lúc còn sương vì lá dâu phải hái trước khi nắng lên. Nhà cà phê ra vườn sớm cho mát. Trưa về ăn cơm, chiều làm tiếp, tối thì vườn vắng nhưng nhà tằm còn sáng đèn.</div>
 
 <p>Ai đang tính lên đây sống thì câu đáng hỏi không phải người ta làm nông thế nào. Mà là: một ngày ở đây trôi qua ra sao, và mình có sống nổi kiểu đó không.</p>
 
-<h2>Một ngày làm vườn ở đây có giống nhau không?</h2>
+<h2 id="mot-ngay-lam-vuon-o-day-co-giong-nhau-khong">Một ngày làm vườn ở đây có giống nhau không?</h2>
 
 <p>Không. Đây là chỗ dễ hiểu nhầm nhất.</p>
 
@@ -366,13 +381,13 @@ var PM={get:function(k){try{return JSON.parse(localStorage.getItem('pm_'+k));}ca
 
 <p>Cùng một con đường buổi sáng, có người ra vườn, người đi chợ, người chở nông sản, và có người làm xong sớm ngồi uống cà phê. Không phải ai cũng tất bật từ sáng tới tối. Cái đó cũng là một phần đời sống ở đây.</p>
 
-<h2>Vì sao nhiều người dậy rất sớm?</h2>
+<h2 id="vi-sao-nhieu-nguoi-day-rat-som">Vì sao nhiều người dậy rất sớm?</h2>
 
 <p>Với nhà nuôi tằm thì lý do rất cụ thể: lá dâu phải hái lúc còn sương, trước khi nắng lên làm lá héo. Không phải thích lúc nào làm lúc đó.</p>
 
 <p>Nhà làm cà phê cũng ra vườn sớm. Đứng giữa vườn lúc nắng cao một lần là hiểu ngay vì sao.</p>
 
-<h2>Người làm vườn ra vườn thì làm những việc gì?</h2>
+<h2 id="nguoi-lam-vuon-ra-vuon-thi-lam-nhung-viec-gi">Người làm vườn ra vườn thì làm những việc gì?</h2>
 
 <p>Tùy hôm. Có ngày bón phân, tỉa cành, làm cỏ, tưới. Có ngày thu hái. Có ngày chỉ đi một vòng xem cây cối thế nào.</p>
 
@@ -380,7 +395,7 @@ var PM={get:function(k){try{return JSON.parse(localStorage.getItem('pm_'+k));}ca
 
 <p><a href="/ca-phe-nam-ban">Cà phê</a> đặc biệt ở chỗ phần lớn thời gian trong năm là chăm một thứ mà cuối năm mới ra tiền.</p>
 
-<h2>Nhà có nuôi tằm thì ngày dài hơn thế nào?</h2>
+<h2 id="nha-co-nuoi-tam-thi-ngay-dai-hon-the-nao">Nhà có nuôi tằm thì ngày dài hơn thế nào?</h2>
 
 <p>Hái lá xong phải về cho tằm ăn. Chiều lại hái lượt hai. Ngày mưa lá ướt, phải hong khô mới dám cho ăn, không thì cả nong hỏng.</p>
 
@@ -388,13 +403,13 @@ var PM={get:function(k){try{return JSON.parse(localStorage.getItem('pm_'+k));}ca
 
 <p>Nên ai định mua mảnh vườn có sẵn dâu rồi nghĩ cuối tuần lên chăm một chút thì nên tính lại. Con tằm không hiểu khái niệm cuối tuần.</p>
 
-<h2>Người làm vườn ở Nam&nbsp;Ban trưa có nghỉ không?</h2>
+<h2 id="nguoi-lam-vuon-o-nam-ban-trua-co-nghi-khong">Người làm vườn ở Nam&nbsp;Ban trưa có nghỉ không?</h2>
 
 <p>Có. Về nhà ăn cơm, nghỉ một lát, chiều làm tiếp.</p>
 
 <p>Không phải ngày nào cũng nặng. Có hôm việc nhiều, có hôm nhẹ. Nhà nào có tằm thì trưa vẫn phải ngó chừng, tằm ăn liên tục.</p>
 
-<h2>Tại sao một nhà làm nhiều thứ cùng lúc?</h2>
+<h2 id="tai-sao-mot-nha-lam-nhieu-thu-cung-luc">Tại sao một nhà làm nhiều thứ cùng lúc?</h2>
 
 <p>Vì tiền về không đều.</p>
 
@@ -404,19 +419,19 @@ var PM={get:function(k){try{return JSON.parse(localStorage.getItem('pm_'+k));}ca
 
 <figure style="margin:38px 0;"><img src="/images/bi-do-xen-ca-phe.webp" width="958" height="1198" loading="lazy" decoding="async" alt="Dây bí trồng xen dưới hàng cà phê bên con đường đất đỏ, phía sau là đồi thông và một căn nhà nhỏ" style="width:100%;max-width:420px;height:auto;display:block;margin:0 auto;border-radius:2px;"><figcaption style="font-family:'Fraunces',serif;font-style:italic;font-weight:300;font-size:13px;color:#6e6759;text-align:center;margin-top:11px;letter-spacing:.2px;line-height:1.5;">Dây bí trồng xen dưới hàng cà&nbsp;phê. Khoảnh đất trống nào cũng được&nbsp;tận&nbsp;dụng.</figcaption></figure>
 
-<h2>Một ngày làm vườn mấy giờ thì xong việc?</h2>
+<h2 id="mot-ngay-lam-vuon-may-gio-thi-xong-viec">Một ngày làm vườn mấy giờ thì xong việc?</h2>
 
 <p>Ngoài vườn hết sáng là vắng. Nhưng đi qua Nam Ban buổi tối vẫn thấy đèn sáng trong mấy căn nhà nhỏ ven đường — đó là nhà nuôi tằm.</p>
 
 <p>Bữa tối ở đây sớm, tầm sáu giờ cả nhà ăn xong. Muốn rủ ai đi đâu thì phải hẹn trước.</p>
 
-<h2>Một ngày làm vườn ở Nam&nbsp;Ban có buồn không?</h2>
+<h2 id="mot-ngay-lam-vuon-o-nam-ban-co-buon-khong">Một ngày làm vườn ở Nam&nbsp;Ban có buồn không?</h2>
 
 <p>Câu này người ở phố hay hỏi.</p>
 
 <p>Thật ra bận. Bận kiểu khác — không chuông báo, không deadline, nhưng cũng không có giờ tan ca. Đổi lại, không ai gọi mình lúc mười giờ đêm hỏi bao giờ xong việc.</p>
 
-<h2>Người mới lên có sống được kiểu này không?</h2>
+<h2 id="nguoi-moi-len-co-song-duoc-kieu-nay-khong">Người mới lên có sống được kiểu này không?</h2>
 
 <p>Có thể. Nhưng đừng bắt đầu bằng việc mua đất.</p>
 
@@ -426,7 +441,7 @@ var PM={get:function(k){try{return JSON.parse(localStorage.getItem('pm_'+k));}ca
 
 <p>Nếu có thì đó là một chuyện. Nếu chỉ muốn cuối tuần lên ngồi nhìn vườn thì cũng chẳng sao — chỉ là lúc đó mình đang tìm một nơi để nghỉ, không phải một công việc làm vườn. Hai thứ đó dẫn tới hai mảnh đất khác nhau.</p>
 
-<h2 class="faq-h">Câu hỏi thường gặp</h2>
+<h2 id="cau-hoi-thuong-gap" class="faq-h">Câu hỏi thường gặp</h2>
 
 <h3>Một ngày làm vườn ở Nam Ban bắt đầu lúc mấy giờ?</h3>
 <p>Ở Nam Ban, ngày làm vườn bắt đầu từ lúc trời còn sương, vì lá dâu phải hái trước khi nắng lên. Nhà chỉ làm cà phê cũng ra vườn sớm để tránh nắng trưa.</p>

@@ -9,12 +9,13 @@
 #   5. gen_feed.py           → feed.xml
 #   6. gen-search-index.py + gen-chat-index.py → ô tìm kiếm + thẻ Trả lời nhanh
 #   7. gen-image-manifest.py + gen-image-sitemap.py → bản đồ ảnh
+#   (trước 6) add-toc.py --all → mục lục "Trong bài này" khớp lại H2 + phút đọc (Chú chốt 29/12/2026)
 # Không có gì khác thì không commit (không tốn lượt deploy). Commit của bot không kích lại workflow.
 name: Đồng bộ site sau khi trang đổi
 on:
   push:
     branches: [main]
-    paths: ['**/*.html', 'images/**', 'tools/gen-search-index.py', 'tools/gen-chat-index.py', 'gen_feed.py']
+    paths: ['**/*.html', 'images/**', 'tools/gen-search-index.py', 'tools/gen-chat-index.py', 'tools/add-toc.py', 'gen_feed.py']
   workflow_dispatch:
 permissions:
   contents: write
@@ -41,6 +42,8 @@ jobs:
           python3 gen_feed.py
           # feed chỉ đổi dòng lastBuildDate (giờ chạy) thì bỏ, khỏi commit thừa
           if [ "$(git diff --numstat -- feed.xml | cut -f1)" = "1" ] && git diff -- feed.xml | grep -q '^+<lastBuildDate>'; then git checkout -- feed.xml; fi
+      - name: Mục lục trong bài
+        run: python3 tools/add-toc.py --all
       - name: Kho tìm kiếm + kho hỏi–đáp
         run: |
           python3 tools/gen-search-index.py

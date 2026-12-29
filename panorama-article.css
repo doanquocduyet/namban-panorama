@@ -235,17 +235,20 @@ html[lang="en"] .art-body > h2.faq-h::before{content:"Quick answers"}
 .art-body table :is(th,td):last-child{padding-right:12px!important}
 @media (max-width:720px){.art-body table:is(.cmp-table,.cost-tbl) :is(th,td){padding-left:12px!important;padding-right:12px!important}}
 
-/* ===== Mục lục T4 "Trong bài này" (Chú duyệt thử 29/12/2026). HTML do tools/add-toc.py viết; dải/bảng/lề do panorama-utils.js dựng.
+/* ===== Mục lục "Trong bài này" bản C (Chú chốt 29/12/2026, áp mọi bài ≥4 mục). HTML do tools/add-toc.py viết; dải/bảng/lề do panorama-utils.js dựng.
    Cam sáng #f26e22 chỉ cho NÉT (vạch, thanh tiến độ), không cho chữ. ===== */
 .art-body > h2[id]{scroll-margin-top:124px}
-.art-body .pm-toc{margin:8px 0 44px;background:var(--card);border:1px solid var(--line);border-radius:4px;position:relative;overflow:hidden}
+.art-body .pm-toc{margin:0 0 34px;background:var(--card);border:1px solid var(--line);border-radius:4px;position:relative;overflow:hidden}
 .art-body .pm-toc::before{content:"";position:absolute;left:0;top:0;width:44px;height:2px;background:#f26e22}
-.pm-toc summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:12px;padding:16px 18px;-webkit-tap-highlight-color:transparent}
-.pm-toc summary::-webkit-details-marker{display:none}
+.pm-toc-h{display:flex;align-items:baseline;gap:12px;padding:16px 18px 6px}
 .pm-toc-k,.pm-toc-sh .k{font-family:'Be Vietnam Pro',sans-serif;font-size:11px;font-weight:700;letter-spacing:.16em;line-height:1.4;text-transform:uppercase;color:var(--clay-text,#9a5b37)}
-.pm-toc-c{flex:1;font-size:12.5px;line-height:1.4;color:var(--muted)}
-.pm-toc-chev{width:9px;height:9px;border-right:1.5px solid var(--clay-text,#9a5b37);border-bottom:1.5px solid var(--clay-text,#9a5b37);transform:rotate(45deg);margin-top:-4px;transition:transform .2s}
-.pm-toc[open] .pm-toc-chev{transform:rotate(-135deg);margin-top:4px}
+.pm-toc-c{font-size:12.5px;line-height:1.4;color:var(--muted)}
+.art-body .pm-toc.peek li:nth-child(n+4){display:none}
+.art-body .pm-toc .pm-toc-more{display:flex;justify-content:space-between;align-items:center;width:calc(100% - 36px);margin:0 18px;padding:13px 0 15px;border:0;border-top:1px solid var(--line);background:none;font:500 13px/1.2 'Be Vietnam Pro',sans-serif;color:var(--clay-text,#9a5b37);cursor:pointer;text-align:left;-webkit-tap-highlight-color:transparent}
+.art-body .pm-toc .pm-toc-more[hidden]{display:none}
+.art-body .pm-toc .pm-toc-more::after{content:"+";font-size:16px;line-height:1}
+.art-body .pm-toc:not(.peek) .pm-toc-more::after{content:"−"}
+.art-body .pm-toc .pm-toc-more:hover{color:var(--ink)}
 .art-body .pm-toc ol,.pm-toc-sheet ol,.pm-toc-rail ol{list-style:none;margin:0;padding:0}
 .art-body .pm-toc ol{padding:0 18px 8px}
 .art-body .pm-toc li,.pm-toc-sheet li{margin:0;padding:0}
@@ -290,4 +293,4 @@ html.pm-has-toc #reading-progress{display:none}
 .pm-toc-rail a:hover{color:var(--ink)}
 .pm-toc-rail .up{display:inline-block;margin-top:14px;font-size:12px;font-weight:500;color:var(--clay-text,#9a5b37);text-decoration:none}
 @media (min-width:1280px){.pm-toc-rail{display:block}.pm-toc-bar{display:none}html.pm-has-toc #reading-progress{display:block}}
-@media (prefers-reduced-motion:reduce){.pm-toc-bar,.pm-toc-rail,.pm-toc-chev{transition:none}.pm-toc-sheet[open]{animation:none}}
+@media (prefers-reduced-motion:reduce){.pm-toc-bar,.pm-toc-rail{transition:none}.pm-toc-sheet[open]{animation:none}}

@@ -390,14 +390,26 @@ var PM={get:function(k){try{return JSON.parse(localStorage.getItem('pm_'+k));}ca
 </div>
 
 <div class="art-body">
-
+<nav class="pm-toc" aria-label="Trong bài này">
+  <div class="pm-toc-h"><span class="pm-toc-k">Trong bài này</span><span class="pm-toc-c">7 mục · 8 phút đọc</span></div>
+  <ol>
+  <li><a href="#nong-san-nam-ban-co-ban-online-khong"><span class="tn">01</span><span class="tt">Nông sản Nam Ban có bán online không?</span><span class="tm">1&nbsp;phút</span></a></li>
+  <li><a href="#mua-nong-san-nam-ban-online-o-dau"><span class="tn">02</span><span class="tt">Mua nông sản Nam Ban online ở đâu?</span><span class="tm">1&nbsp;phút</span></a></li>
+  <li><a href="#ca-phe-bo-dau-tam-thu-gi-ban-online-duoc"><span class="tn">03</span><span class="tt">Cà phê, bơ, dâu tằm — thứ gì bán online được?</span><span class="tm">1&nbsp;phút</span></a></li>
+  <li><a href="#truy-xuat-nguon-goc-la-gi-vi-sao-sap-quan-trong"><span class="tn">04</span><span class="tt">Truy xuất nguồn gốc là gì, vì sao sắp quan trọng?</span><span class="tm">1&nbsp;phút</span></a></li>
+  <li><a href="#chuyen-do-anh-huong-gi-toi-nguoi-co-vuon"><span class="tn">05</span><span class="tt">Chuyện đó ảnh hưởng gì tới người có vườn?</span><span class="tm">1&nbsp;phút</span></a></li>
+  <li><a href="#nguoi-mua-dat-nen-doc-chuyen-nay-the-nao"><span class="tn">06</span><span class="tt">Người mua đất nên đọc chuyện này thế nào?</span><span class="tm">1&nbsp;phút</span></a></li>
+  <li><a href="#cau-hoi-thuong-gap"><span class="tn">Hỏi</span><span class="tt">Câu hỏi thường gặp</span><span class="tm">2&nbsp;phút</span></a></li>
+  </ol>
+  <button type="button" class="pm-toc-more" hidden>Xem đủ 7 mục</button>
+</nav>
 <div class="quick-answer"><strong>Nếu hỏi nhanh:</strong> Có. Người ở đây bán cà phê, bơ, dâu tằm qua Facebook và Zalo từ lâu rồi, chỉ là không ai gọi đó là &ldquo;thương mại điện tử&rdquo;. Cái đang thật sự đổi là <strong>yêu cầu truy xuất nguồn gốc</strong> — với cà phê xuất sang châu Âu, từ cuối 2026 phải chứng minh được nguồn gốc bằng dữ liệu, không phải bằng lời. <strong>Ai làm được thì có thêm một cửa bán.</strong></div>
 
 <p>Ra <a href="/cho-nam-ban">chợ Nam Ban</a> buổi sáng, hay bắt gặp người bán vừa cân hàng vừa cúi xuống nhắn tin. Hỏi ra mới biết đang chốt đơn cho khách dưới Sài Gòn.</p>
 
 <p>Đó là kinh tế số, chỉ là không ai gọi tên như vậy.</p>
 
-<h2>Nông sản Nam Ban có bán online không?</h2>
+<h2 id="nong-san-nam-ban-co-ban-online-khong">Nông sản Nam Ban có bán online không?</h2>
 
 <p>Có. Chủ yếu qua mạng xã hội và ứng dụng nhắn tin — Facebook để đăng, Zalo để chốt, xe khách để gửi.</p>
 
@@ -407,7 +419,7 @@ var PM={get:function(k){try{return JSON.parse(localStorage.getItem('pm_'+k));}ca
 
 <p>Còn từng kênh bán cụ thể — ai đang dùng cái gì, mua hàng ở đây thì tìm ở đâu — tôi để ở <a href="/thuong-mai-dien-tu-nam-ban">thương mại điện tử Nam Ban</a>.</p>
 
-<h2>Mua nông sản Nam Ban online ở đâu?</h2>
+<h2 id="mua-nong-san-nam-ban-online-o-dau">Mua nông sản Nam Ban online ở đâu?</h2>
 
 <p>Chủ yếu mua thẳng từ nhà vườn hoặc cơ sở rang xay tại chỗ, qua trang cá nhân và Zalo của họ.</p>
 
@@ -417,7 +429,7 @@ var PM={get:function(k){try{return JSON.parse(localStorage.getItem('pm_'+k));}ca
 
 <p>Chuyện công cụ đỡ việc soạn nội dung, trả lời khách thì tôi để riêng ở <a href="/ai-nam-ban">AI Nam Ban</a>.</p>
 
-<h2>Cà phê, bơ, dâu tằm — thứ gì bán online được?</h2>
+<h2 id="ca-phe-bo-dau-tam-thu-gi-ban-online-duoc">Cà phê, bơ, dâu tằm — thứ gì bán online được?</h2>
 
 <p>Mỗi thứ một kiểu.</p>
 
@@ -430,7 +442,7 @@ var PM={get:function(k){try{return JSON.parse(localStorage.getItem('pm_'+k));}ca
 
 <figure style="margin:38px 0;"><img src="/images/vuon-cay-non-suong-som-trung-tam-nam-ban.webp" width="1280" height="820" loading="lazy" decoding="async" alt="Vườn cây non trong sương sớm gần trung tâm Nam Ban" style="width:100%;height:auto;display:block;border-radius:2px;"><figcaption style="font-family:'Fraunces',serif;font-style:italic;font-weight:300;font-size:13px;color:#6e6759;text-align:center;margin-top:11px;letter-spacing:.2px;line-height:1.5;">Vườn cây non buổi sớm, gần trung tâm Nam&nbsp;Ban.</figcaption></figure>
 
-<h2>Truy xuất nguồn gốc là gì, vì sao sắp quan trọng?</h2>
+<h2 id="truy-xuat-nguon-goc-la-gi-vi-sao-sap-quan-trong">Truy xuất nguồn gốc là gì, vì sao sắp quan trọng?</h2>
 
 <p>Đây mới là phần đổi thật.</p>
 
@@ -440,7 +452,7 @@ var PM={get:function(k){try{return JSON.parse(localStorage.getItem('pm_'+k));}ca
 
 <p>Nghĩa là một vườn cà phê ở Nam Ban, muốn đi đường xuất khẩu, sắp tới cần ba thứ khớp nhau: ranh vườn đo được, giấy tờ đất ổn, và hồ sơ trùng thực địa. Chuyện này liên quan trực tiếp tới đất — tôi viết ở <a href="/so-hoa-nam-ban">số hóa Nam Ban</a>.</p>
 
-<h2>Chuyện đó ảnh hưởng gì tới người có vườn?</h2>
+<h2 id="chuyen-do-anh-huong-gi-toi-nguoi-co-vuon">Chuyện đó ảnh hưởng gì tới người có vườn?</h2>
 
 <p>Hai chiều, nên biết cả hai.</p>
 
@@ -450,7 +462,7 @@ var PM={get:function(k){try{return JSON.parse(localStorage.getItem('pm_'+k));}ca
 
 <p>Nói gọn: cùng một vườn, cùng năng suất, mà hồ sơ khác nhau thì đường bán có thể khác nhau. Trước đây chuyện đó mờ mờ. Vài năm tới thì rõ dần. Cơ chế giá cà phê ăn vào giá đất tôi để ở <a href="/gia-ca-phe-va-gia-dat-nam-ban">giá cà phê và giá đất</a>.</p>
 
-<h2>Người mua đất nên đọc chuyện này thế nào?</h2>
+<h2 id="nguoi-mua-dat-nen-doc-chuyen-nay-the-nao">Người mua đất nên đọc chuyện này thế nào?</h2>
 
 <p>Nếu mua đất có sẵn vườn, đây là một câu đáng hỏi thêm ngoài mấy câu quen thuộc: <strong>vườn này có hồ sơ để làm truy xuất được không?</strong></p>
 
@@ -458,7 +470,7 @@ var PM={get:function(k){try{return JSON.parse(localStorage.getItem('pm_'+k));}ca
 
 <p>Còn nếu mua để ở, để dành, không tính chuyện canh tác — thì chuyện này không ảnh hưởng gì tới quyết định. Cứ đọc cho biết là được.</p>
 
-<h2 class="faq-h">Câu hỏi thường gặp</h2>
+<h2 id="cau-hoi-thuong-gap" class="faq-h">Câu hỏi thường gặp</h2>
 
 <h3>Nông sản Nam Ban có bán online không?</h3>
 <p>Có. Người dân chủ yếu bán qua mạng xã hội và ứng dụng nhắn tin, gửi hàng bằng xe khách. Chưa phổ biến trên các sàn thương mại điện tử lớn.</p>
