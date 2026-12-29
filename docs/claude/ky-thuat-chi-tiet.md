@@ -164,4 +164,6 @@
   mỗi push** → bài mới / sửa H2 tự có mục lục khớp, phiên Claude KHÔNG cần chạy tay. 29/12/2026: 181 bài (bài < 4 mục không có).
 - Giọng đọc không đổi (khối không có p/h*; li có link bị bỏ; JS đọc trên máy cũng loại `.pm-toc`) — đã so `narration()` 175 bài, 0 khác.
   llms-full-refresh bỏ `<nav>`; gen-chat-index tách theo H2 nên nay có thêm neo #id; scan-faq-coverage bỏ khối mục lục.
+- Trang tin `/nam-ban-co-gi-moi` (Chú hỏi 29/12/2026): không có H2 nên mục lục theo THÁNG — "Trong trang này · N tin · M tháng", mỗi dòng "Tháng 12/2026 · 8 tin",
+  đặt trước dòng thời gian; `add-toc.py` gắn `id="thang-M-YYYY"` vào tin đầu mỗi tháng (tự viết lại sau mỗi push). Tin phải xếp mới → cũ; ngày ghi dạng `…M/YYYY` ở cuối.
 - Bài mới: H2 hỏi–đáp cuối bài phải có `class="faq-h"` (mục lục ghi "Hỏi", số mục không đếm nó). CSS ở `panorama-article.css`, JS ở `panorama-utils.js`.

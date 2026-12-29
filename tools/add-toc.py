@@ -46,6 +46,8 @@ def run(path, quiet=False):
         elif g == '</div>': depth -= 1
         elif depth == 0: hs.append(m)
     if len(hs) < MIN_MUC:
+        if '<div class="tl">' in body and lang == 'vi':
+            return news(path, t0, t, i, j)
         if t != t0: open(path, 'w', encoding='utf-8').write(t)   # gỡ khối cũ nếu bài rút còn ít mục
         return None
     used = set(re.findall(r'\bid="([^"]+)"', t[:i] + t[j:]))
@@ -81,6 +83,39 @@ def run(path, quiet=False):
     if t != t0:
         open(path, 'w', encoding='utf-8').write(t)
     return len(items), tot, t != t0
+
+def news(path, t0, t, i, j):
+    """Trang tin (/nam-ban-co-gi-moi, Chú hỏi 29/12/2026): không có H2 → mục lục theo THÁNG.
+    Gắn id thang-M-YYYY vào tin đầu của mỗi tháng; mục lục đặt ngay trước dòng thời gian."""
+    body = re.sub(r'(<div class="tl-item")\s+id="thang-[0-9]+-[0-9]+"', r'\1', t[i:j])
+    groups, out, last = [], [], 0
+    for m in re.finditer(r'<div class="tl-item"([^>]*)>\s*<div class="tl-date">(.*?)</div>', body, re.S):
+        mm = re.search(r'(\d{1,2})/(20\d\d)\s*$', text(m.group(2)))
+        if not mm: continue
+        key = (int(mm.group(1)), mm.group(2))
+        if groups and groups[-1][0] == key:
+            groups[-1][1] += 1; continue
+        hid = f'thang-{key[0]}-{key[1]}'
+        if any(g[2] == hid for g in groups):      # tháng lặp lại không liền nhau → đếm vào nhóm cũ
+            next(g for g in groups if g[2] == hid)[1] += 1; continue
+        groups.append([key, 1, hid])
+        out.append(body[last:m.start()]); out.append(f'<div class="tl-item" id="{hid}"' + body[m.start() + len('<div class="tl-item"'):m.end()])
+        last = m.end()
+    out.append(body[last:]); body = ''.join(out)
+    if len(groups) < MIN_MUC:
+        return None
+    n = sum(g[1] for g in groups)
+    li = '\n'.join(f'  <li><a href="#{h}"><span class="tn">{k+1:02d}</span><span class="tt">Tháng {key[0]}/{key[1]}</span><span class="tm">{c}&nbsp;tin</span></a></li>'
+                   for k, (key, c, h) in enumerate(groups))
+    box = ('<nav class="pm-toc" aria-label="Trong trang này" data-unit="tin">\n'
+           f'  <div class="pm-toc-h"><span class="pm-toc-k">Trong trang này</span><span class="pm-toc-c">{n} tin · {len(groups)} tháng</span></div>\n'
+           f'  <ol>\n{li}\n  </ol>\n'
+           f'  <button type="button" class="pm-toc-more" hidden>Xem đủ {len(groups)} tháng</button>\n</nav>\n')
+    k = body.index('<div class="upd">')
+    body = body[:k] + box + body[k:]
+    t = t[:i] + body + t[j:]
+    if t != t0: open(path, 'w', encoding='utf-8').write(t)
+    return len(groups), n, t != t0
 
 def targets():
     fs = sorted(glob.glob(os.path.join(ROOT, '*.html')) + glob.glob(os.path.join(ROOT, 'en', '*.html')))

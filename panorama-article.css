@@ -237,7 +237,7 @@ html[lang="en"] .art-body > h2.faq-h::before{content:"Quick answers"}
 
 /* ===== Mục lục "Trong bài này" bản C (Chú chốt 29/12/2026, áp mọi bài ≥4 mục). HTML do tools/add-toc.py viết; dải/bảng/lề do panorama-utils.js dựng.
    Cam sáng #f26e22 chỉ cho NÉT (vạch, thanh tiến độ), không cho chữ. ===== */
-.art-body > h2[id]{scroll-margin-top:124px}
+.art-body > h2[id],.art-body .tl-item[id]{scroll-margin-top:124px}
 .art-body .pm-toc{margin:0 0 34px;background:var(--card);border:1px solid var(--line);border-radius:4px;position:relative;overflow:hidden}
 .art-body .pm-toc::before{content:"";position:absolute;left:0;top:0;width:44px;height:2px;background:#f26e22}
 .pm-toc-h{display:flex;align-items:baseline;gap:12px;padding:16px 18px 6px}
