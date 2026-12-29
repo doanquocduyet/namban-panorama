@@ -443,6 +443,10 @@ a,button{touch-action:manipulation;}
 .drop-line .ln{width:2px;background:linear-gradient(180deg,rgba(242,110,34,0) 0%,#f26e22 45%,#f26e22 100%);}
 .drop-line .dot{width:9px;height:9px;background:#f26e22;box-shadow:0 0 0 3px rgba(242,110,34,.14),0 0 14px rgba(242,110,34,.45);}
 .drop-line .dot::after{border-color:#f26e22;}
+/* ===== Cam sáng cho chữ nhấn (Chú duyệt 29/12/2026: dòng "Nam Ban · Lâm Hà, Lâm Đồng — gần Đà Lạt", "vùng đất", "giá đất" đổi cam sang trọng nổi bật).
+   Cam iPhone #f26e22 chỉ 2,5:1 nên không làm chữ; dùng hai tông cùng họ đạt WCAG: #b8460f (4,55 trên giấy) cho chữ nhỏ, #c04a12 (4,61 trên nền kem) cho khẩu hiệu. ===== */
+.kicker.fu{color:#b8460f;}
+.slogan .s em{color:#c04a12;font-weight:400;}
 </style>
 
 <link rel="alternate" type="application/rss+xml" title="Nam Ban Panorama" href="https://nambanpanorama.com/feed.xml">

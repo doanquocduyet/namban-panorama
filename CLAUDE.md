@@ -153,7 +153,7 @@ Lâm Đồng. **KHÔNG phải web bán hàng.**
 2. Liên hệ chỉ ở footer, `/trao-doi`, và khối liên hệ trầm cuối bài do `panorama-utils.js` tự chèn theo danh sách `IN` (bài đất/thị trường).
    Bài có khối thì footer bỏ SĐT; footer khác SĐT đứng trước email.
 3. "Im lặng mà sang". 4. Palette CHỈ: `--ink:#1a1815 · --paper:#f1ece2 · --card:#faf6ee · --forest:#2f4034 · --forest-deep:#1e2a20 ·
-   --clay:#9d5d38 · --clay-soft:#bb8862 · --stone:#a79c87 · --muted:#6e6759 · --line:#e1d9c8`. 5. Fonts CHỈ Fraunces + Be Vietnam Pro.
+   --clay:#9d5d38 · --clay-soft:#bb8862 · --stone:#a79c87 · --muted:#6e6759 · --line:#e1d9c8`. Ngoại lệ Chú duyệt: cam sáng #f26e22 CHỈ cho nét trang trí (vạch, chấm), không làm chữ; chữ nhấn cam dùng #b8460f (chữ nhỏ, 4,55 trên giấy) / #c04a12 (khẩu hiệu trên nền kem) — đang ở "Intelligence" (nav.css), dòng đầu hero và "vùng đất / giá đất" trang chủ (29/12/2026). 5. Fonts CHỈ Fraunces + Be Vietnam Pro.
 6. **Số liệu chính xác tuyệt đối** — không chắc thì không ghi.
 7. **Số đã chốt (áp thẳng, đừng bàn lại):** Nam Ban → Đà Lạt **khoảng 25 km** (qua đèo Tà Nung, ~45 phút); thác Voi / chùa Linh Ẩn → Đà Lạt
    khoảng 25 km; Nam Ban → sân bay Liên Khương **khoảng 20 km, 35–45 phút**. KHÔNG 23/27/22/28 km. **Độ cao** luôn ghi "khoảng": Nam Ban

@@ -48,3 +48,5 @@ nav{position:sticky;top:0;z-index:100;background:rgba(241,236,226,1);border-bott
   .navlinks{display:none;}
   .hamburger{display:flex;}
 }
+/* Cam sáng cho chữ (Chú duyệt 29/12/2026: "chữ Intelligence … đổi thành màu cam sang trọng nổi bật"). #b8460f = 4,55:1 trên nền giấy. */
+.logo-intel{color:#b8460f;font-weight:500;}

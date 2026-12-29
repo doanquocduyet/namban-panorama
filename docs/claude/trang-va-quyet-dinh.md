@@ -120,3 +120,10 @@ Thêm bài mới: theo hệ A thì **nhớ nạp `nav.css`**.
 - **Đường rơi `.drop-line`** (trên quiz "Chúng tôi sẽ giúp bạn nhanh hơn"): màu cam nổi `#f26e22` kiểu "cam vũ trụ" theo ý Chú
   (ảnh điện thoại 27/12/2026). **Ngoại lệ duy nhất ngoài bảng màu, chỉ cho nét trang trí này** — không dùng `#f26e22` cho chữ
   (tương phản trên nền giấy chỉ khoảng 2,6).
+
+### Cam sáng cho chữ nhấn — 29/12/2026 (Chú: "chữ Intelligence, Nam Ban Lâm Hà Lâm Đồng gần Đà Lạt, vùng đất, giá đất đổi thành màu cam sang trọng nổi bật")
+- `.logo-intel` (nav.css, mọi trang có nav bài + inline của google-maps-khong-noi-ve-nam-ban): #b8460f, weight 500.
+- Trang chủ VI + EN: `.kicker.fu` (dòng đầu hero) #b8460f; `.slogan .s em` #c04a12 weight 400. Khối CSS ở cuối `<style>`, sau khối E1.
+- Không dùng #f26e22 cho chữ: 2,54:1 trên giấy, không đạt cả ngưỡng chữ lớn 3:1. Hai tông trên là cam bão hoà nhất đạt 4,5.
+- Dòng đầu hero nằm trên video: nền đo được cho khoảng 3,3:1 (trung vị), ngang màu đất nung cũ; có quầng sáng giấy sau chữ. Không tăng độ đậm (khổ ≤ 390 đã hai hàng từ trước).
+
