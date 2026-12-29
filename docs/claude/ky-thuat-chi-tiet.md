@@ -155,3 +155,11 @@
      -EXIF:Artist="Đoàn Quốc Duyệt" images/<file>` (cài: `apt-get install -y libimage-exiftool-perl`).
   Thêm các trường này không đổi `dateModified`.
 - Ô nhiệt độ lúc này (Open-Meteo) đã có trên trang chủ và /khi-hau-nam-ban từ 3/12/2026 — đừng dựng lại.
+
+### Mục lục T4 "Trong bài này" — ĐANG THỬ trên 2 bài (Chú duyệt thử 29/12/2026: "làm 4 cho 2 trang bất kỳ cho tôi trải nghiệm trước")
+- Đang có ở `/dat-gan-da-lat` và `/mua-dat-co-vuon-ca-phe`. Chờ Chú dùng thử rồi mới quyết áp cho 151 bài ≥ 6 mục — CHƯA tự rải.
+- HTML: `python3 tools/add-toc.py <slug>` (gắn id ASCII cho H2 con trực tiếp của `.art-body`, viết `<details class="pm-toc">` trước H2 đầu,
+  chạy lại thì thay khối cũ). Lời đọc audio không đổi (đã so `narration()`), nên không sinh lại MP3. Không đổi `dateModified`.
+- CSS: khối "Mục lục T4" cuối `panorama-article.css`. JS: khối "MỤC LỤC T4" cuối `panorama-utils.js` — dải mục đang đọc + bảng trượt (`<dialog>`)
+  dưới 1280px, mục lục bên lề từ 1280px; trang có mục lục thì ẩn thanh `#reading-progress` trên điện thoại (dải đã có vạch tiến độ).
+- Sửa H2 của bài đã có mục lục → chạy lại `tools/add-toc.py <slug>` để mục lục khớp.

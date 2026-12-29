@@ -1041,3 +1041,55 @@
     document.body.insertBefore(a,document.body.firstChild);
   }catch(e){}
 })();
+
+/* MỤC LỤC T4 — dải "mục đang đọc" + bảng trượt (điện thoại) và mục lục bên lề (≥1280px). Chỉ chạy khi bài có <details class="pm-toc">
+   (do tools/add-toc.py viết vào HTML). Máy tắt JS vẫn có mục lục gập trong bài. Chú duyệt thử 29/12/2026. */
+(function(){
+  try{
+    var box=document.querySelector('.art-body .pm-toc'); if(!box) return;
+    var body=box.closest('.art-body');
+    var links=[].slice.call(box.querySelectorAll('ol a'));
+    var items=links.map(function(a){var id=a.getAttribute('href').slice(1);return {id:id,h:document.getElementById(id),
+      n:a.querySelector('.tn').textContent,t:a.querySelector('.tt').textContent,m:parseInt(a.querySelector('.tm').textContent,10)||1};}).filter(function(x){return x.h;});
+    if(items.length<2) return;
+    document.documentElement.classList.add('pm-has-toc');
+    var tot=items.reduce(function(s,x){return s+x.m;},0), ol=box.querySelector('ol').innerHTML;
+    var bar=document.createElement('button'); bar.type='button'; bar.className='pm-toc-bar'; bar.setAttribute('aria-haspopup','dialog');
+    bar.innerHTML='<span class="bn"></span><span class="bt"></span><span class="bc"></span><span class="pg"></span>';
+    var sheet=document.createElement('dialog'); sheet.className='pm-toc-sheet'; sheet.setAttribute('aria-label','Mục lục');
+    sheet.innerHTML='<div class="grip"></div><div class="pm-toc-sh"><span class="k">Trong bài này</span><span class="c">'+tot+' phút đọc</span></div><ol>'+ol+'</ol>';
+    var rail=document.createElement('nav'); rail.className='pm-toc-rail'; rail.setAttribute('aria-label','Mục lục');
+    rail.innerHTML='<div class="rk"><span class="pm-toc-k">Trong bài này</span><span class="rl"></span></div><ol>'+items.map(function(x){
+      return '<li><span class="fill"></span><a href="#'+x.id+'"><span class="tn">'+x.n+'</span><span>'+x.t+'</span></a></li>';}).join('')+'</ol><a class="up" href="#top">↑ Lên đầu bài</a>';
+    document.body.appendChild(bar); document.body.appendChild(sheet); document.body.appendChild(rail);
+    bar.addEventListener('click',function(){ if(sheet.showModal){ sheet.showModal(); var on=sheet.querySelector('li.on'); if(on) on.scrollIntoView({block:'center'}); } else box.open=true; });
+    sheet.addEventListener('click',function(e){ if(e.target===sheet || e.target.closest('a')) sheet.close(); });
+    rail.querySelector('.up').addEventListener('click',function(e){ e.preventDefault(); window.scrollTo({top:0,behavior:'smooth'}); history.replaceState(null,'',location.pathname); });
+    var nav=document.querySelector('nav'), sLis=sheet.querySelectorAll('li'), rLis=rail.querySelectorAll('li');
+    var bn=bar.querySelector('.bn'), bt=bar.querySelector('.bt'), bc=bar.querySelector('.bc'), pg=bar.querySelector('.pg'), rl=rail.querySelector('.rl');
+    var ticking=false, last=-1;
+    function upd(){
+      ticking=false;
+      var off=nav?Math.max(0,nav.getBoundingClientRect().bottom):0, b=body.getBoundingClientRect();
+      bar.style.top=off+'px';
+      rail.style.left=Math.max(16,b.left-244-36)+'px';
+      var past=box.getBoundingClientRect().bottom<off && b.bottom>innerHeight*0.4;
+      bar.classList.toggle('show',past); rail.classList.toggle('show',past);
+      var k=0; for(var j=0;j<items.length;j++){ if(items[j].h.getBoundingClientRect().top<off+140) k=j; }
+      var top=items[k].h.getBoundingClientRect().top, nx=items[k+1]?items[k+1].h.getBoundingClientRect().top:b.bottom;
+      var frac=Math.min(1,Math.max(0,(off+140-top)/Math.max(1,nx-top)));
+      var start=box.getBoundingClientRect().bottom+scrollY, end=b.bottom+scrollY-innerHeight;
+      pg.style.width=(Math.min(1,Math.max(0,(scrollY-start)/Math.max(1,end-start)))*100)+'%';
+      var left=0; for(var q=k;q<items.length;q++) left+=items[q].m; left=Math.max(1,left-Math.round(items[k].m*frac));
+      rl.textContent='còn '+left+' phút';
+      for(var r=0;r<rLis.length;r++){ var f=rLis[r].querySelector('.fill'); if(r===k) f.style.height=(frac*100)+'%'; else if(r>k) f.style.height='0'; }
+      if(k===last) return; last=k;
+      bn.textContent=items[k].n; bt.textContent=items[k].t; bc.textContent=(k+1)+'/'+items.length;
+      bar.setAttribute('aria-label','Mục lục, đang đọc mục '+(k+1)+' trên '+items.length+': '+items[k].t);
+      [sLis,rLis].forEach(function(L){ for(var i=0;i<L.length;i++){ L[i].classList.toggle('done',i<k); L[i].classList.toggle('on',i===k);
+        var a=L[i].querySelector('a'); if(i===k) a.setAttribute('aria-current','location'); else a.removeAttribute('aria-current'); } });
+    }
+    function req(){ if(!ticking){ ticking=true; requestAnimationFrame(upd); } }
+    addEventListener('scroll',req,{passive:true}); addEventListener('resize',req); upd();
+  }catch(e){}
+})();
