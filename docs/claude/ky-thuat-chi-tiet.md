@@ -141,7 +141,17 @@
   muốn đặt thì chạy `Content-Security-Policy-Report-Only` trước.
 - **Nút "Bỏ qua tới nội dung"**: `panorama-utils.js` tự chèn đầu `<body>`, nhảy tới `main, article, .art-body, .art-header, h1` đầu tiên
   (gán `id="noi-dung"` nếu chưa có id). Chỉ hiện khi bấm Tab. Trang EN chữ "Skip to content".
-- **Bản quyền ảnh:** mọi `ImageObject` có `creditText` thì thêm `"license"` và `"acquireLicensePage"` cùng trỏ
-  `https://nambanpanorama.com/trao-doi#ban-quyen-anh` (đoạn "Bản quyền ảnh." trên /trao-doi, dưới dòng facts). Bài mới có ImageObject phải kèm
-  hai trường này. KHÔNG gắn vào `Dataset` của /namban-index (đó là giấy phép dữ liệu, khác ảnh). Thêm hai trường này không đổi `dateModified`.
+- **Bản quyền ảnh — KHÔNG ghi chữ bản quyền trên trang, dưới ảnh hay trong chú thích** (Chú chốt 29/12/2026: "rất quê mùa"; đoạn
+  "Bản quyền ảnh." thêm ở /trao-doi ngày 28/12 đã gỡ). Bản quyền chỉ khai cho máy đọc, ở hai chỗ:
+  1. Schema: mọi `ImageObject` có `creator`, `creditText`, `copyrightNotice`, `license` và `acquireLicensePage` (hai trường sau trỏ
+     `https://nambanpanorama.com/trao-doi`). Bài mới có ImageObject phải đủ các trường này. KHÔNG gắn vào `Dataset` của /namban-index.
+  2. Ngay trong file ảnh (XMP + EXIF), đủ cả 705 ảnh từ 29/12/2026: Creator, Rights/Copyright, Credit, UsageTerms, WebStatement
+     `https://nambanpanorama.com`, LicensorURL `https://nambanpanorama.com/trao-doi`. Ảnh mới: chạy `exiftool` như lệnh dưới (không đụng điểm ảnh,
+     không thêm GPS) trước khi commit. 219 ảnh gắn trước đó còn ghi "Namban Panorama" viết liền trong metadata, để yên (ghi lại sẽ phình repo ~50 MB).
+     `exiftool -overwrite_original -P -XMP-dc:Creator="Đoàn Quốc Duyệt" -XMP-dc:Rights="© 2026 Nam Ban Panorama — nambanpanorama.com"
+     -XMP-photoshop:Credit="Nam Ban Panorama" -XMP-photoshop:Source="Nam Ban Panorama" -XMP-xmpRights:Marked=True
+     -XMP-xmpRights:UsageTerms="© Nam Ban Panorama. Không sao chép khi chưa được phép." -XMP-xmpRights:WebStatement="https://nambanpanorama.com"
+     -XMP-plus:LicensorURL="https://nambanpanorama.com/trao-doi" -EXIF:Copyright="© 2026 Nam Ban Panorama — nambanpanorama.com"
+     -EXIF:Artist="Đoàn Quốc Duyệt" images/<file>` (cài: `apt-get install -y libimage-exiftool-perl`).
+  Thêm các trường này không đổi `dateModified`.
 - Ô nhiệt độ lúc này (Open-Meteo) đã có trên trang chủ và /khi-hau-nam-ban từ 3/12/2026 — đừng dựng lại.
