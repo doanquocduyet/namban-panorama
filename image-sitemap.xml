@@ -39,6 +39,9 @@
   <url>
     <loc>https://nambanpanorama.com/ban-do-nam-ban</loc>
     <image:image><image:loc>https://nambanpanorama.com/images/ban-do-nam-ban-3d-1600.webp</image:loc></image:image>
+    <image:image><image:loc>https://nambanpanorama.com/images/ranh-xa-cu-nam-ban-1600.webp</image:loc></image:image>
+    <image:image><image:loc>https://nambanpanorama.com/images/do-cao-nam-ban-3d-1600.webp</image:loc></image:image>
+    <image:image><image:loc>https://nambanpanorama.com/images/ranh-xa-cu-nam-ban-co-ten.webp</image:loc></image:image>
     <image:image><image:loc>https://nambanpanorama.com/images/ban-do-nam-ban-3d.jpg</image:loc></image:image>
   </url>
   <url>
@@ -498,6 +501,8 @@
   <url>
     <loc>https://nambanpanorama.com/en/nam-ban-map</loc>
     <image:image><image:loc>https://nambanpanorama.com/images/ban-do-nam-ban-3d-1600.webp</image:loc></image:image>
+    <image:image><image:loc>https://nambanpanorama.com/images/ranh-xa-cu-nam-ban-1600.webp</image:loc></image:image>
+    <image:image><image:loc>https://nambanpanorama.com/images/do-cao-nam-ban-3d-1600.webp</image:loc></image:image>
     <image:image><image:loc>https://nambanpanorama.com/images/ban-do-nam-ban-3d.jpg</image:loc></image:image>
   </url>
   <url>
