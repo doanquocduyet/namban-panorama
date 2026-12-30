@@ -9,142 +9,8 @@
   "unused": "chưa trỏ ở đâu — dự trữ trong kho"
  },
  "total_images": 714,
- "unused_count": 133,
- "unused": [
-  "anh-ve-tinh-thua-dat-nam-ban-gis.webp",
-  "ban-an-trang-tri-giang-sinh.webp",
-  "ban-do-cao-do-thua-dat-nam-ban.webp",
-  "ban-do-quy-hoach-nam-ban-mau-tren-man-hinh.webp",
-  "ban-do-quy-hoach-xa-nam-ban-gis.webp",
-  "ban-do-tuyen-me-linh-langbiang.webp",
-  "ban-tiec-tra-kieu-co-dien.webp",
-  "bau-troi-dem-nam-ban.webp",
-  "bien-hieu-tram-sac-gia-lam-nam-ban.webp",
-  "bien-may-buoi-sang-tren-doi-2.webp",
-  "bien-may-buoi-sang-tren-doi.webp",
-  "bien-may-lac-duong.webp",
-  "bien-may-thung-lung-co-lau.webp",
-  "biet-thu-bac-thang-da-san-gach-nam-ban.webp",
-  "biet-thu-bac-thang-den-dem.webp",
-  "biet-thu-da-luc-hoang-hon.webp",
-  "biet-thu-go-giua-rung-thong.webp",
-  "biet-thu-len-den-tu-tren-cao.webp",
-  "biet-thu-mai-nhon-san-vuon-thong.webp",
-  "biet-thu-trang-mai-do-hai-can.webp",
-  "biet-thu-trang-mai-do-luc-chang-van.webp",
-  "bo-chuoi-dua-hau-dau-rong-tren-ban.webp",
-  "bon-hoa-ven-hang-rao-nam-ban.webp",
-  "bui-hoa-tim-ven-duong-gia-lam.webp",
-  "but-khac-nam-ban-panorama-tren-xe.webp",
-  "ca-phe-toi-ban-go-den-ban-2.webp",
-  "ca-phe-toi-ban-go-den-ban.webp",
-  "cafe-chaponte-noi-that.jpg",
-  "cay-thong-non-ben-luong-rau.webp",
-  "cay-xang-petrolimex-nam-ban.webp",
-  "chao-ga-bua-sang.webp",
-  "chua-linh-an-san-chua-dem.webp",
-  "chua-linh-an-tuong-quan-am-dem-doc.webp",
-  "chua-linh-an-tuong-quan-am-dem.webp",
-  "com-ga-68-khai-truong-nam-ban.webp",
-  "com-trua-dia-com-ban-quan.webp",
-  "cong-jong-minh-farm-me-linh.webp",
-  "cong-khai-lay-y-kien-quy-hoach-chung-xa.webp",
-  "day-nha-luc-toi.webp",
-  "dem-den-thung-lung-nam-ban-tu-tren-doi.webp",
-  "dem-sao-den-thung-lung.webp",
-  "dem-suong-thung-lung-den-dien.webp",
-  "dem-thung-lung-den-mo.webp",
-  "dem-thung-lung-den-thi-tran.webp",
-  "dien-linh-tuyen-nam-ban.webp",
-  "doi-che-chua-ro-vi-tri.jpg",
-  "don-canh-cay-len-xe-ban-tai.webp",
-  "du-khac-nam-ban-panorama-tren-duong-dat.webp",
-  "duong-be-tong-hang-thong-rao-trang.webp",
-  "duong-dat-cot-dien-doi-thong.webp",
-  "duong-deo-bien-may.webp",
-  "duong-deo-mua-suong-mo.webp",
-  "flycam-biet-thu-mai-xanh-san-co.webp",
-  "flycam-lo-dat-xe-trang-duong-dat.webp",
-  "gia-lam-biet-thu-o-to.webp",
-  "giai-cau-long-xa-nam-ban-2026-poster-2.webp",
-  "giai-cau-long-xa-nam-ban-2026-poster.webp",
-  "hanh-lang-go-chua-linh-an-nam-ban.webp",
-  "hat-bo-tach-vo-nam-ban.webp",
-  "ho-gia-nghia-nhin-tu-tren-cao.webp",
-  "ho-giua-doi-bao-loc-nho.webp",
-  "ho-giua-rung-thong-lac-duong.webp",
-  "ho-lon-vung-di-linh.webp",
-  "ho-trung-tam-bao-loc-tu-tren-cao.webp",
-  "ho-va-nha-tranh-mang-den.webp",
-  "ho-xuan-huong-dao-thanh-nien-da-lat.webp",
-  "hoa-hong-cam-tu-cau-truoc-biet-thu.webp",
-  "hoa-hong-leo-tuong-trang.webp",
-  "hoa-vien-tiec-cuoi-ba-dinh-nam-ban.webp",
-  "hoa-vuon-nam-ban-05.webp",
-  "hoang-hon-suong-mu-doi-nui.webp",
-  "hoang-hon-thung-lung-den-dien.webp",
-  "hong-chin-trong-thung-dran.webp",
-  "khu-nha-vuon-1.webp",
-  "khu-nha-vuon-2.webp",
-  "khu-nha-vuon-3.webp",
-  "khu-nha-vuon-4.webp",
-  "khu-nha-vuon-5.webp",
-  "khu-nha-vuon-6.webp",
-  "khu-nha-vuon-7.webp",
-  "lam-banh-cuon-nam-ban.webp",
-  "lang-nha-ron-mang-den.webp",
-  "leu-cam-trai-trong-rung-bao-loc.webp",
-  "lien-khuong-bang-gio-bay.webp",
-  "lien-khuong-mo-lai.jpg",
-  "lien-khuong-mo-lai.webp",
-  "loi-di-da-ben-nha-kinh-rung-thong.webp",
-  "mam-com-toi-nam-ban.webp",
-  "may-bay-tren-san-do-san-bay.webp",
-  "may-phu-doi-che-cau-dat.webp",
-  "me-linh-vuon-doi-cao.webp",
-  "mon-nuoc-rau-song.webp",
-  "nam-ban-toan-canh-chua.jpg",
-  "nam-ban-vista.jpg",
-  "nha-go-trong-rung-lac-duong.webp",
-  "nha-hai-tang-vuon-hoa.webp",
-  "nha-mai-ngoi-hoang-hon-hoa-tim.webp",
-  "nha-ong-mai-doc-san-trong.webp",
-  "nha-tho-giao-xu-nam-ban.webp",
-  "noi-that-biet-thu-ban-dao-bep.webp",
-  "nuoc-uong-binh-lon-tren-nen-gach.webp",
-  "og-san-bay-lien-khuong-mo-lai.jpg",
-  "phac-thao-khu-dat-2.jpg",
-  "phac-thao-khu-dat.jpg",
-  "quan-ca-phe-trong-nam-ban.webp",
-  "quan-com-sen-viet-nam-ban.webp",
-  "quan-com-thanh-hai-nam-ban.webp",
-  "quan-sen-viet-xe-o-to-nam-ban.webp",
-  "san-vuon-ban-dem-nam-ban.webp",
-  "san-vuon-chau-cay-nhin-ra-doi-thong.webp",
-  "san-vuon-hoa-nhin-xuong-thung-lung.webp",
-  "san-vuon-hoa-va-doi-nam-ban.webp",
-  "san-vuon-qua-khung-cua-so.webp",
-  "tam-giac-mach-cum-nam-ban-panorama-thung-lung.webp",
-  "tam-pin-mat-troi-nam-ban.webp",
-  "thac-nho-giua-doi-ca-phe.webp",
-  "thac-nho-giua-vach-dat-do.webp",
-  "thac-nuoc-di-linh.webp",
-  "thac-pa-sy-mang-den.webp",
-  "thi-tran-di-linh-tu-tren-cao.webp",
-  "tra-cuu-quy-hoach-tren-man-hinh.webp",
-  "trai-cay-ban-ngoai-troi-nhin-doi.webp",
-  "tram-sac-nam-ban-toan-canh.webp",
-  "tram-sac-nam-ban-troi-chieu.webp",
-  "trang-banh-cuon-cho-gia-lam.webp",
-  "trong-xe-khach-len-nam-ban.webp",
-  "tu-banh-croissant-nam-ban.webp",
-  "tuong-duc-me-nha-tho-nam-ban.webp",
-  "tuong-quan-am-chua-linh-an-nguoc-sang.webp",
-  "van-phong-dien-linh-nam-ban.webp",
-  "vuon-ca-phe-nhin-qua-cua-so.webp",
-  "xe-cau-trong-cay-thong-lon-tren-lo-dat.webp",
-  "xe-khach-nhin-ra-cua-nam-ban.webp"
- ],
+ "unused_count": 0,
+ "unused": [],
  "images": {
   "10-10-1975-nam-ban.jpg": {
    "kb": 180,
@@ -159,6 +25,9 @@
      "twitter"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -177,6 +46,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -194,6 +66,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -210,6 +85,9 @@
      "twitter"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -229,6 +107,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -238,8 +119,11 @@
     1350,
     903
    ],
-   "used_in": {},
-   "status": "unused"
+   "used_in": {
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
+    ]
+   }
   },
   "ao-ho-giua-vuon-dong-thanh-tu-tren-cao.webp": {
    "kb": 223,
@@ -253,6 +137,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -262,8 +149,11 @@
     1000,
     1333
    ],
-   "used_in": {},
-   "status": "unused"
+   "used_in": {
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
+    ]
+   }
   },
   "ban-cong-nhin-xuong-thung-lung-nam-ban.webp": {
    "kb": 132,
@@ -276,6 +166,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -304,6 +197,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -313,8 +209,11 @@
     1350,
     759
    ],
-   "used_in": {},
-   "status": "unused"
+   "used_in": {
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
+    ]
+   }
   },
   "ban-do-hanh-chinh-lam-dong-2025.webp": {
    "kb": 287,
@@ -328,6 +227,9 @@
      "ref"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -357,6 +259,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -378,6 +283,9 @@
     ],
     "en/nam-ban-map.html": [
      "display"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -401,6 +309,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -416,6 +327,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -425,8 +339,11 @@
     1500,
     843
    ],
-   "used_in": {},
-   "status": "unused"
+   "used_in": {
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
+    ]
+   }
   },
   "ban-do-quy-hoach-xa-nam-ban-gis.webp": {
    "kb": 271,
@@ -434,8 +351,11 @@
     1600,
     727
    ],
-   "used_in": {},
-   "status": "unused"
+   "used_in": {
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
+    ]
+   }
   },
   "ban-do-ranh-xa-cu-nam-ban.webp": {
    "kb": 60,
@@ -448,6 +368,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -464,6 +387,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -479,6 +405,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -488,8 +417,11 @@
     736,
     1600
    ],
-   "used_in": {},
-   "status": "unused"
+   "used_in": {
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
+    ]
+   }
   },
   "ban-do-tuyen-sai-gon-da-lat.webp": {
    "kb": 140,
@@ -503,6 +435,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -512,8 +447,11 @@
     1000,
     1334
    ],
-   "used_in": {},
-   "status": "unused"
+   "used_in": {
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
+    ]
+   }
   },
   "bang-gia-dat-nam-ban.jpg": {
    "kb": 219,
@@ -528,6 +466,9 @@
      "twitter"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -544,6 +485,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -558,6 +502,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -574,6 +521,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -589,6 +539,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -598,8 +551,11 @@
     900,
     1600
    ],
-   "used_in": {},
-   "status": "unused"
+   "used_in": {
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
+    ]
+   }
   },
   "bi-do-xen-ca-phe.webp": {
    "kb": 267,
@@ -612,6 +568,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -628,6 +587,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -643,6 +605,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -652,8 +617,11 @@
     1400,
     1301
    ],
-   "used_in": {},
-   "status": "unused"
+   "used_in": {
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
+    ]
+   }
   },
   "bien-may-buoi-sang-tren-doi-2.webp": {
    "kb": 61,
@@ -661,8 +629,11 @@
     1478,
     1108
    ],
-   "used_in": {},
-   "status": "unused"
+   "used_in": {
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
+    ]
+   }
   },
   "bien-may-buoi-sang-tren-doi.webp": {
    "kb": 63,
@@ -670,8 +641,11 @@
     1478,
     1108
    ],
-   "used_in": {},
-   "status": "unused"
+   "used_in": {
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
+    ]
+   }
   },
   "bien-may-dem-trang-dong-thanh-2.webp": {
    "kb": 63,
@@ -684,6 +658,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -700,6 +677,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -715,6 +695,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -724,8 +707,11 @@
     1024,
     648
    ],
-   "used_in": {},
-   "status": "unused"
+   "used_in": {
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
+    ]
+   }
   },
   "bien-may-thung-lung-co-lau.webp": {
    "kb": 66,
@@ -733,8 +719,11 @@
     699,
     1243
    ],
-   "used_in": {},
-   "status": "unused"
+   "used_in": {
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
+    ]
+   }
   },
   "biet-thu-bac-thang-da-san-gach-nam-ban.webp": {
    "kb": 162,
@@ -742,8 +731,11 @@
     900,
     1600
    ],
-   "used_in": {},
-   "status": "unused"
+   "used_in": {
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
+    ]
+   }
   },
   "biet-thu-bac-thang-den-dem.webp": {
    "kb": 162,
@@ -751,8 +743,11 @@
     1280,
     960
    ],
-   "used_in": {},
-   "status": "unused"
+   "used_in": {
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
+    ]
+   }
   },
   "biet-thu-da-luc-hoang-hon.webp": {
    "kb": 85,
@@ -760,8 +755,11 @@
     800,
     600
    ],
-   "used_in": {},
-   "status": "unused"
+   "used_in": {
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
+    ]
+   }
   },
   "biet-thu-go-giua-rung-thong.webp": {
    "kb": 273,
@@ -769,8 +767,11 @@
     1320,
     978
    ],
-   "used_in": {},
-   "status": "unused"
+   "used_in": {
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
+    ]
+   }
   },
   "biet-thu-len-den-tu-tren-cao.webp": {
    "kb": 82,
@@ -778,8 +779,11 @@
     1566,
     1045
    ],
-   "used_in": {},
-   "status": "unused"
+   "used_in": {
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
+    ]
+   }
   },
   "biet-thu-mai-nhon-san-vuon-thong.webp": {
    "kb": 300,
@@ -787,8 +791,11 @@
     915,
     1600
    ],
-   "used_in": {},
-   "status": "unused"
+   "used_in": {
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
+    ]
+   }
   },
   "biet-thu-trang-mai-do-hai-can.webp": {
    "kb": 124,
@@ -796,8 +803,11 @@
     1080,
     810
    ],
-   "used_in": {},
-   "status": "unused"
+   "used_in": {
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
+    ]
+   }
   },
   "biet-thu-trang-mai-do-luc-chang-van.webp": {
    "kb": 124,
@@ -805,8 +815,11 @@
     1600,
     900
    ],
-   "used_in": {},
-   "status": "unused"
+   "used_in": {
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
+    ]
+   }
   },
   "binh-minh-suong-thung-lung-nam-ban.webp": {
    "kb": 42,
@@ -819,6 +832,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -838,6 +854,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -847,8 +866,11 @@
     900,
     1600
    ],
-   "used_in": {},
-   "status": "unused"
+   "used_in": {
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
+    ]
+   }
   },
   "bo-dong-lanh-may-hut.jpg": {
    "kb": 233,
@@ -861,6 +883,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -877,6 +902,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -892,6 +920,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -901,8 +932,11 @@
     1129,
     1600
    ],
-   "used_in": {},
-   "status": "unused"
+   "used_in": {
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
+    ]
+   }
   },
   "brief-02.jpg": {
    "kb": 225,
@@ -922,6 +956,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -939,6 +976,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -954,6 +994,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -963,8 +1006,11 @@
     1200,
     1600
    ],
-   "used_in": {},
-   "status": "unused"
+   "used_in": {
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
+    ]
+   }
   },
   "but-khac-nam-ban-panorama-tren-xe.webp": {
    "kb": 66,
@@ -972,8 +1018,11 @@
     900,
     1600
    ],
-   "used_in": {},
-   "status": "unused"
+   "used_in": {
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
+    ]
+   }
   },
   "ca-phe-che-bien-rua-qua-nam-ban.webp": {
    "kb": 61,
@@ -986,6 +1035,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -1002,6 +1054,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -1014,6 +1069,9 @@
    "used_in": {
     "dau-tu.html": [
      "css"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -1028,6 +1086,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -1044,6 +1105,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -1058,6 +1122,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -1075,6 +1142,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -1091,6 +1161,9 @@
      "twitter"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -1110,6 +1183,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -1127,6 +1203,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -1146,6 +1225,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -1164,6 +1246,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -1178,6 +1263,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -1197,6 +1285,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -1212,6 +1303,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -1221,8 +1315,11 @@
     900,
     1600
    ],
-   "used_in": {},
-   "status": "unused"
+   "used_in": {
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
+    ]
+   }
   },
   "ca-phe-toi-ban-go-den-ban.webp": {
    "kb": 65,
@@ -1230,8 +1327,11 @@
     900,
     1600
    ],
-   "used_in": {},
-   "status": "unused"
+   "used_in": {
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
+    ]
+   }
   },
   "ca-phe-trai-chin-do-nam-ban.webp": {
    "kb": 74,
@@ -1247,6 +1347,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -1266,6 +1369,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -1281,6 +1387,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -1290,8 +1399,11 @@
     900,
     1200
    ],
-   "used_in": {},
-   "status": "unused"
+   "used_in": {
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
+    ]
+   }
   },
   "canh-ca-phe-qua-xanh-nam-ban.webp": {
    "kb": 282,
@@ -1304,6 +1416,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -1319,6 +1434,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -1338,6 +1456,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -1353,6 +1474,9 @@
      "ref"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -1370,6 +1494,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -1384,6 +1511,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -1401,6 +1531,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -1415,6 +1548,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -1431,6 +1567,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -1440,8 +1579,11 @@
     1280,
     960
    ],
-   "used_in": {},
-   "status": "unused"
+   "used_in": {
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
+    ]
+   }
   },
   "cay-xang-petrolimex-128-thi-cong.jpg": {
    "kb": 205,
@@ -1455,6 +1597,9 @@
      "ref"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -1471,6 +1616,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -1486,6 +1634,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -1495,8 +1646,11 @@
     1600,
     1223
    ],
-   "used_in": {},
-   "status": "unused"
+   "used_in": {
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
+    ]
+   }
   },
   "cay-xang-truc-725-bien-bao.jpg": {
    "kb": 220,
@@ -1510,6 +1664,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -1519,8 +1676,11 @@
     900,
     1600
    ],
-   "used_in": {},
-   "status": "unused"
+   "used_in": {
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
+    ]
+   }
   },
   "chi-phi-dat-dai-nam-ban.jpg": {
    "kb": 200,
@@ -1535,6 +1695,9 @@
      "twitter"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -1553,6 +1716,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -1570,6 +1736,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -1584,6 +1753,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -1602,6 +1774,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -1616,6 +1791,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -1635,6 +1813,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -1652,6 +1833,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -1671,6 +1855,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -1686,6 +1873,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -1700,6 +1890,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -1729,6 +1922,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -1738,8 +1934,11 @@
     1600,
     900
    ],
-   "used_in": {},
-   "status": "unused"
+   "used_in": {
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
+    ]
+   }
   },
   "chua-linh-an-thac-voi-toan-canh.webp": {
    "kb": 208,
@@ -1753,6 +1952,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -1762,8 +1964,11 @@
     900,
     1600
    ],
-   "used_in": {},
-   "status": "unused"
+   "used_in": {
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
+    ]
+   }
   },
   "chua-linh-an-tuong-quan-am-dem.webp": {
    "kb": 225,
@@ -1771,8 +1976,11 @@
     1600,
     900
    ],
-   "used_in": {},
-   "status": "unused"
+   "used_in": {
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
+    ]
+   }
   },
   "chuan-bi-truoc-khi-ban-dat-nam-ban.jpg": {
    "kb": 173,
@@ -1787,6 +1995,9 @@
      "twitter"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -1804,6 +2015,9 @@
      "twitter"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -1823,6 +2037,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -1841,6 +2058,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -1850,8 +2070,11 @@
     1500,
     843
    ],
-   "used_in": {},
-   "status": "unused"
+   "used_in": {
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
+    ]
+   }
   },
   "com-trua-dia-com-ban-quan.webp": {
    "kb": 139,
@@ -1859,8 +2082,11 @@
     900,
     1600
    ],
-   "used_in": {},
-   "status": "unused"
+   "used_in": {
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
+    ]
+   }
   },
   "con-mua-tren-thung-lung-dong-thanh.webp": {
    "kb": 61,
@@ -1873,6 +2099,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -1889,6 +2118,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -1898,8 +2130,11 @@
     1280,
     960
    ],
-   "used_in": {},
-   "status": "unused"
+   "used_in": {
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
+    ]
+   }
   },
   "cong-khai-lay-y-kien-quy-hoach-chung-xa.webp": {
    "kb": 115,
@@ -1907,8 +2142,11 @@
     693,
     1500
    ],
-   "used_in": {},
-   "status": "unused"
+   "used_in": {
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
+    ]
+   }
   },
   "cong-thien-vien-linh-an-nam-ban.webp": {
    "kb": 250,
@@ -1924,6 +2162,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -1943,6 +2184,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -1957,6 +2201,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -1976,6 +2223,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -1993,6 +2243,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -2007,6 +2260,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -2026,6 +2282,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -2040,6 +2299,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -2058,6 +2320,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -2074,6 +2339,9 @@
      "twitter"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -2092,6 +2360,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -2106,6 +2377,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -2122,6 +2396,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -2136,6 +2413,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -2152,6 +2432,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -2166,6 +2449,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -2182,6 +2468,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -2196,6 +2485,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -2212,6 +2504,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -2226,6 +2521,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -2244,6 +2542,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -2260,6 +2561,9 @@
      "twitter"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -2278,6 +2582,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -2294,6 +2601,9 @@
      "twitter"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -2312,6 +2622,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -2328,6 +2641,9 @@
      "twitter"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -2346,6 +2662,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -2362,6 +2681,9 @@
      "twitter"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -2380,6 +2702,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -2396,6 +2721,9 @@
      "twitter"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -2414,6 +2742,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -2431,6 +2762,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -2447,6 +2781,9 @@
      "twitter"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -2466,6 +2803,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -2482,6 +2822,9 @@
      "twitter"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -2500,6 +2843,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -2516,6 +2862,9 @@
      "twitter"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -2534,6 +2883,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -2550,6 +2902,9 @@
      "twitter"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -2569,6 +2924,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -2586,6 +2944,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -2600,6 +2961,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -2619,6 +2983,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -2636,6 +3003,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -2650,6 +3020,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -2668,6 +3041,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -2683,6 +3059,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -2692,8 +3071,11 @@
     1024,
     1600
    ],
-   "used_in": {},
-   "status": "unused"
+   "used_in": {
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
+    ]
+   }
   },
   "day-nui-va-vuon-lam-ha.webp": {
    "kb": 150,
@@ -2706,6 +3088,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -2722,6 +3107,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -2731,8 +3119,11 @@
     1600,
     900
    ],
-   "used_in": {},
-   "status": "unused"
+   "used_in": {
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
+    ]
+   }
   },
   "dem-sao-den-thung-lung.webp": {
    "kb": 58,
@@ -2740,8 +3131,11 @@
     1600,
     1200
    ],
-   "used_in": {},
-   "status": "unused"
+   "used_in": {
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
+    ]
+   }
   },
   "dem-suong-thung-lung-den-dien.webp": {
    "kb": 88,
@@ -2749,8 +3143,11 @@
     1600,
     1023
    ],
-   "used_in": {},
-   "status": "unused"
+   "used_in": {
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
+    ]
+   }
   },
   "dem-thung-lung-den-mo.webp": {
    "kb": 41,
@@ -2758,8 +3155,11 @@
     1600,
     844
    ],
-   "used_in": {},
-   "status": "unused"
+   "used_in": {
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
+    ]
+   }
   },
   "dem-thung-lung-den-thi-tran.webp": {
    "kb": 52,
@@ -2767,8 +3167,11 @@
     1600,
     900
    ],
-   "used_in": {},
-   "status": "unused"
+   "used_in": {
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
+    ]
+   }
   },
   "den-day-chang-vang-cum-nam-ban-panorama.webp": {
    "kb": 251,
@@ -2781,6 +3184,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -2796,6 +3202,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -2813,6 +3222,9 @@
      "twitter"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -2868,6 +3280,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -2882,6 +3297,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -2898,6 +3316,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -2907,8 +3328,11 @@
     1091,
     734
    ],
-   "used_in": {},
-   "status": "unused"
+   "used_in": {
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
+    ]
+   }
   },
   "dinh-gia-dat-nam-ban.jpg": {
    "kb": 119,
@@ -2924,6 +3348,9 @@
      "twitter"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -2945,6 +3372,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -2960,6 +3390,9 @@
     ],
     "en/nam-ban-map.html": [
      "display"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -2976,6 +3409,9 @@
      "twitter"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -2995,6 +3431,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -3013,6 +3452,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -3027,6 +3469,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -3043,6 +3488,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -3058,6 +3506,9 @@
      "twitter"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -3076,6 +3527,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -3093,6 +3547,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -3108,6 +3565,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -3122,6 +3582,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -3141,6 +3604,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -3155,6 +3621,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -3177,6 +3646,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -3186,8 +3658,11 @@
     1200,
     630
    ],
-   "used_in": {},
-   "status": "unused"
+   "used_in": {
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
+    ]
+   }
   },
   "doi-che-dien-gio-cau-dat.webp": {
    "kb": 173,
@@ -3200,6 +3675,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -3216,6 +3694,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -3230,6 +3711,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -3246,6 +3730,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -3260,6 +3747,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -3276,6 +3766,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -3285,8 +3778,11 @@
     1600,
     900
    ],
-   "used_in": {},
-   "status": "unused"
+   "used_in": {
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
+    ]
+   }
   },
   "dong-thanh-camping-san-go.webp": {
    "kb": 281,
@@ -3299,6 +3795,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -3315,6 +3814,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -3324,8 +3826,11 @@
     900,
     1600
    ],
-   "used_in": {},
-   "status": "unused"
+   "used_in": {
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
+    ]
+   }
   },
   "du-lich-nong-nghiep-nam-ban.jpg": {
    "kb": 172,
@@ -3340,6 +3845,9 @@
      "twitter"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -3356,6 +3864,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -3370,6 +3881,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -3389,6 +3903,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -3403,6 +3920,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -3419,6 +3939,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -3434,6 +3957,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -3448,6 +3974,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -3467,6 +3996,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -3476,8 +4008,11 @@
     1448,
     1086
    ],
-   "used_in": {},
-   "status": "unused"
+   "used_in": {
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
+    ]
+   }
   },
   "duong-be-tong-hoa-vang-nha-kinh-nam-ban.webp": {
    "kb": 266,
@@ -3490,6 +4025,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -3505,6 +4043,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -3524,6 +4065,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -3538,6 +4082,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -3554,6 +4101,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -3563,8 +4113,11 @@
     910,
     1600
    ],
-   "used_in": {},
-   "status": "unused"
+   "used_in": {
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
+    ]
+   }
   },
   "duong-dat-do-cat-suon-doi-nam-ban.webp": {
    "kb": 262,
@@ -3577,6 +4130,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -3593,6 +4149,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -3608,6 +4167,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -3622,6 +4184,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -3641,6 +4206,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -3656,6 +4224,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -3670,6 +4241,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -3689,6 +4263,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -3703,6 +4280,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -3719,6 +4299,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -3728,8 +4311,11 @@
     900,
     600
    ],
-   "used_in": {},
-   "status": "unused"
+   "used_in": {
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
+    ]
+   }
   },
   "duong-deo-mua-suong-mo.webp": {
    "kb": 34,
@@ -3737,8 +4323,11 @@
     1600,
     909
    ],
-   "used_in": {},
-   "status": "unused"
+   "used_in": {
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
+    ]
+   }
   },
   "duong-di-nam-ban.jpg": {
    "kb": 196,
@@ -3755,6 +4344,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -3769,6 +4361,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -3785,6 +4380,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -3800,6 +4398,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -3814,6 +4415,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -3833,6 +4437,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -3847,6 +4454,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -3863,6 +4473,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -3877,6 +4490,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -3895,6 +4511,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -3909,6 +4528,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -3925,6 +4547,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -3939,6 +4564,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -3955,6 +4583,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -3969,6 +4600,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -3988,6 +4622,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -4003,6 +4640,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -4017,6 +4657,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -4035,6 +4678,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -4066,6 +4712,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -4084,6 +4733,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -4093,8 +4745,11 @@
     1600,
     739
    ],
-   "used_in": {},
-   "status": "unused"
+   "used_in": {
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
+    ]
+   }
   },
   "flycam-duong-dat-giua-vuon-nha-kinh.webp": {
    "kb": 257,
@@ -4107,6 +4762,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -4126,6 +4784,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -4140,6 +4801,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -4156,6 +4820,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -4171,6 +4838,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -4185,6 +4855,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -4204,6 +4877,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -4213,8 +4889,11 @@
     1600,
     900
    ],
-   "used_in": {},
-   "status": "unused"
+   "used_in": {
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
+    ]
+   }
   },
   "flycam-nha-nho-giua-vuon-rau.webp": {
    "kb": 148,
@@ -4227,6 +4906,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -4243,6 +4925,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -4257,6 +4942,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -4276,6 +4964,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -4293,6 +4984,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -4314,6 +5008,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -4328,6 +5025,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -4344,6 +5044,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -4353,8 +5056,11 @@
     1600,
     946
    ],
-   "used_in": {},
-   "status": "unused"
+   "used_in": {
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
+    ]
+   }
   },
   "gia-lam-ca-phe-chin.webp": {
    "kb": 242,
@@ -4367,6 +5073,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -4383,6 +5092,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -4392,8 +5104,11 @@
     1199,
     1312
    ],
-   "used_in": {},
-   "status": "unused"
+   "used_in": {
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
+    ]
+   }
   },
   "giai-cau-long-xa-nam-ban-2026-poster.webp": {
    "kb": 132,
@@ -4401,8 +5116,11 @@
     1280,
     710
    ],
-   "used_in": {},
-   "status": "unused"
+   "used_in": {
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
+    ]
+   }
   },
   "giai-pickleball-xa-nam-ban-2026-trao-giai.webp": {
    "kb": 153,
@@ -4415,6 +5133,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -4430,6 +5151,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -4448,6 +5172,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -4462,6 +5189,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -4478,6 +5208,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -4493,6 +5226,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -4507,6 +5243,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -4526,6 +5265,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -4535,8 +5277,11 @@
     900,
     1600
    ],
-   "used_in": {},
-   "status": "unused"
+   "used_in": {
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
+    ]
+   }
   },
   "hat-bo-dong-bao-nam-ban.webp": {
    "kb": 288,
@@ -4550,6 +5295,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -4559,8 +5307,11 @@
     1200,
     1600
    ],
-   "used_in": {},
-   "status": "unused"
+   "used_in": {
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
+    ]
+   }
   },
   "hien-nha-thung-lung.jpg": {
    "kb": 294,
@@ -4584,6 +5335,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -4598,6 +5352,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -4614,6 +5371,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -4628,6 +5388,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -4647,6 +5410,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -4662,6 +5428,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -4676,6 +5445,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -4695,6 +5467,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -4710,6 +5485,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -4724,6 +5502,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -4743,6 +5524,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -4761,6 +5545,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -4775,6 +5562,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -4791,6 +5581,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -4806,6 +5599,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -4815,8 +5611,11 @@
     960,
     657
    ],
-   "used_in": {},
-   "status": "unused"
+   "used_in": {
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
+    ]
+   }
   },
   "ho-giua-doi-bao-loc-nho.webp": {
    "kb": 14,
@@ -4824,8 +5623,11 @@
     299,
     168
    ],
-   "used_in": {},
-   "status": "unused"
+   "used_in": {
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
+    ]
+   }
   },
   "ho-giua-doi-che-di-linh.webp": {
    "kb": 69,
@@ -4839,6 +5641,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -4848,8 +5653,11 @@
     670,
     446
    ],
-   "used_in": {},
-   "status": "unused"
+   "used_in": {
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
+    ]
+   }
   },
   "ho-lon-vung-di-linh.webp": {
    "kb": 89,
@@ -4857,8 +5665,11 @@
     1232,
     681
    ],
-   "used_in": {},
-   "status": "unused"
+   "used_in": {
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
+    ]
+   }
   },
   "ho-me-linh-nam-ban-cam-ly-thuong.jpg": {
    "kb": 118,
@@ -4873,6 +5684,9 @@
      "twitter"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -4890,6 +5704,9 @@
      "twitter"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -4909,6 +5726,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -4926,6 +5746,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -4940,6 +5763,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -4959,6 +5785,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -4976,6 +5805,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -4997,6 +5829,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -5006,8 +5841,11 @@
     1600,
     900
    ],
-   "used_in": {},
-   "status": "unused"
+   "used_in": {
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
+    ]
+   }
   },
   "ho-tu-liem-mat-nuoc-lang-nam-ban.webp": {
    "kb": 51,
@@ -5020,6 +5858,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -5037,6 +5878,9 @@
      "twitter"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -5056,6 +5900,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -5065,8 +5912,11 @@
     700,
     467
    ],
-   "used_in": {},
-   "status": "unused"
+   "used_in": {
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
+    ]
+   }
   },
   "ho-va-vuon-ca-phe-di-linh.webp": {
    "kb": 35,
@@ -5080,6 +5930,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -5089,8 +5942,11 @@
     1600,
     900
    ],
-   "used_in": {},
-   "status": "unused"
+   "used_in": {
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
+    ]
+   }
   },
   "ho-xuan-huong-quang-truong-lam-vien-da-lat.webp": {
    "kb": 243,
@@ -5103,6 +5959,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -5118,6 +5977,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -5142,6 +6004,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -5151,8 +6016,11 @@
     900,
     1600
    ],
-   "used_in": {},
-   "status": "unused"
+   "used_in": {
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
+    ]
+   }
   },
   "hoa-hong-leo-tuong-trang.webp": {
    "kb": 86,
@@ -5160,8 +6028,11 @@
     690,
     920
    ],
-   "used_in": {},
-   "status": "unused"
+   "used_in": {
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
+    ]
+   }
   },
   "hoa-o-nam-ban.jpg": {
    "kb": 281,
@@ -5176,6 +6047,9 @@
      "twitter"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -5195,6 +6069,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -5210,6 +6087,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -5224,6 +6104,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -5244,6 +6127,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -5253,8 +6139,11 @@
     1600,
     973
    ],
-   "used_in": {},
-   "status": "unused"
+   "used_in": {
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
+    ]
+   }
   },
   "hoa-vuon-nam-ban-04.webp": {
    "kb": 249,
@@ -5268,6 +6157,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -5277,8 +6169,11 @@
     1320,
     990
    ],
-   "used_in": {},
-   "status": "unused"
+   "used_in": {
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
+    ]
+   }
   },
   "hoang-hon-nhin-tu-dong-thanh-nam-ban.webp": {
    "kb": 209,
@@ -5292,6 +6187,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -5301,8 +6199,11 @@
     1600,
     1200
    ],
-   "used_in": {},
-   "status": "unused"
+   "used_in": {
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
+    ]
+   }
   },
   "hoang-hon-thung-lung-den-dien.webp": {
    "kb": 46,
@@ -5310,8 +6211,11 @@
     1280,
     960
    ],
-   "used_in": {},
-   "status": "unused"
+   "used_in": {
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
+    ]
+   }
   },
   "hoi-nghi-chuyen-doi-so-nam-ban-hoi-truong.webp": {
    "kb": 120,
@@ -5324,6 +6228,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -5340,6 +6247,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -5355,6 +6265,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -5369,6 +6282,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -5388,6 +6304,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -5405,6 +6324,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -5420,6 +6342,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -5429,8 +6354,11 @@
     480,
     640
    ],
-   "used_in": {},
-   "status": "unused"
+   "used_in": {
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
+    ]
+   }
   },
   "hop-tac-canh-tac-dat-nam-ban.jpg": {
    "kb": 82,
@@ -5446,6 +6374,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -5460,6 +6391,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -5478,6 +6412,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -5492,6 +6429,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -5508,6 +6448,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -5522,6 +6465,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -5538,6 +6484,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -5552,6 +6501,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -5570,6 +6522,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -5584,6 +6539,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -5600,6 +6558,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -5615,6 +6576,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -5624,8 +6588,11 @@
     1600,
     1200
    ],
-   "used_in": {},
-   "status": "unused"
+   "used_in": {
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
+    ]
+   }
   },
   "khu-nha-vuon-2.webp": {
    "kb": 267,
@@ -5633,8 +6600,11 @@
     1100,
     825
    ],
-   "used_in": {},
-   "status": "unused"
+   "used_in": {
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
+    ]
+   }
   },
   "khu-nha-vuon-3.webp": {
    "kb": 225,
@@ -5642,8 +6612,11 @@
     1200,
     1600
    ],
-   "used_in": {},
-   "status": "unused"
+   "used_in": {
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
+    ]
+   }
   },
   "khu-nha-vuon-4.webp": {
    "kb": 95,
@@ -5651,8 +6624,11 @@
     1280,
     960
    ],
-   "used_in": {},
-   "status": "unused"
+   "used_in": {
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
+    ]
+   }
   },
   "khu-nha-vuon-5.webp": {
    "kb": 129,
@@ -5660,8 +6636,11 @@
     720,
     1280
    ],
-   "used_in": {},
-   "status": "unused"
+   "used_in": {
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
+    ]
+   }
   },
   "khu-nha-vuon-6.webp": {
    "kb": 53,
@@ -5669,8 +6648,11 @@
     1280,
     960
    ],
-   "used_in": {},
-   "status": "unused"
+   "used_in": {
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
+    ]
+   }
   },
   "khu-nha-vuon-7.webp": {
    "kb": 60,
@@ -5678,8 +6660,11 @@
     1280,
     960
    ],
-   "used_in": {},
-   "status": "unused"
+   "used_in": {
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
+    ]
+   }
   },
   "khu-trai-cho-dong-thanh-ho.webp": {
    "kb": 235,
@@ -5692,6 +6677,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -5708,6 +6696,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -5723,6 +6714,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -5737,6 +6731,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -5755,6 +6752,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -5772,6 +6772,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -5781,8 +6784,11 @@
     1500,
     1125
    ],
-   "used_in": {},
-   "status": "unused"
+   "used_in": {
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
+    ]
+   }
   },
   "lam-dong-co-gi-de-lam-an.jpg": {
    "kb": 194,
@@ -5798,6 +6804,9 @@
      "twitter"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -5817,6 +6826,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -5835,6 +6847,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -5844,8 +6859,11 @@
     1024,
     683
    ],
-   "used_in": {},
-   "status": "unused"
+   "used_in": {
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
+    ]
+   }
   },
   "langbiang-nhin-xuong-thung-lung.webp": {
    "kb": 208,
@@ -5858,6 +6876,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -5877,6 +6898,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -5895,6 +6919,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -5912,6 +6939,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -5921,8 +6951,11 @@
     904,
     1200
    ],
-   "used_in": {},
-   "status": "unused"
+   "used_in": {
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
+    ]
+   }
   },
   "lien-khuong-bang-gio-bay.webp": {
    "kb": 179,
@@ -5930,8 +6963,11 @@
     1600,
     1067
    ],
-   "used_in": {},
-   "status": "unused"
+   "used_in": {
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
+    ]
+   }
   },
   "lien-khuong-may-bay-xe-thang.webp": {
    "kb": 153,
@@ -5945,6 +6981,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -5954,8 +6993,11 @@
     1600,
     840
    ],
-   "used_in": {},
-   "status": "unused"
+   "used_in": {
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
+    ]
+   }
   },
   "lien-khuong-mo-lai.webp": {
    "kb": 98,
@@ -5963,8 +7005,11 @@
     1600,
     840
    ],
-   "used_in": {},
-   "status": "unused"
+   "used_in": {
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
+    ]
+   }
   },
   "lien-khuong-nha-ga.webp": {
    "kb": 134,
@@ -5977,6 +7022,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -5993,6 +7041,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -6007,6 +7058,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -6056,6 +7110,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -6070,6 +7127,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -6094,6 +7154,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -6108,6 +7171,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -6127,6 +7193,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -6141,6 +7210,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -6164,6 +7236,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -6181,6 +7256,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -6200,6 +7278,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -6218,6 +7299,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -6232,6 +7316,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -6248,6 +7335,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -6262,6 +7352,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -6280,6 +7373,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -6289,8 +7385,11 @@
     899,
     1600
    ],
-   "used_in": {},
-   "status": "unused"
+   "used_in": {
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
+    ]
+   }
   },
   "loi-mon-vao-vuon-ca-phe-me-linh.webp": {
    "kb": 224,
@@ -6303,6 +7402,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -6319,6 +7421,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -6333,6 +7438,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -6351,6 +7459,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -6365,6 +7476,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -6381,6 +7495,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -6390,8 +7507,11 @@
     1200,
     1600
    ],
-   "used_in": {},
-   "status": "unused"
+   "used_in": {
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
+    ]
+   }
   },
   "mam-nhau-goi-bia-nam-ban.webp": {
    "kb": 121,
@@ -6404,6 +7524,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -6420,6 +7543,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -6429,8 +7555,11 @@
     1600,
     1202
    ],
-   "used_in": {},
-   "status": "unused"
+   "used_in": {
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
+    ]
+   }
   },
   "may-den-truoc-mua-thung-lung.webp": {
    "kb": 130,
@@ -6447,6 +7576,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -6456,8 +7588,11 @@
     660,
     440
    ],
-   "used_in": {},
-   "status": "unused"
+   "used_in": {
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
+    ]
+   }
   },
   "may-phu-doi-thung-lung-nha-kinh.webp": {
    "kb": 96,
@@ -6470,6 +7605,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -6486,6 +7624,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -6501,6 +7642,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -6515,6 +7659,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -6534,6 +7681,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -6552,6 +7702,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -6561,8 +7714,11 @@
     1600,
     1200
    ],
-   "used_in": {},
-   "status": "unused"
+   "used_in": {
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
+    ]
+   }
   },
   "mon-nuoc-rau-song.webp": {
    "kb": 196,
@@ -6570,8 +7726,11 @@
     1000,
     1778
    ],
-   "used_in": {},
-   "status": "unused"
+   "used_in": {
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
+    ]
+   }
   },
   "mot-ngay-o-nam-ban.jpg": {
    "kb": 121,
@@ -6587,6 +7746,9 @@
      "twitter"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -6605,6 +7767,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -6619,6 +7784,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -6637,6 +7805,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -6653,6 +7824,9 @@
      "twitter"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -6671,6 +7845,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -6687,6 +7864,9 @@
      "twitter"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -6705,6 +7885,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -6721,6 +7904,9 @@
      "twitter"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -6739,6 +7925,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -6756,6 +7945,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -6772,6 +7964,9 @@
      "twitter"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -6791,6 +7986,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -6807,6 +8005,9 @@
      "twitter"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -6825,6 +8026,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -6842,6 +8046,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -6856,6 +8063,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -6873,6 +8083,9 @@
      "twitter"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -6907,6 +8120,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -6928,6 +8144,9 @@
     ],
     "zh/zai-nam-ban-shenghuo.html": [
      "schema"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -6946,6 +8165,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -6962,6 +8184,9 @@
      "twitter"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -6981,6 +8206,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -6999,6 +8227,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -7013,6 +8244,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -7029,6 +8263,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -7043,6 +8280,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -7061,6 +8301,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -7078,6 +8321,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -7094,6 +8340,9 @@
      "twitter"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -7113,6 +8362,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -7130,6 +8382,9 @@
      "twitter"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -7149,6 +8404,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -7165,6 +8423,9 @@
      "twitter"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -7183,6 +8444,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -7197,6 +8461,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -7216,6 +8483,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -7234,6 +8504,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -7248,6 +8521,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -7266,6 +8542,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -7280,6 +8559,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -7298,6 +8580,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -7322,6 +8607,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -7331,8 +8619,11 @@
     900,
     600
    ],
-   "used_in": {},
-   "status": "unused"
+   "used_in": {
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
+    ]
+   }
   },
   "nam-ban-toan-canh-chua.webp": {
    "kb": 133,
@@ -7345,6 +8636,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -7360,6 +8654,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -7414,6 +8711,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -7428,6 +8728,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -7447,6 +8750,9 @@
     ],
     "en/foreigners-buying-land-nam-ban.html": [
      "schema"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -7464,6 +8770,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -7483,6 +8792,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -7498,6 +8810,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -7507,8 +8822,11 @@
     1600,
     900
    ],
-   "used_in": {},
-   "status": "unused"
+   "used_in": {
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
+    ]
+   }
   },
   "nam-ban-vista.webp": {
    "kb": 150,
@@ -7524,6 +8842,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -7542,6 +8863,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -7556,6 +8880,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -7573,6 +8900,9 @@
      "twitter"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -7597,6 +8927,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -7615,6 +8948,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -7629,6 +8965,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -7648,6 +8987,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -7662,6 +9004,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -7678,6 +9023,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -7692,6 +9040,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -7711,6 +9062,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -7726,6 +9080,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -7740,6 +9097,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -7758,6 +9118,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -7775,6 +9138,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -7784,8 +9150,11 @@
     596,
     335
    ],
-   "used_in": {},
-   "status": "unused"
+   "used_in": {
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
+    ]
+   }
   },
   "nha-hai-tang-op-da-giua-doi-thong-nam-ban.webp": {
    "kb": 127,
@@ -7799,6 +9168,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -7808,8 +9180,11 @@
     1200,
     1600
    ],
-   "used_in": {},
-   "status": "unused"
+   "used_in": {
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
+    ]
+   }
   },
   "nha-mai-chu-a-san-co-nam-ban.webp": {
    "kb": 156,
@@ -7823,6 +9198,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -7832,8 +9210,11 @@
     722,
     1280
    ],
-   "used_in": {},
-   "status": "unused"
+   "used_in": {
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
+    ]
+   }
   },
   "nha-moi-dang-hoan-thien-nam-ban.webp": {
    "kb": 118,
@@ -7846,6 +9227,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -7865,6 +9249,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -7880,6 +9267,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -7889,8 +9279,11 @@
     1400,
     935
    ],
-   "used_in": {},
-   "status": "unused"
+   "used_in": {
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
+    ]
+   }
   },
   "nha-pho-hai-tang-dong-thanh-nam-ban.webp": {
    "kb": 111,
@@ -7903,6 +9296,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -7919,6 +9315,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -7928,8 +9327,11 @@
     1600,
     1111
    ],
-   "used_in": {},
-   "status": "unused"
+   "used_in": {
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
+    ]
+   }
   },
   "nha-vuon-ao-ca-hang-cau-nhin-tu-tren-cao.webp": {
    "kb": 62,
@@ -7942,6 +9344,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -7958,6 +9363,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -7973,6 +9381,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -7987,6 +9398,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -8006,6 +9420,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -8015,8 +9432,11 @@
     1108,
     1477
    ],
-   "used_in": {},
-   "status": "unused"
+   "used_in": {
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
+    ]
+   }
   },
   "novaland-nam-ban.jpg": {
    "kb": 246,
@@ -8033,6 +9453,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -8047,6 +9470,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -8063,6 +9489,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -8077,6 +9506,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -8096,6 +9528,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -8105,8 +9540,11 @@
     900,
     1600
    ],
-   "used_in": {},
-   "status": "unused"
+   "used_in": {
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
+    ]
+   }
   },
   "nuong-dau-tam-nam-ban.webp": {
    "kb": 243,
@@ -8122,6 +9560,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -8139,6 +9580,9 @@
      "twitter"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -8158,6 +9602,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -8174,6 +9621,9 @@
      "twitter"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -8192,6 +9642,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -8208,6 +9661,9 @@
      "twitter"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -8226,6 +9682,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -8242,6 +9701,9 @@
      "twitter"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -8261,6 +9723,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -8277,6 +9742,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -8292,6 +9760,9 @@
      "twitter"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -8311,6 +9782,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -8329,6 +9803,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -8345,6 +9822,9 @@
      "twitter"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -8364,6 +9844,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -8381,6 +9864,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -8397,6 +9883,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -8412,6 +9901,9 @@
      "twitter"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -8431,6 +9923,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -8448,6 +9943,9 @@
      "twitter"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -8467,6 +9965,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -8484,6 +9985,9 @@
      "twitter"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -8503,6 +10007,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -8520,6 +10027,9 @@
      "twitter"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -8541,6 +10051,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -8557,6 +10070,9 @@
      "twitter"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -8575,6 +10091,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -8584,8 +10103,11 @@
     1200,
     630
    ],
-   "used_in": {},
-   "status": "unused"
+   "used_in": {
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
+    ]
+   }
   },
   "og-sap-nhap-nam-ban-dat.jpg": {
    "kb": 225,
@@ -8601,6 +10123,9 @@
      "twitter"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -8620,6 +10145,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -8635,6 +10163,9 @@
      "twitter"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -8654,6 +10185,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -8663,8 +10197,11 @@
     1200,
     630
    ],
-   "used_in": {},
-   "status": "unused"
+   "used_in": {
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
+    ]
+   }
   },
   "phac-thao-khu-dat.jpg": {
    "kb": 224,
@@ -8672,8 +10209,11 @@
     885,
     1100
    ],
-   "used_in": {},
-   "status": "unused"
+   "used_in": {
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
+    ]
+   }
   },
   "phi-to-nam-ha-lam-ha.jpg": {
    "kb": 173,
@@ -8688,6 +10228,9 @@
      "twitter"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -8704,6 +10247,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -8718,6 +10264,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -8734,6 +10283,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -8748,6 +10300,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -8764,6 +10319,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -8779,6 +10337,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -8793,6 +10354,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -8812,6 +10376,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -8821,8 +10388,11 @@
     900,
     1600
    ],
-   "used_in": {},
-   "status": "unused"
+   "used_in": {
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
+    ]
+   }
   },
   "quan-com-sen-viet-nam-ban.webp": {
    "kb": 240,
@@ -8830,8 +10400,11 @@
     1600,
     1218
    ],
-   "used_in": {},
-   "status": "unused"
+   "used_in": {
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
+    ]
+   }
   },
   "quan-com-thanh-hai-nam-ban.webp": {
    "kb": 298,
@@ -8839,8 +10412,11 @@
     1600,
     1264
    ],
-   "used_in": {},
-   "status": "unused"
+   "used_in": {
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
+    ]
+   }
   },
   "quan-oc-vy-nam-ban-buoi-toi.webp": {
    "kb": 158,
@@ -8854,6 +10430,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -8863,8 +10442,11 @@
     1500,
     843
    ],
-   "used_in": {},
-   "status": "unused"
+   "used_in": {
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
+    ]
+   }
   },
   "quan-thao-men-nam-ban.webp": {
    "kb": 202,
@@ -8877,6 +10459,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -8902,6 +10487,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -8916,6 +10504,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -8935,6 +10526,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -8949,6 +10543,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -8968,6 +10565,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -8982,6 +10582,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -9003,6 +10606,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -9018,6 +10624,9 @@
     ],
     "en/nam-ban-map.html": [
      "display"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -9035,6 +10644,9 @@
      "twitter"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -9054,6 +10666,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -9069,6 +10684,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -9083,6 +10701,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -9101,6 +10722,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -9110,8 +10734,11 @@
     1200,
     1600
    ],
-   "used_in": {},
-   "status": "unused"
+   "used_in": {
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
+    ]
+   }
   },
   "san-vuon-bang-phang-nhieu-hoa-nam-ban.webp": {
    "kb": 190,
@@ -9124,6 +10751,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -9140,6 +10770,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -9149,8 +10782,11 @@
     1280,
     960
    ],
-   "used_in": {},
-   "status": "unused"
+   "used_in": {
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
+    ]
+   }
   },
   "san-vuon-hoa-dua-can-nam-ban.webp": {
    "kb": 289,
@@ -9163,6 +10799,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -9179,6 +10818,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -9188,8 +10830,11 @@
     1200,
     900
    ],
-   "used_in": {},
-   "status": "unused"
+   "used_in": {
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
+    ]
+   }
   },
   "san-vuon-hoa-va-doi-nam-ban.webp": {
    "kb": 277,
@@ -9197,8 +10842,11 @@
     895,
     1600
    ],
-   "used_in": {},
-   "status": "unused"
+   "used_in": {
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
+    ]
+   }
   },
   "san-vuon-nha-hoa-gia-lam-nam-ban.webp": {
    "kb": 282,
@@ -9212,6 +10860,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -9221,8 +10872,11 @@
     1320,
     1328
    ],
-   "used_in": {},
-   "status": "unused"
+   "used_in": {
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
+    ]
+   }
   },
   "sau-rieng-nam-ban.jpg": {
    "kb": 114,
@@ -9235,6 +10889,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -9251,6 +10908,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -9265,6 +10925,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -9283,6 +10946,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -9300,6 +10966,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -9314,6 +10983,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -9333,6 +11005,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -9351,6 +11026,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -9365,6 +11043,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -9381,6 +11062,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -9395,6 +11079,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -9414,6 +11101,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -9432,6 +11122,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -9441,8 +11134,11 @@
     1600,
     900
    ],
-   "used_in": {},
-   "status": "unused"
+   "used_in": {
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
+    ]
+   }
   },
   "tam-giac-mach-nam-ban.jpg": {
    "kb": 200,
@@ -9457,6 +11153,9 @@
      "twitter"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -9473,6 +11172,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -9482,8 +11184,11 @@
     1200,
     1600
    ],
-   "used_in": {},
-   "status": "unused"
+   "used_in": {
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
+    ]
+   }
   },
   "tam-trinh-coffee-experiences-nam-ban.webp": {
    "kb": 246,
@@ -9496,6 +11201,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -9511,6 +11219,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -9530,6 +11241,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -9539,8 +11253,11 @@
     1280,
     720
    ],
-   "used_in": {},
-   "status": "unused"
+   "used_in": {
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
+    ]
+   }
   },
   "thac-nho-giua-vach-dat-do.webp": {
    "kb": 223,
@@ -9548,8 +11265,11 @@
     1024,
     577
    ],
-   "used_in": {},
-   "status": "unused"
+   "used_in": {
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
+    ]
+   }
   },
   "thac-nuoc-di-linh.webp": {
    "kb": 145,
@@ -9557,8 +11277,11 @@
     1024,
     743
    ],
-   "used_in": {},
-   "status": "unused"
+   "used_in": {
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
+    ]
+   }
   },
   "thac-pa-sy-mang-den.webp": {
    "kb": 239,
@@ -9566,8 +11289,11 @@
     1143,
     720
    ],
-   "used_in": {},
-   "status": "unused"
+   "used_in": {
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
+    ]
+   }
   },
   "thac-voi-nam-ban.webp": {
    "kb": 280,
@@ -9611,6 +11337,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -9638,6 +11367,9 @@
      "twitter"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -9669,6 +11401,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -9678,8 +11413,11 @@
     780,
     439
    ],
-   "used_in": {},
-   "status": "unused"
+   "used_in": {
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
+    ]
+   }
   },
   "thi-tran-thung-lung-don-duong.webp": {
    "kb": 114,
@@ -9692,6 +11430,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -9709,6 +11450,9 @@
      "twitter"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -9728,6 +11472,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -9744,6 +11491,9 @@
      "twitter"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -9763,6 +11513,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -9777,6 +11530,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -9795,6 +11551,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -9812,6 +11571,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -9826,6 +11588,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -9845,6 +11610,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -9863,6 +11631,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -9877,6 +11648,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -9893,6 +11667,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -9907,6 +11684,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -9925,6 +11705,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -9941,6 +11724,9 @@
      "twitter"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -9960,6 +11746,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -9974,6 +11763,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -10017,6 +11809,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -10035,6 +11830,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -10049,6 +11847,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -10067,6 +11868,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -10084,6 +11888,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -10093,8 +11900,11 @@
     1600,
     900
    ],
-   "used_in": {},
-   "status": "unused"
+   "used_in": {
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
+    ]
+   }
   },
   "trai-cay-ban-ngoai-troi-nhin-doi.webp": {
    "kb": 78,
@@ -10102,8 +11912,11 @@
     900,
     1600
    ],
-   "used_in": {},
-   "status": "unused"
+   "used_in": {
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
+    ]
+   }
   },
   "tram-dung-chan-deo-dai-ninh.webp": {
    "kb": 138,
@@ -10116,6 +11929,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -10132,6 +11948,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -10141,8 +11960,11 @@
     1600,
     1200
    ],
-   "used_in": {},
-   "status": "unused"
+   "used_in": {
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
+    ]
+   }
   },
   "tram-sac-nam-ban-troi-chieu.webp": {
    "kb": 285,
@@ -10150,8 +11972,11 @@
     1600,
     1200
    ],
-   "used_in": {},
-   "status": "unused"
+   "used_in": {
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
+    ]
+   }
   },
   "tram-sac-nam-ban.jpg": {
    "kb": 207,
@@ -10168,6 +11993,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -10182,6 +12010,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -10198,6 +12029,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -10212,6 +12046,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -10228,6 +12065,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -10237,8 +12077,11 @@
     1600,
     1200
    ],
-   "used_in": {},
-   "status": "unused"
+   "used_in": {
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
+    ]
+   }
   },
   "trao-doi.jpg": {
    "kb": 94,
@@ -10256,6 +12099,9 @@
      "twitter"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -10275,6 +12121,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -10290,6 +12139,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -10299,8 +12151,11 @@
     1600,
     1200
    ],
-   "used_in": {},
-   "status": "unused"
+   "used_in": {
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
+    ]
+   }
   },
   "trung-thu-nam-ban.jpg": {
    "kb": 151,
@@ -10315,6 +12170,9 @@
      "twitter"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -10334,6 +12192,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -10349,6 +12210,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -10358,8 +12222,11 @@
     1600,
     1200
    ],
-   "used_in": {},
-   "status": "unused"
+   "used_in": {
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
+    ]
+   }
   },
   "tuong-duc-me-nha-tho-nam-ban.webp": {
    "kb": 82,
@@ -10367,8 +12234,11 @@
     1200,
     1600
    ],
-   "used_in": {},
-   "status": "unused"
+   "used_in": {
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
+    ]
+   }
   },
   "tuong-quan-am-ban-ngay-nam-ban.webp": {
    "kb": 170,
@@ -10382,6 +12252,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -10391,8 +12264,11 @@
     900,
     1600
    ],
-   "used_in": {},
-   "status": "unused"
+   "used_in": {
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
+    ]
+   }
   },
   "tuong-quan-am-len-den-dem.webp": {
    "kb": 97,
@@ -10405,6 +12281,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -10423,6 +12302,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -10440,6 +12322,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -10455,6 +12340,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -10464,8 +12352,11 @@
     532,
     720
    ],
-   "used_in": {},
-   "status": "unused"
+   "used_in": {
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
+    ]
+   }
   },
   "ve-nam-ban-lam-gi.jpg": {
    "kb": 187,
@@ -10481,6 +12372,9 @@
      "twitter"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -10499,6 +12393,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -10513,6 +12410,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -10531,6 +12431,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -10545,6 +12448,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -10562,6 +12468,9 @@
      "twitter"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -10584,6 +12493,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -10599,6 +12511,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -10613,6 +12528,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -10631,6 +12549,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -10648,6 +12569,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -10662,6 +12586,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -10678,6 +12605,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -10687,8 +12617,11 @@
     798,
     1425
    ],
-   "used_in": {},
-   "status": "unused"
+   "used_in": {
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
+    ]
+   }
   },
   "vuon-ca-phe-non-nam-ban.webp": {
    "kb": 285,
@@ -10701,6 +12634,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -10717,6 +12653,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -10731,6 +12670,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -10747,6 +12689,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -10761,6 +12706,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -10777,6 +12725,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -10791,6 +12742,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -10810,6 +12764,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -10824,6 +12781,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -10840,6 +12800,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -10855,6 +12818,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -10869,6 +12835,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -10887,6 +12856,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -10903,6 +12875,9 @@
      "twitter"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -10921,6 +12896,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -10937,6 +12915,9 @@
      "twitter"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -10955,6 +12936,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -10971,6 +12955,9 @@
      "twitter"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -10990,6 +12977,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -11004,6 +12994,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -11020,6 +13013,9 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
     ]
    }
   },
@@ -11029,8 +13025,11 @@
     900,
     1600
    ],
-   "used_in": {},
-   "status": "unused"
+   "used_in": {
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
+    ]
+   }
   },
   "xe-khach-nhin-ra-cua-nam-ban.webp": {
    "kb": 167,
@@ -11038,8 +13037,11 @@
     1600,
     1200
    ],
-   "used_in": {},
-   "status": "unused"
+   "used_in": {
+    "docs/bang-chung/2026-12.txt": [
+     "ref"
+    ]
+   }
   },
   "xe-lu-tham-nhua-duong-trung-tam-nam-ban.webp": {
    "kb": 226,
@@ -11052,6 +13054,9 @@
      "display"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
@@ -11069,6 +13074,9 @@
      "twitter"
     ],
     "image-sitemap.xml": [
+     "ref"
+    ],
+    "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
    }
