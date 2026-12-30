@@ -127,3 +127,13 @@ Thêm bài mới: theo hệ A thì **nhớ nạp `nav.css`**.
 - Không dùng #f26e22 cho chữ: 2,54:1 trên giấy, không đạt cả ngưỡng chữ lớn 3:1. Hai tông trên là cam bão hoà nhất đạt 4,5.
 - Dòng đầu hero nằm trên video: nền đo được cho khoảng 3,3:1 (trung vị), ngang màu đất nung cũ; có quầng sáng giấy sau chữ. Không tăng độ đậm (khổ ≤ 390 đã hai hàng từ trước).
 
+
+## Bản đồ Nam Ban 3D + khối bản đồ trang chủ (Chú duyệt "Ok" 30/12/2026)
+- Trang `/ban-do-nam-ban` (nhà của cụm "bản đồ Nam Ban", "bản đồ Nam Ban Lâm Hà"; chỉ vị trí + địa hình, KHÔNG quy hoạch, KHÔNG giá, KHÔNG ranh thửa) và
+  bản tiếng Anh `/en/nam-ban-map`. Dùng chung `ban-do-3d.css`, `ban-do-3d.js`, dữ liệu `data/ban-do/` (three.js r170 tự lưu, tải sau ảnh tĩnh).
+  Máy không có WebGL2 thì giữ ảnh tĩnh `images/ban-do-nam-ban-3d-*.webp`, ẩn các lớp; ảnh tĩnh trùng khít góc nhìn 3D đầu tiên — đổi góc nhìn thì phải chụp lại ảnh.
+- Trang chủ (VI, EN): khối `section.vt` ngay sau ô tìm kiếm, bấm vào là sang trang bản đồ; đường từ Đà Lạt tự vẽ một lần khi kéo tới.
+- Màu: nền đồi xanh nhạt ấm + Nam Ban xanh rừng (Chú bỏ xanh lá tươi vì "quá tươi, không ăn nhập ngôn ngữ thiết kế"). Màu trong hình minh hoạ bản đồ được
+  ngoài palette; chữ và nút vẫn theo palette.
+- Dòng "© OpenStreetMap, Overture, Copernicus" là điều kiện giấy phép dữ liệu, giữ chữ nhỏ ở góc, đừng gỡ (khác câu bản quyền ảnh đã bỏ).
+- Lớp độ dốc chỉ mô tả vùng (ô 30 m), không ghi phần trăm diện tích, không dùng để nói về một lô.

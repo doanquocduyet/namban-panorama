@@ -10913,23 +10913,159 @@ Google Maps sẽ đưa bạn tới nơi. Bài này giúp bạn biết nên đi �
 
 Cả vùng này nằm trên một con đường, tỉnh lộ ĐT.725. Cửa Rừng, Nam Ban, đèo Tà Nung, Đà Lạt — xâu một chuỗi trên đúng cái đường đó. Nên chuyện đi Nam Ban rút lại chỉ còn: bạn đang ở đâu, làm sao chạm vào ĐT.725. Chạm được là tới.
 
-Có hai kiểu đi: đi để tới (cần nhanh, chọn tuyến ngắn nhất, về thẳng Nam Ban) và đi để tận hưởng (lên Đà Lạt trước, xuống Nam Ban qua đèo Tà Nung).
+Trước khi chọn đường, xác định bạn thuộc kiểu nào:
 
-Nam Ban nằm ở đâu: xã thuộc Lâm Hà, tỉnh Lâm Đồng, phía tây Đà Lạt; cách Đà Lạt ~25km qua đèo Tà Nung (~45 phút).
+Đi để tới — cần nhanh, chọn tuyến ngắn nhất, về thẳng Nam Ban.
 
-Tự lái ô tô từ Sài Gòn (số tính tới Đà Lạt, ước chừng): Cao tốc → QL28B → đèo Đại Ninh ~313km, hơn 5 tiếng, thường nhanh nhất, ít xe tải; QL20 qua Bảo Lộc ~300km, đường quen nhưng đông xe tải; QL55 → Tà Pao → đèo Đa Mi ~334km, cảnh đẹp; Cao tốc → đèo Gia Bắc → Di Linh ~329km. Đoạn cuối có hai lối: Lối 1 chơi Đà Lạt trước rồi xuống qua đèo Tà Nung; Lối 2 về thẳng Nam Ban qua ngã ba Cửa Rừng vào ĐT.725.
+Đi để tận hưởng — lên Đà Lạt trước, xuống Nam Ban qua đèo Tà Nung, dừng cà phê ven đèo.
 
-Đi máy bay: đáp sân bay Liên Khương (Đức Trọng), về Nam Ban ~20km qua ngã ba Cửa Rừng, gần hơn về trung tâm Đà Lạt.
+Hai kiểu đi hai đường khác nhau — chỗ này Maps không phân biệt được, còn tôi thì nói rõ cho bạn.
 
-Cập nhật 9/2026: Liên Khương đã có đường bay quốc tế thường lệ, chuyến đầu tiên là AirAsia từ Kuala Lumpur ngày 2/9/2026. Đường bay Đà Lạt – Singapore của Scoot dự kiến chạy từ 25/1/2027, ba chuyến khứ hồi mỗi tuần; sân bay đã đề xuất hãng bắt đầu sớm hơn, từ tháng 12/2026 (Tuổi Trẻ, 24/9/2026); tính tới 2/11/2026 vẫn chưa có xác nhận.
+Nam Ban nằm ở đâu
 
-Đi xe khách: có nhà xe chạy thẳng Sài Gòn – Nam Ban trả khách ngay trong xã; hoặc đi Sài Gòn – Đà Lạt rồi xuống Nam Ban qua đèo Tà Nung. Từ giữa tháng 8/2026 đã có xe khách chạy thẳng nối Nam Ban với Hà Nội và các tỉnh phía Bắc; trước đó người miền Bắc gần như phải bay vào Liên Khương hoặc đi Đà Lạt rồi vòng lại.
+Xã thuộc Lâm Hà, tỉnh Lâm Đồng, phía tây Đà Lạt.
 
-Đường sá: ngày thường hay chậm ở QL20 qua Bảo Lộc, cửa ngõ Đức Trọng; dịp lễ nặng nhất ở chân đèo Đại Ninh; mùa mưa lớn cân nhắc trước khi vào QL28B; đèo Tà Nung nhiều cua và hay sương mù, nên chạy ban ngày. Đức Trọng là điểm hợp để nghỉ, đổ xăng.
+Cách Đà Lạt khoảng 25km, qua đèo Tà Nung. Đúng nghĩa "vùng ven Đà Lạt".
+
+Ai từng lên Đà Lạt thì gần như đã biết đường về Nam Ban — chỉ đi thêm một đoạn.
+
+Muốn thấy con đường đó uốn qua đèo ra sao, mở bản đồ Nam Ban 3D.
+
+Tự lái ô tô từ Sài Gòn
+
+Số tính tới Đà Lạt, theo Google Maps, cứ xem là ước chừng:
+
+Cao tốc → QL28B → đèo Đại Ninh — ~313km, hơn 5 tiếng. Thường là tuyến nhanh nhất, ít xe tải hơn QL20.
+
+QL20 qua Bảo Lộc — ~300km. Đường quen, cây xăng quán ăn dày, nhưng đông xe tải và đèo Bảo Lộc dài.
+
+QL55 → Tà Pao → đèo Đa Mi → lên Bảo Lộc — ~334km. Xa hơn tí, cảnh đẹp.
+
+Cao tốc → đèo Gia Bắc → lên Di Linh — ~329km. Đoạn này lâu lâu đang sửa, hỏi lại đường trước khi đi.
+
+Chọn đường nào:
+
+Muốn tiết kiệm thời gian, lái quen đèo → Đại Ninh (QL28B). Nhanh, ít xe tải, nhưng mặt đường có đoạn xấu và đang thi công.
+
+Lái mới, đi gia đình có trẻ nhỏ → QL20. Đông hơn nhưng cây xăng, quán ăn, cứu hộ dày, đỡ áp lực.
+
+Một mẹo chọn nhanh: nếu Maps báo hai tuyến chênh nhau dưới 15 phút, ưu tiên QL20 khi đi mùa mưa hoặc lần đầu lái đèo. Chênh nhiều hơn thì QL28B thường đáng chọn.
+
+Cả mấy tuyến trên đưa bạn lên tới Đà Lạt hoặc ngang Đức Trọng, chưa tới Nam Ban. Đoạn cuối về nhà có hai lối:
+
+Lối 1 — chơi Đà Lạt trước rồi xuống (đa số đi vậy):
+
+Từ Đà Lạt chạy hướng thác Cam Ly, tới ngã ba Suối Vàng thấy bảng đề Tà Nung thì quẹo vào.
+
+Hết đèo là Nam Ban, khoảng 25km.
+
+Đèo Tà Nung đáng chạy chậm: thông hai bên, tháng 11 dã quỳ nở vàng cả lối.
+
+Lối 2 — về thẳng Nam Ban:
+
+Chạy tới ngã ba Cửa Rừng (trên QL27, đoạn Đức Trọng), quẹo vào ĐT.725 là tới thẳng Nam Ban.
+
+Hợp người lên thẳng Nam Ban, có nhà, thăm bạn bè, đi xem đất hoặc có việc khác.
+
+Đi máy bay — đáp Liên Khương
+
+Sân bay Liên Khương ở Đức Trọng, về Nam Ban còn gần hơn về trung tâm Đà Lạt.
+
+Từ sân bay về Nam Ban ~20km, đi lối ngã ba Cửa Rừng vào ĐT.725.
+
+Xuống sân bay bắt taxi hoặc xe dịch vụ, nói về Nam Ban qua Cửa Rừng, tài xế trong vùng đều rành.
+
+Cập nhật 8/2026: Từ 19/8/2026, sân bay Liên Khương mở lại sau đợt nâng cấp. Ngoài các tuyến quen từ Hà Nội, TP.HCM, Đà Nẵng, còn có thêm đường bay Cần Thơ – Đà Lạt (Vietnam Airlines/VASCO) sau gần 6 năm tạm dừng — người miền Tây giờ bay thẳng lên được, khỏi vòng qua Sài Gòn. Mà đã đáp Liên Khương thì Nam Ban chỉ còn khoảng 20km.
+
+Cập nhật 9/2026: Liên Khương đã có đường bay quốc tế thường lệ, chuyến đầu tiên là AirAsia từ Kuala Lumpur ngày 2/9/2026. Đường bay Đà Lạt – Singapore của Scoot dự kiến chạy từ 25/1/2027, ba chuyến khứ hồi mỗi tuần; sân bay đã đề xuất hãng bắt đầu sớm hơn, từ tháng 12/2026, nhưng tính tới 2/11/2026 vẫn chưa có xác nhận. Đường bay này đổi gì cho Nam Ban, tôi ghi ở sân bay Liên Khương mở lại.
+
+Đi xe khách lên Nam Ban
+
+Lên thẳng Nam Ban:
+
+Có nhà xe chạy tuyến Sài Gòn – Nam Ban, trả khách ngay trong xã, như nhà xe Anh Tuyên, Hòa Bình, hoặc Điền Linh.
+
+Hợp ai có nhà, có việc, hoặc xác định lên Nam Ban.
+
+Cập nhật 8/2026: Từ giữa tháng 8/2026 đã có xe khách chạy thẳng nối Nam Ban với Hà Nội và các tỉnh phía Bắc. Trước đó, người miền Bắc muốn lên Nam Ban gần như phải bay vào Liên Khương hoặc đi Đà Lạt rồi vòng lại.
+
+Chặng ra Bắc chạy gần như hằng ngày và phủ khá rộng: ngoài Hà Nội – Vĩnh Phúc – Lạng Sơn – Cao Bằng, còn tới Nghệ An, Thanh Hóa, Hòa Bình, Bắc Ninh, Bắc Giang, Thái Nguyên, Bắc Kạn, Phú Thọ — đi theo cả đường mòn Hồ Chí Minh lẫn QL1A tùy tuyến. Lịch cụ thể thay đổi theo ngày, nên trước khi đi vẫn nên hỏi lại nhà xe cho chắc.
+
+Lên Đà Lạt rồi đi tiếp:
+
+Chơi Đà Lạt vài bữa rồi mới ghé thì đi nhà xe lớn tuyến Sài Gòn – Đà Lạt: Phương Trang, Phong Phú, Thành Bưởi, Nguyễn Kim, An Anh.
+
+Chơi xong xuống Nam Ban qua đèo Tà Nung như trên.
+
+Đường sá — mấy điều nên biết trước
+
+Hay kẹt đoạn nào:
+
+Ngày thường chậm ở: QL20 qua Bảo Lộc, cửa ngõ Đức Trọng, đường vào trung tâm Đà Lạt.
+
+Dịp lễ nặng nhất: chân đèo Đại Ninh (QL28B) — xe từ cao tốc dồn lên đông.
+
+Cuối tuần: chiều thứ Sáu chiều đi (SG→Đà Lạt), chiều Chủ nhật chiều về, hai khung dễ đông nhất.
+
+Mùa mưa đi sao:
+
+Mưa vừa, vẫn đi Đại Ninh được.
+
+Mưa lớn, có cảnh báo thời tiết xấu → coi tình hình giao thông trước khi vào QL28B, tuyến này dễ ảnh hưởng nếu có sự cố.
+
+Đèo Tà Nung nhiều cua liên tục, sáng sớm và chiều tối hay có sương mù — nên chạy ban ngày cho chắc.
+
+Dừng nghỉ:
+
+Đức Trọng là điểm hợp để nghỉ, đổ xăng, ăn uống trước khi vào Nam Ban hoặc lên Đà Lạt.
+
+Đi xe điện thì tính trước điểm sạc — trạm sạc ở Nam Ban có mấy trạm, nằm chỗ nào.
+
+Câu hỏi thường gặp
+
+Nam Ban cách Đà Lạt bao xa?
+
+Khoảng 25km, qua đèo Tà Nung trên ĐT.725, chừng 45 phút.
+
+Từ sân bay Liên Khương về Nam Ban bao xa?
+
+Khoảng 20km, đi lối ngã ba Cửa Rừng rồi vào ĐT.725, đi khoảng 35 - 45 phút.
+
+Đi từ Sài Gòn lên Nam Ban mất bao lâu?
+
+Khoảng 5–6 tiếng, tùy bạn về thẳng hay ghé Đà Lạt trước. Về thẳng Nam Ban: chạy Sài Gòn – Đức Trọng rồi rẽ ngã ba Cửa Rừng vào ĐT.725, khoảng 5–6 tiếng. Ghé Đà Lạt trước: đi Sài Gòn – Đà Lạt (5–7 tiếng), rồi đổ đèo Tà Nung xuống Nam Ban thêm khoảng 45 phút.
 
 Cao tốc Dầu Giây – Liên Khương bao giờ xong, Sài Gòn lên Nam Ban có nhanh hơn không?
 
 Chưa xong, và chưa có mốc thông xe cả tuyến. Dầu Giây – Tân Phú (Đồng Nai): tới cuối tháng 10/2026 có khoảng 92% mặt bằng nhưng mới thi công được khoảng 5,2% giá trị hợp đồng, chưa có mốc thông xe (VnExpress 28/10/2026). Tân Phú – Bảo Lộc: ngày 28/10/2026, HĐND tỉnh Lâm Đồng thông qua điều chỉnh chủ trương đầu tư, làm hoàn chỉnh 4 làn, tổng vốn 17.561 tỷ đồng, mục tiêu thông xe kỹ thuật quý III/2028, đưa vào khai thác quý IV/2028 (Dân trí 28/10/2026); tới 9/12/2026 đã bàn giao 292,42 ha, khoảng 90,64% diện tích đất thu hồi (chưa tính phần chuyển mục đích sử dụng rừng), 9 mũi thi công, phần cầu còn chậm (Báo Lâm Đồng 16/12/2026). Bảo Lộc – Liên Khương: ngày 8/10/2026, HĐND tỉnh thông qua điều chỉnh lên quy mô hoàn chỉnh 4 làn, mục tiêu thông xe kỹ thuật quý III/2028, khai thác quý IV/2028 (Dân trí 8/10/2026); tới 9/12/2026 đã bàn giao 603,17 trên 621,128 ha cần thu hồi, khoảng 97%, nhưng sản lượng thi công cộng dồn mới 322,22 trên 421,04 tỷ đồng kế hoạch, khoảng 76,5%; còn thiếu khoảng 10,72 triệu m³ bãi đổ vật liệu thừa và thiếu đá cho năm 2027; tỉnh yêu cầu bàn giao mặt bằng toàn tuyến trong tháng 12/2026 (Báo Lâm Đồng 16/12/2026). Hai đoạn sau đặt mục tiêu 2028, còn đoạn đầu ở Đồng Nai chưa có mốc, nên chưa thể nói bao giờ thông cả tuyến. Khi thông cả tuyến, xe từ Sài Gòn chạy cao tốc lên tới Liên Khương rồi về Nam Ban thêm khoảng 20km; rút được còn mấy giờ thì chưa ai nói chắc. Hiện vẫn tính khoảng 5–6 tiếng.
+
+Nên đi Nam Ban bằng đường QL20 hay QL28B?
+
+QL28B (đèo Đại Ninh) thường nhanh hơn, ít xe tải. QL20 đông hơn nhưng cây xăng, quán ăn, cứu hộ dày, hợp người lái mới hoặc đi mùa mưa.
+
+Nhà xe nào đi Sài Gòn - Nam Ban ?
+
+Có. Một số nhà xe chạy tuyến Sài Gòn – Nam Ban và trả khách ngay trong xã, như nhà xe Anh Tuyên, Hòa Bình, hoặc Điền Linh.
+
+Có xe khách chạy thẳng từ Nam Ban ra Hà Nội, miền Bắc không?
+
+Từ giữa tháng 8/2026 có xe khách chạy thẳng nối Nam Ban với Hà Nội và các tỉnh phía Bắc. Trước đó, người miền Bắc muốn lên Nam Ban gần như phải bay vào sân bay Liên Khương hoặc đi Đà Lạt rồi vòng lại.
+
+Xe khách Nam Ban đi TP.HCM có mấy chuyến trong ngày?
+
+Có nhiều chuyến trong ngày — sáng, chiều và tối. Xe chạy hướng Nam Ban – Đức Trọng – Tà In rồi theo cao tốc Phan Thiết – Dầu Giây và Long Thành về TP.HCM, Bình Dương. Lịch giờ thay đổi theo ngày nên hỏi lại nhà xe trước khi đi.
+
+Đọc gì tiếp:
+
+Đà Lạt đi Nam Ban bằng cách nào — đang ở Đà Lạt thì đi lối nào, có xe buýt không.
+
+Rời Sài Gòn lên Nam Ban
+
+Đất gần Đà Lạt: vì sao nhiều người tìm về Nam Ban
+
+Mua đất Đà Lạt hay Nam Ban? Vì sao nhiều người dừng ở Nam Ban
+
+Nên đi Nam Ban mùa nào
 
 ---
 
@@ -11520,6 +11656,80 @@ Vì sao Nam Ban có nhiều trạm sạc? Nhìn danh sách, khá nhiều điểm
 
 ---
 
+## Bản đồ Nam Ban Lâm Hà: xã nằm ở đâu, nối Đà Lạt thế nào?
+
+URL: https://nambanpanorama.com/ban-do-nam-ban
+
+Tóm tắt: Bản đồ Nam Ban Lâm Hà dạng 3D: xã nằm ngay dưới Đà Lạt, đường ĐT.725 qua đèo Tà Nung khoảng 25 km, ra sân bay khoảng 20 km, bốn vùng cũ và độ dốc từng nơi.
+
+Nếu hỏi nhanh: xã Nam Ban Lâm Hà nằm phía tây Đà Lạt, thấp hơn chừng 500 m, rộng khoảng 117 km². Tỉnh lộ ĐT.725 xuyên qua giữa xã: đầu bắc lên Đà Lạt qua đèo Tà Nung, khoảng 25 km; đầu nam đi về phía sân bay Liên Khương, khoảng 20 km. Bản đồ này để hiểu vị trí và địa hình, không có ranh thửa.
+
+Nam Ban nằm ở đâu trên bản đồ Lâm Đồng?
+
+Trên bản đồ, Nam Ban là phần xanh đậm viền trắng, nằm giữa Đà Lạt và sân bay Liên Khương. Phía trên là Đà Lạt trên cao. Phía dưới là vùng thấp hơn của Đức Trọng cũ.
+
+Xã giáp ba phường của Đà Lạt là Xuân Hương, Cam Ly, Lang Biang, và bốn xã Đinh Văn Lâm Hà, Nam Hà Lâm Hà, Tân Hội, Hiệp Thạnh. Bản đồ cũ vẫn ghi “thị trấn Nam Ban, huyện Lâm Hà”; từ 1/7/2025 thị trấn đã gộp với ba xã bên cạnh thành xã Nam Ban Lâm Hà.
+
+Mới nghe tên lần đầu thì đọc Nam Ban là gì, ở đâu trước.
+
+Từ Đà Lạt xuống Nam Ban đi đường nào trên bản đồ?
+
+Đường màu cam. Từ trung tâm Đà Lạt đi về phía tây, qua Tà Nung, đổ hết đèo là chạm đất xã. Khoảng 25 km, chừng 45 phút. Cả đoạn đường xuống thấp dần chừng 500 m, nên Nam Ban thường ấm hơn Đà Lạt.
+
+Đường màu xanh đậm là lối ra sân bay Liên Khương: đi hết phần nam của xã ra ngã ba Cửa Rừng rồi rẽ về phía sân bay. Khoảng 20 km, 35–45 phút.
+
+Đi từ Sài Gòn, đi xe khách hay muốn biết đoạn nào hay kẹt thì xem đường đi Nam Ban.
+
+Bốn vùng cũ của xã nằm ở đâu trên bản đồ?
+
+Bấm “Toàn cảnh xã” để thấy bốn vùng. Trên giấy tờ là một xã, nhưng người ở đây vẫn gọi theo tên cũ.
+
+Mê Linh ở phía bắc, ngay dưới chân đèo Tà Nung, gần Đà Lạt nhất.
+
+Trung tâm Nam Ban ở giữa, dọc ĐT.725: chợ Thăng Long, trường học, ngân hàng.
+
+Đông Thanh ở phía đông, giáp Đà Lạt ở phần ranh, không phải đường đi gần hơn.
+
+Gia Lâm ở phía nam, qua khỏi thác Voi, trên lối ra sân bay.
+
+Mỗi vùng một tính nết. Chưa biết nên xem vùng nào thì đọc bốn vùng Nam Ban khác nhau thế nào.
+
+Chỗ nào ở Nam Ban đất thoải, chỗ nào dốc?
+
+Bấm “Độ dốc”. Màu nhạt là đất thoải, màu nâu là đất dốc. Phần thoải nằm nhiều hai bên ĐT.725, phần dốc dồn về mạn đông bắc, sát dãy núi giáp Đà Lạt.
+
+Lớp này tính từ độ cao đo cách nhau khoảng 30 m, nên chỉ nói được chuyện cả vùng. Một lô vài trăm mét vuông có taluy, có chỗ trũng hay không thì bản đồ không thấy. Ra tận nơi, và biết cách đọc thế đất vùng đồi.
+
+Cần bản đồ quy hoạch, giá đất hay ranh thửa thì xem ở đâu?
+
+Đó là ba thứ khác nhau, và không thứ nào nằm trong bản đồ địa hình.
+
+Vùng nào được xây, vùng nào bảo tồn: bản đồ quy hoạch Nam Ban.
+
+Giá nhà nước từng đoạn ĐT.725: bảng giá đất Nam Ban.
+
+Giá người bán đang rao: Nam Ban Index.
+
+Thông tin một thửa cụ thể: tra cứu đất Nam Ban.
+
+Câu hỏi thường gặp
+
+Bản đồ Nam Ban này có xem được ranh thửa đất không?
+
+Không. Bản đồ chỉ có ranh xã, đường, hồ và địa hình, để biết Nam Ban nằm đâu và đi đường nào. Ranh thửa phải xem trên sổ, trên bản đồ địa chính và đo ngoài thực địa.
+
+Bản đồ Nam Ban lấy dữ liệu từ đâu?
+
+Ranh xã, đường và hồ lấy từ dữ liệu mở OpenStreetMap và Overture. Độ cao lấy từ mô hình Copernicus, mỗi điểm cách nhau khoảng 30 m. Màu đất dựng từ ảnh vệ tinh Sentinel-2 chụp ngày 23/10/2026.
+
+Nguồn & lưu ý
+
+Ranh xã, đường, hồ: © những người đóng góp OpenStreetMap (giấy phép ODbL) và Overture Maps. Độ cao: Copernicus DEM 30 m. Ảnh vệ tinh: Copernicus Sentinel-2, 23/10/2026. Diện tích, dân số: hồ sơ quy hoạch chung xã, phê duyệt giữa năm 2026.
+
+Độ cao trên hình được kéo lên gần gấp đôi cho dễ nhìn. Ranh xã là đường vẽ tham khảo, không dùng làm căn cứ pháp lý.
+
+---
+
 ## Nam Ban ở đâu? Nam Ban là gì?
 
 URL: https://nambanpanorama.com/nam-ban-la-gi
@@ -11532,7 +11742,7 @@ Nhiều người nghe tên Nam Ban lần đầu từ một người bạn, hoặ
 
 Nam Ban ở đâu, thuộc huyện nào?
 
-Nam Ban nằm ở cao nguyên Lâm Đồng, phía tây Đà Lạt, cách trung tâm thành phố khoảng 25km — đi qua đèo Tà Nung chừng 45 phút. Gần hơn nữa là sân bay Liên Khương, chỉ chừng 20km.
+Nam Ban nằm ở cao nguyên Lâm Đồng, phía tây Đà Lạt, cách trung tâm thành phố khoảng 25km — đi qua đèo Tà Nung chừng 45 phút. Gần hơn nữa là sân bay Liên Khương, chỉ chừng 20km. Muốn nhìn tận mắt xã nằm đâu dưới Đà Lạt thì mở bản đồ Nam Ban 3D.
 
 Nhiều người vẫn hỏi Nam Ban thuộc huyện nào. Trước ngày 1/7/2025, thị trấn Nam Ban thuộc huyện Lâm Hà. Từ 1/7/2025 cả nước không còn cấp huyện, nên Nam Ban nay không thuộc huyện nào nữa mà là xã Nam Ban Lâm Hà, trực thuộc thẳng tỉnh Lâm Đồng — chữ "Lâm Hà" trong tên xã giữ lại từ tên huyện cũ.
 
