@@ -67,6 +67,9 @@ main, src = body.split("\nNguồn & lưu ý\n")
 muc = re.split(r"\n## ", "\n" + main.strip())
 imgs = list(M["imgs"])
 out = []
+for im in [x for x in imgs if x[0] == "@đầu"]:  # hình đầu bài: ngay dưới mục lục, trước "Nếu hỏi nhanh"
+    out.append(hinh(*im[1:]).replace(' loading="lazy"', "").replace("margin:38px", "margin:6px", 1).replace("margin:6px 0;", "margin:6px 0 34px;").replace("margin:6px auto;", "margin:6px auto 34px;"))
+    imgs.remove(im)
 for i, sec in enumerate(muc):
     lines = sec.strip().split("\n\n")
     if i:
@@ -184,3 +187,5 @@ for y in range(630):
 im = Image.composite(Image.new("RGB", im.size), im, g.resize(im.size))
 im.save(f"images/{s}.jpg", quality=84, optimize=True, progressive=True)
 print(s, len(T), "og", os.path.getsize(f"images/{s}.jpg") // 1024, "KB")
+# ảnh cho thẻ ở trang /brief
+Image.open(f"images/{M['slug']}.jpg").convert("RGB").resize((720, 378), Image.LANCZOS).save(f"images/the-{M['slug']}.webp", quality=74, method=6)

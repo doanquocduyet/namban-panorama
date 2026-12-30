@@ -185,6 +185,10 @@ body{text-rendering:optimizeLegibility;font-kerning:normal;-webkit-tap-highlight
 a,button{touch-action:manipulation;}
 .art-body blockquote{border-left:3px solid var(--clay-soft);margin:22px 0;padding:6px 0 6px 20px;font-family:'Fraunces',serif;font-style:italic;font-weight:300;font-size:19px;color:var(--forest);line-height:1.5;}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;}html{scroll-behavior:auto!important;}}
+.bf-the{overflow:hidden;background:var(--card)}
+.bf-the img{width:100%;height:auto;aspect-ratio:720/378;object-fit:cover;display:block}
+.bf-chu{padding:20px 22px 22px;text-wrap:pretty}
+@media(min-width:700px){.bf-the{display:grid!important;grid-template-columns:250px 1fr;align-items:stretch}.bf-the img{height:100%;min-height:150px;aspect-ratio:auto}.bf-chu{padding:22px 26px;align-self:center}}
 </style>
 <link rel="alternate" type="application/rss+xml" title="Nam Ban Panorama" href="https://nambanpanorama.com/feed.xml">
 <script type="application/ld+json">
@@ -318,68 +322,104 @@ var PM={get:function(k){try{return JSON.parse(localStorage.getItem('pm_'+k));}ca
 
 <h2 style="font-family:'Fraunces',serif;font-weight:400;font-size:23px;color:var(--ink);margin:34px 0 6px;">Brief</h2>
 <p style="font-size:14px;color:var(--muted);line-height:1.6;margin:0 0 20px;">Nam Ban đang thế nào, và một lô đất nên nhìn ra&nbsp;sao.</p>
-<a href="/cao-toc-bao-loc-lien-khuong-nam-ban" style="display:block;border:1px solid var(--line);border-radius:3px;padding:24px 26px;margin:0 0 16px;text-decoration:none;transition:border-color .25s;" onmouseover="this.style.borderColor='var(--clay-soft)'" onmouseout="this.style.borderColor='var(--line)'">
+<a href="/cao-toc-bao-loc-lien-khuong-nam-ban" class="bf-the" style="display:block;border:1px solid var(--line);border-radius:3px;margin:0 0 16px;text-decoration:none;transition:border-color .25s;" onmouseover="this.style.borderColor='var(--clay-soft)'" onmouseout="this.style.borderColor='var(--line)'">
+  <img src="/images/the-cao-toc-bao-loc-lien-khuong-nam-ban.webp" width="720" height="378" decoding="async" alt="">
+  <div class="bf-chu">
   <div style="font-size:11px;letter-spacing:2px;text-transform:uppercase;color:var(--clay-text,#9a5b37);margin-bottom:9px;">Số 10 — Tháng 12, 2026</div>
-  <div style="font-family:'Fraunces',serif;font-size:21px;color:var(--ink);line-height:1.35;margin-bottom:8px;text-wrap:balance;">Cao tốc Bảo Lộc – Liên Khương tới đâu rồi, đất Nam Ban được gì?</div>
+  <div style="font-family:'Fraunces',serif;font-size:21px;color:var(--ink);line-height:1.35;margin-bottom:8px;text-wrap:balance;">Cao tốc Bảo Lộc – Liên&nbsp;Khương tới đâu rồi, đất Nam&nbsp;Ban được gì?</div>
   <div style="font-size:14px;color:var(--muted);line-height:1.6;">67% kế hoạch, khoảng 5% hợp đồng. Hai con số của cùng một con&nbsp;đường.</div>
+  </div>
 </a>
-<a href="/vuon-ca-phe-nam-ban-tra-them-bao-nhieu" style="display:block;border:1px solid var(--line);border-radius:3px;padding:24px 26px;margin:0 0 16px;text-decoration:none;transition:border-color .25s;" onmouseover="this.style.borderColor='var(--clay-soft)'" onmouseout="this.style.borderColor='var(--line)'">
+<a href="/vuon-ca-phe-nam-ban-tra-them-bao-nhieu" class="bf-the" style="display:block;border:1px solid var(--line);border-radius:3px;margin:0 0 16px;text-decoration:none;transition:border-color .25s;" onmouseover="this.style.borderColor='var(--clay-soft)'" onmouseout="this.style.borderColor='var(--line)'">
+  <img src="/images/the-vuon-ca-phe-nam-ban-tra-them-bao-nhieu.webp" width="720" height="378" decoding="async" alt="">
+  <div class="bf-chu">
   <div style="font-size:11px;letter-spacing:2px;text-transform:uppercase;color:var(--clay-text,#9a5b37);margin-bottom:9px;">Số 09 — Tháng 12, 2026</div>
-  <div style="font-family:'Fraunces',serif;font-size:21px;color:var(--ink);line-height:1.35;margin-bottom:8px;text-wrap:balance;">Vườn cà phê đang hái ở Nam Ban: trả thêm bao nhiêu cho cây?</div>
+  <div style="font-family:'Fraunces',serif;font-size:21px;color:var(--ink);line-height:1.35;margin-bottom:8px;text-wrap:balance;">Vườn cà phê đang hái ở Nam&nbsp;Ban: trả thêm bao nhiêu cho cây?</div>
   <div style="font-size:14px;color:var(--muted);line-height:1.6;">Đổi tiền cây ra số năm, rồi hỏi cây còn sung được mấy&nbsp;năm.</div>
+  </div>
 </a>
-<a href="/dat-rao-nam-ban-so-ghi-xa-khac" style="display:block;border:1px solid var(--line);border-radius:3px;padding:24px 26px;margin:0 0 16px;text-decoration:none;transition:border-color .25s;" onmouseover="this.style.borderColor='var(--clay-soft)'" onmouseout="this.style.borderColor='var(--line)'">
+<a href="/dat-rao-nam-ban-so-ghi-xa-khac" class="bf-the" style="display:block;border:1px solid var(--line);border-radius:3px;margin:0 0 16px;text-decoration:none;transition:border-color .25s;" onmouseover="this.style.borderColor='var(--clay-soft)'" onmouseout="this.style.borderColor='var(--line)'">
+  <img src="/images/the-dat-rao-nam-ban-so-ghi-xa-khac.webp" width="720" height="378" loading="lazy" decoding="async" alt="">
+  <div class="bf-chu">
   <div style="font-size:11px;letter-spacing:2px;text-transform:uppercase;color:var(--clay-text,#9a5b37);margin-bottom:9px;">Số 08 — Tháng 12, 2026</div>
-  <div style="font-family:'Fraunces',serif;font-size:21px;color:var(--ink);line-height:1.35;margin-bottom:8px;text-wrap:balance;">Đất rao Nam Ban mà sổ ghi xã khác: đọc sao cho đúng?</div>
+  <div style="font-family:'Fraunces',serif;font-size:21px;color:var(--ink);line-height:1.35;margin-bottom:8px;text-wrap:balance;">Đất rao Nam&nbsp;Ban mà sổ ghi xã khác: đọc sao cho đúng?</div>
   <div style="font-size:14px;color:var(--muted);line-height:1.6;">Cứ ba tin thì khoảng hai tin không nói rõ&nbsp;khu.</div>
+  </div>
 </a>
-<a href="/mua-nha-xay-san-nam-ban" style="display:block;border:1px solid var(--line);border-radius:3px;padding:24px 26px;margin:0 0 16px;text-decoration:none;transition:border-color .25s;" onmouseover="this.style.borderColor='var(--clay-soft)'" onmouseout="this.style.borderColor='var(--line)'">
+<a href="/mua-nha-xay-san-nam-ban" class="bf-the" style="display:block;border:1px solid var(--line);border-radius:3px;margin:0 0 16px;text-decoration:none;transition:border-color .25s;" onmouseover="this.style.borderColor='var(--clay-soft)'" onmouseout="this.style.borderColor='var(--line)'">
+  <img src="/images/the-mua-nha-xay-san-nam-ban.webp" width="720" height="378" loading="lazy" decoding="async" alt="">
+  <div class="bf-chu">
   <div style="font-size:11px;letter-spacing:2px;text-transform:uppercase;color:var(--clay-text,#9a5b37);margin-bottom:9px;">Số 07 — Tháng 9, 2026</div>
-  <div style="font-family:'Fraunces',serif;font-size:21px;color:var(--ink);line-height:1.35;margin-bottom:8px;">Mua nhà xây sẵn ở Nam Ban: nhìn gì ngoài phần hoàn thiện?</div>
-  <div style="font-size:14px;color:var(--muted);line-height:1.6;">Mua đất thì kiểm thứ sắp xây, mua nhà thì kiểm thứ đã xây rồi.</div>
+  <div style="font-family:'Fraunces',serif;font-size:21px;color:var(--ink);line-height:1.35;margin-bottom:8px;">Mua nhà xây sẵn ở Nam&nbsp;Ban: nhìn gì ngoài phần hoàn thiện?</div>
+  <div style="font-size:14px;color:var(--muted);line-height:1.6;">Mua đất thì kiểm thứ sắp xây, mua nhà thì kiểm thứ đã xây&nbsp;rồi.</div>
+  </div>
 </a>
-<a href="/lo-dat-nam-ban-binh-thuong" style="display:block;border:1px solid var(--line);border-radius:3px;padding:24px 26px;margin:0 0 16px;text-decoration:none;transition:border-color .25s;" onmouseover="this.style.borderColor='var(--clay-soft)'" onmouseout="this.style.borderColor='var(--line)'">
+<a href="/lo-dat-nam-ban-binh-thuong" class="bf-the" style="display:block;border:1px solid var(--line);border-radius:3px;margin:0 0 16px;text-decoration:none;transition:border-color .25s;" onmouseover="this.style.borderColor='var(--clay-soft)'" onmouseout="this.style.borderColor='var(--line)'">
+  <img src="/images/the-lo-dat-nam-ban-binh-thuong.webp" width="720" height="378" loading="lazy" decoding="async" alt="">
+  <div class="bf-chu">
   <div style="font-size:11px;letter-spacing:2px;text-transform:uppercase;color:var(--clay-text,#9a5b37);margin-bottom:9px;">Số 06 — Tháng 8, 2026</div>
-  <div style="font-family:'Fraunces',serif;font-size:21px;color:var(--ink);line-height:1.35;margin-bottom:8px;">Lô đất Nam Ban bình thường, không có gì nổi bật: hợp với ai?</div>
+  <div style="font-family:'Fraunces',serif;font-size:21px;color:var(--ink);line-height:1.35;margin-bottom:8px;">Lô đất Nam&nbsp;Ban bình thường, không có gì nổi bật: hợp với ai?</div>
   <div style="font-size:14px;color:var(--muted);line-height:1.6;">Không có gì để khoe, nhưng dễ vào và dễ ra nhất trong ba kiểu lô.</div>
+  </div>
 </a>
-<a href="/dat-nam-ban-tho-cu-san" style="display:block;border:1px solid var(--line);border-radius:3px;padding:24px 26px;margin:0 0 16px;text-decoration:none;transition:border-color .25s;" onmouseover="this.style.borderColor='var(--clay-soft)'" onmouseout="this.style.borderColor='var(--line)'">
+<a href="/dat-nam-ban-tho-cu-san" class="bf-the" style="display:block;border:1px solid var(--line);border-radius:3px;margin:0 0 16px;text-decoration:none;transition:border-color .25s;" onmouseover="this.style.borderColor='var(--clay-soft)'" onmouseout="this.style.borderColor='var(--line)'">
+  <img src="/images/the-dat-nam-ban-tho-cu-san.webp" width="720" height="378" loading="lazy" decoding="async" alt="">
+  <div class="bf-chu">
   <div style="font-size:11px;letter-spacing:2px;text-transform:uppercase;color:var(--clay-text,#9a5b37);margin-bottom:9px;">Số 05 — Tháng 8, 2026</div>
-  <div style="font-family:'Fraunces',serif;font-size:21px;color:var(--ink);line-height:1.35;margin-bottom:8px;">Lô Nam Ban đã làm đẹp, thổ cư sẵn, tách sẵn: có đáng trả thêm không?</div>
+  <div style="font-family:'Fraunces',serif;font-size:21px;color:var(--ink);line-height:1.35;margin-bottom:8px;">Lô Nam&nbsp;Ban đã làm đẹp, thổ cư sẵn, tách sẵn: có đáng trả thêm không?</div>
   <div style="font-size:14px;color:var(--muted);line-height:1.6;">Phần chênh đó đang mua cho mình thứ gì, và vì sao lô đã makeup phải hỏi kỹ hơn.</div>
+  </div>
 </a>
-<a href="/dat-nam-ban-duong-dat" style="display:block;border:1px solid var(--line);border-radius:3px;padding:24px 26px;margin:0 0 16px;text-decoration:none;transition:border-color .25s;" onmouseover="this.style.borderColor='var(--clay-soft)'" onmouseout="this.style.borderColor='var(--line)'">
+<a href="/dat-nam-ban-duong-dat" class="bf-the" style="display:block;border:1px solid var(--line);border-radius:3px;margin:0 0 16px;text-decoration:none;transition:border-color .25s;" onmouseover="this.style.borderColor='var(--clay-soft)'" onmouseout="this.style.borderColor='var(--line)'">
+  <img src="/images/the-dat-nam-ban-duong-dat.webp" width="720" height="378" loading="lazy" decoding="async" alt="">
+  <div class="bf-chu">
   <div style="font-size:11px;letter-spacing:2px;text-transform:uppercase;color:var(--clay-text,#9a5b37);margin-bottom:9px;">Số 04 — Tháng 8, 2026</div>
-  <div style="font-family:'Fraunces',serif;font-size:21px;color:var(--ink);line-height:1.35;margin-bottom:8px;">Đất Nam Ban đường đất, view đẹp: mua rồi làm đường có đáng không?</div>
+  <div style="font-family:'Fraunces',serif;font-size:21px;color:var(--ink);line-height:1.35;margin-bottom:8px;">Đất Nam&nbsp;Ban đường đất, view đẹp: mua rồi làm đường có đáng không?</div>
   <div style="font-size:14px;color:var(--muted);line-height:1.6;">Rẻ hơn vì phần việc chưa ai làm. Ba câu phải hỏi trước khi tính tiền làm đường.</div>
+  </div>
 </a>
-<a href="/brief-03" style="display:block;border:1px solid var(--line);border-radius:3px;padding:24px 26px;margin:0 0 16px;text-decoration:none;transition:border-color .25s;" onmouseover="this.style.borderColor='var(--clay-soft)'" onmouseout="this.style.borderColor='var(--line)'">
+<a href="/brief-03" class="bf-the" style="display:block;border:1px solid var(--line);border-radius:3px;margin:0 0 16px;text-decoration:none;transition:border-color .25s;" onmouseover="this.style.borderColor='var(--clay-soft)'" onmouseout="this.style.borderColor='var(--line)'">
+  <img src="/images/the-brief-03.webp" width="720" height="378" loading="lazy" decoding="async" alt="">
+  <div class="bf-chu">
   <div style="font-size:11px;letter-spacing:2px;text-transform:uppercase;color:var(--clay-text,#9a5b37);margin-bottom:9px;">Số 03 — Tháng 8, 2026</div>
-  <div style="font-family:'Fraunces',serif;font-size:21px;color:var(--ink);line-height:1.35;margin-bottom:8px;">Đất 1.000m² ở Nam Ban: vì sao lô nào cũng chừng đó?</div>
+  <div style="font-family:'Fraunces',serif;font-size:21px;color:var(--ink);line-height:1.35;margin-bottom:8px;">Đất 1.000m² ở Nam&nbsp;Ban: vì sao lô nào cũng chừng đó?</div>
   <div style="font-size:14px;color:var(--muted);line-height:1.6;">Đất lớn ở đây thường là đất nông nghiệp, tách thửa mỗi phần từ 1.000m². Trên đất thường đã có vườn.</div>
+  </div>
 </a>
-<a href="/brief-02" style="display:block;border:1px solid var(--line);border-radius:3px;padding:24px 26px;margin:0 0 16px;text-decoration:none;transition:border-color .25s;" onmouseover="this.style.borderColor='var(--clay-soft)'" onmouseout="this.style.borderColor='var(--line)'">
+<a href="/brief-02" class="bf-the" style="display:block;border:1px solid var(--line);border-radius:3px;margin:0 0 16px;text-decoration:none;transition:border-color .25s;" onmouseover="this.style.borderColor='var(--clay-soft)'" onmouseout="this.style.borderColor='var(--line)'">
+  <img src="/images/the-brief-02.webp" width="720" height="378" loading="lazy" decoding="async" alt="">
+  <div class="bf-chu">
   <div style="font-size:11px;letter-spacing:2px;text-transform:uppercase;color:var(--clay-text,#9a5b37);margin-bottom:9px;">Số 02 — Tháng 8, 2026</div>
-  <div style="font-family:'Fraunces',serif;font-size:21px;color:var(--ink);line-height:1.35;margin-bottom:8px;">Ở Nam Ban, loại đất nào đang có người mua thật?</div>
-  <div style="font-size:14px;color:var(--muted);line-height:1.6;">Sáu tháng qua người tìm về Nam Ban nhiều hơn. Thứ họ chấp nhận trả cao hơn để lấy, hầu hết là pháp lý.</div>
+  <div style="font-family:'Fraunces',serif;font-size:21px;color:var(--ink);line-height:1.35;margin-bottom:8px;">Ở Nam&nbsp;Ban, loại đất nào đang có người mua thật?</div>
+  <div style="font-size:14px;color:var(--muted);line-height:1.6;">Sáu tháng qua người tìm về Nam&nbsp;Ban nhiều hơn. Thứ họ chấp nhận trả cao hơn để lấy, hầu hết là pháp lý.</div>
+  </div>
 </a>
-<a href="/brief-01" style="display:block;border:1px solid var(--line);border-radius:3px;padding:24px 26px;margin:0 0 16px;text-decoration:none;transition:border-color .25s;" onmouseover="this.style.borderColor='var(--clay-soft)'" onmouseout="this.style.borderColor='var(--line)'">
+<a href="/brief-01" class="bf-the" style="display:block;border:1px solid var(--line);border-radius:3px;margin:0 0 16px;text-decoration:none;transition:border-color .25s;" onmouseover="this.style.borderColor='var(--clay-soft)'" onmouseout="this.style.borderColor='var(--line)'">
+  <img src="/images/the-brief-01.webp" width="720" height="378" loading="lazy" decoding="async" alt="">
+  <div class="bf-chu">
   <div style="font-size:11px;letter-spacing:2px;text-transform:uppercase;color:var(--clay-text,#9a5b37);margin-bottom:9px;">Số 01 — Tháng 6, 2026</div>
-  <div style="font-family:'Fraunces',serif;font-size:21px;color:var(--ink);line-height:1.35;margin-bottom:8px;">Nam Ban không còn là Nam Ban? Bản đồ vừa được vẽ lại</div>
-  <div style="font-size:14px;color:var(--muted);line-height:1.6;">Xã Nam Ban Lâm Hà hình thành từ thị trấn cũ và ba xã. Bản đồ hành chính vừa được vẽ lại, và điều đó đổi gì với người nhìn vào đất ở đây.</div>
+  <div style="font-family:'Fraunces',serif;font-size:21px;color:var(--ink);line-height:1.35;margin-bottom:8px;">Nam&nbsp;Ban không còn là Nam&nbsp;Ban? Bản đồ vừa được vẽ lại</div>
+  <div style="font-size:14px;color:var(--muted);line-height:1.6;">Xã Nam&nbsp;Ban Lâm Hà hình thành từ thị trấn cũ và ba xã. Bản đồ hành chính vừa được vẽ lại, và điều đó đổi gì với người nhìn vào đất ở đây.</div>
+  </div>
 </a>
 
 <h2 style="font-family:'Fraunces',serif;font-weight:400;font-size:23px;color:var(--ink);margin:44px 0 6px;">Selection</h2>
 <p style="font-size:14px;color:var(--muted);line-height:1.6;margin:0 0 20px;">Từng lô đất, đọc kỹ. Có diện tích, có giá, không đại diện bên&nbsp;bán.</p>
-<a href="/doc-lo-dat" style="display:block;border:1px solid var(--line);border-radius:3px;padding:24px 26px;margin:0 0 16px;text-decoration:none;transition:border-color .25s;" onmouseover="this.style.borderColor='var(--clay-soft)'" onmouseout="this.style.borderColor='var(--line)'">
+<a href="/doc-lo-dat" class="bf-the" style="display:block;border:1px solid var(--line);border-radius:3px;margin:0 0 16px;text-decoration:none;transition:border-color .25s;" onmouseover="this.style.borderColor='var(--clay-soft)'" onmouseout="this.style.borderColor='var(--line)'">
+  <img src="/images/the-doc-lo-dat.webp" width="720" height="378" loading="lazy" decoding="async" alt="">
+  <div class="bf-chu">
   <div style="font-size:11px;letter-spacing:2px;text-transform:uppercase;color:var(--clay-text,#9a5b37);margin-bottom:9px;">Selection 01</div>
-  <div style="font-family:'Fraunces',serif;font-size:21px;color:var(--ink);line-height:1.35;margin-bottom:8px;">Thẩm định lô đất Nam Ban: đọc pháp lý, giá, rủi ro</div>
+  <div style="font-family:'Fraunces',serif;font-size:21px;color:var(--ink);line-height:1.35;margin-bottom:8px;">Thẩm định lô đất Nam&nbsp;Ban: đọc pháp lý, giá, rủi ro</div>
   <div style="font-size:14px;color:var(--muted);line-height:1.6;">Cách một lô được đọc trước khi nhắc tới — pháp lý, thế đất, cái giá sau khi cộng đủ.</div>
+  </div>
 </a>
-<a href="/doc-lo-dat-02-view-ho" style="display:block;border:1px solid var(--line);border-radius:3px;padding:24px 26px;margin:0 0 16px;text-decoration:none;transition:border-color .25s;" onmouseover="this.style.borderColor='var(--clay-soft)'" onmouseout="this.style.borderColor='var(--line)'">
+<a href="/doc-lo-dat-02-view-ho" class="bf-the" style="display:block;border:1px solid var(--line);border-radius:3px;margin:0 0 16px;text-decoration:none;transition:border-color .25s;" onmouseover="this.style.borderColor='var(--clay-soft)'" onmouseout="this.style.borderColor='var(--line)'">
+  <img src="/images/the-doc-lo-dat-02-view-ho.webp" width="720" height="378" loading="lazy" decoding="async" alt="">
+  <div class="bf-chu">
   <div style="font-size:11px;letter-spacing:2px;text-transform:uppercase;color:var(--clay-text,#9a5b37);margin-bottom:9px;">Selection 02</div>
   <div style="font-family:'Fraunces',serif;font-size:21px;color:var(--ink);line-height:1.35;margin-bottom:8px;">2.300m² view hồ, 5,75 tỷ: nên hay không?</div>
   <div style="font-size:14px;color:var(--muted);line-height:1.6;">Một lô cụ thể, đọc thẳng cả chỗ đáng tiền lẫn chỗ đáng ngại.</div>
+  </div>
 </a>
 
 <div style="border-top:1px solid var(--line);margin-top:34px;padding-top:22px;">

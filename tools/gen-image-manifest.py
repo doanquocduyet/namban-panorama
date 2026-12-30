@@ -50,7 +50,7 @@ def load_texts():
     for g in TEXT_GLOBS:
         for p in glob.glob(os.path.join(ROOT, g), recursive=True):
             # bỏ file rác/tạm và chính manifest
-            if "/node_modules/" in p or os.path.basename(p).startswith("_"):
+            if "/node_modules/" in p or "/docs/bang-chung/" in p or os.path.basename(p).startswith("_"):
                 continue
             try:
                 files[rel(p)] = open(p, encoding="utf-8", errors="ignore").read()

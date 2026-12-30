@@ -139,3 +139,5 @@ commit …"** ở dòng đầu phiếu, và **mỗi chủ đề chỉ một phi�
 Việc phải làm khi thêm một số: thẻ + ItemList ở `brief.html`, hub (vai thu gọn), sitemap, llms.txt, khối trong llms-full, câu link ngược, mục hàng đợi MXH (ngày trống của chiến dịch, `now: true`).
 **Sài Gòn → Nam Ban (Chú xác nhận 31/12/2026):** cao tốc tới Phan Thiết rồi QL28B khoảng **4–5 tiếng** khi đường thoáng; theo QL20 khoảng 5–6 tiếng; nói gộp thì "khoảng 4–6 tiếng tùy lối". QL28B
 đã làm lại xong (khoảng 68 km); Chú cho biết khai thác toàn tuyến từ 9/2026 nhưng chưa thấy báo nào ghi mốc đó → bài không in tháng, nguồn dẫn VietnamPlus 14/12/2026 "cơ bản hoàn tất".
+**Hình của Brief (Chú nhắc 31/12/2026 "các bài brief sao ko đưa hình vào"):** mỗi Brief có một hình ngay dưới mục lục, trước "Nếu hỏi nhanh" (trong `docs/brief/so-NN.md` là mục ảnh `"@đầu"`), không để hình đầu nằm sâu
+giữa bài. Trang `/brief`: mỗi thẻ có ảnh `images/the-<slug>.webp` 720×378 (`make.py` tự sinh). Thêm số mới thì chép nguyên khuôn thẻ `class="bf-the"` đang có.
