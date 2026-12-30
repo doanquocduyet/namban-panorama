@@ -132,3 +132,10 @@ commit …"** ở dòng đầu phiếu, và **mỗi chủ đề chỉ một phi�
 **Link trong thân bài:** mỗi trang một link cùng đích, chữ trên link là cụm danh từ tả bài đích
 (không "đây", "xem thêm", "tại đây" — rà 27/9: còn 0). **Trang sống** (`/nam-ban-co-gi-moi`, các hub)
 được miễn luật một link: mỗi mục tin dẫn về bài nhà của nó, hai mục cùng nói một chuyện thì hai link.
+
+**PANORAMA BRIEF 08–11 + BỘ DỰNG BRIEF (31/12/2026).** Bản thảo ở `docs/brief/so-NN.md` (đầu file là khối JSON: slug, nhãn, tựa, mô tả, ảnh, thẻ đọc tiếp), dựng bằng
+`python3 tools/brief-bai/make.py NN <ISO>` rồi `python3 tools/add-toc.py <slug>`; khuôn lấy từ `/mua-nha-xay-san-nam-ban`, không FAQ. Số 08, 09, 10 đăng 31/12/2026; **số 11
+đăng 2/1/2027**. Mỗi Brief phải có ít nhất một chuyện Chú kể thật, em không tự bịa thay Chú; không viết "tôi làm nghề đất" (chọi với Brief 06 "không đại diện bên bán").
+Việc phải làm khi thêm một số: thẻ + ItemList ở `brief.html`, hub (vai thu gọn), sitemap, llms.txt, khối trong llms-full, câu link ngược, mục hàng đợi MXH (ngày trống của chiến dịch, `now: true`).
+**Sài Gòn → Nam Ban (Chú xác nhận 31/12/2026):** cao tốc tới Phan Thiết rồi QL28B khoảng **4–5 tiếng** khi đường thoáng; theo QL20 khoảng 5–6 tiếng; nói gộp thì "khoảng 4–6 tiếng tùy lối". QL28B
+đã làm lại xong (khoảng 68 km); Chú cho biết khai thác toàn tuyến từ 9/2026 nhưng chưa thấy báo nào ghi mốc đó → bài không in tháng, nguồn dẫn VietnamPlus 14/12/2026 "cơ bản hoàn tất".

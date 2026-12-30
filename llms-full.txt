@@ -3505,6 +3505,8 @@ Nam Hà không phải một phần của Nam Ban nữa. Đúng là gốc nó tá
 
 Lô rao "đất Nam Ban" chưa chắc nằm ở Nam Ban. Đây là chỗ người mua cần để ý nhất. Vì hai tên hay bị lẫn, thỉnh thoảng có lô nằm bên Nam Hà nhưng được nhắc chung chung là "vùng Nam Ban". Cách chắc nhất là nhìn địa chỉ trên sổ, xem đúng xã nào — thêm 5–7km là thêm một quãng tới Đà Lạt, không nên để lẫn.
 
+Sổ ghi tên xã cũ thì nay thuộc đâu, tôi lập bảng tra ở đất rao Nam Ban mà sổ ghi xã khác.
+
 Đứng ở Nam Hà thấy khác Nam Ban chỗ nào
 
 Đây là phần người đi xem đất cần nhất.
@@ -9147,6 +9149,8 @@ Lúc đó người bán tách: đất bốn tỷ, cây năm trăm triệu, tổn
 
 Tách ra để dễ thương lượng. Người mua nhìn thấy mình đang trả thêm cho cái gì.
 
+Người bán cộng thêm tiền cây thì đổi ra số năm ở bài trả thêm bao nhiêu cho vườn cà phê.
+
 Cách ba: người bán giữ cây
 
 Chủ nói: "Tôi bán đất. Cây tôi thu nốt vụ này."
@@ -11065,7 +11069,7 @@ Tự lái ô tô từ Sài Gòn
 
 Số tính tới Đà Lạt, theo Google Maps, cứ xem là ước chừng:
 
-Cao tốc → QL28B → đèo Đại Ninh — ~313km, hơn 5 tiếng. Thường là tuyến nhanh nhất, ít xe tải hơn QL20.
+Cao tốc → QL28B → đèo Đại Ninh — ~313km, hơn 5 tiếng tới Đà Lạt; về thẳng Nam Ban thì người ở đây hay đi mất khoảng 4–5 tiếng khi đường thoáng. Thường là tuyến nhanh nhất, ít xe tải hơn QL20.
 
 QL20 qua Bảo Lộc — ~300km. Đường quen, cây xăng quán ăn dày, nhưng đông xe tải và đèo Bảo Lộc dài.
 
@@ -11075,7 +11079,7 @@ Cao tốc → đèo Gia Bắc → lên Di Linh — ~329km. Đoạn này lâu lâ
 
 Chọn đường nào:
 
-Muốn tiết kiệm thời gian, lái quen đèo → Đại Ninh (QL28B). Nhanh, ít xe tải, nhưng mặt đường có đoạn xấu và đang thi công.
+Muốn tiết kiệm thời gian, lái quen đèo → Đại Ninh (QL28B). Nhanh, ít xe tải. Đường dài khoảng 68 km, đã làm lại xong, mặt nhựa phẳng; đèo Đại Ninh có cầu mới nên bớt nhiều khúc cua gắt.
 
 Lái mới, đi gia đình có trẻ nhỏ → QL20. Đông hơn nhưng cây xăng, quán ăn, cứu hộ dày, đỡ áp lực.
 
@@ -11163,11 +11167,13 @@ Khoảng 20km, đi lối ngã ba Cửa Rừng rồi vào ĐT.725, đi khoảng 3
 
 Đi từ Sài Gòn lên Nam Ban mất bao lâu?
 
-Khoảng 5–6 tiếng, tùy bạn về thẳng hay ghé Đà Lạt trước. Về thẳng Nam Ban: chạy Sài Gòn – Đức Trọng rồi rẽ ngã ba Cửa Rừng vào ĐT.725, khoảng 5–6 tiếng. Ghé Đà Lạt trước: đi Sài Gòn – Đà Lạt (5–7 tiếng), rồi đổ đèo Tà Nung xuống Nam Ban thêm khoảng 45 phút.
+Khoảng 4–6 tiếng, tùy lối đi. Về thẳng Nam Ban theo cao tốc tới Phan Thiết rồi lên QL28B: khoảng 4–5 tiếng khi đường thoáng. Theo QL20 qua Bảo Lộc: khoảng 5–6 tiếng. Cả hai lối đều tới Đức Trọng rồi rẽ ngã ba Cửa Rừng vào ĐT.725. Ghé Đà Lạt trước: đi Sài Gòn – Đà Lạt (5–7 tiếng), rồi đổ đèo Tà Nung xuống Nam Ban thêm khoảng 45 phút.
 
 Cao tốc Dầu Giây – Liên Khương bao giờ xong, Sài Gòn lên Nam Ban có nhanh hơn không?
 
-Chưa xong, và chưa có mốc thông xe cả tuyến. Dầu Giây – Tân Phú (Đồng Nai): tới cuối tháng 10/2026 có khoảng 92% mặt bằng nhưng mới thi công được khoảng 5,2% giá trị hợp đồng, chưa có mốc thông xe (VnExpress 28/10/2026). Tân Phú – Bảo Lộc: ngày 28/10/2026, HĐND tỉnh Lâm Đồng thông qua điều chỉnh chủ trương đầu tư, làm hoàn chỉnh 4 làn, tổng vốn 17.561 tỷ đồng, mục tiêu thông xe kỹ thuật quý III/2028, đưa vào khai thác quý IV/2028 (Dân trí 28/10/2026); tới 9/12/2026 đã bàn giao 292,42 ha, khoảng 90,64% diện tích đất thu hồi (chưa tính phần chuyển mục đích sử dụng rừng), 9 mũi thi công, phần cầu còn chậm (Báo Lâm Đồng 16/12/2026). Bảo Lộc – Liên Khương: ngày 8/10/2026, HĐND tỉnh thông qua điều chỉnh lên quy mô hoàn chỉnh 4 làn, mục tiêu thông xe kỹ thuật quý III/2028, khai thác quý IV/2028 (Dân trí 8/10/2026); tới 9/12/2026 đã bàn giao 603,17 trên 621,128 ha cần thu hồi, khoảng 97%, nhưng sản lượng thi công cộng dồn mới 322,22 trên 421,04 tỷ đồng kế hoạch, khoảng 76,5%; còn thiếu khoảng 10,72 triệu m³ bãi đổ vật liệu thừa và thiếu đá cho năm 2027; tỉnh yêu cầu bàn giao mặt bằng toàn tuyến trong tháng 12/2026 (Báo Lâm Đồng 16/12/2026). Hai đoạn sau đặt mục tiêu 2028, còn đoạn đầu ở Đồng Nai chưa có mốc, nên chưa thể nói bao giờ thông cả tuyến. Khi thông cả tuyến, xe từ Sài Gòn chạy cao tốc lên tới Liên Khương rồi về Nam Ban thêm khoảng 20km; rút được còn mấy giờ thì chưa ai nói chắc. Hiện vẫn tính khoảng 5–6 tiếng.
+Chưa xong, và chưa có mốc thông xe cả tuyến. Dầu Giây – Tân Phú (Đồng Nai): tới cuối tháng 10/2026 có khoảng 92% mặt bằng nhưng mới thi công được khoảng 5,2% giá trị hợp đồng, chưa có mốc thông xe (VnExpress 28/10/2026). Tân Phú – Bảo Lộc: ngày 28/10/2026, HĐND tỉnh Lâm Đồng thông qua điều chỉnh chủ trương đầu tư, làm hoàn chỉnh 4 làn, tổng vốn 17.561 tỷ đồng, mục tiêu thông xe kỹ thuật quý III/2028, đưa vào khai thác quý IV/2028 (Dân trí 28/10/2026); tới 9/12/2026 đã bàn giao 292,42 ha, khoảng 90,64% diện tích đất thu hồi (chưa tính phần chuyển mục đích sử dụng rừng), 9 mũi thi công, phần cầu còn chậm (Báo Lâm Đồng 16/12/2026). Bảo Lộc – Liên Khương: ngày 8/10/2026, HĐND tỉnh thông qua điều chỉnh lên quy mô hoàn chỉnh 4 làn, mục tiêu thông xe kỹ thuật quý III/2028, khai thác quý IV/2028 (Dân trí 8/10/2026); tới 24/12/2026 đã bàn giao 606,23 trên 621,128 ha cần thu hồi, khoảng 97,6%, nhưng sản lượng thi công cộng dồn mới 509,499 trên 753,424 tỷ đồng kế hoạch, khoảng 67,62% (Báo Lâm Đồng 28/12/2026); còn thiếu khoảng 10,72 triệu m³ bãi đổ vật liệu thừa và thiếu đá cho năm 2027; tỉnh yêu cầu bàn giao mặt bằng toàn tuyến trong tháng 12/2026 (Báo Lâm Đồng 16/12/2026). Hai đoạn sau đặt mục tiêu 2028, còn đoạn đầu ở Đồng Nai chưa có mốc, nên chưa thể nói bao giờ thông cả tuyến. Khi thông cả tuyến, xe từ Sài Gòn chạy cao tốc lên tới Liên Khương rồi về Nam Ban thêm khoảng 20km; rút được còn mấy giờ thì chưa ai nói chắc. Hiện đi cao tốc tới Phan Thiết rồi lên QL28B mất khoảng 4–5 tiếng, đi QL20 khoảng 5–6 tiếng.
+
+Đọc các con số tiến độ này sao cho đúng, tôi viết ở cao tốc Bảo Lộc – Liên Khương và đất Nam Ban.
 
 Nên đi Nam Ban bằng đường QL20 hay QL28B?
 
@@ -13873,6 +13879,300 @@ Khi nào không trả thêm: khi phần hoàn thiện không tạo thêm công d
 Hợp với ai: người bận, người ở xa, người mua để ở hoặc lên cuối tuần dùng ngay, người mua cho bố mẹ, người mua lần đầu chưa quen vùng. Chưa hợp: người muốn tự làm theo ý mình, và người tính lời từ chênh lệch vì phần chênh đó đã nằm trong giá mua rồi.
 
 Lưu ý: bài không nêu chi phí san nền, kè taluy hay làm đường vì chưa có số kiểm chứng được.
+
+---
+
+## Cao tốc Bảo Lộc – Liên Khương tới đâu rồi, đất Nam Ban được gì?
+
+URL: https://nambanpanorama.com/cao-toc-bao-loc-lien-khuong-nam-ban
+
+Tóm tắt: Cao tốc Bảo Lộc – Liên Khương cuối 12/2026: mặt bằng 97,6%, thi công 67,62% kế hoạch, mới khoảng 5% hợp đồng. Giá đất Nam Ban đã tính trước chưa?
+
+Nếu hỏi nhanh: đường đang làm, mặt bằng gần xong, phần thi công mới ở bước đầu. Mục tiêu là thông xe kỹ thuật quý III/2028, khai thác quý IV/2028. Xong rồi thì từ Liên Khương về Nam Ban vẫn còn khoảng 20km. Giá rao đất Nam Ban ba tháng cuối năm chưa cho thấy dấu của cao tốc.
+
+Bạn được chào một lô ở Nam Ban, kèm câu: "Cao tốc làm được sáu mươi mấy phần trăm rồi anh." Nghe là muốn cọc.
+
+Con số đó có thật, báo có đăng. Chỉ là phải đọc hết câu.
+
+Cao tốc Bảo Lộc – Liên Khương làm được 67% nghĩa là gì?
+
+Nghĩa là so với kế hoạch giao tới lúc đó, chưa phải 67% con đường. Tới ngày 24/12, nhà thầu làm được 509,499 tỷ trên 753,424 tỷ đồng kế hoạch, bằng 67,62%.
+
+So với cả hợp đồng thì khác. Tới ngày 17/12, sản lượng mới bằng 4,9% giá trị xây lắp và thiết bị. Thêm một tuần làm nữa, tôi nhẩm lên gần 6%.
+
+Tới ngày | Làm được | Kế hoạch tới lúc đó | Tỷ lệ
+
+9/12/2026 | 322,22 tỷ | 421,04 tỷ | 76,5%
+
+24/12/2026 | 509,499 tỷ | 753,424 tỷ | 67,62%
+
+Nhìn bảng này thấy ngộ. Việc làm nhiều lên mà phần trăm tụt xuống, vì kế hoạch tăng nhanh hơn. Ai chỉ nghe phần trăm thì tưởng công trường đang làm ít đi.
+
+Mặt bằng thì đi trước: đã giao 606,23 trên 621,128 ha, bằng 97,6%. Có đất để làm là chuyện mừng. Đất trống với đường chạy được còn cách nhau mấy mùa mưa.
+
+Cao tốc Bảo Lộc – Liên Khương bao giờ xong?
+
+Mục tiêu là thông xe kỹ thuật quý III/2028, đưa vào khai thác quý IV/2028. Tuyến dài khoảng 73,6km, làm đủ 4 làn, thiết kế 100km/h.
+
+Đó là mục tiêu trên giấy, tôi ghi đúng như vậy. Ai mua đất mà tính tiền theo ngày cắt băng thì nên cộng thêm cho mình một hai năm.
+
+Cao tốc xong thì Sài Gòn lên Nam Ban nhanh hơn bao nhiêu?
+
+Chưa ai nói chắc được, vì còn hai đoạn khác phải xong. Từ Sài Gòn lên phải nối Dầu Giây – Tân Phú, Tân Phú – Bảo Lộc, rồi mới tới Bảo Lộc – Liên Khương.
+
+Đoạn Tân Phú – Bảo Lộc cũng đặt mục tiêu 2028. Đoạn Dầu Giây – Tân Phú bên Đồng Nai, theo tin cuối tháng 10, chưa có mốc thông xe.
+
+Báo hay nhắc "sáu giờ còn ba giờ". Đó là kỳ vọng cho chặng Sài Gòn – Đà Lạt, khi cả ba đoạn cùng chạy được.
+
+Mà bây giờ đi cũng đã đỡ hơn trước. Từ Sài Gòn chạy cao tốc ra Phan Thiết, rồi lên quốc lộ 28B. Đường này đã làm lại xong, mặt nhựa phẳng, đèo Đại Ninh có cầu mới nên bớt nhiều khúc cua gắt. Đi lối đó lên Nam Ban khoảng 4–5 tiếng. Các lối khác tôi ghi ở đường đi Nam Ban.
+
+Cao tốc có chạy qua Nam Ban không?
+
+Không. Điểm cuối tuyến giao với cao tốc Liên Khương – Prenn, thuộc xã Hiệp Thạnh.
+
+Từ Liên Khương về Nam Ban khoảng 20km, 35–45 phút, qua ngã ba Cửa Rừng rồi theo ĐT.725. Nên lô nào rao "sát cao tốc" ở Nam Ban thì hỏi: sát chỗ nào, lên xuống ở đâu?
+
+Còn tuyến nối Lâm Hà ra cao tốc Liên Khương – Prenn, dài khoảng 9km, mới là đề xuất của Đèo Cả. Chưa duyệt. Đừng cộng vào giá.
+
+Giá đất Nam Ban đã tính trước cao tốc chưa?
+
+Nhìn giá rao thì tôi chưa thấy. Tỉnh thông qua mốc 2028 ngày 8/10. Nam Ban Index đo đất nền 150–300 m² trước và sau mốc đó như sau:
+
+Tháng | Giá rao ở giữa, triệu/m² | Số tin
+
+9/2026 | 3,67 | 21
+
+10/2026 | 3,43 | 40
+
+11/2026 | 3,57 | 53
+
+12/2026 (tới 27/12) | 3,30 | 25
+
+Lên xuống từng tháng, tới cuối năm còn thấp hơn tháng Chín. Ít nhất trong mấy tháng này, tôi chưa thấy tin về đường kéo giá rao lên.
+
+Đây là giá rao, chưa phải giá chốt. Ba bốn tháng cũng ngắn, tôi chỉ nói được tới đó.
+
+Ở Nam Ban dạo này nhắc tới cao tốc, mọi người cũng thích, cũng hồ hởi, nhưng không kỳ vọng nhiều như trước. Đường Phan Thiết – 28B đã dễ đi rồi, nên có thêm cao tốc thì mừng, chưa có thì vẫn lên được.
+
+Còn từng lô thì phải hỏi riêng. Lô nào giá cao hơn hẳn các lô giống nó, hỏi vì sao mà câu đầu tiên là "cao tốc", thì lô đó đang bán trước cho mình năm 2028.
+
+Nếu là tôi, tôi tính cao tốc thế nào?
+
+Tôi tính bằng không, rồi xem lô đó còn đáng mua không.
+
+Còn đáng vì đường vào ổn, có nước, sổ rõ, mình dùng được ngay, thì mua. Sau này đường xong là phần thưởng. Không còn đáng thì khoan.
+
+Đường rồi sẽ xong, tôi tin vậy. Tôi cũng mong. Có điều trong lúc chờ, mảnh đất vẫn phải làm cỏ, và mình vẫn phải thấy vui mỗi lần chạy lên.
+
+Nguồn & lưu ý
+
+Báo Lâm Đồng 28/12/2026: mặt bằng, sản lượng tới ngày 24/12/2026.
+
+Báo Lâm Đồng 22/12/2026, theo báo cáo của Ban Quản lý dự án đầu tư xây dựng số 1: sản lượng tới 17/12/2026 là 429,725 tỷ đồng, bằng 4,9% giá trị xây lắp, thiết bị theo hợp đồng BOT.
+
+Báo Lâm Đồng 16/12/2026: sản lượng tới ngày 9/12/2026.
+
+CafeLand 15/8/2026 và 2/11/2026: chiều dài, quy mô, điểm cuối tuyến. Dân trí 8/10/2026: Hội đồng nhân dân tỉnh thông qua điều chỉnh, mốc 2028.
+
+VietnamPlus 14/12/2026: dự án nâng cấp quốc lộ 28B và đèo Đại Ninh cơ bản hoàn tất; tình trạng đường hiện nay theo ghi nhận tại chỗ. Khoảng 4–5 tiếng là mức người ở đây hay đi, ngày lễ và ngày mưa lớn thì lâu hơn.
+
+VnExpress và Dân trí 28/10/2026: hai đoạn Dầu Giây – Tân Phú, Tân Phú – Bảo Lộc.
+
+Nam Ban Index, đo ngày 27/12/2026.
+
+"Gần 6%" là phép nhẩm của người viết từ hai báo cáo cách nhau một tuần. Mốc 2028 là mục tiêu, chưa phải ngày chắc chắn.
+
+---
+
+## Vườn cà phê đang hái ở Nam Ban: trả thêm bao nhiêu cho cây?
+
+URL: https://nambanpanorama.com/vuon-ca-phe-nam-ban-tra-them-bao-nhieu
+
+Tóm tắt: Mua đất Nam Ban đúng mùa hái, vườn trĩu trái, người bán cộng thêm tiền cây. Cách đổi khoản cộng đó ra số năm tiền lời, tính ở giá cà phê tháng 7 và tháng 12/2026.
+
+Nếu hỏi nhanh: lấy khoản người bán cộng thêm cho cây, chia cho tiền lời một năm của vườn. Trả thêm 1 tỷ cho một hecta thì mất khoảng 8–12 năm tiền cà phê mới bù lại, tính ở giá ngày 11/12/2026. Rồi hỏi cây còn sung được chừng đó năm không.
+
+Tháng Mười một, tháng Mười hai, đi xem vườn ở Nam Ban là lúc dễ xiêu lòng nhất. Cành trĩu trái đỏ. Bao cà chất đầu bờ. Sân nhà ai cũng phơi.
+
+Người bán chỉ tay ra vườn: "Đó, tiền đó anh."
+
+Đúng là tiền thật. Bao nhiêu tiền thì mình ngồi xuống tính.
+
+Mua đất có vườn cà phê, tách tiền đất với tiền cây thế nào?
+
+Tính đất trước, coi như lô trống. Tìm vài lô cùng khu, cùng cỡ diện tích, đường vào tương tự mà không có vườn đẹp. Ra được một mức.
+
+Người bán đòi cao hơn mức đó bao nhiêu, phần chênh chính là tiền cây.
+
+Nhiều người bán nói gộp một con số. Mình cứ tách trong đầu. Các cách mua bán cây trên đất, cây thuộc về ai, vụ đang chín ai hái, tôi ghi ở mua đất có sẵn vườn cà phê.
+
+Trả thêm 1 tỷ cho vườn cà phê ở Nam Ban thì bao lâu bù lại?
+
+Khoảng 8–12 năm ở giá tháng 12, khoảng 5–6 năm ở giá tháng 7. Đây là phép nhẩm của tôi cho một hecta, vườn cho 2,5 tấn nhân một năm.
+
+| Giá tháng 7/2026 | Giá ngày 11/12/2026
+
+Giá nhân xô một ký | khoảng 98.000 đồng | khoảng 70.500 đồng
+
+Lời một năm | khoảng 160–190 triệu | khoảng 80–120 triệu
+
+Trả thêm 500 triệu | khoảng 3 năm | khoảng 4–6 năm
+
+Trả thêm 1 tỷ | khoảng 5–6 năm | khoảng 8–12 năm
+
+Cùng một vườn, cùng mấy hàng cây đó. Năm tháng sau, số năm chờ dài ra gần gấp đôi.
+
+Tới ngày 30/12, giá quanh 73.500–74.300 đồng một ký, nhích lên chút so với ngày 11/12. Công hái ở Nam Ban mùa này thì vẫn như vụ trước, có vườn còn trả cao hơn. Tiền lời từng khoản tôi bóc ở mua vườn cà phê có dòng tiền thật không.
+
+Cây cà phê còn sung được mấy năm nữa?
+
+Câu này quyết định khoản cộng thêm có đáng hay không. Cà phê năm thứ tư mới bắt đầu thu, sung nhất từ năm thứ sáu tới năm mười tám, qua năm hai mươi thì giảm dần nếu không tái canh.
+
+Vườn tám tuổi còn khoảng mười năm sung sức. Trả thêm một khoản bù trong tám năm, nghe được.
+
+Vườn mười sáu tuổi còn chừng hai năm sung nhất, rồi xuống dần. Trả thêm đúng khoản đó thì chưa bù xong, vườn đã qua đoạn đẹp nhất. Tới hai mươi lăm, ba mươi năm là nhiều nhà tính chuyện tái canh.
+
+Nhìn cây khó đoán tuổi. Hỏi chủ vườn trồng năm nào, rồi hỏi người hái. Người hái đi vườn này mấy mùa, họ nhớ.
+
+"Vườn này mười hai tấn" là tươi hay nhân?
+
+Hỏi liền câu đó, vì chênh nhau năm lần. Khoảng năm ký trái tươi mới ra một ký nhân.
+
+Mười hai tấn tươi là khoảng 2,4 tấn nhân, mức thường gặp của một hecta. Còn nói mười hai tấn nhân trên một hecta thì hỏi lại liền: vườn chăm giỏi ở Lâm Đồng cũng chừng sáu, bảy tấn.
+
+Xin thêm sổ cân mấy vụ gần nhất. Một vụ trúng chưa nói được gì. Chủ vườn làm kỹ thường có ghi. Không có sổ thì hỏi đại lý cà gần đó, vườn nào cân nhiều cân ít, họ biết.
+
+Hai vườn cà phê cùng một hecta, vườn nào đáng trả thêm?
+
+Vườn thứ nhất cây đều, có nước tưới, có sổ cân ba vụ. Vườn thứ hai nhiều cây hơn, nhìn xanh hơn, nhưng cây già cây non lẫn lộn, hỏi sản lượng thì chủ cười.
+
+Đứng ngoài nhìn vô, vườn thứ hai trông nhiều của hơn.
+
+Tôi trả thêm cho vườn thứ nhất. Vườn thứ hai tôi trả tiền đất, cây coi như bóng mát.
+
+Ai mua đất Nam Ban không nên trả thêm tiền vườn?
+
+Người mua vườn về rồi, tôi gặp cả hai kiểu. Có người chăm được, vườn có thu, thì thích lắm. Có người không biết chăm, cây không sống nổi, hoặc trông vào tiền cà phê nhiều quá mà thu về không được như nghĩ, thì hơi thất vọng.
+
+Nên có mấy người tôi khuyên đừng trả thêm. Đầu tiên là người mua xong sẽ phá vườn làm nhà. Trả tiền cây rồi lại trả tiền công đốn cây, trả hai lần cho một thứ.
+
+Rồi tới người ở Sài Gòn, tháng lên một lần, chưa có ai chăm. Vườn bỏ một mùa là thấy khác. Bỏ hai mùa thì khoản trả thêm coi như xong.
+
+Người mua về làm thật, có người trông, có nước, thì vườn đẹp là đỡ được ba bốn năm chờ cây lớn. Khoảng thời gian đó đáng tiền.
+
+Nếu là tôi, tôi trả thêm tới đâu?
+
+Tôi lấy tiền lời ở mức giá thấp, nhân với số năm cây còn sung, rồi trả ít hơn con số đó. Chừa chỗ cho năm mất mùa, năm rớt giá, năm mình lười.
+
+Người bán không chịu thì thôi. Vườn sau vẫn còn.
+
+Mùa hái rồi cũng qua. Mấy tháng khô vườn nhìn xơ xác, lá thưa, sang tháng Ba hoa mới nở trắng đồi. Ai xem vườn lúc trái đỏ mà thích, thử quay lại lúc xơ xác coi còn thích không.
+
+Nguồn & lưu ý
+
+Giá nhân xô Lâm Đồng: trang giá cà phê Báo Lâm Đồng (11/12/2026); VOV và giacaphe.com (30/12/2026); số tháng 7/2026 theo bài mua vườn cà phê Nam Ban.
+
+Tiền lời một hecta và chu kỳ cây: số tham khảo đã nêu ở hai bài mua vườn cà phê và mua đất có sẵn vườn cà phê của Panorama.
+
+Số năm bù lại là phép chia đơn giản, chưa tính lãi vay, chưa tính công của chủ vườn. Vườn cho năng suất khác thì kết quả khác.
+
+Hai vườn so sánh trong bài là ví dụ, không phải lô đang bán.
+
+---
+
+## Đất rao Nam Ban mà sổ ghi xã khác: đọc sao cho đúng?
+
+URL: https://nambanpanorama.com/dat-rao-nam-ban-so-ghi-xa-khac
+
+Tóm tắt: Đất rao Nam Ban nhưng sổ ghi Mê Linh, Đông Thanh, Gia Lâm, Nam Hà hay Phi Tô: nay thuộc xã nào, khi nào là tên cũ, khi nào là xã khác thật.
+
+Nếu hỏi nhanh: sổ ghi thị trấn Nam Ban, Đông Thanh, Mê Linh hoặc Gia Lâm thì nay đều là xã Nam Ban Lâm Hà. Sổ ghi Nam Hà hoặc Phi Tô thì là xã Nam Hà Lâm Hà, một xã khác. Tên trong tin rao chỉ cho biết người bán muốn gọi khu đó là gì.
+
+Bạn đang ở Sài Gòn, lướt thấy một lô: đất Nam Ban, cách trung tâm vài phút, vườn rộng, đường đẹp. Hỏi xin tấm sổ. Sổ gửi qua, dòng địa chỉ lại ghi một xã khác.
+
+Khựng lại là phải. Nhưng khoan nghĩ người ta lừa mình. Có khi đó chỉ là tên cũ. Có khi là xã khác thật.
+
+Vì sao tin rao đất nào cũng ghi Nam Ban?
+
+Vì người mua gõ chữ Nam Ban. Ít ai ở xa gõ tên thôn, tên xã cũ.
+
+Ngày 27/12, chúng tôi đếm 674 tin nhà đất đang rao cho Nam Ban Index. 444 tin chỉ ghi "Nam Ban", không nói thêm khu nào. Ghi rõ Mê Linh có 110 tin, Đông Thanh 99 tin, Gia Lâm 21 tin.
+
+Tính ra cứ ba tin thì khoảng hai tin không nói rõ khu. Trong đó có lô nằm đúng thị trấn cũ, ghi vậy là đủ. Có điều người ở xa đọc tin thì không phân biệt được lô nào.
+
+Mà từ trung tâm chợ ra tới mép xã là cả một quãng đường. Hai lô cùng tên Nam Ban, lên tới nơi thấy hai cảnh khác hẳn.
+
+Sổ đất ghi tên xã cũ thì nay có phải xã Nam Ban Lâm Hà không?
+
+Tra theo bảng này. Địa giới sắp xếp lại từ 1/7/2025, sổ cấp trước đó vẫn mang tên cũ và vẫn dùng bình thường.
+
+Sổ ghi | Nay thuộc
+
+Thị trấn Nam Ban | Xã Nam Ban Lâm Hà
+
+Xã Đông Thanh | Xã Nam Ban Lâm Hà
+
+Xã Mê Linh | Xã Nam Ban Lâm Hà
+
+Xã Gia Lâm | Xã Nam Ban Lâm Hà
+
+Xã Nam Hà | Xã Nam Hà Lâm Hà
+
+Xã Phi Tô | Xã Nam Hà Lâm Hà
+
+Xã Tà Nung | Phường Cam Ly – Đà Lạt
+
+Bốn dòng đầu thì yên tâm về tên. Sổ ghi Mê Linh mà rao Nam Ban là đúng, chỉ thiếu chữ.
+
+Ba dòng sau là nơi khác. Đất ở đó vẫn có lô tốt, miễn là mình biết mình đang xem đất ở đâu.
+
+Đất nằm bên Nam Hà chứ không phải Nam Ban thì đổi những gì?
+
+Đổi ba thứ: bản quy hoạch phải tra, quãng đường, và những lô đem ra so giá.
+
+Quy hoạch trước. Quy hoạch chung xã Nam Ban Lâm Hà chỉ vẽ trong ranh xã này. Lô nằm bên Nam Hà mà mở bản đồ Nam Ban ra tra thì tra cả buổi cũng không trúng.
+
+Đường đi. Nam Hà xa Đà Lạt hơn Nam Ban chừng 5–7km. Đi chơi thì chẳng đáng gì. Tuần nào cũng chạy lên chạy xuống thì có đếm.
+
+Rồi tới giá. Nhiều khu bên Nam Hà mặt bằng thấp hơn. Lấy giá Nam Ban ra so rồi thấy lô kia rẻ, coi chừng mình đang so hai nơi. Hai xã khác nhau ra sao, tôi viết riêng ở Nam Ban và Nam Hà.
+
+Ở xa, làm sao biết lô đất Nam Ban nằm đúng chỗ người ta nói?
+
+Xin ba thứ trước khi mua vé xe: ảnh trang sổ có địa chỉ, số tờ và số thửa, vị trí ghim đúng trên lô. Người bán muốn che tên chủ thì cứ che, mình chỉ cần dòng địa chỉ.
+
+Đọc địa chỉ trên sổ, dò với bảng ở trên. Rồi lấy số tờ, số thửa tra vị trí thửa, xem có trùng cái ghim không. Mở thêm bản đồ Nam Ban có ranh bốn xã cũ, nhìn là biết lô rơi vào đâu.
+
+Người bán gửi cái ghim ngay giữa chợ thì hỏi lại. Cái ghim đó chỉ chỗ uống cà phê.
+
+Ba thứ khớp nhau thì lên xem. Lệch một thứ thì hỏi cho ra rồi hẵng đi. Người bán đàng hoàng trả lời mấy câu này trong vài phút.
+
+Người bán ghi Nam Ban cho đất Nam Hà là có ý gì?
+
+Phần nhiều là tiện miệng. Nam Hà vốn tách ra từ thị trấn Nam Ban cuối năm 2002, hai nơi liền nhau, người ở đây nói chuyện với nhau vẫn hiểu.
+
+Người ở xa thì không hiểu. Họ đọc Nam Ban là tin Nam Ban.
+
+Nên tin rao ghi thêm một dòng tên xã thì đỡ cho cả hai. Người mua khỏi chạy nhầm một chuyến mấy trăm cây số. Người bán khỏi phải giải thích lúc khách đã đứng trên đất.
+
+Nếu là tôi, tôi có xem lô đó không?
+
+Có. Tên rao lệch chưa đủ để bỏ một lô đất.
+
+Chuyện này tôi gặp rất nhiều. Người đi tìm đất Nam Ban, lên tới nơi mới biết lô nằm bên Nam Hà. Hai xã sát nhau, đi một lát là qua, nên nhiều người thấy hợp thì vẫn mua. Biết rõ rồi mà vẫn thích thì cứ mua.
+
+Tôi hỏi đúng một câu: sổ ghi xã nào? Người bán trả lời ngay và gửi ảnh, tôi đi xem. Người bán vòng qua chuyện view, chuyện đường, tôi hỏi lại lần nữa. Lần thứ hai vẫn vòng thì tôi ở nhà.
+
+Đất nằm đâu thì nằm yên đó cả đời. Chỉ có cái tên là người ta gọi qua gọi lại.
+
+Nguồn & lưu ý
+
+Nam Ban Index, đo ngày 27/12/2026: 674 tin nhà đất đang rao, trong đó 102 tin là nhà hoặc biệt thự; đếm theo khu ghi trong tin.
+
+Nghị quyết 1671/NQ-UBTVQH15 về sắp xếp đơn vị hành chính cấp xã tỉnh Lâm Đồng năm 2025.
+
+Nghị định 112/2002/NĐ-CP: thành lập xã Nam Hà.
+
+Mỗi thửa phải đối chiếu theo sổ và bản đồ của chính thửa đó, nhất là lô nằm sát ranh xã.
 
 ---
 
@@ -20915,7 +21215,7 @@ Có bốn kịch bản để nghĩ: khó khăn kéo dài, đi ngang và thanh l�
 
 URL: https://nambanpanorama.com/nam-ban-hay-mang-den
 
-Về Đất · Tháng 12, 2026
+Tóm tắt: So sánh Nam Ban và Măng Đen: độ cao, khí hậu, đường đi, dân cư, du lịch, quy hoạch, sân bay và đất đai, số có nguồn tới tháng 12/2026. Hai cao nguyên ở hai chỗ khác nhau trong chu kỳ, hợp với hai kiểu người.
 
 Nếu hỏi nhanh: hai nơi không đứng cùng một chỗ. Nam Ban là vùng ven Đà Lạt có khoảng 33.000 người ở thật, cách Đà Lạt khoảng 25 km và sân bay Liên Khương khoảng 20 km, sống bằng cà phê, dâu tằm và dịch vụ. Măng Đen là xã cao nguyên khoảng 1.200 m của Quảng Ngãi, khoảng 9.150 người, rừng che phủ khoảng 75 %, đang được làm thành khu du lịch sinh thái quy mô lớn. Cần sống gắn với một đô thị có sẵn thì Nam Ban hợp hơn; muốn làm lưu trú giữa rừng ở một điểm đến đã đông khách thì Măng Đen đáng xem hơn. Mua đất thì so từng lô, không so hai cái tên.
 
@@ -20925,7 +21225,7 @@ Chúng tôi ở Nam Ban và đo giá đất Nam Ban mỗi tuần. Về Măng Đe
 
 Nam Ban và Măng Đen khác nhau thế nào, trong một bảng?
 
- | Nam Ban | Măng Đen
+| Nam Ban | Măng Đen
 
 Thuộc tỉnh (từ 1/7/2025) | Lâm Đồng | Quảng Ngãi (Kon Tum cũ nhập vào)
 
@@ -20967,7 +21267,7 @@ Mát hơn chưa chắc dễ sống hơn. Lạnh và ẩm kéo dài thì nhà c�
 
 Từ Sài Gòn, Hà Nội đi Nam Ban hay Măng Đen dễ hơn?
 
-Nam Ban dễ hơn ở thời điểm này. Từ Sài Gòn chạy xe lên Nam Ban khoảng 5–6 tiếng. Đi máy bay thì sân bay Liên Khương khai thác trở lại từ 19/8/2026, chuyến từ TP.HCM chừng 50 phút, rồi thêm 35–45 phút xe về Nam Ban. Đà Lạt, với bệnh viện lớn, trường quốc tế và đủ loại dịch vụ, chỉ cách một con đèo. Chi tiết từng lối ở bài đường đi Nam Ban.
+Nam Ban dễ hơn ở thời điểm này. Từ Sài Gòn chạy xe lên Nam Ban khoảng 4–6 tiếng tùy lối, nhanh nhất là cao tốc tới Phan Thiết rồi lên QL28B. Đi máy bay thì sân bay Liên Khương khai thác trở lại từ 19/8/2026, chuyến từ TP.HCM chừng 50 phút, rồi thêm 35–45 phút xe về Nam Ban. Đà Lạt, với bệnh viện lớn, trường quốc tế và đủ loại dịch vụ, chỉ cách một con đèo. Chi tiết từng lối ở bài đường đi Nam Ban.
 
 Măng Đen xa các đô thị lớn hơn. Sân bay gần nhất đang khai thác là Pleiku, cách chừng 100 km, khoảng 2 giờ xe; từ trung tâm Kon Tum vào khoảng 60 km theo quốc lộ 24. Hai tuyến đang làm hoặc đang tính sẽ đổi chuyện này, nhưng chưa phải hôm nay. Tỉnh lộ 676, dài hơn 56 km, vốn khoảng 1.300 tỷ đồng, khởi công từ tháng 12/2022, chậm so với hẹn cuối năm 2025 và đang được đẩy để xong trong năm 2026. Cao tốc Quảng Ngãi – Kon Tum còn đang được nghiên cứu phương án đầu tư.
 
@@ -20991,19 +21291,19 @@ Cả hai nơi đều có nhiều tin quy hoạch. Cách đọc của chúng tôi
 
 Ở Nam Ban
 
-- Đang khai thác: sân bay Liên Khương (mở lại 19/8/2026), ĐT.725, đèo Tà Nung lên Đà Lạt.
+Đang khai thác: sân bay Liên Khương (mở lại 19/8/2026), ĐT.725, đèo Tà Nung lên Đà Lạt.
 
-- Trong quy hoạch: Nam Ban là một trong bốn đô thị vệ tinh của Đà Lạt từ Quyết định 704/QĐ-TTg năm 2014; quy hoạch chung xã Nam Ban Lâm Hà được duyệt ngày 30/6/2026; ĐT.725C tránh Tà Nung có tên trong Quy hoạch tỉnh thời kỳ 2021–2030. Chi tiết ở bài quy hoạch Nam Ban 2050.
+Trong quy hoạch: Nam Ban là một trong bốn đô thị vệ tinh của Đà Lạt từ Quyết định 704/QĐ-TTg năm 2014; quy hoạch chung xã Nam Ban Lâm Hà được duyệt ngày 30/6/2026; ĐT.725C tránh Tà Nung có tên trong Quy hoạch tỉnh thời kỳ 2021–2030. Chi tiết ở bài quy hoạch Nam Ban 2050.
 
-- Mới là đề xuất: tuyến đường động lực Nam Ban nối thác Voi ra quốc lộ và cao tốc Liên Khương – Prenn. Tới 14/12/2026 chưa thấy chủ trương đầu tư hay hướng tuyến chi tiết được công bố, dù ngoài thực địa mặt bằng đang được giải phóng nhanh.
+Mới là đề xuất: tuyến đường động lực Nam Ban nối thác Voi ra quốc lộ và cao tốc Liên Khương – Prenn. Tới 14/12/2026 chưa thấy chủ trương đầu tư hay hướng tuyến chi tiết được công bố, dù ngoài thực địa mặt bằng đang được giải phóng nhanh.
 
 Ở Măng Đen
 
-- Đã khởi công: Khu đô thị số 1 ở xã Măng Đen, rộng khoảng 264,4 ha, vốn khoảng 6.700 tỷ đồng, do Công ty TNHH Tập đoàn Sun World làm chủ đầu tư, khởi công ngày 23/11/2026. Tỉnh lộ 676 đang thi công.
+Đã khởi công: Khu đô thị số 1 ở xã Măng Đen, rộng khoảng 264,4 ha, vốn khoảng 6.700 tỷ đồng, do Công ty TNHH Tập đoàn Sun World làm chủ đầu tư, khởi công ngày 23/11/2026. Tỉnh lộ 676 đang thi công.
 
-- Quy hoạch phân khu vừa công bố: cuối năm 2026, Quảng Ngãi công bố liền ba quy hoạch phân khu của Khu du lịch Măng Đen, tổng phạm vi nghiên cứu khoảng 4.458 ha. Riêng phân khu MB1 ở xã Măng Bút rộng khoảng 1.704,54 ha, dự báo khoảng 20.750 người tới năm 2045 (Quyết định 1090/QĐ-UBND ngày 4/11/2026). Phạm vi nghiên cứu không phải diện tích đất được xây.
+Quy hoạch phân khu vừa công bố: cuối năm 2026, Quảng Ngãi công bố liền ba quy hoạch phân khu của Khu du lịch Măng Đen, tổng phạm vi nghiên cứu khoảng 4.458 ha. Riêng phân khu MB1 ở xã Măng Bút rộng khoảng 1.704,54 ha, dự báo khoảng 20.750 người tới năm 2045 (Quyết định 1090/QĐ-UBND ngày 4/11/2026). Phạm vi nghiên cứu không phải diện tích đất được xây.
 
-- Mới vào quy hoạch: sân bay Măng Đen được bổ sung vào quy hoạch hệ thống cảng hàng không theo Quyết định 1140/QĐ-BXD ngày 1/7/2026, cấp 4C, khoảng 350 ha, vốn dự kiến gần 5.000 tỷ đồng, công suất khoảng 1 triệu khách/năm vào 2030. Tới tháng 12/2026 chưa thấy quy hoạch chi tiết được duyệt, chưa có quyết định đầu tư hay ngày khởi công.
+Mới vào quy hoạch: sân bay Măng Đen được bổ sung vào quy hoạch hệ thống cảng hàng không theo Quyết định 1140/QĐ-BXD ngày 1/7/2026, cấp 4C, khoảng 350 ha, vốn dự kiến gần 5.000 tỷ đồng, công suất khoảng 1 triệu khách/năm vào 2030. Tới tháng 12/2026 chưa thấy quy hoạch chi tiết được duyệt, chưa có quyết định đầu tư hay ngày khởi công.
 
 Nói gọn: Măng Đen đang có dòng vốn lớn đi trước, với những dự án đã khởi công thật. Nam Ban thì lớn lên từ dân cư và đi theo nhịp của Đà Lạt, chậm hơn nhưng ít phụ thuộc vào một chủ đầu tư nào. Hai kiểu phát triển có hai kiểu rủi ro khác.
 
@@ -21023,13 +21323,13 @@ Câu nên hỏi không phải nơi nào tăng giá nhanh hơn, mà mảnh đất
 
 Có mấy điều chúng tôi sẽ nói thẳng, cho cả hai nơi:
 
-- Nếu lý do duy nhất để mua là "sắp có sân bay" hay "sắp có cao tốc", đừng mua.
+Nếu lý do duy nhất để mua là "sắp có sân bay" hay "sắp có cao tốc", đừng mua.
 
-- Nằm gần một khu quy hoạch hay một dự án lớn không có nghĩa thửa đất của mình hưởng lợi. Phải tra đúng ranh và chức năng của chính thửa đó.
+Nằm gần một khu quy hoạch hay một dự án lớn không có nghĩa thửa đất của mình hưởng lợi. Phải tra đúng ranh và chức năng của chính thửa đó.
 
-- Phối cảnh dự án không phải bằng chứng về tiến độ.
+Phối cảnh dự án không phải bằng chứng về tiến độ.
 
-- Không mua đất nông nghiệp vì người bán hứa "sẽ lên thổ cư".
+Không mua đất nông nghiệp vì người bán hứa "sẽ lên thổ cư".
 
 Những việc phải kiểm trước khi xuống tiền ở Nam Ban nằm ở bài mua đất Nam Ban cần lưu ý gì; phần lớn trong đó dùng được cho Măng Đen luôn.
 
@@ -21037,25 +21337,27 @@ Nam Ban hợp với ai, Măng Đen hợp với ai?
 
 Nam Ban hợp hơn nếu
 
-- Muốn sống ở cao nguyên mà vẫn cần một đô thị đủ dịch vụ trong vòng một giờ.
+Muốn sống ở cao nguyên mà vẫn cần một đô thị đủ dịch vụ trong vòng một giờ.
 
-- Cần sân bay gần, hay đi về Sài Gòn, Hà Nội.
+Cần sân bay gần, hay đi về Sài Gòn, Hà Nội.
 
-- Muốn kết hợp nhà ở với vườn, nông nghiệp hay một dịch vụ nhỏ cho người địa phương.
+Muốn kết hợp nhà ở với vườn, nông nghiệp hay một dịch vụ nhỏ cho người địa phương.
 
-- Muốn có hàng xóm, chợ, trường, phòng khám quanh mình.
+Muốn có hàng xóm, chợ, trường, phòng khám quanh mình.
 
 Măng Đen hợp hơn nếu
 
-- Mê khí hậu lạnh, rừng thông, không gian tĩnh và tách biệt.
+Mê khí hậu lạnh, rừng thông, không gian tĩnh và tách biệt.
 
-- Muốn làm lưu trú, retreat ở một điểm đến đã có dòng khách lớn.
+Muốn làm lưu trú, retreat ở một điểm đến đã có dòng khách lớn.
 
-- Chấp nhận xa đô thị lớn và sân bay, ít nhất cho tới khi hạ tầng mới làm xong.
+Chấp nhận xa đô thị lớn và sân bay, ít nhất cho tới khi hạ tầng mới làm xong.
 
-- Chịu được việc nhịp phát triển phụ thuộc nhiều vào các dự án lớn đang làm.
+Chịu được việc nhịp phát triển phụ thuộc nhiều vào các dự án lớn đang làm.
 
 Không có vùng đẹp nhất, chỉ có vùng hợp nhất với điều mình đang tìm. Và đất tốt là đất vẫn dùng được, vẫn đáng giữ, ngay cả khi con đường hay cái sân bay người ta hứa đến chậm hơn dự kiến.
+
+Câu hỏi thường gặp
 
 Nam Ban hay Măng Đen mát hơn?
 
@@ -21071,7 +21373,7 @@ Chưa có sân bay đang khai thác. Cảng hàng không Măng Đen được b�
 
 Từ TP.HCM đi Nam Ban hay Măng Đen nhanh hơn?
 
-Nam Ban nhanh hơn. Bay TP.HCM – Liên Khương chừng 50 phút, rồi thêm 35–45 phút xe về Nam Ban; đi xe thẳng khoảng 5–6 tiếng. Đi Măng Đen thì thường bay Pleiku rồi đi tiếp khoảng 100 km, chừng 2 giờ xe.
+Nam Ban nhanh hơn. Bay TP.HCM – Liên Khương chừng 50 phút, rồi thêm 35–45 phút xe về Nam Ban; đi xe thẳng khoảng 4–6 tiếng tùy lối. Đi Măng Đen thì thường bay Pleiku rồi đi tiếp khoảng 100 km, chừng 2 giờ xe.
 
 Măng Đen có phải Đà Lạt thứ hai không?
 
@@ -21084,6 +21386,10 @@ Măng Đen có dòng khách du lịch lớn (trên 1,5 triệu lượt năm 2025
 Nên mua đất Nam Ban hay Măng Đen?
 
 Không có câu trả lời chung cho hai cái tên; phải so từng lô. Đất Nam Ban được đỡ bởi người ở thật và lực kéo của Đà Lạt; đất Măng Đen được đỡ nhiều hơn bởi du lịch và các dự án lớn đang làm. Ở cả hai nơi, nếu lý do duy nhất là sắp có sân bay hay cao tốc thì đừng mua; tra đúng ranh, loại đất và chức năng của chính thửa đất.
+
+Nguồn & lưu ý
+
+Số về Nam Ban theo các bài đã kiểm của Nam Ban Panorama; nhiệt độ theo Báo cáo ĐMC Quy hoạch tỉnh Lâm Đồng 2021–2030. Số về Măng Đen: diện tích, dân số, nhiệt độ, độ che phủ rừng theo cổng thông tin tỉnh Quảng Ngãi; sân bay theo Báo Xây dựng (Quyết định 1140/QĐ-BXD ngày 1/7/2026); phân khu MB1 theo Báo Xây dựng ngày 21/12/2026; tỉnh lộ 676 theo VnEconomy; lượng khách và cơ sở lưu trú theo số địa phương công bố năm 2025. Khoảng cách đường bộ tới Măng Đen là số tham khảo, không phải số đo chính thức. Chúng tôi không có quan sát thực địa hay số đo giá ở Măng Đen, nên bài không so giá đất hai nơi. Bài này không phải tư vấn đầu tư.
 
 ---
 
