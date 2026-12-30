@@ -8,7 +8,7 @@
   "css": "nền qua url() trong CSS",
   "unused": "chưa trỏ ở đâu — dự trữ trong kho"
  },
- "total_images": 705,
+ "total_images": 708,
  "unused_count": 133,
  "unused": [
   "anh-ve-tinh-thua-dat-nam-ban-gis.webp",
@@ -329,6 +329,72 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ]
+   }
+  },
+  "ban-do-nam-ban-3d-1600.webp": {
+   "kb": 144,
+   "dims": [
+    1600,
+    1200
+   ],
+   "used_in": {
+    "index.html": [
+     "display",
+     "ref"
+    ],
+    "ban-do-nam-ban.html": [
+     "display",
+     "ref"
+    ],
+    "en/index.html": [
+     "display",
+     "ref"
+    ],
+    "en/nam-ban-map.html": [
+     "display",
+     "ref"
+    ]
+   }
+  },
+  "ban-do-nam-ban-3d-960.webp": {
+   "kb": 75,
+   "dims": [
+    960,
+    720
+   ],
+   "used_in": {
+    "index.html": [
+     "display"
+    ],
+    "ban-do-nam-ban.html": [
+     "display"
+    ],
+    "en/index.html": [
+     "display"
+    ],
+    "en/nam-ban-map.html": [
+     "display"
+    ]
+   }
+  },
+  "ban-do-nam-ban-3d.jpg": {
+   "kb": 122,
+   "dims": [
+    1200,
+    630
+   ],
+   "used_in": {
+    "ban-do-nam-ban.html": [
+     "og",
+     "schema",
+     "twitter"
+    ],
+    "en/nam-ban-map.html": [
+     "og",
+     "ref",
+     "schema",
+     "twitter"
     ]
    }
   },
