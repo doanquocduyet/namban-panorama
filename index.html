@@ -180,11 +180,15 @@
   /* LAYERS — dải 4 mục Notes/Brief/Selection/Advisory */
   .layers{background:var(--forest);color:#e9e3d5;}
   .layers .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;padding-top:22px;padding-bottom:22px;}
-  .layer{display:flex;flex-direction:column;gap:2px;}
-  .layer b{font-family:'Fraunces',serif;font-weight:400;font-size:15px;}
+  .layer{position:relative;display:flex;flex-direction:column;gap:2px;padding:8px 2px 9px;color:inherit;text-decoration:none;border-radius:2px;}
+  .layer b{font-family:'Fraunces',serif;font-weight:400;font-size:15px;transition:color .25s;}
   .layer span{font-size:11px;color:#e8b98a;letter-spacing:.3px;}
+  .layer::after{content:"";position:absolute;left:2px;bottom:2px;width:0;height:1px;background:#f26e22;transition:width .35s cubic-bezier(.4,.1,.2,1);}
+  @media(hover:hover){.layer:hover b{color:#e8b98a;}.layer:hover::after{width:28px;}}
+  .layer:focus-visible{outline:1px solid #e8b98a;outline-offset:4px;}
+  .layer:focus-visible::after{width:28px;}
   .layer-sep{width:1px;align-self:stretch;background:rgba(255,255,255,.12);}
-  @media(max-width:640px){.layers .wrap{justify-content:flex-start;flex-wrap:nowrap;gap:6px;align-items:flex-start;}.layer{flex:1 1 0;min-width:0;}.layer b{font-size:13.5px;line-height:1.25;}.layer span{font-size:9.5px;font-weight:300;line-height:1.3;}.layer-sep{display:none;}}
+  @media(max-width:640px){.layers .wrap{display:grid;grid-template-columns:1fr 1fr;gap:4px 18px;padding-top:16px;padding-bottom:16px;}.layer{min-height:48px;padding:9px 0 10px;justify-content:center;}.layer b{font-size:16px;line-height:1.25;}.layer span{font-size:12px;line-height:1.35;}.layer::after{left:0;bottom:3px;}.layer-sep{display:none;}}
 
   /* SLOGAN — quiet luxury statement */
   .slogan{padding:64px 24px;text-align:center;background:var(--card);}
@@ -599,7 +603,7 @@ section.vt{padding:0;background:var(--paper);overflow:hidden;border-top:1px soli
       "h1"
     ]
   },
-  "dateModified": "2026-12-30T10:15:00+07:00",
+  "dateModified": "2026-12-30T17:00:00+07:00",
   "datePublished": "2026-07-02"
 }
 </script>
@@ -671,13 +675,13 @@ var PM={get:function(k){try{return JSON.parse(localStorage.getItem('pm_'+k));}ca
 <!-- LAYERS / ECOSYSTEM -->
 <div class="layers">
   <div class="wrap">
-    <div class="layer"><b>Notes</b><span>Ghi chép thực địa</span></div>
+    <a class="layer" href="/nam-ban"><b>Notes</b><span>Ghi chép thực địa</span></a>
     <div class="layer-sep"></div>
-    <div class="layer"><b>Brief</b><span>Bản tin tháng</span></div>
+    <a class="layer" href="/brief"><b>Brief</b><span>Bản tin chuyên đề</span></a>
     <div class="layer-sep"></div>
-    <div class="layer"><b>Selection</b><span>Đọc một tài sản</span></div>
+    <a class="layer" href="/dat#doc-lo"><b>Selection</b><span>Đọc một mảnh đất</span></a>
     <div class="layer-sep"></div>
-    <div class="layer"><b>Advisory</b><span>Góc nhìn độc lập</span></div>
+    <a class="layer" href="/dau-tu"><b>Advisory</b><span>Góc nhìn độc lập</span></a>
   </div>
 </div>
 
