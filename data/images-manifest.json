@@ -8,7 +8,7 @@
   "css": "nền qua url() trong CSS",
   "unused": "chưa trỏ ở đâu — dự trữ trong kho"
  },
- "total_images": 714,
+ "total_images": 717,
  "unused_count": 0,
  "unused": [],
  "images": {
@@ -1420,6 +1420,20 @@
     ],
     "docs/bang-chung/2026-12.txt": [
      "ref"
+    ]
+   }
+  },
+  "cao-toc-bao-loc-lien-khuong-nam-ban.jpg": {
+   "kb": 97,
+   "dims": [
+    1200,
+    630
+   ],
+   "used_in": {
+    "cao-toc-bao-loc-lien-khuong-nam-ban.html": [
+     "og",
+     "schema",
+     "twitter"
     ]
    }
   },
@@ -2906,6 +2920,20 @@
     ],
     "docs/bang-chung/2026-12.txt": [
      "ref"
+    ]
+   }
+  },
+  "dat-rao-nam-ban-so-ghi-xa-khac.jpg": {
+   "kb": 142,
+   "dims": [
+    1200,
+    630
+   ],
+   "used_in": {
+    "dat-rao-nam-ban-so-ghi-xa-khac.html": [
+     "og",
+     "schema",
+     "twitter"
     ]
    }
   },
@@ -4489,6 +4517,9 @@
     "duong-di-nam-ban.html": [
      "display"
     ],
+    "cao-toc-bao-loc-lien-khuong-nam-ban.html": [
+     "display"
+    ],
     "image-sitemap.xml": [
      "ref"
     ],
@@ -4596,6 +4627,9 @@
     720
    ],
    "used_in": {
+    "dat-rao-nam-ban-so-ghi-xa-khac.html": [
+     "display"
+    ],
     "xa-nam-ha-lam-ha.html": [
      "display"
     ],
@@ -5070,6 +5104,9 @@
    ],
    "used_in": {
     "mua-vuon-ca-phe-nam-ban.html": [
+     "display"
+    ],
+    "vuon-ca-phe-nam-ban-tra-them-bao-nhieu.html": [
      "display"
     ],
     "image-sitemap.xml": [
@@ -7715,6 +7752,9 @@
     1200
    ],
    "used_in": {
+    "dat-rao-nam-ban-so-ghi-xa-khac.html": [
+     "display"
+    ],
     "docs/bang-chung/2026-12.txt": [
      "ref"
     ]
@@ -12600,6 +12640,9 @@
     853
    ],
    "used_in": {
+    "vuon-ca-phe-nam-ban-tra-them-bao-nhieu.html": [
+     "display"
+    ],
     "dat-nen-hay-dat-vuon-nam-ban.html": [
      "display"
     ],
@@ -12608,6 +12651,20 @@
     ],
     "docs/bang-chung/2026-12.txt": [
      "ref"
+    ]
+   }
+  },
+  "vuon-ca-phe-nam-ban-tra-them-bao-nhieu.jpg": {
+   "kb": 125,
+   "dims": [
+    1200,
+    630
+   ],
+   "used_in": {
+    "vuon-ca-phe-nam-ban-tra-them-bao-nhieu.html": [
+     "og",
+     "schema",
+     "twitter"
     ]
    }
   },

@@ -5,8 +5,50 @@
 <link>https://nambanpanorama.com</link>
 <description>Phan tich doc lap ve bat dong san va doi song vung Nam Ban, Lam Ha, Lam Dong. Doc rui ro, khong ban giac mo.</description>
 <language>vi</language>
-<lastBuildDate>Wed, 30 Dec 2026 03:15:33 +0000</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 19:27:53 +0000</lastBuildDate>
 <atom:link href="https://nambanpanorama.com/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Panorama Brief — bản tin về đất và vùng Nam Ban</title>
+<link>https://nambanpanorama.com/brief</link>
+<guid isPermaLink="true">https://nambanpanorama.com/brief</guid>
+<pubDate>Thu, 31 Dec 2026 02:25:00 +0700</pubDate>
+<description>Bản tin không định kỳ về đất và vùng Nam Ban: đất rao mà sổ ghi xã khác, tiền cây khi mua vườn cà phê, cao tốc Bảo Lộc – Liên Khương, cách đọc từng kiểu lô.</description>
+</item>
+<item>
+<title>Cao tốc Bảo Lộc – Liên Khương tới đâu rồi, đất Nam Ban được gì?</title>
+<link>https://nambanpanorama.com/cao-toc-bao-loc-lien-khuong-nam-ban</link>
+<guid isPermaLink="true">https://nambanpanorama.com/cao-toc-bao-loc-lien-khuong-nam-ban</guid>
+<pubDate>Thu, 31 Dec 2026 02:25:00 +0700</pubDate>
+<description>Cao tốc Bảo Lộc – Liên Khương cuối 12/2026: mặt bằng 97,6%, thi công 67,62% kế hoạch, mới khoảng 5% hợp đồng. Giá đất Nam Ban đã tính trước chưa?</description>
+</item>
+<item>
+<title>Đất rao Nam Ban mà sổ ghi xã khác: đọc sao cho đúng?</title>
+<link>https://nambanpanorama.com/dat-rao-nam-ban-so-ghi-xa-khac</link>
+<guid isPermaLink="true">https://nambanpanorama.com/dat-rao-nam-ban-so-ghi-xa-khac</guid>
+<pubDate>Thu, 31 Dec 2026 02:25:00 +0700</pubDate>
+<description>Đất rao Nam Ban nhưng sổ ghi Mê Linh, Đông Thanh, Gia Lâm, Nam Hà hay Phi Tô: nay thuộc xã nào, khi nào là tên cũ, khi nào là xã khác thật.</description>
+</item>
+<item>
+<title>Đất Nam Ban — Nam Ban Panorama</title>
+<link>https://nambanpanorama.com/dat</link>
+<guid isPermaLink="true">https://nambanpanorama.com/dat</guid>
+<pubDate>Thu, 31 Dec 2026 02:25:00 +0700</pubDate>
+<description>Giá theo từng loại đất, pháp lý, đọc từng lô — mọi thứ về đất Nam Ban trước khi xuống tiền.</description>
+</item>
+<item>
+<title>Đầu tư Nam Ban: thị trường, quy hoạch, giá vốn và dòng tiền</title>
+<link>https://nambanpanorama.com/dau-tu</link>
+<guid isPermaLink="true">https://nambanpanorama.com/dau-tu</guid>
+<pubDate>Thu, 31 Dec 2026 02:25:00 +0700</pubDate>
+<description>Quy hoạch, hạ tầng, cơ hội và rủi ro — góc nhìn độc lập cho người cân nhắc đầu tư Nam Ban.</description>
+</item>
+<item>
+<title>Vườn cà phê đang hái ở Nam Ban: trả thêm bao nhiêu cho cây?</title>
+<link>https://nambanpanorama.com/vuon-ca-phe-nam-ban-tra-them-bao-nhieu</link>
+<guid isPermaLink="true">https://nambanpanorama.com/vuon-ca-phe-nam-ban-tra-them-bao-nhieu</guid>
+<pubDate>Thu, 31 Dec 2026 02:25:00 +0700</pubDate>
+<description>Mua đất Nam Ban đúng mùa hái, vườn trĩu trái, người bán cộng thêm tiền cây. Cách đổi khoản cộng đó ra số năm tiền lời, tính ở giá cà phê tháng 7 và tháng 12/2026.</description>
+</item>
 <item>
 <title>Bản đồ Nam Ban Lâm Hà 3D: ranh xã cũ, độ cao, đường đi</title>
 <link>https://nambanpanorama.com/ban-do-nam-ban</link>
@@ -27,13 +69,6 @@
 <guid isPermaLink="true">https://nambanpanorama.com/hoi-nhanh</guid>
 <pubDate>Mon, 28 Dec 2026 06:06:00 +0700</pubDate>
 <description>Hơn 50 câu hỏi thường gặp nhất về đất, giá, quy hoạch, sống và đầu tư ở Nam Ban. Không thiên về bán hàng. Đọc 5 phút, hỏi thêm nếu chưa đủ.</description>
-</item>
-<item>
-<title>Đất Nam Ban — Nam Ban Panorama</title>
-<link>https://nambanpanorama.com/dat</link>
-<guid isPermaLink="true">https://nambanpanorama.com/dat</guid>
-<pubDate>Thu, 24 Dec 2026 20:30:00 +0700</pubDate>
-<description>Giá theo từng loại đất, pháp lý, đọc từng lô — mọi thứ về đất Nam Ban trước khi xuống tiền.</description>
 </item>
 <item>
 <title>Chi phí sống ở Nam Ban bao nhiêu một tháng? Thuê nhà, ăn uống, điện nước, đi lại</title>
@@ -90,13 +125,6 @@
 <guid isPermaLink="true">https://nambanpanorama.com/nam-ban-hay-mang-den</guid>
 <pubDate>Wed, 23 Dec 2026 08:00:00 +0700</pubDate>
 <description>So sánh Nam Ban và Măng Đen: độ cao, khí hậu, đường đi, dân cư, du lịch, quy hoạch, sân bay và đất đai, số có nguồn tới tháng 12/2026. Hai cao nguyên ở hai chỗ khác nhau trong chu kỳ, hợp với hai kiểu người.</description>
-</item>
-<item>
-<title>Đầu tư Nam Ban: thị trường, quy hoạch, giá vốn và dòng tiền</title>
-<link>https://nambanpanorama.com/dau-tu</link>
-<guid isPermaLink="true">https://nambanpanorama.com/dau-tu</guid>
-<pubDate>Mon, 21 Dec 2026 10:00:00 +0700</pubDate>
-<description>Quy hoạch, hạ tầng, cơ hội và rủi ro — góc nhìn độc lập cho người cân nhắc đầu tư Nam Ban.</description>
 </item>
 <item>
 <title>Nhà đất Nam Ban 2027: khi nào thị trường phục hồi? Sáu tín hiệu cần chờ</title>
@@ -559,13 +587,6 @@
 <guid isPermaLink="true">https://nambanpanorama.com/xa-nam-ban-lam-ha</guid>
 <pubDate>Fri, 04 Sep 2026 08:00:00 +0700</pubDate>
 <description>Tra cứu xã Nam Ban Lâm Hà, Lâm Đồng: lập từ 1/7/2025 trên cơ sở thị trấn Nam Ban và ba xã Đông Thanh, Mê Linh, Gia Lâm. Lịch sử từ 1981, giáp ranh, khu vực, trường học.</description>
-</item>
-<item>
-<title>Panorama Brief — bản tin về đất và vùng Nam Ban</title>
-<link>https://nambanpanorama.com/brief</link>
-<guid isPermaLink="true">https://nambanpanorama.com/brief</guid>
-<pubDate>Thu, 03 Sep 2026 14:00:00 +0700</pubDate>
-<description>Panorama Brief — bản tin không định kỳ về đất và vùng Nam Ban. Sáu số: sáp nhập hành chính, loại đất đang có người mua, đất 1.000m², và ba kiểu lô hay gặp khi đi xem đất.</description>
 </item>
 <item>
 <title>Mua nhà xây sẵn ở Nam Ban: nhìn gì ngoài phần hoàn thiện?</title>

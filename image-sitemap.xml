@@ -94,6 +94,11 @@
     <image:image><image:loc>https://nambanpanorama.com/images/ca-phe-nam-ban.jpg</image:loc></image:image>
   </url>
   <url>
+    <loc>https://nambanpanorama.com/cao-toc-bao-loc-lien-khuong-nam-ban</loc>
+    <image:image><image:loc>https://nambanpanorama.com/images/duong-len-nam-ban-thi-cong.webp</image:loc></image:image>
+    <image:image><image:loc>https://nambanpanorama.com/images/cao-toc-bao-loc-lien-khuong-nam-ban.jpg</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://nambanpanorama.com/cau-chuyen-nam-ban</loc>
     <image:image><image:loc>https://nambanpanorama.com/images/khung-cua-nhin-ra-doi-nam-ban.webp</image:loc></image:image>
     <image:image><image:loc>https://nambanpanorama.com/images/cau-chuyen-nam-ban.jpg</image:loc></image:image>
@@ -325,6 +330,12 @@
     <image:image><image:loc>https://nambanpanorama.com/images/khu-chia-lo-duong-nhua-ven-suoi-cam-ly.webp</image:loc></image:image>
     <image:image><image:loc>https://nambanpanorama.com/images/duong-dat-hang-rao-go-trang.webp</image:loc></image:image>
     <image:image><image:loc>https://nambanpanorama.com/images/dat-phan-lo-nam-ban.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://nambanpanorama.com/dat-rao-nam-ban-so-ghi-xa-khac</loc>
+    <image:image><image:loc>https://nambanpanorama.com/images/me-linh-vuon-doi-cao.webp</image:loc></image:image>
+    <image:image><image:loc>https://nambanpanorama.com/images/duong-nhua-trung-tam-nam-ha-tu-tren-cao.webp</image:loc></image:image>
+    <image:image><image:loc>https://nambanpanorama.com/images/dat-rao-nam-ban-so-ghi-xa-khac.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://nambanpanorama.com/dat-the-am-the-duong</loc>
@@ -1376,6 +1387,12 @@
     <image:image><image:loc>https://nambanpanorama.com/images/bo-dong-lanh-may-hut.jpg</image:loc></image:image>
     <image:image><image:loc>https://nambanpanorama.com/images/hat-bo-dong-bao-nam-ban.webp</image:loc></image:image>
     <image:image><image:loc>https://nambanpanorama.com/images/og-vuon-bo-loi-bao-nhieu.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://nambanpanorama.com/vuon-ca-phe-nam-ban-tra-them-bao-nhieu</loc>
+    <image:image><image:loc>https://nambanpanorama.com/images/gia-lam-ca-phe-chin.webp</image:loc></image:image>
+    <image:image><image:loc>https://nambanpanorama.com/images/vuon-ca-phe-me-linh-nang-som.webp</image:loc></image:image>
+    <image:image><image:loc>https://nambanpanorama.com/images/vuon-ca-phe-nam-ban-tra-them-bao-nhieu.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://nambanpanorama.com/xa-nam-ban-lam-ha</loc>
