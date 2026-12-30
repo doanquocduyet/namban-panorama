@@ -2927,6 +2927,9 @@
     "en/nam-ban-map.html": [
      "display",
      "ref"
+    ],
+    "image-sitemap.xml": [
+     "ref"
     ]
    }
   },
@@ -8970,6 +8973,9 @@
     "en/nam-ban-map.html": [
      "display",
      "ref"
+    ],
+    "image-sitemap.xml": [
+     "ref"
     ]
    }
   },
@@ -8997,6 +9003,9 @@
    "used_in": {
     "ban-do-nam-ban.html": [
      "display"
+    ],
+    "image-sitemap.xml": [
+     "ref"
     ]
    }
   },
