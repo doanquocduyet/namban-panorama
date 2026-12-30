@@ -142,3 +142,7 @@ Thêm bài mới: theo hệ A thì **nhớ nạp `nav.css`**.
 - Trang chủ (VI, EN): khối `section.vt` sau ô tìm kiếm, bấm vào sang trang bản đồ mở sẵn lớp ranh.
 - Màu: nền đồi xanh nhạt ấm + Nam Ban xanh rừng (Chú bỏ xanh lá tươi). Màu trong hình bản đồ được ngoài palette; chữ và nút theo palette.
 - Dòng "© OpenStreetMap, Overture, Copernicus" là điều kiện giấy phép dữ liệu, giữ chữ nhỏ, đừng gỡ.
+
+### Băng Notes / Brief / Selection / Advisory trên trang chủ — BẤM ĐƯỢC (Chú duyệt 30/12/2026)
+Notes → `/nam-ban` · Brief → `/brief` (chữ phụ "Bản tin chuyên đề", vì Brief không định kỳ) · Selection → `/dat#doc-lo` · Advisory → `/dau-tu`. Advisory KHÔNG dẫn về `/trao-doi`
+(Chú: "góc nhìn độc lập sao lại để trao đổi"). Mục 03 "Panorama Selection" bên dưới giữ nguyên.

@@ -229,3 +229,4 @@ Lâm Đồng. **KHÔNG phải web bán hàng.**
 | Ô tìm kiếm, hỏi–đáp | `tim-kiem-hoi-dap.md` |
 | Sửa hub | `hub.md` |
 | Làm mới trang hằng tháng | `lam-moi-hang-thang.md` |
+| Bị chép web, bằng chứng bản quyền, dò bản chép hằng tháng | `chong-chep.md` |
