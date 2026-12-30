@@ -128,12 +128,15 @@ Thêm bài mới: theo hệ A thì **nhớ nạp `nav.css`**.
 - Dòng đầu hero nằm trên video: nền đo được cho khoảng 3,3:1 (trung vị), ngang màu đất nung cũ; có quầng sáng giấy sau chữ. Không tăng độ đậm (khổ ≤ 390 đã hai hàng từ trước).
 
 
-## Bản đồ Nam Ban 3D + khối bản đồ trang chủ (Chú duyệt "Ok" 30/12/2026)
-- Trang `/ban-do-nam-ban` (nhà của cụm "bản đồ Nam Ban", "bản đồ Nam Ban Lâm Hà"; chỉ vị trí + địa hình, KHÔNG quy hoạch, KHÔNG giá, KHÔNG ranh thửa) và
-  bản tiếng Anh `/en/nam-ban-map`. Dùng chung `ban-do-3d.css`, `ban-do-3d.js`, dữ liệu `data/ban-do/` (three.js r170 tự lưu, tải sau ảnh tĩnh).
-  Máy không có WebGL2 thì giữ ảnh tĩnh `images/ban-do-nam-ban-3d-*.webp`, ẩn các lớp; ảnh tĩnh trùng khít góc nhìn 3D đầu tiên — đổi góc nhìn thì phải chụp lại ảnh.
-- Trang chủ (VI, EN): khối `section.vt` ngay sau ô tìm kiếm, bấm vào là sang trang bản đồ; đường từ Đà Lạt tự vẽ một lần khi kéo tới.
-- Màu: nền đồi xanh nhạt ấm + Nam Ban xanh rừng (Chú bỏ xanh lá tươi vì "quá tươi, không ăn nhập ngôn ngữ thiết kế"). Màu trong hình minh hoạ bản đồ được
-  ngoài palette; chữ và nút vẫn theo palette.
-- Dòng "© OpenStreetMap, Overture, Copernicus" là điều kiện giấy phép dữ liệu, giữ chữ nhỏ ở góc, đừng gỡ (khác câu bản quyền ảnh đã bỏ).
-- Lớp độ dốc chỉ mô tả vùng (ô 30 m), không ghi phần trăm diện tích, không dùng để nói về một lô.
+## Bản đồ Nam Ban + khối bản đồ trang chủ (Chú duyệt 30/12/2026; bản nhẹ cùng ngày: "chủ yếu là ranh và độ cao, không cần siêu chi tiết, nhẹ, phone dễ dùng")
+- Trang `/ban-do-nam-ban` (nhà của cụm "bản đồ Nam Ban", "bản đồ Nam Ban Lâm Hà", "ranh xã cũ Nam Ban"; KHÔNG quy hoạch, KHÔNG giá, KHÔNG ranh thửa) và `/en/nam-ban-map`.
+- **Ảnh nhẹ là chính, 3D là phụ.** Mở trang chỉ có ảnh webp + SVG bấm được (`ban-do-3d.js`, `ban-do-3d.css`). 3D (`ban-do-3d-xoay.js`, `data/ban-do/`, three.js r170)
+  chỉ tải khi bấm "Xoay 3D". Đừng cho 3D tự chạy lại, đừng thêm lớp mái nhà/đường nhỏ.
+- Ba lớp: Nối với Đà Lạt · Ranh xã cũ · Độ cao. Mở thẳng một lớp/vùng bằng đuôi `#ranh`, `#do-cao`, `#me-linh`, `#trung-tam`, `#dong-thanh`, `#gia-lam`.
+- **Ranh xã cũ và tọa độ địa danh lấy theo bản đồ Villas** (Chú: "vị trí ở bản đồ Villas làm chuẩn, tôi tự làm chính xác"); chỉ lấy ranh + địa danh, KHÔNG lấy lô, giá, số lô.
+  Ranh gốc là OpenStreetMap/Overture. Diện tích 43/20/34/20 km² đo theo ranh đó (tổng 117,6; thị trấn cũ khớp 20,47 của QĐ 1078), luôn ghi "khoảng".
+- Độ cao từng vùng (Copernicus 30 m, làm tròn): Mê Linh 1.000–1.400, trung tâm 900–1.050, Đông Thanh 950–1.550, Gia Lâm 850–1.100 m. Số chung của Nam Ban vẫn là 800–1.000 m.
+- Cao tốc Liên Khương – Prenn: nét mảnh màu trầm, chữ "đèo Prenn" nhỏ, không nổi bật (Chú dặn).
+- Trang chủ (VI, EN): khối `section.vt` sau ô tìm kiếm, bấm vào sang trang bản đồ mở sẵn lớp ranh.
+- Màu: nền đồi xanh nhạt ấm + Nam Ban xanh rừng (Chú bỏ xanh lá tươi). Màu trong hình bản đồ được ngoài palette; chữ và nút theo palette.
+- Dòng "© OpenStreetMap, Overture, Copernicus" là điều kiện giấy phép dữ liệu, giữ chữ nhỏ, đừng gỡ.

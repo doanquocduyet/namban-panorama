@@ -11660,7 +11660,7 @@ Vì sao Nam Ban có nhiều trạm sạc? Nhìn danh sách, khá nhiều điểm
 
 URL: https://nambanpanorama.com/ban-do-nam-ban
 
-Tóm tắt: Bản đồ Nam Ban Lâm Hà dạng 3D: xã nằm ngay dưới Đà Lạt, đường ĐT.725 qua đèo Tà Nung khoảng 25 km, ra sân bay khoảng 20 km, bốn vùng cũ và độ dốc từng nơi.
+Tóm tắt: Bản đồ Nam Ban Lâm Hà: ranh bốn vùng Mê Linh, trung tâm, Đông Thanh, Gia Lâm, độ cao từng nơi, đường ĐT.725 lên Đà Lạt khoảng 25 km và ra sân bay khoảng 20 km.
 
 Nếu hỏi nhanh: xã Nam Ban Lâm Hà nằm phía tây Đà Lạt, thấp hơn chừng 500 m, rộng khoảng 117 km². Tỉnh lộ ĐT.725 xuyên qua giữa xã: đầu bắc lên Đà Lạt qua đèo Tà Nung, khoảng 25 km; đầu nam đi về phía sân bay Liên Khương, khoảng 20 km. Bản đồ này để hiểu vị trí và địa hình, không có ranh thửa.
 
@@ -11676,29 +11676,33 @@ Từ Đà Lạt xuống Nam Ban đi đường nào trên bản đồ?
 
 Đường màu cam. Từ trung tâm Đà Lạt đi về phía tây, qua Tà Nung, đổ hết đèo là chạm đất xã. Khoảng 25 km, chừng 45 phút. Cả đoạn đường xuống thấp dần chừng 500 m, nên Nam Ban thường ấm hơn Đà Lạt.
 
+Nét mảnh bên phải là cao tốc Liên Khương – Prenn, từ sân bay lên Đà Lạt qua đèo Prenn.
+
 Đường màu xanh đậm là lối ra sân bay Liên Khương: đi hết phần nam của xã ra ngã ba Cửa Rừng rồi rẽ về phía sân bay. Khoảng 20 km, 35–45 phút.
 
 Đi từ Sài Gòn, đi xe khách hay muốn biết đoạn nào hay kẹt thì xem đường đi Nam Ban.
 
-Bốn vùng cũ của xã nằm ở đâu trên bản đồ?
+Ranh các xã cũ ở Nam Ban nằm ở đâu?
 
-Bấm “Toàn cảnh xã” để thấy bốn vùng. Trên giấy tờ là một xã, nhưng người ở đây vẫn gọi theo tên cũ.
+Bấm vào Nam Ban trên bản đồ, hoặc nút “Ranh xã cũ”, để thấy bốn vùng. Trên giấy tờ là một xã từ 1/7/2025, nhưng người ở đây vẫn gọi theo tên cũ.
 
-Mê Linh ở phía bắc, ngay dưới chân đèo Tà Nung, gần Đà Lạt nhất.
+Mê Linh ở phía bắc, khoảng 43 km², ngay dưới chân đèo Tà Nung, gần Đà Lạt nhất. Có hồ Cam Ly Thượng, đồi chè Mê Linh, Buôn Chuối.
 
-Trung tâm Nam Ban ở giữa, dọc ĐT.725: chợ Thăng Long, trường học, ngân hàng.
+Trung tâm là thị trấn Nam Ban cũ, khoảng 20 km², dọc ĐT.725. Có chợ Thăng Long, ngã tư Đạo Nga, hồ Bãi Công, hồ Từ Liêm, thác Voi, chùa Linh Ẩn.
 
-Đông Thanh ở phía đông, giáp Đà Lạt ở phần ranh, không phải đường đi gần hơn.
+Đông Thanh ở phía đông, khoảng 34 km², giáp Đà Lạt ở phần ranh, không phải đường đi gần hơn. Có hồ Đông Thanh, cầu Tổng Đội, hồ Thanh Trì, khu nhà trắng.
 
-Gia Lâm ở phía nam, qua khỏi thác Voi, trên lối ra sân bay.
+Gia Lâm ở phía nam, khoảng 20 km², qua khỏi thác Voi, trên lối ra sân bay. Có chợ Gia Lâm và khu HT86.
 
-Mỗi vùng một tính nết. Chưa biết nên xem vùng nào thì đọc bốn vùng Nam Ban khác nhau thế nào.
+Ranh trên bản đồ là gần đúng. Thôn nào trước thuộc xã nào thì tra ở bài tên thôn Nam Ban cũ và mới. Chưa biết nên xem vùng nào thì đọc bốn vùng Nam Ban khác nhau thế nào.
 
-Chỗ nào ở Nam Ban đất thoải, chỗ nào dốc?
+Nam Ban chỗ nào cao, chỗ nào thấp?
 
-Bấm “Độ dốc”. Màu nhạt là đất thoải, màu nâu là đất dốc. Phần thoải nằm nhiều hai bên ĐT.725, phần dốc dồn về mạn đông bắc, sát dãy núi giáp Đà Lạt.
+Bấm “Độ cao”. Màu nhạt là thấp, xanh càng đậm càng cao. Thấp nhất là Gia Lâm và quanh thác Voi. Trung tâm và dọc ĐT.725 nhỉnh hơn một chút. Cao nhất là dãy núi phía đông bắc, giáp Đà Lạt.
 
-Lớp này tính từ độ cao đo cách nhau khoảng 30 m, nên chỉ nói được chuyện cả vùng. Một lô vài trăm mét vuông có taluy, có chỗ trũng hay không thì bản đồ không thấy. Ra tận nơi, và biết cách đọc thế đất vùng đồi.
+Con số hay nghe là Nam Ban cao khoảng 800–1.000 m. Đó là mức chung của vùng, nơi phần đông nhà cửa. Vườn trên đồi thường cao hơn, còn núi thì vượt 1.200 m.
+
+Độ cao ở đây đo cách nhau khoảng 30 m, nên chỉ nói được chuyện cả vùng. Một lô có taluy hay chỗ trũng thì bản đồ không thấy. Ra tận nơi, và biết cách đọc thế đất vùng đồi.
 
 Cần bản đồ quy hoạch, giá đất hay ranh thửa thì xem ở đâu?
 
@@ -11716,17 +11720,17 @@ Câu hỏi thường gặp
 
 Bản đồ Nam Ban này có xem được ranh thửa đất không?
 
-Không. Bản đồ chỉ có ranh xã, đường, hồ và địa hình, để biết Nam Ban nằm đâu và đi đường nào. Ranh thửa phải xem trên sổ, trên bản đồ địa chính và đo ngoài thực địa.
+Không. Bản đồ chỉ có ranh xã, ranh các xã cũ, đường và độ cao, để biết Nam Ban nằm đâu và đi đường nào. Ranh thửa phải xem trên sổ, trên bản đồ địa chính và đo ngoài thực địa.
 
 Bản đồ Nam Ban lấy dữ liệu từ đâu?
 
-Ranh xã, đường và hồ lấy từ dữ liệu mở OpenStreetMap và Overture. Độ cao lấy từ mô hình Copernicus, mỗi điểm cách nhau khoảng 30 m. Màu đất dựng từ ảnh vệ tinh Sentinel-2 chụp ngày 23/10/2026.
+Ranh xã, ranh xã cũ và đường lấy từ dữ liệu mở OpenStreetMap và Overture; vị trí địa danh do chúng tôi tự ghi. Độ cao lấy từ mô hình Copernicus, mỗi điểm cách nhau khoảng 30 m. Màu đất dựng từ ảnh vệ tinh Sentinel-2 chụp ngày 23/10/2026.
 
 Nguồn & lưu ý
 
-Ranh xã, đường, hồ: © những người đóng góp OpenStreetMap (giấy phép ODbL) và Overture Maps. Độ cao: Copernicus DEM 30 m. Ảnh vệ tinh: Copernicus Sentinel-2, 23/10/2026. Diện tích, dân số: hồ sơ quy hoạch chung xã, phê duyệt giữa năm 2026.
+Ranh xã, ranh xã cũ, đường: © những người đóng góp OpenStreetMap (giấy phép ODbL) và Overture Maps. Độ cao: Copernicus DEM 30 m. Ảnh vệ tinh: Copernicus Sentinel-2, 23/10/2026. Diện tích, dân số: hồ sơ quy hoạch chung xã, phê duyệt giữa năm 2026.
 
-Độ cao trên hình được kéo lên gần gấp đôi cho dễ nhìn. Ranh xã là đường vẽ tham khảo, không dùng làm căn cứ pháp lý.
+Độ cao trên hình được kéo lên gần gấp đôi cho dễ nhìn. Diện tích từng vùng đo theo ranh trên bản đồ. Các ranh là đường vẽ tham khảo, không dùng làm căn cứ pháp lý.
 
 ---
 
@@ -12315,7 +12319,7 @@ Nguồn & lưu ý Cơ sở dữ liệu quốc gia về đất đai đã được
 
 ---
 
-## Đất trung tâm Nam Ban thế nào? Khu thị trấn cũ, chợ, phố
+## Đất khu trung tâm Nam Ban thế nào?
 
 URL: https://nambanpanorama.com/dat-trung-tam-nam-ban
 
@@ -12343,7 +12347,9 @@ Trung tâm Nam Ban có gì để nhận đường?
 
 Mấy mốc dễ nhận nhất của cả vùng đều nằm quanh đây.
 
-Chợ Nam Ban, hồ Bãi Công, ngã ba Ông Thống, khu thôn Chi Lăng — đều thuộc phần trung tâm. Khi ai chỉ đường “ra trung tâm”, “gần chợ” thì là nói khu này. Đây cũng là nơi các trục đường chính của Nam Ban gặp nhau, nên dễ định vị hơn các vùng vườn nằm sâu.
+Ranh vùng này nằm đâu, cao thấp ra sao, xem trên bản đồ trung tâm Nam Ban.
+
+Chợ Nam Ban, hồ Bãi Công, ngã ba Ông Thống, khu thôn Chi Lăng — đều thuộc phần trung tâm. Khi ai chỉ đường “ra trung tâm”, “gần chợ” thì là nói khu này. Đây cũng là nơi các trục đường chính của Nam Ban gặp nhau, nên dễ định vị hơn các vùng vườn nằm sâu. Từ thôn Chi Lăng còn có đường nhựa Hà Bắc đi Mê Linh (tuyến T-20) đang thi công.
 
 Đường sá và địa hình trung tâm ra sao?
 
@@ -12363,26 +12369,37 @@ Hợp nhất với người muốn ở gần tiện ích, hoặc kết hợp bu�
 
 Nếu muốn một chỗ ở có chợ, có hàng quán, có dịch vụ ngay bên cạnh, đi lại thuận, thì trung tâm là khu như vậy. Người tính chuyện buôn bán nhỏ, mở hàng, cho thuê cũng thường nhắm khu này vì đông người qua lại. Còn nếu muốn đất vườn, không gian rộng, yên tĩnh giữa cây trái thì các vùng ngoài như Gia Lâm, Mê Linh hợp hơn — mỗi vùng một kiểu, tùy mình cần gì. Cách chọn vùng theo nhu cầu tôi để ở nên xem khu nào ở Nam Ban.
 
+Đã hiểu khu vực rồi thì có thể xem những lô đất đang bán ở trung tâm Nam Ban tại Nam Ban Villas.
+
 Câu hỏi thường gặp
 
 Đất khu trung tâm Nam Ban thế nào?
+
 Trung tâm là khu thị trấn cũ, đông đúc nhất Nam Ban, đất nhiều thổ cư và nhà phố hơn các vùng khác. Tính chất và giá từng thửa tùy vị trí cụ thể.
 
 Trung tâm Nam Ban có chợ không?
+
 Có. Chợ Nam Ban (quen gọi chợ Thăng Long) nằm ở khu trung tâm, họp từ sáng sớm, đông nhất khoảng 6 đến 8 giờ và cả ngày vẫn có hàng.
 
 Khu trung tâm Nam Ban hợp mua để làm gì?
+
 Hợp với người muốn ở gần tiện ích, hoặc kết hợp buôn bán, cho thuê, vì đây là khu đông người qua lại và tập trung dịch vụ của cả vùng.
 
 Trung tâm Nam Ban khác các vùng khác thế nào?
+
 Trung tâm đông đúc, nhiều nhà phố và thổ cư; các vùng như Gia Lâm, Đông Thanh, Mê Linh thưa hơn, nhiều vườn và đồi hơn. Mỗi vùng phù hợp một nhu cầu khác nhau.
 
 Trung tâm Nam Ban có thuộc xã Nam Ban Lâm Hà không?
+
 Có. Khu trung tâm chính là phần thị trấn Nam Ban cũ, nay là lõi của xã Nam Ban Lâm Hà, cùng với các vùng Gia Lâm, Mê Linh, Đông Thanh nhập lại từ 1/7/2025.
+
+Nguồn & lưu ý
+
+Khu trung tâm Nam Ban là phần thị trấn Nam Ban cũ, nay thuộc xã Nam Ban Lâm Hà theo Nghị quyết 1671/NQ-UBTVQH15 (1/7/2025). Mô tả đặc trưng khu vực, tiện ích và cảnh quan là quan sát thực địa của Nam Ban Panorama. Các địa điểm được nhắc nhằm định vị khu vực. Bài không nêu giá từng thửa hay xếp hạng giá giữa các vùng; giá và pháp lý của một lô đất cụ thể cần được kiểm tra trực tiếp.
 
 ---
 
-## Đất Đông Thanh Nam Ban thế nào? Khu hồ, view thung lũng ở Lâm Hà
+## Đất Đông Thanh ở Nam Ban thế nào?
 
 URL: https://nambanpanorama.com/dat-dong-thanh-nam-ban
 
@@ -12406,9 +12423,13 @@ Rõ nhất là hồ và những khoảng nhìn xuống thung lũng.
 
 Hồ Đông Thanh là một hồ chứa nước nằm trong vùng, và quanh khu này địa hình cao thấp tạo ra nhiều góc nhìn thoáng. Dân gốc Đông Thanh phần lớn từ Đông Anh và Thanh Trì ngoài Hà Nội vào — hai cái tên ghép lại thành “Đông Thanh”. Như phần lớn Nam Ban, đây vẫn là vùng làm nông, nhưng cảnh quan và việc đường mở khiến nó thu hút thêm người tìm đất làm nhà vườn. Chuyện hồ này tôi kể ở hồ Đông Thanh.
 
+Trong khu Thanh Trì có hai hồ thủy lợi nhỏ cùng tên — khác hẳn hồ Đông Thanh, và hay bị gộp làm một.
+
 Đông Thanh ở Nam Ban có gì để nhận đường?
 
 Mấy mốc quen thuộc để định vị khu này.
+
+Ranh vùng này nằm đâu, cao thấp ra sao, xem trên bản đồ Đông Thanh Nam Ban.
 
 Hồ Đông Thanh là mốc lớn nhất. Ngoài ra vùng còn có giếng nước tự phun — một điểm dân quanh đây hay nhắc — và cầu Tổng Đội. Trên thế cao có khu nhà trắng, trước đây hay được gọi là khu núi Voi, view đẹp, nhìn được gần như toàn cảnh Nam Ban. Khi ai chỉ đường “phía Đông Thanh”, “gần hồ” thì là nói khu này.
 
@@ -12430,22 +12451,33 @@ Hợp nhất với người muốn làm một căn nhà vườn, chỗ nghỉ cu
 
 Nếu muốn một mảnh có góc nhìn thoáng, làm chỗ lui tới cuối tuần hay nghỉ ngơi, thì Đông Thanh là vùng như vậy, vì địa hình ở đây tạo nhiều view và đường đang mở dần. Các vùng khác của Nam Ban hợp những nhu cầu khác — cách chọn vùng theo nhu cầu tôi để ở nên xem khu nào ở Nam Ban.
 
+Đã hiểu khu vực rồi thì có thể xem những lô đang bán ven hồ Đông Thanh tại Nam Ban Villas.
+
 Câu hỏi thường gặp
 
 Đất Đông Thanh ở Nam Ban thế nào?
+
 Đông Thanh là vùng phía đông Nam Ban, đất phần nhiều là đất vườn xen những thửa có view thung lũng, đường đang mở dần. Tính chất và giá từng thửa tùy vị trí cụ thể.
 
 Đông Thanh Nam Ban có hồ không?
+
 Có. Hồ Đông Thanh là một hồ chứa nước nằm trong vùng, là một trong những mốc dễ nhận nhất khi định vị khu này.
 
 Đất Đông Thanh Nam Ban hợp mua để làm gì?
+
 Hợp với người muốn làm nhà vườn hoặc chỗ nghỉ cuối tuần có cảnh, vì địa hình vùng này tạo nhiều góc nhìn thoáng và đường đang mở dần.
 
 Đông Thanh ở Nam Ban có gần Đà Lạt hơn các vùng khác không?
+
 Khoảng cách nên nhìn theo địa hình và đường thực tế thay vì chỉ tính quãng xe chạy. Mỗi vùng của Nam Ban có hướng kết nối riêng, nên cần xem cụ thể theo vị trí từng lô.
 
 Đông Thanh có thuộc xã Nam Ban Lâm Hà không?
+
 Có. Đông Thanh trước là một xã riêng, từ 1/7/2025 nhập vào xã Nam Ban Lâm Hà cùng thị trấn Nam Ban, Gia Lâm và Mê Linh. Người dân vẫn quen gọi vùng này là Đông Thanh.
+
+Nguồn & lưu ý
+
+Đông Thanh nhập vào xã Nam Ban Lâm Hà theo Nghị quyết 1671/NQ-UBTVQH15 (1/7/2025). Mô tả đặc trưng vùng, cảnh quan và tình trạng đường sá là quan sát thực địa của Nam Ban Panorama. Các địa điểm được nhắc nhằm định vị khu vực. Bài không nêu giá từng thửa hay xếp hạng giá giữa các vùng; nền đất, độ dốc, pháp lý của một lô cụ thể cần được kiểm tra trực tiếp tại thực địa.
 
 ---
 
@@ -12474,6 +12506,8 @@ Mê Linh là vùng đồi nên cà phê phủ rộng, đúng chất đất đỏ
 Mê Linh ở Nam Ban có gì để nhận đường?
 
 Vài mốc quen thuộc để định vị khu này.
+
+Ranh vùng này nằm đâu, cao thấp ra sao, xem trên bản đồ Mê Linh Nam Ban.
 
 Đèo Tà Nung là mốc lớn nhất — ra khỏi đèo về phía Nam Ban là vào địa phận Mê Linh. Trong vùng còn có Nacasoo Hill ở khu thôn 2, và các thôn như thôn 8. Khi ai chỉ đường “phía Mê Linh”, “gần Tà Nung” thì là nói khu này.
 
@@ -12527,7 +12561,7 @@ Mê Linh nhập vào xã Nam Ban Lâm Hà theo Nghị quyết 1671/NQ-UBTVQH15 (
 
 ---
 
-## Đất Gia Lâm Nam Ban thế nào? Vùng dâu tằm, cà phê ở Lâm Hà
+## Đất Gia Lâm ở Nam Ban thế nào?
 
 URL: https://nambanpanorama.com/dat-gia-lam-nam-ban
 
@@ -12557,6 +12591,8 @@ Gia Lâm ở Nam Ban có gì để nhận đường?
 
 Vài mốc quen thuộc để định vị khi ai chỉ đường “khu Gia Lâm”.
 
+Ranh vùng này nằm đâu, cao thấp ra sao, xem trên bản đồ Gia Lâm Nam Ban.
+
 Gia Lâm có chợ riêng, có xưởng tơ ở thôn 4, và một khu nhà vườn được làm quy củ mà dân quanh đây quen gọi theo tên HT86. Mấy chỗ đó đủ để hình dung vị trí khi nghe nhắc tới vùng này.
 
 Đường sá và địa hình Gia Lâm ở Nam Ban ra sao?
@@ -12577,22 +12613,33 @@ Hợp nhất với người tìm đất nông nghiệp có sẵn cây, hoặc đ
 
 Nếu muốn một mảnh có sẵn cà phê, dâu — vừa giữ đất vừa có thu — thì Gia Lâm là vùng như vậy, vì đây vốn là đất làm nghề. Muốn làm một căn nhà vườn giữa không gian cây trái, có nghề nông xung quanh, cũng hợp. Còn nếu muốn ở gần chợ, gần tiện ích, đông đúc thì khu trung tâm hợp hơn — mỗi vùng một kiểu, tùy mình cần gì. Cách chọn vùng theo nhu cầu tôi để ở nên xem khu nào ở Nam Ban.
 
+Đã hiểu khu vực rồi thì có thể xem những lô đất đang bán ở Gia Lâm tại Nam Ban Villas.
+
 Câu hỏi thường gặp
 
 Đất Gia Lâm ở Nam Ban thế nào?
+
 Gia Lâm là vùng nông nghiệp phía nam Nam Ban, đất phần nhiều là đất vườn đang canh tác dâu tằm và cà phê. Tính chất và giá từng thửa tùy vị trí cụ thể.
 
 Gia Lâm ở Nam Ban trồng gì?
+
 Chủ yếu dâu tằm và cà phê đi song song. Gia Lâm là một trong những vùng gắn với nghề dâu tằm lâu đời của Nam Ban, xét diện tích thì cà phê phủ rộng.
 
 Gia Lâm có thuộc xã Nam Ban Lâm Hà không?
+
 Có. Gia Lâm trước là một xã riêng, từ 1/7/2025 nhập vào xã Nam Ban Lâm Hà cùng thị trấn Nam Ban, Mê Linh và Đông Thanh. Người dân vẫn quen gọi vùng này là Gia Lâm.
 
 Đất Gia Lâm Nam Ban hợp mua để làm gì?
+
 Hợp với người tìm đất nông nghiệp có sẵn cây, hoặc đất vườn để làm nhà vườn. Đây vốn là vùng làm nghề nông nên phù hợp mục đích canh tác kết hợp ở.
 
 “Gia Lâm” ở Nam Ban có phải huyện Gia Lâm Hà Nội không?
+
 Không phải cùng một nơi. “Gia Lâm” ở Nam Ban là một vùng trong xã Nam Ban Lâm Hà, được đặt tên theo quê gốc của những người từ Gia Lâm (Hà Nội) vào lập vùng kinh tế mới từ năm 1976.
+
+Nguồn & lưu ý
+
+Gia Lâm nhập vào xã Nam Ban Lâm Hà theo Nghị quyết 1671/NQ-UBTVQH15 (1/7/2025). Mô tả đặc trưng vùng, nghề nghiệp và cảnh quan là quan sát thực địa của Nam Ban Panorama. Các địa điểm được nhắc chỉ nhằm định vị khu vực. Bài không nêu giá từng thửa hay xếp hạng giá giữa các vùng; giá và pháp lý của một lô đất cụ thể cần được kiểm tra trực tiếp.
 
 ---
 
