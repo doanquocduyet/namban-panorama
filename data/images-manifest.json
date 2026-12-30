@@ -8633,6 +8633,9 @@
     "index.html": [
      "og",
      "twitter"
+    ],
+    "image-sitemap.xml": [
+     "ref"
     ]
    }
   },
