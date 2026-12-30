@@ -437,6 +437,18 @@
    "used_in": {},
    "status": "unused"
   },
+  "ban-do-ranh-xa-cu-nam-ban.webp": {
+   "kb": 60,
+   "dims": [
+    981,
+    837
+   ],
+   "used_in": {
+    "ban-do-nam-ban.html": [
+     "display"
+    ]
+   }
+  },
   "ban-do-sai-gon-nam-ban.webp": {
    "kb": 289,
    "dims": [
@@ -2913,8 +2925,8 @@
     ]
    }
   },
-  "do-cao-nam-ban-3d-1600.webp": {
-   "kb": 52,
+  "do-cao-nam-ban-nam-ha-1600.webp": {
+   "kb": 67,
    "dims": [
     1600,
     1200
@@ -2927,14 +2939,11 @@
     "en/nam-ban-map.html": [
      "display",
      "ref"
-    ],
-    "image-sitemap.xml": [
-     "ref"
     ]
    }
   },
-  "do-cao-nam-ban-3d-900.webp": {
-   "kb": 26,
+  "do-cao-nam-ban-nam-ha-900.webp": {
+   "kb": 33,
    "dims": [
     900,
     675
@@ -8959,8 +8968,8 @@
     ]
    }
   },
-  "ranh-xa-cu-nam-ban-1600.webp": {
-   "kb": 96,
+  "ranh-nam-ban-nam-ha-1600.webp": {
+   "kb": 126,
    "dims": [
     1600,
     1200
@@ -8973,14 +8982,11 @@
     "en/nam-ban-map.html": [
      "display",
      "ref"
-    ],
-    "image-sitemap.xml": [
-     "ref"
     ]
    }
   },
-  "ranh-xa-cu-nam-ban-900.webp": {
-   "kb": 46,
+  "ranh-nam-ban-nam-ha-900.webp": {
+   "kb": 61,
    "dims": [
     900,
     675
@@ -8991,21 +8997,6 @@
     ],
     "en/nam-ban-map.html": [
      "display"
-    ]
-   }
-  },
-  "ranh-xa-cu-nam-ban-co-ten.webp": {
-   "kb": 55,
-   "dims": [
-    846,
-    842
-   ],
-   "used_in": {
-    "ban-do-nam-ban.html": [
-     "display"
-    ],
-    "image-sitemap.xml": [
-     "ref"
     ]
    }
   },
