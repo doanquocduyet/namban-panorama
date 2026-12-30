@@ -135,6 +135,8 @@ Thêm bài mới: theo hệ A thì **nhớ nạp `nav.css`**.
 - Ba lớp: Nối với Đà Lạt · Ranh xã cũ · Độ cao. Mở thẳng một lớp/vùng bằng đuôi `#ranh`, `#do-cao`, `#me-linh`, `#trung-tam`, `#dong-thanh`, `#gia-lam`.
 - **Ranh xã cũ và tọa độ địa danh lấy theo bản đồ Villas** (Chú: "vị trí ở bản đồ Villas làm chuẩn, tôi tự làm chính xác"); chỉ lấy ranh + địa danh, KHÔNG lấy lô, giá, số lô.
   Ranh gốc là OpenStreetMap/Overture. Diện tích 43/20/34/20 km² đo theo ranh đó (tổng 117,6; thị trấn cũ khớp 20,47 của QĐ 1078), luôn ghi "khoảng".
+- **Nam Hà** vẽ kèm từ 30/12/2026 (Chú: "thêm bản đồ Nam Hà vào chung", "không cần chi tiết như Nam Ban", "trang chủ không cần"): khối màu nhạt, đuôi `#nam-ha`, thẻ ngắn, luôn ghi là xã khác.
+  Chỉ phần Nam Hà cũ (đo 23 km², khớp 2.345 ha lúc lập xã), chưa có ranh Phi Tô. KHÔNG cộng vào bốn vùng, không vào trang chủ.
 - Độ cao từng vùng (Copernicus 30 m, làm tròn): Mê Linh 1.000–1.400, trung tâm 900–1.050, Đông Thanh 950–1.550, Gia Lâm 850–1.100 m. Số chung của Nam Ban vẫn là 800–1.000 m.
 - Cao tốc Liên Khương – Prenn: nét mảnh màu trầm, chữ "đèo Prenn" nhỏ, không nổi bật (Chú dặn).
 - Trang chủ (VI, EN): khối `section.vt` sau ô tìm kiếm, bấm vào sang trang bản đồ mở sẵn lớp ranh.

@@ -16,7 +16,8 @@
 .bd-anh path{fill:none;stroke-linecap:round;stroke-linejoin:round}
 .bd-anh .mo{fill:rgba(250,246,238,0);cursor:pointer;transition:fill .2s}.bd-anh .xe{fill:#f26e22;stroke:#fff;stroke-width:3.2;pointer-events:none}
 .bd-anh .v{stroke:#fffaf0;stroke-width:2.6;cursor:pointer;fill-opacity:.42;transition:fill-opacity .3s}
-.v.me-linh{fill:#5f7f5a}.v.trung-tam{fill:#d08a55}.v.dong-thanh{fill:#d9c98f}.v.gia-lam{fill:#86a3a0}
+.v.me-linh{fill:#5f7f5a}.v.trung-tam{fill:#d08a55}.v.dong-thanh{fill:#d9c98f}.v.gia-lam{fill:#86a3a0}.bd-anh .v.nam-ha{fill-opacity:0}
+.bd-anh .mo.ke{stroke:#fffaf0;stroke-width:1.8;stroke-dasharray:1 5;fill:rgba(250,246,238,.16)}
 .bd[data-lop=cao] .v{fill:#fffaf0;fill-opacity:0}
 .bd-anh .co .v{fill:#ece5d6;fill-opacity:.72;stroke-width:1.4}.bd-anh .co .v.on{fill-opacity:0}
 .bd-anh .vien{stroke:#f26e22;stroke-width:2.6;pointer-events:none}
@@ -28,7 +29,7 @@
 .bd.co3d canvas{opacity:1}.bd.co3d .bd-anh{opacity:0;visibility:hidden;pointer-events:none}
 .bd-nh{position:absolute;inset:0;pointer-events:none;overflow:hidden;opacity:0;transition:opacity .5s}.bd.co3d .bd-nh{opacity:1}
 .bd .n{position:absolute;left:0;top:0;white-space:nowrap;text-align:center;font:500 17px/1.12 Fraunces,serif;color:var(--ink);text-shadow:0 0 3px #f1ece2,0 0 5px #f1ece2,0 0 9px #f1ece2,0 0 13px #f1ece2;will-change:transform}
-.bd-anh .n{transform:translate(-50%,-50%) scale(var(--n));pointer-events:none}.bd .n[hidden]{display:none}.bd-anh .n.tr{transform:translate(12px,-50%) scale(var(--n))}
+.bd-anh .n{transform:translate(-50%,-50%) scale(var(--n));pointer-events:none}.bd .n[hidden]{display:none}.bd .n.ke{color:#4d4839;font-size:16px;text-shadow:0 0 5px #f1ece2,0 0 9px #f1ece2}.bd .n.ke small{color:#4d4839}.bd-anh .n.tr{transform:translate(12px,-50%) scale(var(--n))}
 .bd .n.nho{font:400 13.5px/1 'Be Vietnam Pro',sans-serif;color:#5c5647}
 .bd-anh .ten{transition:opacity .3s}.bd.chon .bd-anh .ten{opacity:0}
 .bd .n.moc{width:0;height:0;transform:scale(var(--n));font:500 14.5px/1.2 'Be Vietnam Pro',sans-serif;pointer-events:auto;cursor:pointer;color:#fffaf0;text-shadow:0 0 3px #1e2a20,0 0 6px #1e2a20,0 0 10px #1e2a20}
@@ -53,6 +54,7 @@
 .bd-p[hidden]{display:none}
 .bd-r{display:flex;justify-content:space-between;align-items:baseline;gap:14px;padding:11px 0;border-top:1px solid #d8cfbd;font-size:14.5px;color:var(--muted)}
 button.bd-r{width:100%;border-width:1px 0 0;background:none;text-align:left;cursor:pointer;min-height:44px;font-family:'Be Vietnam Pro',sans-serif;color:var(--ink)}button.bd-r span::before{content:"";display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:10px;vertical-align:-1px;border:1px solid rgba(26,24,21,.15)}
+button.bd-r.ke span{color:var(--muted)}button.bd-r.ke span::before{background:#e3dcc4}button.bd-r.ke small{margin:0}
 button[data-vung=me-linh] span::before{background:#5f7f5a}button[data-vung=trung-tam] span::before{background:#d08a55}button[data-vung=dong-thanh] span::before{background:#d9c98f}button[data-vung=gia-lam] span::before{background:#86a3a0}
 @media(hover:hover){button.bd-r:hover span{color:#b8460f}}
 .bd-lui{border:0;background:none;padding:0;min-height:44px;font:500 14px 'Be Vietnam Pro',sans-serif;color:#b8460f;cursor:pointer}
