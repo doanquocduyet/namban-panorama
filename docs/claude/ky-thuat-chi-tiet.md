@@ -175,3 +175,4 @@
 - **Video trong bài (31/12/2026, clip tua nhanh Chú gửi):** `video/<slug>.mp4` H.264, không tiếng, 1024 px, `+faststart`; ảnh poster `images/<slug>.webp`. Thẻ `<video muted loop playsinline preload="none">`
   trong `<figure>` + script nhỏ ngay sau: chỉ chạy khi cuộn tới (IntersectionObserver), máy bật "giảm chuyển động" thì hiện nút điều khiển, không tự chạy. Thêm `VideoObject` JSON-LD. Bản đầu: `/nam-ban-sau-6h-toi`.
   Clip tải từ app về hay bị xoay ngang trong khung dọc: xem khung hình trước, xoay lại bằng `transpose`. Ảnh chụp màn hình tin rao có logo/tên tài khoản bên khác: KHÔNG lên web, không vào kho ảnh.
+- **`nha-vuon-den-day-hoang-hon.webp`** (Chú xác nhận 31/12/2026): nhà vườn ở Nam Ban, cũng là ảnh của một căn Villas đang bán. Trên Panorama chỉ ghi là nhà vườn, KHÔNG nói đang bán, giá, diện tích, KHÔNG link sang tin đó (Panorama → Villas đã đủ 5 link). Đang ở `/mua-nha-xay-san-nam-ban`, `/homestay-nam-ban-co-lai-khong` (đủ 2 bài).
