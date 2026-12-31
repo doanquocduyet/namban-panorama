@@ -167,3 +167,4 @@
 - Trang tin `/nam-ban-co-gi-moi` (Chú hỏi 29/12/2026): không có H2 nên mục lục theo THÁNG — "Trong trang này · N tin · M tháng", mỗi dòng "Tháng 12/2026 · 8 tin",
   đặt trước dòng thời gian; `add-toc.py` gắn `id="thang-M-YYYY"` vào tin đầu mỗi tháng (tự viết lại sau mỗi push). Tin phải xếp mới → cũ; ngày ghi dạng `…M/YYYY` ở cuối.
 - Bài mới: H2 hỏi–đáp cuối bài phải có `class="faq-h"` (mục lục ghi "Hỏi", số mục không đếm nó). CSS ở `panorama-article.css`, JS ở `panorama-utils.js`.
+- **Tên file ảnh sai (Chú đính chính 31/12/2026):** `duong-nhua-trung-tam-nam-ha-tu-tren-cao.webp` là **một khu ở Nam Hà**, KHÔNG phải trung tâm xã Nam Hà. Giữ tên file (đổi thì mất URL ảnh đã lập chỉ mục); alt/caption ghi "một khu thuộc (xã) Nam Hà".
