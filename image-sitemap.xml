@@ -656,6 +656,7 @@
   </url>
   <url>
     <loc>https://nambanpanorama.com/homestay-nam-ban-co-lai-khong</loc>
+    <image:image><image:loc>https://nambanpanorama.com/images/nha-vuon-den-day-hoang-hon.webp</image:loc></image:image>
     <image:image><image:loc>https://nambanpanorama.com/images/nha-go-farmstay-nam-ban.webp</image:loc></image:image>
     <image:image><image:loc>https://nambanpanorama.com/images/villa-khung-go-rung-thong.jpg</image:loc></image:image>
     <image:image><image:loc>https://nambanpanorama.com/images/homestay-nam-ban-co-lai-khong.jpg</image:loc></image:image>
@@ -911,6 +912,7 @@
   <url>
     <loc>https://nambanpanorama.com/mua-nha-xay-san-nam-ban</loc>
     <image:image><image:loc>https://nambanpanorama.com/images/nha-moi-xay-duoi-doi-thong.webp</image:loc></image:image>
+    <image:image><image:loc>https://nambanpanorama.com/images/nha-vuon-den-day-hoang-hon.webp</image:loc></image:image>
     <image:image><image:loc>https://nambanpanorama.com/images/thung-lung-nhin-tu-nha-dang-xay.webp</image:loc></image:image>
     <image:image><image:loc>https://nambanpanorama.com/images/mua-nha-xay-san-nam-ban.jpg</image:loc></image:image>
   </url>
