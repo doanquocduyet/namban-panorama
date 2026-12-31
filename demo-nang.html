@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<!-- Google tag (gtag.js) - GA4 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-ESHM9LN735"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-ESHM9LN735');</script>
+<meta name="google-site-verification" content="DS0gtRXXFexf9_Gij0c3AMiUb_rQfspuSP-QgDb0LfE">
+<meta charset="UTF-8">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" id="favdyn">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<script>(function(){try{var h=new Date().getHours();var v=(h>=5&&h<10)?"dawn":(h>=10&&h<16)?"day":(h>=16&&h<19)?"dusk":"night";var l=document.getElementById("favdyn");if(l)l.href="/favicon-"+v+".png";}catch(e){}})();</script>
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#f1ece2" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#1e2a20" media="(prefers-color-scheme: dark)">
+<meta name="robots" content="noindex, nofollow">
+<title>Bản thử: nắng và bóng đồi ở Nam Ban | Nam Ban Panorama</title>
+<meta name="description" content="Bản thử nội bộ: xem nắng và bóng đồi ở Nam Ban theo giờ, theo ngày trên bản đồ 3D.">
+<link rel="canonical" href="https://nambanpanorama.com/demo-nang">
+<meta name="pm-audio" content="none">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;1,9..144,400&family=Be+Vietnam+Pro:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="panorama-article.css">
+<link rel="stylesheet" href="nav.css">
+<style>
+html{overflow-x:clip;}
+.wrap{max-width:1080px;margin:0 auto;padding:0 40px;}
+/* NAV */
+  nav{position:sticky;top:0;z-index:100;background:rgba(241,236,226,1);border-bottom:1px solid var(--line);}
+.navin{display:flex;align-items:center;justify-content:space-between;height:72px;}
+.logo{font-family:'Fraunces',serif;font-weight:500;font-size:20px;letter-spacing:1.8px;}
+.logo i{font-style:normal;color:var(--clay-text,#9a5b37);}
+.navlinks{display:flex;gap:38px;align-items:center;font-size:13px;color:var(--muted);font-weight:400;letter-spacing:.3px;}
+.navlinks a{position:relative;transition:color .25s ease;padding-bottom:2px;}
+.navlinks a:hover{color:var(--forest);}
+.navlinks a::after{content:"";position:absolute;left:0;bottom:-2px;width:0;height:1px;background:var(--clay);transition:width .28s ease;}
+.navlinks a:hover::after{width:100%;}
+.navlinks a{color:inherit;text-decoration:none;transition:color .25s;}
+.navlinks a:hover{color:var(--ink);}
+.hamburger{display:none;flex-direction:column;justify-content:center;gap:5px;cursor:pointer;padding:14px 10px;margin-right:-10px;background:none;border:none;}
+.hamburger span{display:block;width:22px;height:1.5px;background:var(--ink);transition:transform .3s ease,opacity .2s ease;trans-origin:center;}
+.hamburger.is-open span:nth-child(1){transform:translateY(6.5px) rotate(45deg);}
+.hamburger.is-open span:nth-child(2){opacity:0;}
+.hamburger.is-open span:nth-child(3){transform:translateY(-6.5px) rotate(-45deg);}
+  .menu-overlay{position:fixed;inset:0;background:rgba(26,24,21,.28);backdrop-filter:blur(2px);-webkit-backdrop-filter:blur(2px);z-index:999;opacity:0;visibility:hidden;transition:opacity .4s ease,visibility .4s;}
+.menu-overlay.open{opacity:1;visibility:visible;}
+  .mobile-menu{position:fixed;top:0;right:0;bottom:0;width:72%;max-width:340px;height:100vh;height:100dvh;background:rgba(244,240,232,.86);backdrop-filter:blur(22px) saturate(1.2);-webkit-backdrop-filter:blur(22px) saturate(1.2);border-left:1px solid rgba(157,93,56,.14);box-shadow:-18px 0 50px rgba(26,24,21,.16);z-index:1000;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:0;padding:0 0 0 40px;opacity:1;visibility:hidden;transform:translateX(100%);transition:transform .44s cubic-bezier(.22,.61,.36,1),visibility .44s;}
+.mobile-menu.open{visibility:visible;transform:translateX(0);}
+.mobile-logo{font-family:'Fraunces',serif;font-style:italic;font-size:13px;letter-spacing:2.5px;text-transform:uppercase;color:var(--clay-text,#9a5b37);margin-bottom:34px;opacity:0;transition:opacity .5s ease .2s;}
+.mobile-menu.open .mobile-logo{opacity:1;}
+.mobile-menu a{font-family:'Fraunces',serif;font-size:25px;font-weight:300;color:var(--ink);text-decoration:none;letter-spacing:.2px;padding:15px 0;opacity:0;transform:translateX(18px);transition:opacity .5s ease,transform .5s cubic-bezier(.22,.61,.36,1),color .2s;}
+.mobile-menu.open a{opacity:1;transform:translateX(0);}
+.mobile-menu.open a:nth-of-type(1){transition-delay:.14s;}
+.mobile-menu.open a:nth-of-type(2){transition-delay:.20s;}
+.mobile-menu.open a:nth-of-type(3){transition-delay:.26s;}
+.mobile-menu.open a:nth-of-type(4){transition-delay:.32s;}
+.mobile-menu a:active,.mobile-menu a:hover{color:var(--clay-text,#9a5b37);}
+.mobile-close{position:fixed;top:20px;right:22px;width:42px;height:42px;font-size:26px;color:var(--ink);cursor:pointer;background:rgba(244,240,232,.6);border:1px solid rgba(157,93,56,.18);border-radius:50%;line-height:0;padding:0;z-index:1001;display:flex;align-items:center;justify-content:center;opacity:0;visibility:hidden;transition:opacity .4s ease .1s,visibility .4s,transform .3s;}
+.mobile-close.open{opacity:1;visibility:visible;}
+.wrap{padding:0 24px;}
+@media(max-width:900px){
+nav{background:rgba(241,236,226,1);}
+.navlinks{display:none;}
+.hamburger{display:flex;}
+}
+.read-progress{position:fixed;top:0;left:0;height:3px;width:0;background:var(--clay);z-index:1002;transition:width .12s linear;}
+nav{transition:box-shadow .3s ease;}
+.navin{transition:height .3s ease;}
+.crumb{display:flex;align-items:center;gap:8px;padding:16px 0 2px;font-size:12px;color:var(--stone-text,#726a5c);letter-spacing:.3px;flex-wrap:wrap;}
+.crumb a{color:var(--muted);text-decoration:none;transition:color .2s;}
+.crumb a:hover{color:var(--clay-text,#9a5b37);}
+.crumb .sep{color:var(--stone-text,#726a5c);}
+.crumb .cur{color:var(--ink);}
+@media(min-width:901px){
+  nav.scrolled .navin{height:54px;}
+  nav.scrolled{box-shadow:0 1px 14px rgba(26,24,21,.07);}
+}
+@media(max-width:900px){.crumb{display:none;}}
+::selection{background:#2f4034;color:#f1ece2;}
+h1,h2,h3{text-wrap:balance;}
+p,li,figcaption{text-wrap:pretty;}
+body{text-rendering:optimizeLegibility;font-kerning:normal;-webkit-tap-highlight-color:transparent;}
+a,button{touch-action:manipulation;}
+.art-body blockquote{border-left:3px solid var(--clay-soft);margin:22px 0;padding:6px 0 6px 20px;font-family:'Fraunces',serif;font-style:italic;font-weight:300;font-size:19px;color:var(--forest);line-height:1.5;}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;}html{scroll-behavior:auto!important;}}
+
+/* bảng tra cứu — ngoại lệ của luật không dùng bảng */
+.tbl-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:22px 0 30px;}
+.fact-table{border-collapse:collapse;width:100%;min-width:0;font-size:15px;line-height:1.6;}
+.fact-table th,.fact-table td{text-align:left;padding:11px 16px 11px 0;
+  border-bottom:1px solid var(--line);vertical-align:top;}
+.fact-table th{font-weight:500;color:var(--muted);width:38%;white-space:nowrap;padding-right:22px;}
+.fact-table td{color:var(--ink);}
+.fact-table tr:last-child th,.fact-table tr:last-child td{border-bottom:none;}
+@media(max-width:520px){
+  .fact-table{font-size:14.5px;}
+  .fact-table th{width:44%;white-space:normal;padding-right:14px;}
+}
+/* bảng so sánh hai vùng */
+.cmp-table{border-collapse:collapse;width:100%;font-size:15px;line-height:1.55;min-width:520px}
+.cmp-table th,.cmp-table td{text-align:left;padding:11px 14px 11px 0;border-bottom:1px solid var(--line);vertical-align:top}
+.cmp-table thead th{font-family:'Fraunces',serif;font-weight:400;font-size:17px;color:var(--forest);border-bottom:1.5px solid var(--ink)}
+.cmp-table tbody th{font-weight:500;color:var(--muted);width:30%;padding-right:18px}
+.cmp-table tr:last-child th,.cmp-table tr:last-child td{border-bottom:none}
+.tbl-note{font-size:13.5px!important;color:var(--muted);line-height:1.6;margin-top:-14px!important}
+@media(max-width:600px){.cmp-table{min-width:0;font-size:14.5px}.cmp-table thead{display:none}.cmp-table,.cmp-table tbody{display:block}.cmp-table tr{display:grid;grid-template-columns:1fr 1fr;column-gap:16px;padding:12px 0;border-bottom:1px solid var(--line)}.cmp-table tbody th{grid-column:1/-1;width:auto;padding:0 0 6px;border:0;font-size:13px;letter-spacing:.2px}.cmp-table td{border:0;padding:0}.cmp-table td::before{content:attr(data-l);display:block;font-family:'Fraunces',serif;font-size:14px;color:var(--forest);margin-bottom:2px}.cmp-table tr:last-child{border-bottom:none}.tbl-note{margin-top:0!important}}
+</style>
+<link rel="alternate" type="application/rss+xml" title="Nam Ban Panorama" href="https://nambanpanorama.com/feed.xml">
+<link rel="stylesheet" href="/demo-nang.css?v=1">
+</head>
+<body>
+<nav>
+  <div class="navin">
+    <a class="logo" href="/">Nam&nbsp;Ban Panorama <span class="logo-intel">Intelligence</span></a>
+    <button class="hamburger" onclick="toggleMenu()" aria-label="Menu"><span></span><span></span><span></span></button>
+    <div class="navlinks" id="navlinks">
+      <a href="nam-ban">Về Nam Ban</a>
+      <a href="dat">Về Đất</a>
+      <a href="dau-tu">Đầu tư</a>
+      <a href="trao-doi" class="nav-cta">Trao đổi</a>
+    </div>
+  </div>
+</nav>
+<div class="menu-overlay" id="menuOverlay" onclick="toggleMenu()"></div>
+<button class="mobile-close" id="mobileClose" onclick="toggleMenu()" aria-label="Đóng">×</button>
+<div class="mobile-menu" id="mobileMenu">
+  <span class="mobile-logo">Panorama</span>
+  <a href="nam-ban" onclick="toggleMenu()">Về Nam Ban</a>
+  <a href="dat" onclick="toggleMenu()">Về Đất</a>
+  <a href="dau-tu" onclick="toggleMenu()">Đầu tư</a>
+  <a href="trao-doi" onclick="toggleMenu()">Trao đổi</a>
+</div>
+
+<section class="nx" id="nx" data-che="gio" aria-label="Nắng và bóng đồi ở Nam Ban">
+<div class="nx-trai">
+<div class="nx-h"><p class="nx-thu">Bản thử, chưa công bố</p>
+<h1>Nắng ở Nam&nbsp;Ban: <span>giờ nào tới, giờ nào&nbsp;khuất?</span></h1>
+<p class="nx-lead">Chạm một chỗ trên bản đồ, rồi kéo giờ và ngày để xem đồi nào che&nbsp;nắng.</p></div>
+<div class="nx-the">
+<div class="nx-noi"><button type="button" data-d="1996,-1978" aria-pressed="false">Khu nhà trắng</button><button type="button" data-d="2065,605" aria-pressed="false">Hồ Đông Thanh</button><button type="button" data-d="-1740,-362" aria-pressed="false">Chợ Thăng Long</button><button type="button" data-d="-4983,3764" aria-pressed="false">Đồi chè Mê Linh</button><button type="button" data-d="-3308,463" aria-pressed="false">Hồ Bãi Công</button><button type="button" data-d="-2583,-2699" aria-pressed="false">Thác Voi</button></div>
+<div class="t-dau"><b class="t-ten">&nbsp;</b><span class="t-cao"></span></div>
+<div class="t-so"><div><span>Nắng tới</span><b class="t-toi">–</b></div><div><span>Nắng khuất</span><b class="t-khuat">–</b></div><div><span>Có nắng</span><b class="t-co">–</b></div></div>
+<p class="t-cau" aria-live="polite"></p>
+<div class="t-nhin"><figure class="h-d"><svg viewBox="0 0 160 84" aria-hidden="true"><path class="duong"/><circle class="mt" r="5.5"/><path class="doi"/></svg><figcaption><b>Nhìn ra đông</b><span>bắc</span><span>nam</span></figcaption></figure><figure class="h-t"><svg viewBox="0 0 160 84" aria-hidden="true"><path class="duong"/><circle class="mt" r="5.5"/><path class="doi"/></svg><figcaption><b>Nhìn ra tây</b><span>nam</span><span>bắc</span></figcaption></figure></div>
+<p class="t-huong"></p>
+<p class="t-luu">Tính cho trời quang, theo địa hình. Chưa tính mây, nhà và cây. Giờ làm tròn 5&nbsp;phút.</p>
+</div>
+</div>
+<div class="nx-san" aria-label="Bản đồ 3D Nam Ban, kéo để xoay, chạm để chọn điểm">
+<svg class="nx-vom" aria-hidden="true"><path class="vg"/><path class="ch"/><path class="cd"/><path class="c0"/><path class="tia"/></svg>
+<div class="nx-nh" aria-hidden="true">
+<span class="n" data-p="-4300,3300">Mê&nbsp;Linh</span><span class="n" data-p="-3600,-1250">Trung&nbsp;tâm</span><span class="n" data-p="3700,900">Đông&nbsp;Thanh</span><span class="n" data-p="-2500,-5500">Gia&nbsp;Lâm</span>
+<span class="h" data-az="0">Bắc</span><span class="h" data-az="90">Đông</span><span class="h" data-az="180">Nam</span><span class="h" data-az="270">Tây</span>
+<i class="nx-ghim" hidden></i><i class="nx-mt"></i></div>
+<div class="nx-che"><button type="button" data-c="gio" aria-pressed="true">Theo giờ</button><button type="button" data-c="ca" aria-pressed="false">Cả ngày</button></div>
+<p class="nx-cho">Đang dựng bản đồ…</p>
+</div>
+<div class="nx-dk">
+<div class="d-gio"><button type="button" class="nx-chay" aria-label="Chạy cả ngày" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="p1" d="M8 5.5v13l11-6.5z"/><path class="p2" d="M9 7v10M15 7v10"/></svg></button>
+<label for="gio"><b class="g-gio">16:00</b><span class="g-tt"></span></label><input type="range" id="gio" min="300" max="1140" step="5" value="960"></div>
+<div class="d-ca"><span class="cg-lo"></span><i></i><span class="cg-hi"></span><em>có thể đón nắng trong ngày</em></div>
+<div class="d-ngay"><label for="ngay"><b class="g-ngay">21 tháng 12</b></label><input type="range" id="ngay" min="1" max="365" step="1" value="355">
+<div class="nx-mua"><button type="button" data-n="80">Tháng&nbsp;3</button><button type="button" data-n="172">Tháng&nbsp;6</button><button type="button" data-n="266">Tháng&nbsp;9</button><button type="button" data-n="355">Tháng&nbsp;12</button></div></div>
+</div>
+<p class="nx-ng">© OpenStreetMap, Overture, Copernicus</p>
+</section>
+<footer>
+  <div class="contact-line">
+    <a href="trao-doi" style="color:var(--clay-soft);text-decoration:none;font-size:13px;letter-spacing:.3px;">Trao đổi trực tiếp</a><br>
+    <a href="mailto:nambanpanorama@gmail.com">nambanpanorama@gmail.com</a>
+  </div>
+  <div class="meta">NAM&nbsp;BAN PANORAMA</div>
+</footer>
+
+<script>
+function toggleMenu(){
+  var m=document.getElementById('mobileMenu');
+  var ov=document.getElementById('menuOverlay');
+  var cl=document.getElementById('mobileClose');
+  var hb=document.querySelector('.hamburger');
+  var open=m.classList.toggle('open');
+  if(ov)ov.classList.toggle('open',open);
+  if(cl)cl.classList.toggle('open',open);
+  if(hb)hb.classList.toggle('is-open',open);
+  document.body.style.overflow=open?'hidden':'';
+}
+document.addEventListener('keydown',function(e){
+  if(e.key==='Escape'){var m=document.getElementById('mobileMenu');if(m&&m.classList.contains('open'))toggleMenu();}
+});
+</script>
+<script defer src="/panorama-utils.js"></script>
+<script type="module" src="/demo-nang.js?v=1"></script>
+</body>
+</html>

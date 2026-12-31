@@ -146,3 +146,9 @@ Thêm bài mới: theo hệ A thì **nhớ nạp `nav.css`**.
 ### Băng Notes / Brief / Selection / Advisory trên trang chủ — BẤM ĐƯỢC (Chú duyệt 30/12/2026)
 Notes → `/nam-ban` · Brief → `/brief` (chữ phụ "Bản tin chuyên đề", vì Brief không định kỳ) · Selection → `/dat#doc-lo` · Advisory → `/dau-tu`. Advisory KHÔNG dẫn về `/trao-doi`
 (Chú: "góc nhìn độc lập sao lại để trao đổi"). Mục 03 "Panorama Selection" bên dưới giữ nguyên.
+
+### Bản thử "Nắng và bóng đồi" `/demo-nang` (Chú gật vẽ demo 31/12/2026; CHƯA duyệt đưa lên bản đồ thật)
+- `demo-nang.html/.js/.css`, noindex, không link từ trang nào. Dùng lại `data/ban-do/` + three.js của `/ban-do-nam-ban`. Vị trí mặt trời theo công thức NOAA; bóng quét trên lưới độ cao THẬT
+  (hình vẽ phóng đồi 1,9 lần nhưng bóng tính trước khi phóng). Giờ nắng từng điểm tính bằng đường chân trời riêng; đối chiếu hai cách: khớp 5.028/5.049 lần thử.
+- Luôn ghi: trời quang, theo địa hình, chưa tính mây, nhà, cây; giờ làm tròn 5 phút. Không gắn giá, lô, không gọi chỗ nào "đẹp/xấu".
+- Duyệt thì gộp thành lớp thứ tư của bản đồ (chỉ tải khi bấm), rồi gỡ trang thử + 301. Không duyệt thì xoá ba file.
