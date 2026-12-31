@@ -8,8 +8,8 @@
   "css": "nền qua url() trong CSS",
   "unused": "chưa trỏ ở đâu — dự trữ trong kho"
  },
- "total_images": 729,
- "unused_count": 132,
+ "total_images": 736,
+ "unused_count": 134,
  "unused": [
   "anh-ve-tinh-thua-dat-nam-ban-gis.webp",
   "ban-an-trang-tri-giang-sinh.webp",
@@ -109,6 +109,7 @@
   "nha-mai-ngoi-hoang-hon-hoa-tim.webp",
   "nha-ong-mai-doc-san-trong.webp",
   "nha-tho-giao-xu-nam-ban.webp",
+  "nha-vuon-den-day-hoang-hon.webp",
   "noi-that-biet-thu-ban-dao-bep.webp",
   "nuoc-uong-binh-lon-tren-nen-gach.webp",
   "og-san-bay-lien-khuong-mo-lai.jpg",
@@ -135,6 +136,7 @@
   "tram-sac-nam-ban-toan-canh.webp",
   "tram-sac-nam-ban-troi-chieu.webp",
   "trang-banh-cuon-cho-gia-lam.webp",
+  "troi-sao-dem-khu-nha-trang-dong-thanh.webp",
   "trong-xe-khach-len-nam-ban.webp",
   "tu-banh-croissant-nam-ban.webp",
   "tuong-duc-me-nha-tho-nam-ban.webp",
@@ -291,12 +293,12 @@
      "schema",
      "twitter"
     ],
-    "ban-dat-nam-ban.html": [
+    "mua-dat-nam-ban-500-trieu-1-ty.html": [
      "og",
      "schema",
      "twitter"
     ],
-    "mua-dat-nam-ban-500-trieu-1-ty.html": [
+    "ban-dat-nam-ban.html": [
      "og",
      "schema",
      "twitter"
@@ -910,13 +912,13 @@
     630
    ],
    "used_in": {
+    "brief.html": [
+     "og",
+     "twitter"
+    ],
     "brief-02.html": [
      "og",
      "schema",
-     "twitter"
-    ],
-    "brief.html": [
-     "og",
      "twitter"
     ],
     "image-sitemap.xml": [
@@ -1101,10 +1103,10 @@
     896
    ],
    "used_in": {
-    "tiem-nang-dau-tu.html": [
+    "ca-phe-nam-ban.html": [
      "display"
     ],
-    "ca-phe-nam-ban.html": [
+    "tiem-nang-dau-tu.html": [
      "display"
     ],
     "image-sitemap.xml": [
@@ -1137,10 +1139,10 @@
     1066
    ],
    "used_in": {
-    "dat-nam-ban-trong-cay-gi.html": [
+    "ca-phe-nam-ban.html": [
      "display"
     ],
-    "ca-phe-nam-ban.html": [
+    "dat-nam-ban-trong-cay-gi.html": [
      "display"
     ],
     "image-sitemap.xml": [
@@ -1188,10 +1190,10 @@
     1066
    ],
    "used_in": {
-    "ai-nam-ban.html": [
+    "chi-phi-trong-ca-phe-nam-ban.html": [
      "display"
     ],
-    "chi-phi-trong-ca-phe-nam-ban.html": [
+    "ai-nam-ban.html": [
      "display"
     ],
     "image-sitemap.xml": [
@@ -1239,10 +1241,10 @@
     1066
    ],
    "used_in": {
-    "gia-ca-phe-va-gia-dat-nam-ban.html": [
+    "nam-ban-hay-cau-dat.html": [
      "display"
     ],
-    "nam-ban-hay-cau-dat.html": [
+    "gia-ca-phe-va-gia-dat-nam-ban.html": [
      "display"
     ],
     "image-sitemap.xml": [
@@ -1661,10 +1663,10 @@
     1200
    ],
    "used_in": {
-    "cho-nam-ban.html": [
+    "so-sanh-nam-ban-bao-loc-da-lat.html": [
      "display"
     ],
-    "so-sanh-nam-ban-bao-loc-da-lat.html": [
+    "cho-nam-ban.html": [
      "display"
     ],
     "image-sitemap.xml": [
@@ -1727,14 +1729,14 @@
     630
    ],
    "used_in": {
-    "chua-linh-an-nam-ban.html": [
+    "ram-vu-lan-nam-ban.html": [
      "og",
-     "ref",
      "schema",
      "twitter"
     ],
-    "ram-vu-lan-nam-ban.html": [
+    "chua-linh-an-nam-ban.html": [
      "og",
+     "ref",
      "schema",
      "twitter"
     ],
@@ -1944,6 +1946,21 @@
     ]
    }
   },
+  "cong-thien-vien-linh-an-nhin-vao-tuong-quan-am.webp": {
+   "kb": 126,
+   "dims": [
+    900,
+    1600
+   ],
+   "used_in": {
+    "ram-vu-lan-nam-ban.html": [
+     "display"
+    ],
+    "chua-linh-an-nam-ban.html": [
+     "display"
+    ]
+   }
+  },
   "cong-thon-gan-thi-gia-lam.webp": {
    "kb": 121,
    "dims": [
@@ -1951,10 +1968,10 @@
     1224
    ],
    "used_in": {
-    "nam-ha-sap-nhap-nam-ban.html": [
+    "dat-gia-lam-nam-ban.html": [
      "display"
     ],
-    "dat-gia-lam-nam-ban.html": [
+    "nam-ha-sap-nhap-nam-ban.html": [
      "display"
     ],
     "image-sitemap.xml": [
@@ -1984,10 +2001,10 @@
     1108
    ],
    "used_in": {
-    "dat-nam-ban-chua-xay.html": [
+    "xay-nha-nho-nam-ban-bao-nhieu-tien.html": [
      "display"
     ],
-    "xay-nha-nho-nam-ban-bao-nhieu-tien.html": [
+    "dat-nam-ban-chua-xay.html": [
      "display"
     ],
     "image-sitemap.xml": [
@@ -2776,6 +2793,21 @@
    "used_in": {},
    "status": "unused"
   },
+  "dem-suong-nhin-tu-khu-nha-trang-dong-thanh.webp": {
+   "kb": 47,
+   "dims": [
+    1600,
+    900
+   ],
+   "used_in": {
+    "dat-dong-thanh-nam-ban.html": [
+     "display"
+    ],
+    "nam-ban-sau-6h-toi.html": [
+     "display"
+    ]
+   }
+  },
   "dem-suong-thung-lung-den-dien.webp": {
    "kb": 88,
    "dims": [
@@ -2860,23 +2892,20 @@
     "elephant-waterfall-nam-ban.html": [
      "display"
     ],
+    "duong-di-nam-ban.html": [
+     "display"
+    ],
     "index.html": [
      "css"
     ],
-    "duong-di-nam-ban.html": [
+    "living-in-nam-ban.html": [
      "display"
     ],
     "da-lat-di-nam-ban.html": [
      "display"
     ],
-    "living-in-nam-ban.html": [
-     "display"
-    ],
-    "fr/cascade-des-elephants-nam-ban.html": [
-     "display"
-    ],
-    "fr/vivre-a-nam-ban.html": [
-     "display"
+    "en/index.html": [
+     "css"
     ],
     "ja/nam-ban-kurashi.html": [
      "display"
@@ -2890,13 +2919,16 @@
     "ko/nam-ban-salm.html": [
      "display"
     ],
-    "en/index.html": [
-     "css"
+    "fr/cascade-des-elephants-nam-ban.html": [
+     "display"
     ],
-    "zh/nam-ban-daxiang-pubu.html": [
+    "fr/vivre-a-nam-ban.html": [
      "display"
     ],
     "zh/zai-nam-ban-shenghuo.html": [
+     "display"
+    ],
+    "zh/nam-ban-daxiang-pubu.html": [
      "display"
     ],
     "image-sitemap.xml": [
@@ -3414,10 +3446,10 @@
     1224
    ],
    "used_in": {
-    "mua-chung-dat-nam-ban.html": [
+    "dat-nam-ban-xuong-gia-ban-hay-giu.html": [
      "display"
     ],
-    "dat-nam-ban-xuong-gia-ban-hay-giu.html": [
+    "mua-chung-dat-nam-ban.html": [
      "display"
     ],
     "image-sitemap.xml": [
@@ -3492,10 +3524,10 @@
     1200
    ],
    "used_in": {
-    "doc-tin-rao-dat-nam-ban.html": [
+    "dat-nam-ban-kinh-doanh-gi.html": [
      "display"
     ],
-    "dat-nam-ban-kinh-doanh-gi.html": [
+    "doc-tin-rao-dat-nam-ban.html": [
      "display"
     ],
     "image-sitemap.xml": [
@@ -3549,10 +3581,10 @@
     1600
    ],
    "used_in": {
-    "loi-di-chung-dat-nam-ban.html": [
+    "dat-nam-ban-tho-cu-san.html": [
      "display"
     ],
-    "dat-nam-ban-tho-cu-san.html": [
+    "loi-di-chung-dat-nam-ban.html": [
      "display"
     ],
     "image-sitemap.xml": [
@@ -3666,10 +3698,10 @@
     1600
    ],
    "used_in": {
-    "5km-o-nam-ban.html": [
+    "mua-mua-nam-ban.html": [
      "display"
     ],
-    "mua-mua-nam-ban.html": [
+    "5km-o-nam-ban.html": [
      "display"
     ],
     "image-sitemap.xml": [
@@ -3714,10 +3746,10 @@
     1600
    ],
    "used_in": {
-    "tach-thua-dat-nam-ban.html": [
+    "dat-phan-lo-nam-ban.html": [
      "display"
     ],
-    "dat-phan-lo-nam-ban.html": [
+    "tach-thua-dat-nam-ban.html": [
      "display"
     ],
     "image-sitemap.xml": [
@@ -3906,10 +3938,10 @@
     863
    ],
    "used_in": {
-    "cao-toc-bao-loc-lien-khuong-nam-ban.html": [
+    "duong-di-nam-ban.html": [
      "display"
     ],
-    "duong-di-nam-ban.html": [
+    "cao-toc-bao-loc-lien-khuong-nam-ban.html": [
      "display"
     ],
     "image-sitemap.xml": [
@@ -4001,10 +4033,10 @@
     720
    ],
    "used_in": {
-    "dat-rao-nam-ban-so-ghi-xa-khac.html": [
+    "xa-nam-ha-lam-ha.html": [
      "display"
     ],
-    "xa-nam-ha-lam-ha.html": [
+    "dat-rao-nam-ban-so-ghi-xa-khac.html": [
      "display"
     ],
     "image-sitemap.xml": [
@@ -4067,10 +4099,10 @@
     1400
    ],
    "used_in": {
-    "roi-sai-gon-len-nam-ban.html": [
+    "brief-01.html": [
      "display"
     ],
-    "brief-01.html": [
+    "roi-sai-gon-len-nam-ban.html": [
      "display"
     ],
     "image-sitemap.xml": [
@@ -4091,13 +4123,13 @@
     "thac-voi-nam-ban.html": [
      "display"
     ],
-    "fr/cascade-des-elephants-nam-ban.html": [
-     "display"
-    ],
     "ja/nam-ban-zou-no-taki.html": [
      "display"
     ],
     "ko/nam-ban-kokkiri-pokpo.html": [
+     "display"
+    ],
+    "fr/cascade-des-elephants-nam-ban.html": [
      "display"
     ],
     "zh/nam-ban-daxiang-pubu.html": [
@@ -4611,18 +4643,18 @@
     900
    ],
    "used_in": {
-    "xay-nha-o-nam-ban.html": [
-     "og",
-     "schema",
-     "twitter"
+    "nam-ban-co-dang-song.html": [
+     "display"
     ],
     "co-nen-mua-dat-nam-ban-o-xa.html": [
      "og",
      "schema",
      "twitter"
     ],
-    "nam-ban-co-dang-song.html": [
-     "display"
+    "xay-nha-o-nam-ban.html": [
+     "og",
+     "schema",
+     "twitter"
     ],
     "image-sitemap.xml": [
      "ref"
@@ -4777,10 +4809,10 @@
     540
    ],
    "used_in": {
-    "ho-bai-cong-nam-ban.html": [
+    "ho-o-nam-ban.html": [
      "display"
     ],
-    "ho-o-nam-ban.html": [
+    "ho-bai-cong-nam-ban.html": [
      "display"
     ],
     "image-sitemap.xml": [
@@ -4943,10 +4975,10 @@
     1067
    ],
    "used_in": {
-    "xay-nha-giap-ho-nam-ban.html": [
+    "ho-thanh-tri-nam-ban.html": [
      "display"
     ],
-    "ho-thanh-tri-nam-ban.html": [
+    "xay-nha-giap-ho-nam-ban.html": [
      "display"
     ],
     "image-sitemap.xml": [
@@ -4993,10 +5025,10 @@
     844
    ],
    "used_in": {
-    "50-nam-vung-kinh-te-moi-nam-ban.html": [
+    "ho-tron-nam-ban.html": [
      "display"
     ],
-    "ho-tron-nam-ban.html": [
+    "50-nam-vung-kinh-te-moi-nam-ban.html": [
      "display"
     ],
     "image-sitemap.xml": [
@@ -5171,16 +5203,16 @@
     900
    ],
    "used_in": {
-    "mot-ngay-lam-vuon-nam-ban.html": [
-     "og",
-     "schema",
-     "twitter"
+    "nam-ban-hay-lac-duong.html": [
+     "display"
     ],
     "mua-dat-nam-ban.html": [
      "display"
     ],
-    "nam-ban-hay-lac-duong.html": [
-     "display"
+    "mot-ngay-lam-vuon-nam-ban.html": [
+     "og",
+     "schema",
+     "twitter"
     ],
     "image-sitemap.xml": [
      "ref"
@@ -5277,12 +5309,12 @@
     1031
    ],
    "used_in": {
-    "hoa-o-nam-ban.html": [
-     "display"
-    ],
     "tam-giac-mach-nam-ban.html": [
      "display",
      "schema"
+    ],
+    "hoa-o-nam-ban.html": [
+     "display"
     ],
     "image-sitemap.xml": [
      "ref"
@@ -6063,19 +6095,13 @@
     "elephant-waterfall-nam-ban.html": [
      "display"
     ],
-    "thac-voi-nam-ban.html": [
+    "living-in-nam-ban.html": [
      "display"
     ],
     "chua-linh-an-nam-ban.html": [
      "display"
     ],
-    "living-in-nam-ban.html": [
-     "display"
-    ],
-    "fr/cascade-des-elephants-nam-ban.html": [
-     "display"
-    ],
-    "fr/vivre-a-nam-ban.html": [
+    "thac-voi-nam-ban.html": [
      "display"
     ],
     "ja/nam-ban-kurashi.html": [
@@ -6090,10 +6116,16 @@
     "ko/nam-ban-salm.html": [
      "display"
     ],
-    "zh/nam-ban-daxiang-pubu.html": [
+    "fr/cascade-des-elephants-nam-ban.html": [
+     "display"
+    ],
+    "fr/vivre-a-nam-ban.html": [
      "display"
     ],
     "zh/zai-nam-ban-shenghuo.html": [
+     "display"
+    ],
+    "zh/nam-ban-daxiang-pubu.html": [
      "display"
     ],
     "image-sitemap.xml": [
@@ -6123,16 +6155,16 @@
     788
    ],
    "used_in": {
-    "mua-dat-nam-ban.html": [
-     "display"
-    ],
-    "dat-nam-ban-gia-re.html": [
-     "display"
-    ],
     "giu-dat-nam-ban-tu-xa.html": [
      "og",
      "schema",
      "twitter"
+    ],
+    "dat-nam-ban-gia-re.html": [
+     "display"
+    ],
+    "mua-dat-nam-ban.html": [
+     "display"
     ],
     "image-sitemap.xml": [
      "ref"
@@ -6161,10 +6193,10 @@
     969
    ],
    "used_in": {
-    "kinh-doanh-bat-dong-san-nam-ban.html": [
+    "kinh-nghiem-mua-dat-nam-ban.html": [
      "display"
     ],
-    "kinh-nghiem-mua-dat-nam-ban.html": [
+    "kinh-doanh-bat-dong-san-nam-ban.html": [
      "display"
     ],
     "image-sitemap.xml": [
@@ -6194,12 +6226,12 @@
     630
    ],
    "used_in": {
-    "thi-truong-dat-nam-ban-quy-3-2026.html": [
+    "lo-dat-nam-ban-binh-thuong.html": [
      "og",
      "schema",
      "twitter"
     ],
-    "lo-dat-nam-ban-binh-thuong.html": [
+    "thi-truong-dat-nam-ban-quy-3-2026.html": [
      "og",
      "schema",
      "twitter"
@@ -6216,10 +6248,10 @@
     720
    ],
    "used_in": {
-    "doc-lo-dat.html": [
+    "chuan-bi-truoc-khi-ban-dat-nam-ban.html": [
      "display"
     ],
-    "chuan-bi-truoc-khi-ban-dat-nam-ban.html": [
+    "doc-lo-dat.html": [
      "display"
     ],
     "image-sitemap.xml": [
@@ -6252,10 +6284,10 @@
     720
    ],
    "used_in": {
-    "dat-nam-ban-tho-cu-san.html": [
+    "do-dac-dat-nam-ban.html": [
      "display"
     ],
-    "do-dac-dat-nam-ban.html": [
+    "dat-nam-ban-tho-cu-san.html": [
      "display"
     ],
     "image-sitemap.xml": [
@@ -6411,6 +6443,18 @@
     ]
    }
   },
+  "ly-ca-phe-buoi-toi.webp": {
+   "kb": 43,
+   "dims": [
+    900,
+    1600
+   ],
+   "used_in": {
+    "lam-viec-tu-xa-o-nam-ban.html": [
+     "display"
+    ]
+   }
+  },
   "mai-ngoi-nhin-doi-ca-phe.webp": {
    "kb": 113,
    "dims": [
@@ -6481,10 +6525,10 @@
     900
    ],
    "used_in": {
-    "mua-lon-nam-ban.html": [
+    "mua-mua-nam-ban.html": [
      "display"
     ],
-    "mua-mua-nam-ban.html": [
+    "mua-lon-nam-ban.html": [
      "display"
     ],
     "image-sitemap.xml": [
@@ -6937,15 +6981,15 @@
      "schema",
      "twitter"
     ],
-    "fr/vivre-a-nam-ban.html": [
-     "og",
-     "twitter"
-    ],
     "ja/nam-ban-kurashi.html": [
      "og",
      "twitter"
     ],
     "ko/nam-ban-salm.html": [
+     "og",
+     "twitter"
+    ],
+    "fr/vivre-a-nam-ban.html": [
      "og",
      "twitter"
     ],
@@ -6965,13 +7009,13 @@
     520
    ],
    "used_in": {
-    "fr/vivre-a-nam-ban.html": [
-     "schema"
-    ],
     "ja/nam-ban-kurashi.html": [
      "schema"
     ],
     "ko/nam-ban-salm.html": [
+     "schema"
+    ],
+    "fr/vivre-a-nam-ban.html": [
      "schema"
     ],
     "zh/zai-nam-ban-shenghuo.html": [
@@ -6994,6 +7038,19 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ]
+   }
+  },
+  "nam-ban-chieu-toi-timelapse.webp": {
+   "kb": 45,
+   "dims": [
+    1024,
+    576
+   ],
+   "used_in": {
+    "nam-ban-sau-6h-toi.html": [
+     "display",
+     "schema"
     ]
    }
   },
@@ -7339,10 +7396,10 @@
     1125
    ],
    "used_in": {
-    "view-panorama-nam-ban.html": [
+    "nam-ban-hay-don-duong.html": [
      "display"
     ],
-    "nam-ban-hay-don-duong.html": [
+    "view-panorama-nam-ban.html": [
      "display"
     ],
     "image-sitemap.xml": [
@@ -7419,26 +7476,12 @@
     630
    ],
    "used_in": {
-    "mua-dat-da-lat-chon-nam-ban.html": [
-     "og",
-     "schema",
-     "twitter"
-    ],
-    "pickleball-nam-ban.html": [
-     "og",
-     "schema",
-     "twitter"
-    ],
     "kinh-nghiem-mua-dat-nam-ban.html": [
      "og",
      "schema",
      "twitter"
     ],
-    "nam-ban-co-gi-moi.html": [
-     "og",
-     "twitter"
-    ],
-    "dat-nam-ban-chua-xay.html": [
+    "mua-dat-da-lat-chon-nam-ban.html": [
      "og",
      "schema",
      "twitter"
@@ -7448,15 +7491,29 @@
      "schema",
      "twitter"
     ],
+    "pickleball-nam-ban.html": [
+     "og",
+     "schema",
+     "twitter"
+    ],
+    "dat-nam-ban-chua-xay.html": [
+     "og",
+     "schema",
+     "twitter"
+    ],
+    "nam-ban-co-gi-moi.html": [
+     "og",
+     "twitter"
+    ],
+    "en/foreigners-buying-land-nam-ban.html": [
+     "og",
+     "twitter"
+    ],
     "en/nam-ban-master-plan-2050.html": [
      "og",
      "twitter"
     ],
     "en/land-prices-nam-ban.html": [
-     "og",
-     "twitter"
-    ],
-    "en/foreigners-buying-land-nam-ban.html": [
      "og",
      "twitter"
     ],
@@ -7487,14 +7544,14 @@
     450
    ],
    "used_in": {
+    "en/foreigners-buying-land-nam-ban.html": [
+     "schema"
+    ],
     "en/nam-ban-master-plan-2050.html": [
      "ref"
     ],
     "en/land-prices-nam-ban.html": [
      "ref"
-    ],
-    "en/foreigners-buying-land-nam-ban.html": [
-     "schema"
     ]
    }
   },
@@ -7565,10 +7622,10 @@
     840
    ],
    "used_in": {
-    "nam-ban-chua-lanh.html": [
+    "mua-dat-nam-ban.html": [
      "display"
     ],
-    "mua-dat-nam-ban.html": [
+    "nam-ban-chua-lanh.html": [
      "display"
     ],
     "image-sitemap.xml": [
@@ -7632,14 +7689,14 @@
     630
    ],
    "used_in": {
-    "namban-index.html": [
+    "thi-truong-dat-nam-ban-2026.html": [
      "og",
-     "ref",
      "schema",
      "twitter"
     ],
-    "thi-truong-dat-nam-ban-2026.html": [
+    "namban-index.html": [
      "og",
+     "ref",
      "schema",
      "twitter"
     ],
@@ -7751,10 +7808,10 @@
     1200
    ],
    "used_in": {
-    "nha-go-nam-ban.html": [
+    "homestay-nam-ban-co-lai-khong.html": [
      "display"
     ],
-    "homestay-nam-ban-co-lai-khong.html": [
+    "nha-go-nam-ban.html": [
      "display"
     ],
     "image-sitemap.xml": [
@@ -8008,6 +8065,15 @@
      "ref"
     ]
    }
+  },
+  "nha-vuon-den-day-hoang-hon.webp": {
+   "kb": 235,
+   "dims": [
+    1280,
+    720
+   ],
+   "used_in": {},
+   "status": "unused"
   },
   "nha-vuon-hai-tang-nho-me-linh.webp": {
    "kb": 161,
@@ -8936,13 +9002,13 @@
     630
    ],
    "used_in": {
-    "ban-do-quy-hoach-nam-ban.html": [
+    "quy-hoach-2050.html": [
      "og",
      "ref",
      "schema",
      "twitter"
     ],
-    "quy-hoach-2050.html": [
+    "ban-do-quy-hoach-nam-ban.html": [
      "og",
      "ref",
      "schema",
@@ -9373,10 +9439,10 @@
     1044
    ],
    "used_in": {
-    "xay-nha-giap-suoi-nam-ban.html": [
+    "dat-giap-suoi-nam-ban.html": [
      "display"
     ],
-    "dat-giap-suoi-nam-ban.html": [
+    "xay-nha-giap-suoi-nam-ban.html": [
      "display"
     ],
     "image-sitemap.xml": [
@@ -9391,10 +9457,10 @@
     900
    ],
    "used_in": {
-    "thi-truong-dat-nam-ban-quy-3-2026.html": [
+    "thi-truong-dat-nam-ban-2026.html": [
      "display"
     ],
-    "thi-truong-dat-nam-ban-2026.html": [
+    "thi-truong-dat-nam-ban-quy-3-2026.html": [
      "display"
     ],
     "image-sitemap.xml": [
@@ -9627,16 +9693,10 @@
     "elephant-waterfall-nam-ban.html": [
      "display"
     ],
-    "thac-voi-nam-ban.html": [
-     "display"
-    ],
     "living-in-nam-ban.html": [
      "display"
     ],
-    "fr/cascade-des-elephants-nam-ban.html": [
-     "display"
-    ],
-    "fr/vivre-a-nam-ban.html": [
+    "thac-voi-nam-ban.html": [
      "display"
     ],
     "ja/nam-ban-kurashi.html": [
@@ -9651,10 +9711,16 @@
     "ko/nam-ban-salm.html": [
      "display"
     ],
-    "zh/nam-ban-daxiang-pubu.html": [
+    "fr/cascade-des-elephants-nam-ban.html": [
+     "display"
+    ],
+    "fr/vivre-a-nam-ban.html": [
      "display"
     ],
     "zh/zai-nam-ban-shenghuo.html": [
+     "display"
+    ],
+    "zh/nam-ban-daxiang-pubu.html": [
      "display"
     ],
     "image-sitemap.xml": [
@@ -9669,15 +9735,15 @@
     630
    ],
    "used_in": {
-    "fr/cascade-des-elephants-nam-ban.html": [
-     "og",
-     "twitter"
-    ],
     "ja/nam-ban-zou-no-taki.html": [
      "og",
      "twitter"
     ],
     "ko/nam-ban-kokkiri-pokpo.html": [
+     "og",
+     "twitter"
+    ],
+    "fr/cascade-des-elephants-nam-ban.html": [
      "og",
      "twitter"
     ],
@@ -9700,8 +9766,8 @@
     "nam-ban.html": [
      "display"
     ],
-    "fr/cascade-des-elephants-nam-ban.html": [
-     "schema"
+    "en/nam-ban.html": [
+     "display"
     ],
     "ja/nam-ban-zou-no-taki.html": [
      "schema"
@@ -9709,8 +9775,8 @@
     "ko/nam-ban-kokkiri-pokpo.html": [
      "schema"
     ],
-    "en/nam-ban.html": [
-     "display"
+    "fr/cascade-des-elephants-nam-ban.html": [
+     "schema"
     ],
     "zh/nam-ban-daxiang-pubu.html": [
      "schema"
@@ -9983,10 +10049,10 @@
     720
    ],
    "used_in": {
-    "dat-nam-ban-chua-xay.html": [
+    "giu-dat-nam-ban-tu-xa.html": [
      "display"
     ],
-    "giu-dat-nam-ban-tu-xa.html": [
+    "dat-nam-ban-chua-xay.html": [
      "display"
     ],
     "image-sitemap.xml": [
@@ -10065,14 +10131,26 @@
     1200
    ],
    "used_in": {
-    "novaland-nam-ban.html": [
+    "quy-hoach-2050.html": [
      "display"
     ],
-    "quy-hoach-2050.html": [
+    "novaland-nam-ban.html": [
      "display"
     ],
     "image-sitemap.xml": [
      "ref"
+    ]
+   }
+  },
+  "thung-lung-nam-ban-ben-hang-thong.webp": {
+   "kb": 198,
+   "dims": [
+    1600,
+    900
+   ],
+   "used_in": {
+    "mua-dat-da-lat-chon-nam-ban.html": [
+     "display"
     ]
    }
   },
@@ -10213,19 +10291,22 @@
     750
    ],
    "used_in": {
-    "index.html": [
-     "display"
-    ],
-    "novaland-nam-ban.html": [
-     "display"
-    ],
     "nam-ban.html": [
      "css"
     ],
     "nam-ban-hay-duc-trong.html": [
      "display"
     ],
-    "fr/vivre-a-nam-ban.html": [
+    "index.html": [
+     "display"
+    ],
+    "novaland-nam-ban.html": [
+     "display"
+    ],
+    "en/nam-ban.html": [
+     "css"
+    ],
+    "en/index.html": [
      "display"
     ],
     "ja/nam-ban-kurashi.html": [
@@ -10234,11 +10315,8 @@
     "ko/nam-ban-salm.html": [
      "display"
     ],
-    "en/index.html": [
+    "fr/vivre-a-nam-ban.html": [
      "display"
-    ],
-    "en/nam-ban.html": [
-     "css"
     ],
     "zh/zai-nam-ban-shenghuo.html": [
      "display"
@@ -10340,10 +10418,10 @@
     1200
    ],
    "used_in": {
-    "cao-toc-bao-loc-lien-khuong-nam-ban.html": [
+    "duong-di-nam-ban.html": [
      "display"
     ],
-    "duong-di-nam-ban.html": [
+    "cao-toc-bao-loc-lien-khuong-nam-ban.html": [
      "display"
     ],
     "image-sitemap.xml": [
@@ -10498,10 +10576,10 @@
     900
    ],
    "used_in": {
-    "thi-truong-dat-nam-ban-6-thang-dau-nam-2026.html": [
+    "brief-02.html": [
      "display"
     ],
-    "brief-02.html": [
+    "thi-truong-dat-nam-ban-6-thang-dau-nam-2026.html": [
      "display"
     ],
     "image-sitemap.xml": [
@@ -10523,6 +10601,15 @@
      "ref"
     ]
    }
+  },
+  "troi-sao-dem-khu-nha-trang-dong-thanh.webp": {
+   "kb": 25,
+   "dims": [
+    900,
+    1600
+   ],
+   "used_in": {},
+   "status": "unused"
   },
   "trong-xe-khach-len-nam-ban.webp": {
    "kb": 239,
@@ -10904,10 +10991,10 @@
     853
    ],
    "used_in": {
-    "vuon-ca-phe-nam-ban-tra-them-bao-nhieu.html": [
+    "dat-nen-hay-dat-vuon-nam-ban.html": [
      "display"
     ],
-    "dat-nen-hay-dat-vuon-nam-ban.html": [
+    "vuon-ca-phe-nam-ban-tra-them-bao-nhieu.html": [
      "display"
     ],
     "image-sitemap.xml": [

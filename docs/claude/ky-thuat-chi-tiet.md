@@ -172,3 +172,6 @@
   triết lý, câu văn vẻ, câu quảng cáo sau dấu "—" ("không phải con số trong Excel", "nhịp Nam Ban chậm", "quán xá giờ đã có gu"); không gọi tên vật vặt trong hình (trái chuối); không khẳng định giá/xếp hạng ("giá đi nhanh nhất").
   Chỉ thêm câu thứ hai khi nó giúp người đọc việc thật (xem ranh trên sổ, view có thể bị che). Đã sửa 155/443 câu, 102 trang.
 - **`duong-len-nam-ban-thi-cong.webp` là đèo Đại Ninh, QL28B** (Chú xác nhận 31/12/2026), chụp lúc đường còn đang nâng cấp.
+- **Video trong bài (31/12/2026, clip tua nhanh Chú gửi):** `video/<slug>.mp4` H.264, không tiếng, 1024 px, `+faststart`; ảnh poster `images/<slug>.webp`. Thẻ `<video muted loop playsinline preload="none">`
+  trong `<figure>` + script nhỏ ngay sau: chỉ chạy khi cuộn tới (IntersectionObserver), máy bật "giảm chuyển động" thì hiện nút điều khiển, không tự chạy. Thêm `VideoObject` JSON-LD. Bản đầu: `/nam-ban-sau-6h-toi`.
+  Clip tải từ app về hay bị xoay ngang trong khung dọc: xem khung hình trước, xoay lại bằng `transpose`. Ảnh chụp màn hình tin rao có logo/tên tài khoản bên khác: KHÔNG lên web, không vào kho ảnh.
