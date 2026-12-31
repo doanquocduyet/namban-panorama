@@ -72,6 +72,11 @@
   ],
   "redirects": [
     {
+      "source": "/demo-nang",
+      "destination": "/ban-do-nam-ban#nang",
+      "permanent": true
+    },
+    {
       "source": "/demo-hoi-dap",
       "destination": "/hoi-nhanh",
       "permanent": true

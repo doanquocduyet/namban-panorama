@@ -11842,6 +11842,32 @@ Con số hay nghe là Nam Ban cao khoảng 800–1.000 m. Đó là mức chung c
 
 Độ cao ở đây đo cách nhau khoảng 30 m, nên chỉ nói được chuyện cả vùng. Một lô có taluy hay chỗ trũng thì bản đồ không thấy. Ra tận nơi, và biết cách đọc thế đất vùng đồi.
 
+Chỗ nào ở Nam Ban nắng tới sớm, chỗ nào tới muộn?
+
+Bấm “Nắng”, chạm một chỗ trên bản đồ rồi kéo giờ và ngày. Bản đồ cho thấy đồi nào che nắng, che tới mấy giờ.
+
+Ngày 21/12, mặt trời mọc khoảng 6:00 và lặn khoảng 17:25. Ngày 21/6 là khoảng 5:25 và 18:15. Nhưng nắng tới từng chỗ thì lệch nhau, vì phía đông Nam Ban có dãy núi. Giờ nắng tới và nắng khuất ở vài chỗ, làm tròn 5 phút:
+
+Chỗ | Ngày 21/12 | Ngày 21/6
+
+Đồi chè Mê Linh | 6:15 – 17:25 | 5:35 – 18:00
+
+Chợ Thăng Long | 6:25 – 17:20 | 5:50 – 18:05
+
+Hồ Bãi Công | 6:20 – 17:10 | 5:50 – 17:55
+
+Thác Voi | 6:30 – 17:10 | 5:50 – 17:30
+
+Hồ Đông Thanh | 6:45 – 17:20 | 6:15 – 17:40
+
+Khu nhà trắng | 7:15 – 17:25 | 6:05 – 18:10
+
+Cùng một buổi sáng tháng 12, đồi chè Mê Linh có nắng sớm hơn khu nhà trắng Đông Thanh khoảng một tiếng.
+
+Nắng cuối ngày cũng đổi hướng theo mùa: tháng 12 tới từ hướng tây lệch nam chừng 24°, tháng 6 lệch bắc chừng 24°. Định làm nhà thì xem cả hai mùa.
+
+Các giờ này tính cho trời quang, theo địa hình. Mây, sương sớm, nhà và cây bên cạnh thì bản đồ chưa tính.
+
 Cần bản đồ quy hoạch, giá đất hay ranh thửa thì xem ở đâu?
 
 Đó là ba thứ khác nhau, và không thứ nào nằm trong bản đồ địa hình.
@@ -11860,6 +11886,10 @@ Bản đồ Nam Ban này có xem được ranh thửa đất không?
 
 Không. Bản đồ chỉ có ranh xã, ranh các xã cũ, đường và độ cao, để biết Nam Ban nằm đâu và đi đường nào. Ranh thửa phải xem trên sổ, trên bản đồ địa chính và đo ngoài thực địa.
 
+Nhà ở Nam Ban quay hướng nào thì bị nắng chiều?
+
+Hướng tây, quanh năm. Tháng 12 nắng cuối ngày lệch về tây nam, tháng 6 lệch về tây bắc, mỗi bên chừng 24°. Chỗ có đồi ở phía tây thì nắng khuất sớm hơn. Có thể chạm vào từng chỗ trong lớp “Nắng” của bản đồ để xem giờ.
+
 Bản đồ Nam Ban lấy dữ liệu từ đâu?
 
 Ranh xã, ranh xã cũ và đường lấy từ dữ liệu mở OpenStreetMap và Overture; vị trí địa danh do chúng tôi tự ghi. Độ cao lấy từ mô hình Copernicus, mỗi điểm cách nhau khoảng 30 m. Màu đất dựng từ ảnh vệ tinh Sentinel-2 chụp ngày 23/10/2026.
@@ -11868,7 +11898,7 @@ Nguồn & lưu ý
 
 Ranh xã, ranh xã cũ, đường: © những người đóng góp OpenStreetMap (giấy phép ODbL) và Overture Maps. Độ cao: Copernicus DEM 30 m. Ảnh vệ tinh: Copernicus Sentinel-2, 23/10/2026. Diện tích, dân số: hồ sơ quy hoạch chung xã, phê duyệt giữa năm 2026.
 
-Độ cao trên hình được kéo lên gần gấp đôi cho dễ nhìn. Diện tích từng vùng đo theo ranh trên bản đồ. Các ranh là đường vẽ tham khảo, không dùng làm căn cứ pháp lý.
+Độ cao trên hình được kéo lên gần gấp đôi cho dễ nhìn. Nắng và bóng đồi do chúng tôi tính từ vị trí mặt trời và độ cao Copernicus, trước khi kéo hình. Diện tích từng vùng đo theo ranh trên bản đồ. Các ranh là đường vẽ tham khảo, không dùng làm căn cứ pháp lý.
 
 ---
 
@@ -18965,7 +18995,7 @@ Thôn Đông Anh Nam Ban ở đâu?
 
 ---
 
-## Xây nhà ở Nam Ban — mấy điều nên biết trước khi khởi công
+## Xây nhà ở Nam Ban, mấy điều nên biết trước khi khởi công
 
 URL: https://nambanpanorama.com/xay-nha-o-nam-ban
 
@@ -18973,7 +19003,7 @@ Tóm tắt: Xây nhà ở Nam Ban cần biết gì trước: pháp lý đất th
 
 Mấy năm nay người ta lên Nam Ban xây nhà nhiều. Nhà mọc lên từng cái, mà chuyện dở khóc dở cười cũng không ít. Nên viết ra đây cho ai sắp xây, đọc trước một lần đỡ vấp mấy cái người trước đã vấp.
 
-Cốt lõi Nói thẳng luôn cái cốt: điều làm nhiều người tốn tiền khi xây ở Nam Ban không phải giá vật liệu hay tiền công. Mà là họ mang cách nghĩ khi xây ở thành phố lên một vùng đất có địa hình, nhịp sống và điều kiện hoàn toàn khác. Hiểu điều đó trước khi đặt viên gạch đầu tiên có thể tiết kiệm cho bạn rất nhiều thời gian, tiền, và cả những lần đập ra làm lại.
+Cốt lõiNói thẳng luôn cái cốt: điều làm nhiều người tốn tiền khi xây ở Nam Ban không phải giá vật liệu hay tiền công. Mà là họ mang cách nghĩ khi xây ở thành phố lên một vùng đất có địa hình, nhịp sống và điều kiện hoàn toàn khác. Hiểu điều đó trước khi đặt viên gạch đầu tiên có thể tiết kiệm cho bạn rất nhiều thời gian, tiền, và cả những lần đập ra làm lại.
 
 Trước hết, đất phải xây được cái đã
 
@@ -18981,7 +19011,11 @@ Cái này nhiều người quên, hoặc tưởng mua đất là xây được n
 
 Không phải. Đất nông nghiệp — đất vườn, đất cà phê — không xây nhà ở được. Muốn xây nhà kiên cố phải chuyển một phần sang thổ cư trước, xin phép đàng hoàng. Tự ý xây trên đất nông nghiệp là bị phạt, nặng hơn thì buộc tháo dỡ, coi như mất trắng.
 
-Có một điểm đáng chú ý: theo quy định mới áp dụng từ năm 2026, chi phí chuyển mục đích lên thổ cư có thể được giảm, nhưng chỉ với một phần diện tích và chỉ khi thửa đủ điều kiện. Cách tính ở lên thổ cư hết bao nhiêu tiền .
+Có một điểm đáng chú ý: theo quy định mới áp dụng từ năm 2026, chi phí chuyển mục đích lên thổ cư có thể được giảm, nhưng chỉ với một phần diện tích và chỉ khi thửa đủ điều kiện. Cách tính ở lên thổ cư hết bao nhiêu tiền.
+
+Đất xây được rồi thì tới giấy phép xây dựng. Luật Xây dựng 2025 (số 135/2025/QH15) miễn phép cho nhà ở riêng lẻ dưới 7 tầng, tổng sàn dưới 500 m², nhưng chỉ khi nhà không nằm trong các khu vực luật liệt kê, trong đó có khu vực xây dựng được xác định trong quy hoạch chung xã và khu vực đã có quy chế quản lý kiến trúc. Xã Nam Ban Lâm Hà đã có quy hoạch chung xã Nam Ban, duyệt ngày 30/6/2026, nên nhiều khu vẫn phải xin phép. Trước khi khởi công, hỏi bộ phận Một cửa xã xem thửa của mình thuộc diện nào.
+
+Có một loại giấy riêng cho đất nằm trong khu vực quy hoạch: giấy phép xây dựng có thời hạn. Từ 28/10/2026, theo Quyết định 89/2026/QĐ-UBND của UBND tỉnh Lâm Đồng (ký 16/10/2026), nhà ở riêng lẻ xây mới theo loại giấy này được tối đa 2 tầng, cao không quá 8 m, tổng sàn không quá 500 m²; diện tích xây dựng tối thiểu 30 m², chiều rộng và chiều sâu tính từ chỉ giới xây dựng không nhỏ hơn 3 m; nhà được tồn tại tối đa 5 năm. Giấy này không cấp ở một số khu vực, trong đó có khu vực bảo vệ di tích, danh thắng đã xếp hạng, khu cấm xây dựng theo quy hoạch, hành lang an toàn giao thông và năng lượng, phạm vi bảo vệ công trình thủy lợi, lòng hồ, vùng bảo vệ vệ sinh khu vực lấy nước sinh hoạt, và nơi đã có cảnh báo nguy cơ sạt lở. Đó là điều kiện của giấy phép có thời hạn, không phải giới hạn chung cho mọi căn nhà.
 
 Vật liệu — không hẳn đắt hơn, nhưng phát sinh nhiều hơn bạn nghĩ
 
@@ -19001,6 +19035,20 @@ Có một chuyện khá đặc trưng ở đây tôi phải kể thật, không 
 
 Còn một điểm nữa: có những thợ làm theo kinh nghiệm của mình mấy chục năm, tin cách mình làm luôn đúng. Chủ nhà hay kiến trúc sư góp ý đôi khi vẫn giữ ý cũ, vì “xưa giờ vẫn làm vậy”. Không phải họ làm ẩu — chỉ là kinh nghiệm cá nhân đôi khi thành cái khung, nếu không chịu cập nhật cách mới.
 
+Đọc một tờ báo giá xây nhà ở Nam Ban
+
+Chọn được đội rồi thì thứ tiếp theo cầm trên tay là một tờ báo giá. Và tờ đó đọc không dễ như tưởng, vì phần lớn thông tin nằm ở chỗ nó không ghi.
+
+Đọc dòng đơn giá trước, nhưng đừng dừng ở đó. Con số triệu đồng mỗi mét sàn tự nó chưa nói được gì, vì còn phải nhân với số mét sàn — mà số mét sàn thì do cách quy đổi quyết định.
+
+Rồi tìm phần hệ số. Móng, mái, sân thượng, ban công, phần đua ra ngoài — mỗi thứ được tính bao nhiêu phần của một mét sàn. Tờ nào không ghi phần này thì hỏi cho ra, vì đây chính là chỗ hai báo giá cùng đơn giá vẫn ra hai con số khác nhau.
+
+Sau đó tìm cái ranh giới. Báo giá dừng ở đâu: tới phần thô, tới hoàn thiện, hay có cả thiết bị. Và quan trọng nhất với đất đồi ở đây — phần làm đất nằm trong hay ngoài. San nền, taluy, thoát nước, đường cho xe vật liệu vào tới nơi: có tờ gộp, có tờ để riêng, có tờ không nhắc tới.
+
+Cuối cùng đọc phần phát sinh. Điều gì làm giá đổi, ai quyết, báo trước bao lâu. Một tờ báo giá viết rõ chỗ này thường đáng tin hơn một tờ ghi con số tròn trịa mà im lặng về nó.
+
+Bốn chỗ đó đọc xong thì hai tờ báo giá lệch nhau tự nhiên về cùng một thước. Còn nếu chưa tới lúc gọi thầu mà vẫn thấy rối, chuyện đó tôi kể ở bài dành cho người có đất Nam Ban mà chưa xây.
+
 Sai lầm lớn nhất: xây theo cảm xúc
 
 Cái này tôi gặp nhiều hơn mọi người tưởng.
@@ -19011,6 +19059,8 @@ Một kiểu khác cũng phổ biến: chưa ở Nam Ban ngày nào mà thiết 
 
 Theo tôi, xây nhà không nên bắt đầu bằng bản vẽ. Nên bắt đầu bằng việc hiểu chính mảnh đất của mình — hiểu nắng, hiểu gió, hiểu nước, hiểu địa hình. Rồi mới tới bản vẽ.
 
+Riêng nắng thì xem trước được: bản đồ nắng và bóng đồi Nam Ban cho biết đồi nào che, che tới mấy giờ.
+
 Trên đất đồi, thứ tốn tiền nhất nằm dưới mặt đất
 
 Đây là khác biệt lớn giữa xây ở Nam Ban và xây trên nền bằng.
@@ -19019,21 +19069,27 @@ Nhiều người chỉ lo căn nhà sẽ đẹp thế nào. Nhưng phần tốn 
 
 Ở Nam Ban, đất đẹp thường cũng là đất khó. Lô càng có view, càng dốc tự nhiên thì càng phải tính kỹ nền, thoát nước và thi công ngay từ đầu. Căn nhà xấu còn sửa được, chứ nền móng, taluy hay thoát nước làm sai thì tiền sửa luôn lớn hơn nhiều so với làm đúng ngay từ đầu.
 
+Câu hỏi thường gặp
+
 Xây nhà ở Nam Ban có đắt hơn chỗ khác không?
 
 Khó nói đắt hay rẻ hơn bao nhiêu. Điều khác biệt là chi phí vận chuyển, thời gian chờ vật tư và các khoản phát sinh trong quá trình thi công thường nhiều hơn mọi người nghĩ. Lô sâu trong hẻm hoặc trên đồi còn tốn thêm tiền tăng bo vật liệu vào công trình.
 
 Mua đất vườn ở Nam Ban xây nhà được không?
 
-Không xây nhà ở kiên cố trên đất nông nghiệp được. Phải chuyển một phần sang thổ cư và xin phép trước. Chi phí chuyển mục đích lên thổ cư có thể được giảm, nhưng chỉ với một phần diện tích và chỉ khi thửa đủ điều kiện. Cách tính ở lên thổ cư hết bao nhiêu tiền .
+Không xây nhà ở kiên cố trên đất nông nghiệp được. Phải chuyển một phần sang thổ cư và xin phép trước. Chi phí chuyển mục đích lên thổ cư có thể được giảm, nhưng chỉ với một phần diện tích và chỉ khi thửa đủ điều kiện. Cách tính ở lên thổ cư hết bao nhiêu tiền.
+
+Giấy phép xây dựng có thời hạn ở Lâm Đồng được xây mấy tầng?
+
+Nhà ở riêng lẻ xây mới được tối đa 2 tầng, cao không quá 8 m, tổng sàn không quá 500 m², theo Quyết định 89/2026/QĐ-UBND của UBND tỉnh Lâm Đồng (ký 16/10/2026, hiệu lực từ 28/10/2026). Diện tích xây dựng tối thiểu 30 m²; chiều rộng, chiều sâu tính từ chỉ giới xây dựng không nhỏ hơn 3 m; nhà được tồn tại tối đa 5 năm. Đây là điều kiện của giấy phép có thời hạn, cấp cho đất nằm trong khu vực quy hoạch — không phải giới hạn chung cho mọi căn nhà.
 
 Xây nhà trên đất đồi ở Nam Ban cần lưu ý gì?
 
-Phần dưới mặt đất mới tốn: san nền, móng, taluy, thoát nước mùa mưa, đường vận chuyển vật liệu. Đất càng dốc, càng view đẹp thì càng phải tính kỹ mấy khoản này từ đầu, vì sửa sau rất tốn.
+Phần dưới mặt đất mới tốn: san nền, móng, taluy, thoát nước mùa mưa, đường vận chuyển vật liệu. Đất càng dốc, càng view đẹp thì càng phải tính kỹ mấy khoản này từ đầu, vì sửa sau rất tốn. Một căn nhỏ trên đất vườn ở đây hết bao nhiêu tiền — cả phần nhà lẫn phần làm cho đất xây được — tôi tính riêng ở bài khác.
 
 Nên xây nhà ngay sau khi mua đất không?
 
-Không nên vội. Nên ở hoặc lui tới mảnh đất một thời gian để hiểu nắng, gió, nước, địa hình rồi mới thiết kế. Nhiều người thiết kế theo thói quen thành phố, tới lúc ở mới thấy sai thì sửa rất tốn.
+Không nên vội. Nên ở hoặc lui tới mảnh đất một thời gian để hiểu nắng, gió, nước, địa hình rồi mới thiết kế. Nhiều người thiết kế theo thói quen thành phố, tới lúc ở mới thấy sai thì sửa rất tốn. Nếu không muốn tự xây, giờ trong vùng đã có nhà làm sẵn để mua — thứ cần nhìn khi mua nhà xây sẵn ở Nam Ban khác với khi tự dựng từ đầu.
 
 Thuê thợ xây ở Nam Ban cần lưu ý gì?
 

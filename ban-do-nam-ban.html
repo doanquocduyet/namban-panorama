@@ -17,7 +17,7 @@
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
 <title>Bản đồ Nam Ban Lâm Hà 3D: ranh xã cũ, độ cao, đường đi | Nam Ban Panorama</title>
 <meta name="description" content="Bản đồ Nam Ban Lâm Hà: ranh bốn vùng Mê Linh, trung tâm, Đông Thanh, Gia Lâm, độ cao từng nơi, đường ĐT.725 lên Đà Lạt khoảng 25 km và ra sân bay khoảng 20 km.">
-<meta name="keywords" content="bản đồ Nam Ban, bản đồ Nam Ban Lâm Hà, bản đồ xã Nam Ban, bản đồ Nam Ban 3D, Nam Ban nằm ở đâu trên bản đồ, đường từ Đà Lạt xuống Nam Ban">
+<meta name="keywords" content="bản đồ Nam Ban, bản đồ Nam Ban Lâm Hà, bản đồ xã Nam Ban, bản đồ Nam Ban 3D, Nam Ban nằm ở đâu trên bản đồ, đường từ Đà Lạt xuống Nam Ban, hướng nắng Nam Ban">
 <meta name="geo.placename" content="Nam Ban, Lâm Hà, Lâm Đồng">
 <meta name="geo.region" content="VN-35">
 <link rel="canonical" href="https://nambanpanorama.com/ban-do-nam-ban">
@@ -193,7 +193,7 @@ a,button{touch-action:manipulation;}
  "copyrightYear": 2026,
  "copyrightHolder": { "@id": "https://nambanpanorama.com/#organization" },
  "datePublished": "2026-12-30T10:30:00+07:00",
- "dateModified": "2026-12-30T15:00:00+07:00",
+ "dateModified": "2026-12-31T21:30:00+07:00",
  "image": "https://nambanpanorama.com/images/ban-do-nam-ban-3d.jpg",
  "inLanguage": "vi",
  "author": {
@@ -289,6 +289,14 @@ a,button{touch-action:manipulation;}
   },
   {
    "@type": "Question",
+   "name": "Nhà ở Nam Ban quay hướng nào thì bị nắng chiều?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Hướng tây, quanh năm. Tháng 12 nắng cuối ngày lệch về tây nam, tháng 6 lệch về tây bắc, mỗi bên chừng 24°. Chỗ có đồi ở phía tây thì nắng khuất sớm hơn. Có thể chạm vào từng chỗ trong lớp “Nắng” của bản đồ để xem giờ."
+   }
+  },
+  {
+   "@type": "Question",
    "name": "Bản đồ Nam Ban lấy dữ liệu từ đâu?",
    "acceptedAnswer": {
     "@type": "Answer",
@@ -338,7 +346,7 @@ a,button{touch-action:manipulation;}
  }
 }
 </script>
-<link rel="stylesheet" href="/ban-do-3d.css?v=3">
+<link rel="stylesheet" href="/ban-do-3d.css?v=9">
 </head>
 <body>
 <div class="read-progress"></div>
@@ -381,7 +389,7 @@ var PM={get:function(k){try{return JSON.parse(localStorage.getItem('pm_'+k));}ca
 
 <section class="bd" id="bd" data-lop="noi" aria-label="Bản đồ Nam Ban">
 <div class="bd-trai">
-<div class="bd-h"><h1>Bản đồ Nam&nbsp;Ban Lâm&nbsp;Hà: <span>xã nằm ở&nbsp;đâu, <span>nối Đà&nbsp;Lạt thế&nbsp;nào?</span></span></h1>
+<div class="bd-h"><h1>Bản đồ Nam&nbsp;Ban Lâm&nbsp;Hà: <span>xã nằm ở&nbsp;đâu, <span>nối Đà&nbsp;Lạt thế&nbsp;nào?</span></span></h1><div id="pm-updated" style="font-size:12px;letter-spacing:1px;text-transform:uppercase;color:var(--muted,#6e6759);margin-top:8px;"><time datetime="2026-12-31">Cập nhật 31/12/2026</time></div>
 <p class="bd-lead">Nam&nbsp;Ban nằm ngay dưới Đà&nbsp;Lạt. Đi hết đèo Tà&nbsp;Nung là&nbsp;tới.</p></div>
 <div class="bd-p" data-l="noi">
 <div class="bd-r"><span>Từ Đà&nbsp;Lạt</span><b>khoảng 25&nbsp;km<small>45 phút</small></b></div>
@@ -398,6 +406,7 @@ var PM={get:function(k){try{return JSON.parse(localStorage.getItem('pm_'+k));}ca
 <p>Nhà cửa phần đông nằm ở phần thấp, màu nhạt. Càng xanh đậm càng cao, cao nhất là dãy núi giáp Đà&nbsp;Lạt.</p>
 <div class="bd-r m"><i style="background:#e9dfb4"></i><span>Dưới 950&nbsp;m: Gia&nbsp;Lâm, thác Voi</span></div><div class="bd-r m"><i style="background:#c3cb98"></i><span>950–1.050&nbsp;m: trung tâm, dọc ĐT.725</span></div><div class="bd-r m"><i style="background:#8fa678"></i><span>1.050–1.200&nbsp;m: đồi cà phê, Mê&nbsp;Linh</span></div><div class="bd-r m"><i style="background:#3c5644"></i><span>Trên 1.200&nbsp;m: núi phía đông bắc</span></div>
 </div>
+<div class="bd-p" data-l="nang" hidden><p>Chạm một chỗ trên bản đồ, rồi kéo giờ và ngày để xem đồi nào che&nbsp;nắng.</p></div>
 <div class="bd-p" data-l="vung" hidden><button type="button" class="bd-lui">‹ Xem cả bản đồ</button>
 <div class="bd-v" data-v="me-linh" hidden><h2>Mê&nbsp;Linh</h2><p>Phía bắc, gần Đà&nbsp;Lạt nhất: đổ hết đèo Tà&nbsp;Nung là chạm đất Mê&nbsp;Linh. Vùng đồi, nhiều cà phê, xen&nbsp;thông.</p>
 <div class="bd-r"><span>Độ cao</span><b>1.000–1.400&nbsp;m<small>khoảng</small></b></div><div class="bd-r"><span>Diện tích</span><b>khoảng 43&nbsp;km²</b></div>
@@ -424,22 +433,23 @@ var PM={get:function(k){try{return JSON.parse(localStorage.getItem('pm_'+k));}ca
 <button type="button" class="bd-ve" hidden aria-label="Về cả bản đồ">‹ Cả bản đồ</button>
 <button type="button" class="bd-3d" aria-pressed="false" data-a="Xoay 3D" data-t="Đang tải…" data-b="Tắt 3D"><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M9 1.8l6.2 3.6v7.2L9 16.2l-6.2-3.6V5.4zM2.8 5.4L9 9l6.2-3.6M9 9v7.2"/></svg><span>Xoay 3D</span></button>
 </div>
-<div class="bd-lop" role="group" aria-label="Lớp bản đồ"><button type="button" data-l="noi" aria-pressed="true">Nối với Đà Lạt</button><button type="button" data-l="ranh" aria-pressed="false">Ranh xã cũ</button><button type="button" data-l="cao" aria-pressed="false">Độ cao</button></div>
+<div class="bd-lop" role="group" aria-label="Lớp bản đồ"><button type="button" data-l="noi" aria-pressed="true">Nối với Đà Lạt</button><button type="button" data-l="ranh" aria-pressed="false">Ranh xã cũ</button><button type="button" data-l="cao" aria-pressed="false">Độ cao</button><button type="button" data-l="nang" aria-pressed="false">Nắng</button></div>
 <div class="bd-ng">© OpenStreetMap, Overture, Copernicus</div>
 </section>
 
 <div class="art-body">
 <nav class="pm-toc" aria-label="Trong bài này">
-  <div class="pm-toc-h"><span class="pm-toc-k">Trong bài này</span><span class="pm-toc-c">6 mục · 6 phút đọc</span></div>
+  <div class="pm-toc-h"><span class="pm-toc-k">Trong bài này</span><span class="pm-toc-c">7 mục · 8 phút đọc</span></div>
   <ol>
   <li><a href="#nam-ban-nam-o-dau-tren-ban-do-lam-dong"><span class="tn">01</span><span class="tt">Nam&nbsp;Ban nằm ở đâu trên bản đồ Lâm&nbsp;Đồng?</span><span class="tm">1&nbsp;phút</span></a></li>
   <li><a href="#tu-da-lat-xuong-nam-ban-di-duong-nao-tren-ban-do"><span class="tn">02</span><span class="tt">Từ Đà&nbsp;Lạt xuống Nam&nbsp;Ban đi đường nào trên bản&nbsp;đồ?</span><span class="tm">1&nbsp;phút</span></a></li>
   <li><a href="#ranh-cac-xa-cu-o-nam-ban-nam-o-dau"><span class="tn">03</span><span class="tt">Ranh các xã cũ ở Nam&nbsp;Ban nằm ở&nbsp;đâu?</span><span class="tm">1&nbsp;phút</span></a></li>
   <li><a href="#nam-ban-cho-nao-cao-cho-nao-thap"><span class="tn">04</span><span class="tt">Nam&nbsp;Ban chỗ nào cao, chỗ nào&nbsp;thấp?</span><span class="tm">1&nbsp;phút</span></a></li>
-  <li><a href="#can-ban-do-quy-hoach-gia-dat-hay-ranh-thua-thi-xem-o-dau"><span class="tn">05</span><span class="tt">Cần bản đồ quy hoạch, giá đất hay ranh thửa thì xem ở&nbsp;đâu?</span><span class="tm">1&nbsp;phút</span></a></li>
-  <li><a href="#cau-hoi-thuong-gap"><span class="tn">Hỏi</span><span class="tt">Câu hỏi thường&nbsp;gặp</span><span class="tm">1&nbsp;phút</span></a></li>
+  <li><a href="#cho-nao-o-nam-ban-nang-toi-som-cho-nao-toi-muon"><span class="tn">05</span><span class="tt">Chỗ nào ở Nam&nbsp;Ban nắng tới sớm, chỗ nào tới&nbsp;muộn?</span><span class="tm">1&nbsp;phút</span></a></li>
+  <li><a href="#can-ban-do-quy-hoach-gia-dat-hay-ranh-thua-thi-xem-o-dau"><span class="tn">06</span><span class="tt">Cần bản đồ quy hoạch, giá đất hay ranh thửa thì xem ở&nbsp;đâu?</span><span class="tm">1&nbsp;phút</span></a></li>
+  <li><a href="#cau-hoi-thuong-gap"><span class="tn">Hỏi</span><span class="tt">Câu hỏi thường&nbsp;gặp</span><span class="tm">2&nbsp;phút</span></a></li>
   </ol>
-  <button type="button" class="pm-toc-more" hidden>Xem đủ 6 mục</button>
+  <button type="button" class="pm-toc-more" hidden>Xem đủ 7 mục</button>
 </nav>
 <div class="quick-answer"><strong>Nếu hỏi nhanh:</strong> xã Nam&nbsp;Ban Lâm&nbsp;Hà nằm phía tây Đà&nbsp;Lạt, thấp hơn chừng 500&nbsp;m, rộng khoảng 117&nbsp;km². Tỉnh lộ ĐT.725 xuyên qua giữa xã: đầu bắc lên Đà&nbsp;Lạt qua đèo Tà&nbsp;Nung, khoảng 25&nbsp;km; đầu nam đi về phía sân bay Liên&nbsp;Khương, khoảng 20&nbsp;km. Bản đồ này để hiểu vị trí và địa hình, không có ranh&nbsp;thửa.</div>
 
@@ -471,6 +481,23 @@ var PM={get:function(k){try{return JSON.parse(localStorage.getItem('pm_'+k));}ca
 <p>Con số hay nghe là Nam&nbsp;Ban cao khoảng 800–1.000&nbsp;m. Đó là mức chung của vùng, nơi phần đông nhà cửa. Vườn trên đồi thường cao hơn, còn núi thì vượt 1.200&nbsp;m.</p>
 <p>Độ cao ở đây đo cách nhau khoảng 30&nbsp;m, nên chỉ nói được chuyện cả vùng. Một lô có taluy hay chỗ trũng thì bản đồ không thấy. Ra tận nơi, và biết <a href="/doc-the-dat-nam-ban">cách đọc thế đất vùng&nbsp;đồi</a>.</p>
 
+<h2 id="cho-nao-o-nam-ban-nang-toi-som-cho-nao-toi-muon">Chỗ nào ở Nam&nbsp;Ban nắng tới sớm, chỗ nào tới&nbsp;muộn?</h2>
+<p>Bấm “Nắng”, chạm một chỗ trên bản đồ rồi kéo giờ và ngày. Bản đồ cho thấy đồi nào che nắng, che tới mấy&nbsp;giờ.</p>
+<p>Ngày 21/12, mặt trời mọc khoảng 6:00 và lặn khoảng 17:25. Ngày 21/6 là khoảng 5:25 và 18:15. Nhưng nắng tới từng chỗ thì lệch nhau, vì phía đông Nam&nbsp;Ban có dãy núi. Giờ nắng tới và nắng khuất ở vài chỗ, làm tròn 5&nbsp;phút:</p>
+<div class="tbl-scroll"><table class="cmp-table">
+<thead><tr><th>Chỗ</th><th>Ngày 21/12</th><th>Ngày 21/6</th></tr></thead>
+<tbody>
+<tr><th>Đồi chè Mê&nbsp;Linh</th><td data-l="21/12">6:15 – 17:25</td><td data-l="21/6">5:35 – 18:00</td></tr>
+<tr><th>Chợ Thăng&nbsp;Long</th><td data-l="21/12">6:25 – 17:20</td><td data-l="21/6">5:50 – 18:05</td></tr>
+<tr><th>Hồ Bãi&nbsp;Công</th><td data-l="21/12">6:20 – 17:10</td><td data-l="21/6">5:50 – 17:55</td></tr>
+<tr><th>Thác&nbsp;Voi</th><td data-l="21/12">6:30 – 17:10</td><td data-l="21/6">5:50 – 17:30</td></tr>
+<tr><th>Hồ Đông&nbsp;Thanh</th><td data-l="21/12">6:45 – 17:20</td><td data-l="21/6">6:15 – 17:40</td></tr>
+<tr><th>Khu nhà&nbsp;trắng</th><td data-l="21/12">7:15 – 17:25</td><td data-l="21/6">6:05 – 18:10</td></tr>
+</tbody></table></div>
+<p>Cùng một buổi sáng tháng&nbsp;12, đồi chè Mê&nbsp;Linh có nắng sớm hơn khu nhà trắng Đông&nbsp;Thanh khoảng một&nbsp;tiếng.</p>
+<p>Nắng cuối ngày cũng đổi hướng theo mùa: tháng&nbsp;12 tới từ hướng tây lệch nam chừng 24°, tháng&nbsp;6 lệch bắc chừng 24°. Định làm nhà thì xem cả hai&nbsp;mùa.</p>
+<p>Các giờ này tính cho trời quang, theo địa hình. Mây, sương sớm, nhà và cây bên cạnh thì bản đồ chưa&nbsp;tính.</p>
+
 <h2 id="can-ban-do-quy-hoach-gia-dat-hay-ranh-thua-thi-xem-o-dau">Cần bản đồ quy hoạch, giá đất hay ranh thửa thì xem ở&nbsp;đâu?</h2>
 <p>Đó là ba thứ khác nhau, và không thứ nào nằm trong bản đồ địa&nbsp;hình.</p>
 <ul>
@@ -485,12 +512,15 @@ var PM={get:function(k){try{return JSON.parse(localStorage.getItem('pm_'+k));}ca
 <h3>Bản đồ Nam&nbsp;Ban này có xem được ranh thửa đất không?</h3>
 <p>Không. Bản đồ chỉ có ranh xã, ranh các xã cũ, đường và độ cao, để biết Nam&nbsp;Ban nằm đâu và đi đường nào. Ranh thửa phải xem trên sổ, trên bản đồ địa chính và đo ngoài thực&nbsp;địa.</p>
 
+<h3>Nhà ở Nam&nbsp;Ban quay hướng nào thì bị nắng chiều?</h3>
+<p>Hướng tây, quanh năm. Tháng&nbsp;12 nắng cuối ngày lệch về tây nam, tháng&nbsp;6 lệch về tây bắc, mỗi bên chừng 24°. Chỗ có đồi ở phía tây thì nắng khuất sớm hơn. Có thể chạm vào từng chỗ trong lớp “Nắng” của bản đồ để xem &nbsp;giờ.</p>
+
 <h3>Bản đồ Nam&nbsp;Ban lấy dữ liệu từ đâu?</h3>
 <p>Ranh xã, ranh xã cũ và đường lấy từ dữ liệu mở OpenStreetMap và Overture; vị trí địa danh do chúng tôi tự ghi. Độ cao lấy từ mô hình Copernicus, mỗi điểm cách nhau khoảng 30&nbsp;m. Màu đất dựng từ ảnh vệ tinh Sentinel-2 chụp ngày&nbsp;23/10/2026.</p>
 <div class="source-box">
 <h3>Nguồn &amp; lưu ý</h3>
 <p>Ranh xã, ranh xã cũ, đường: © những người đóng góp <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> (giấy phép ODbL) và Overture Maps. Độ cao: Copernicus DEM 30&nbsp;m. Ảnh vệ tinh: Copernicus Sentinel-2, 23/10/2026. Diện tích, dân số: hồ sơ quy hoạch chung xã, phê duyệt giữa năm&nbsp;2026.</p>
-<p>Độ cao trên hình được kéo lên gần gấp đôi cho dễ nhìn. Diện tích từng vùng đo theo ranh trên bản đồ. Các ranh là đường vẽ tham khảo, không dùng làm căn cứ pháp&nbsp;lý.</p>
+<p>Độ cao trên hình được kéo lên gần gấp đôi cho dễ nhìn. Nắng và bóng đồi do chúng tôi tính từ vị trí mặt trời và độ cao Copernicus, trước khi kéo&nbsp;hình. Diện tích từng vùng đo theo ranh trên bản đồ. Các ranh là đường vẽ tham khảo, không dùng làm căn cứ pháp&nbsp;lý.</p>
 </div>
 
 <div class="next-read">
@@ -557,7 +587,7 @@ function panoramaShare(btn){var url=window.location.href;var title=document.titl
 <a href="https://zalo.me/0978758788" target="_blank" rel="noopener" class="fab-contact" aria-label="Trao đổi với người ở đây"><span class="fab-lbl">Trao đổi với người ở đây</span><span class="fab-mark"><svg viewBox="0 0 24 24" fill="none" stroke="#e7e0d2" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 11.5a7.5 7.5 0 0 1-10.9 6.7L4 19.5l1.3-4.1A7.5 7.5 0 1 1 20 11.5Z"/></svg></span></a>
 <script defer src="/_vercel/insights/script.js"></script>
 <script defer src="/panorama-utils.js"></script>
-<script defer src="/ban-do-3d.js?v=3"></script>
+<script defer src="/ban-do-3d.js?v=4"></script>
 <script>
 (function(){
   var nav=document.querySelector('nav'),pb=document.querySelector('.read-progress');

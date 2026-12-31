@@ -132,7 +132,7 @@ Thêm bài mới: theo hệ A thì **nhớ nạp `nav.css`**.
 - Trang `/ban-do-nam-ban` (nhà của cụm "bản đồ Nam Ban", "bản đồ Nam Ban Lâm Hà", "ranh xã cũ Nam Ban"; KHÔNG quy hoạch, KHÔNG giá, KHÔNG ranh thửa) và `/en/nam-ban-map`.
 - **Ảnh nhẹ là chính, 3D là phụ.** Mở trang chỉ có ảnh webp + SVG bấm được (`ban-do-3d.js`, `ban-do-3d.css`). 3D (`ban-do-3d-xoay.js`, `data/ban-do/`, three.js r170)
   chỉ tải khi bấm "Xoay 3D". Đừng cho 3D tự chạy lại, đừng thêm lớp mái nhà/đường nhỏ.
-- Ba lớp: Nối với Đà Lạt · Ranh xã cũ · Độ cao. Mở thẳng một lớp/vùng bằng đuôi `#ranh`, `#do-cao`, `#me-linh`, `#trung-tam`, `#dong-thanh`, `#gia-lam`.
+- Bốn lớp: Nối với Đà Lạt · Ranh xã cũ · Độ cao · Nắng (thêm 31/12/2026). Mở thẳng một lớp/vùng bằng đuôi `#ranh`, `#do-cao`, `#me-linh`, `#trung-tam`, `#dong-thanh`, `#gia-lam`.
 - **Ranh xã cũ và tọa độ địa danh lấy theo bản đồ Villas** (Chú: "vị trí ở bản đồ Villas làm chuẩn, tôi tự làm chính xác"); chỉ lấy ranh + địa danh, KHÔNG lấy lô, giá, số lô.
   Ranh gốc là OpenStreetMap/Overture. Diện tích 43/20/34/20 km² đo theo ranh đó (tổng 117,6; thị trấn cũ khớp 20,47 của QĐ 1078), luôn ghi "khoảng".
 - **Nam Hà** vẽ kèm từ 30/12/2026 (Chú: "thêm bản đồ Nam Hà vào chung", "không cần chi tiết như Nam Ban", "trang chủ không cần"): khối màu nhạt, đuôi `#nam-ha`, thẻ ngắn, luôn ghi là xã khác.
@@ -147,8 +147,8 @@ Thêm bài mới: theo hệ A thì **nhớ nạp `nav.css`**.
 Notes → `/nam-ban` · Brief → `/brief` (chữ phụ "Bản tin chuyên đề", vì Brief không định kỳ) · Selection → `/dat#doc-lo` · Advisory → `/dau-tu`. Advisory KHÔNG dẫn về `/trao-doi`
 (Chú: "góc nhìn độc lập sao lại để trao đổi"). Mục 03 "Panorama Selection" bên dưới giữ nguyên.
 
-### Bản thử "Nắng và bóng đồi" `/demo-nang` (Chú gật vẽ demo 31/12/2026; CHƯA duyệt đưa lên bản đồ thật)
-- `demo-nang.html/.js/.css`, noindex, không link từ trang nào. Dùng lại `data/ban-do/` + three.js của `/ban-do-nam-ban`. Vị trí mặt trời theo công thức NOAA; bóng quét trên lưới độ cao THẬT
-  (hình vẽ phóng đồi 1,9 lần nhưng bóng tính trước khi phóng). Giờ nắng từng điểm tính bằng đường chân trời riêng; đối chiếu hai cách: khớp 5.028/5.049 lần thử.
-- Luôn ghi: trời quang, theo địa hình, chưa tính mây, nhà, cây; giờ làm tròn 5 phút. Không gắn giá, lô, không gọi chỗ nào "đẹp/xấu".
-- Duyệt thì gộp thành lớp thứ tư của bản đồ (chỉ tải khi bấm), rồi gỡ trang thử + 301. Không duyệt thì xoá ba file.
+### Lớp "Nắng" của bản đồ (Chú duyệt demo và cho gắn 31/12/2026) — `/ban-do-nam-ban#nang`, `/en/nam-ban-map#nang`
+- `ban-do-nang.js` + `ban-do-nang.css` chỉ tải khi bấm nút "Nắng" (hoặc mở bằng `#nang`); file JS tự dựng khung, dùng chung cho VI/EN (chữ ở hai bảng `VI`, `EN` đầu file). Mở trang bình thường không tải gì thêm.
+- Vị trí mặt trời theo công thức NOAA; bóng quét trên lưới độ cao THẬT (hình phóng đồi 1,9 lần nhưng bóng tính trước khi phóng). Giờ nắng từng điểm tính bằng đường chân trời riêng; hai cách khớp 5.028/5.049 lần thử.
+- Sáu chỗ có sẵn lấy tọa độ từ chấm địa danh của bản đồ. Bảng giờ trong thân bài chép từ chính công cụ này: đổi dữ liệu độ cao hay tọa độ thì tính lại bảng, FAQ, bản EN, llms.
+- Luôn ghi: trời quang, theo địa hình, chưa tính mây, nhà, cây; làm tròn 5 phút. Không gắn giá, lô, không gọi chỗ nào "đẹp/xấu". `/demo-nang` đã gỡ, 301 về lớp này.

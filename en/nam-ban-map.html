@@ -185,7 +185,7 @@ a,button{touch-action:manipulation;}
   "https://nambanpanorama.com/images/ban-do-nam-ban-3d.jpg"
  ],
  "datePublished": "2026-12-30T10:30:00+07:00",
- "dateModified": "2026-12-30T15:00:00+07:00",
+ "dateModified": "2026-12-31T21:30:00+07:00",
  "author": {
   "@type": "Person",
   "@id": "https://nambanpanorama.com/#founder",
@@ -285,7 +285,7 @@ a,button{touch-action:manipulation;}
  ]
 }
 </script>
-<link rel="stylesheet" href="/ban-do-3d.css?v=3">
+<link rel="stylesheet" href="/ban-do-3d.css?v=9">
 </head>
 <body>
 
@@ -308,7 +308,7 @@ a,button{touch-action:manipulation;}
 
 <section class="bd" id="bd" data-lop="noi" aria-label="Map of Nam Ban">
 <div class="bd-trai">
-<div class="bd-h"><h1>Nam&nbsp;Ban map: <span>where it is and how it connects to&nbsp;Da&nbsp;Lat</span></h1>
+<div class="bd-h"><h1>Nam&nbsp;Ban map: <span>where it is and how it connects to&nbsp;Da&nbsp;Lat</span></h1><div id="pm-updated" style="font-size:12px;letter-spacing:1px;text-transform:uppercase;color:var(--muted,#6e6759);margin-top:8px;"><time datetime="2026-12-31">Updated 31/12/2026</time></div>
 <p class="bd-lead">Nam&nbsp;Ban sits just below Da&nbsp;Lat, at the foot of the Ta&nbsp;Nung&nbsp;pass.</p></div>
 <div class="bd-p" data-l="noi">
 <div class="bd-r"><span>From Da&nbsp;Lat</span><b>about 25&nbsp;km<small>45 min</small></b></div>
@@ -325,6 +325,7 @@ a,button{touch-action:manipulation;}
 <p>Most homes are on the lower, paler ground. The darker the green, the higher the land, up to the ridge by Da&nbsp;Lat.</p>
 <div class="bd-r m"><i style="background:#e9dfb4"></i><span>Below 950&nbsp;m: Gia&nbsp;Lam, Elephant Falls</span></div><div class="bd-r m"><i style="background:#c3cb98"></i><span>950–1,050&nbsp;m: town centre, DT.725</span></div><div class="bd-r m"><i style="background:#8fa678"></i><span>1,050–1,200&nbsp;m: coffee hills, Me&nbsp;Linh</span></div><div class="bd-r m"><i style="background:#3c5644"></i><span>Above 1,200&nbsp;m: north-eastern ridge</span></div>
 </div>
+<div class="bd-p" data-l="nang" hidden><p>Tap a spot on the map, then drag the time and date to see which hills block the&nbsp;sun.</p></div>
 <div class="bd-p" data-l="vung" hidden><button type="button" class="bd-lui">‹ Whole map</button>
 <div class="bd-v" data-v="me-linh" hidden><h2>Me&nbsp;Linh</h2><p>In the north and closest to Da&nbsp;Lat: the first place you reach after the Ta&nbsp;Nung pass. Hills, coffee and some&nbsp;pine.</p>
 <div class="bd-r"><span>Elevation</span><b>1,000–1,400&nbsp;m<small>approx.</small></b></div><div class="bd-r"><span>Area</span><b>about 43&nbsp;km²</b></div>
@@ -351,7 +352,7 @@ a,button{touch-action:manipulation;}
 <button type="button" class="bd-ve" hidden aria-label="Back to the whole map">‹ Whole map</button>
 <button type="button" class="bd-3d" aria-pressed="false" data-a="3D view" data-t="Loading…" data-b="Exit 3D"><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M9 1.8l6.2 3.6v7.2L9 16.2l-6.2-3.6V5.4zM2.8 5.4L9 9l6.2-3.6M9 9v7.2"/></svg><span>3D view</span></button>
 </div>
-<div class="bd-lop" role="group" aria-label="Map layers"><button type="button" data-l="noi" aria-pressed="true">Link to Da Lat</button><button type="button" data-l="ranh" aria-pressed="false">Old boundaries</button><button type="button" data-l="cao" aria-pressed="false">Elevation</button></div>
+<div class="bd-lop" role="group" aria-label="Map layers"><button type="button" data-l="noi" aria-pressed="true">Link to Da Lat</button><button type="button" data-l="ranh" aria-pressed="false">Old boundaries</button><button type="button" data-l="cao" aria-pressed="false">Elevation</button><button type="button" data-l="nang" aria-pressed="false">Sun</button></div>
 <div class="bd-ng">© OpenStreetMap, Overture, Copernicus</div>
 </section>
 
@@ -379,6 +380,13 @@ a,button{touch-action:manipulation;}
       </ul>
 <p>The pale area to the west is Nam&nbsp;Ha, a separate commune. The two names look alike and are often mixed&nbsp;up.</p>
       <p class="body">They were separate places until 1&nbsp;July 2025, when they merged into one commune, and people still use the old names. For daily life here, read <a href="/living-in-nam-ban">what living in Nam&nbsp;Ban is&nbsp;like</a>.</p>
+    </section>
+
+    <section class="block">
+      <h2 class="serif">Where does the sun arrive first in Nam&nbsp;Ban?</h2>
+      <p class="body">Tap “Sun”, pick a spot and drag the time and date. The map shows which hills block the sun and until&nbsp;when.</p>
+      <p class="body">There is a ridge along the east side, so mornings differ. On 21&nbsp;December the sun rises at about 6:00, reaches the Me&nbsp;Linh tea hill at about 6:15 and the white houses in Dong&nbsp;Thanh at about 7:15. On 21&nbsp;June those two get sun at about 5:35 and&nbsp;6:05.</p>
+      <p class="body">Late sun comes from about 24° south of due west in December and 24° north of it in June. Times assume a clear sky and count terrain only, not clouds, houses or&nbsp;trees.</p>
     </section>
 
     <section class="block">
@@ -445,7 +453,7 @@ document.querySelector('.hamburger').addEventListener('click',function(){
   var l=document.querySelector('.nav-links');l.style.display=(l.style.display==='flex')?'none':'flex';});
 </script>
 <script defer src="/panorama-utils.js"></script>
-<script defer src="/ban-do-3d.js?v=3"></script>
+<script defer src="/ban-do-3d.js?v=4"></script>
 <a href="/en/trao-doi" class="fab-contact" aria-label="Get in touch"><span class="fab-lbl">Get in touch</span><span class="fab-mark"><svg viewBox="0 0 24 24" fill="none" stroke="#e7e0d2" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 11.5a7.5 7.5 0 0 1-10.9 6.7L4 19.5l1.3-4.1A7.5 7.5 0 1 1 20 11.5Z"/></svg></span></a>
 </body>
 </html>

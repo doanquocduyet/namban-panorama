@@ -31,9 +31,12 @@ function ghi(){
  ve.hidden=!TT.vc;goi.classList.add('an');
  if(TT.lop!=='noi')$$('.bd-xa img').forEach(function(i){i.loading='eager'});
  if(TT.vc&&nho())$$('.bd-xa img').forEach(function(i){i.sizes='200vw'});
- phong();if(TT.doi)TT.doi();
- try{history.replaceState(null,'',TT.vc?'#'+TT.vc:TT.lop==='ranh'?'#ranh':TT.lop==='cao'?'#do-cao':location.pathname+location.search)}catch(e){}}
-TT.lopMoi=function(k){TT.lop=k;TT.vc=TT.mc='';ghi()};
+ phong();if(TT.doi&&TT.lop!=='nang')TT.doi();
+ try{history.replaceState(null,'',TT.vc?'#'+TT.vc:TT.lop==='ranh'?'#ranh':TT.lop==='cao'?'#do-cao':TT.lop==='nang'?'#nang':location.pathname+location.search)}catch(e){}}
+TT.lopMoi=function(k){if(k==='nang'&&!NX)return nang();if(NX&&TT.lop==='nang'&&k!=='nang')NX.tat();TT.lop=k;TT.vc=TT.mc='';ghi();if(k==='nang')NX.mo()};
+/* Lớp nắng: tải khi bấm lần đầu (khoảng 1 MB), dựng xong mới chuyển lớp để khung không giật */
+var NX=null,dt=0;function nang(){var b=$('.bd-lop [data-l=nang]');if(dt||!b)return;dt=1;var a=b.textContent;b.style.minWidth=b.offsetWidth+'px';b.textContent=EN?'Loading…':'Đang tải…';
+ import('/ban-do-nang.js?v=1').then(function(m){return m.bat(bd,TT)}).then(function(x){NX=x;b.textContent=a;b.style.minWidth='';TT.lopMoi('nang')}).catch(function(e){if(window.console)console.warn('ban-do-nang',e);b.textContent=a;b.hidden=true}).then(function(){dt=0})}
 TT.vung=function(k){TT.vc=k;TT.mc='';if(TT.lop==='noi')TT.lop='ranh';ghi()};
 TT.moc=function(k){TT.mc=TT.mc===k?'':k;ghi();if(nho()){var r=san.getBoundingClientRect();if(r.top<50||r.top>innerHeight*.45)scrollTo({top:scrollY+r.top-110,behavior:IT?'auto':'smooth'})}};
 TT.khung=K;TT.nho=nho;
@@ -43,8 +46,8 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape'&&TT.vc)TT.vu
 n3.addEventListener('click',function(){if(bd.classList.contains('co3d')){bd.classList.remove('co3d');n3.setAttribute('aria-pressed','false');n3.lastChild.textContent=n3.dataset.a;if(TT.dung)TT.dung();return}
  n3.lastChild.textContent=n3.dataset.t;n3.disabled=true;
  import('/ban-do-3d-xoay.js?v=3').then(function(m){return m.bat(bd,TT)}).then(function(){bd.classList.add('co3d');n3.setAttribute('aria-pressed','true');n3.lastChild.textContent=n3.dataset.b}).catch(function(e){n3.lastChild.textContent=n3.dataset.a;if(window.console)console.warn('ban-do-3d',e);n3.hidden=true}).then(function(){n3.disabled=false})});
-var c=document.createElement('canvas');if(!c.getContext('webgl2'))n3.hidden=true;
+var c=document.createElement('canvas');if(!c.getContext('webgl2')){n3.hidden=true;var bn=$('.bd-lop [data-l=nang]');if(bn)bn.hidden=true}
 new ResizeObserver(khung).observe(san);khung();requestAnimationFrame(function(){bd.classList.add('em')});
-var h=location.hash.slice(1);if(h==='ranh'||h==='do-cao')TT.lopMoi(h==='ranh'?'ranh':'cao');else if(h&&$$('.bd-v').some(function(v){return v.dataset.v===h}))TT.vung(h);else setTimeout(function(){goi.classList.add('an')},9000);
+var h=location.hash.slice(1);if(h==='nang')TT.lopMoi('nang');else if(h==='ranh'||h==='do-cao')TT.lopMoi(h==='ranh'?'ranh':'cao');else if(h&&$$('.bd-v').some(function(v){return v.dataset.v===h}))TT.vung(h);else setTimeout(function(){goi.classList.add('an')},9000);
 addEventListener('load',function(){setTimeout(function(){$$('.bd-xa img').forEach(function(i){i.loading='eager'})},800)});
 })();
