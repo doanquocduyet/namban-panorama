@@ -9,7 +9,7 @@
   "unused": "chưa trỏ ở đâu — dự trữ trong kho"
  },
  "total_images": 736,
- "unused_count": 133,
+ "unused_count": 137,
  "unused": [
   "anh-ve-tinh-thua-dat-nam-ban-gis.webp",
   "ban-an-trang-tri-giang-sinh.webp",
@@ -63,6 +63,7 @@
   "duong-dat-cot-dien-doi-thong.webp",
   "duong-deo-bien-may.webp",
   "duong-deo-mua-suong-mo.webp",
+  "duong-doi-nhin-xuong-thung-lung-nam-ban.webp",
   "flycam-biet-thu-mai-xanh-san-co.webp",
   "flycam-lo-dat-xe-trang-duong-dat.webp",
   "gia-lam-biet-thu-o-to.webp",
@@ -97,6 +98,7 @@
   "lien-khuong-bang-gio-bay.webp",
   "lien-khuong-mo-lai.jpg",
   "lien-khuong-mo-lai.webp",
+  "lo-dat-do-vua-san-phang-nam-ban.webp",
   "loi-di-da-ben-nha-kinh-rung-thong.webp",
   "mam-com-toi-nam-ban.webp",
   "may-bay-tren-san-do-san-bay.webp",
@@ -130,6 +132,7 @@
   "thac-nuoc-di-linh.webp",
   "thac-pa-sy-mang-den.webp",
   "thi-tran-di-linh-tu-tren-cao.webp",
+  "thung-lung-duong-dat-giua-doi.webp",
   "tra-cuu-quy-hoach-tren-man-hinh.webp",
   "trai-cay-ban-ngoai-troi-nhin-doi.webp",
   "tram-sac-nam-ban-toan-canh.webp",
@@ -143,7 +146,8 @@
   "van-phong-dien-linh-nam-ban.webp",
   "vuon-ca-phe-nhin-qua-cua-so.webp",
   "xe-cau-trong-cay-thong-lon-tren-lo-dat.webp",
-  "xe-khach-nhin-ra-cua-nam-ban.webp"
+  "xe-khach-nhin-ra-cua-nam-ban.webp",
+  "xe-lu-tham-nhua-duong-trung-tam-nam-ban.webp"
  ],
  "images": {
   "10-10-1975-nam-ban.jpg": {
@@ -3834,11 +3838,8 @@
     960,
     1280
    ],
-   "used_in": {
-    "image-sitemap.xml": [
-     "ref"
-    ]
-   }
+   "used_in": {},
+   "status": "unused"
   },
   "duong-doi-view-thung-lung.jpg": {
    "kb": 208,
@@ -6179,11 +6180,8 @@
     1280,
     960
    ],
-   "used_in": {
-    "image-sitemap.xml": [
-     "ref"
-    ]
-   }
+   "used_in": {},
+   "status": "unused"
   },
   "lo-dat-me-linh-lam-mong.webp": {
    "kb": 276,
@@ -10123,11 +10121,8 @@
     960,
     1280
    ],
-   "used_in": {
-    "image-sitemap.xml": [
-     "ref"
-    ]
-   }
+   "used_in": {},
+   "status": "unused"
   },
   "thung-lung-may-trang-day-dien.webp": {
    "kb": 299,
@@ -11393,11 +11388,8 @@
     1280,
     960
    ],
-   "used_in": {
-    "image-sitemap.xml": [
-     "ref"
-    ]
-   }
+   "used_in": {},
+   "status": "unused"
   },
   "xem-dat-nam-ban-chua-mua-duoc.jpg": {
    "kb": 179,
