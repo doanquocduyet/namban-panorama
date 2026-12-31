@@ -168,3 +168,7 @@
   đặt trước dòng thời gian; `add-toc.py` gắn `id="thang-M-YYYY"` vào tin đầu mỗi tháng (tự viết lại sau mỗi push). Tin phải xếp mới → cũ; ngày ghi dạng `…M/YYYY` ở cuối.
 - Bài mới: H2 hỏi–đáp cuối bài phải có `class="faq-h"` (mục lục ghi "Hỏi", số mục không đếm nó). CSS ở `panorama-article.css`, JS ở `panorama-utils.js`.
 - **Tên file ảnh sai (Chú đính chính 31/12/2026):** `duong-nhua-trung-tam-nam-ha-tu-tren-cao.webp` là **một khu ở Nam Hà**, KHÔNG phải trung tâm xã Nam Hà. Giữ tên file (đổi thì mất URL ảnh đã lập chỉ mục); alt/caption ghi "một khu thuộc (xã) Nam Hà".
+- **Chú thích ảnh: nói đúng cái trong hình, ở đâu, rồi dừng (Chú nhắc 31/12/2026: "quá xàm… coi có cái nào rất dở và xàm như vậy ko").** Mẫu: "Một điểm dừng chân trên đèo Đại Ninh, quốc lộ 28B." KHÔNG gắn thêm câu
+  triết lý, câu văn vẻ, câu quảng cáo sau dấu "—" ("không phải con số trong Excel", "nhịp Nam Ban chậm", "quán xá giờ đã có gu"); không gọi tên vật vặt trong hình (trái chuối); không khẳng định giá/xếp hạng ("giá đi nhanh nhất").
+  Chỉ thêm câu thứ hai khi nó giúp người đọc việc thật (xem ranh trên sổ, view có thể bị che). Đã sửa 155/443 câu, 102 trang.
+- **`duong-len-nam-ban-thi-cong.webp` là đèo Đại Ninh, QL28B** (Chú xác nhận 31/12/2026), chụp lúc đường còn đang nâng cấp.
