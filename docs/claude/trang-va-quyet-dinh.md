@@ -153,6 +153,6 @@ Notes → `/nam-ban` · Brief → `/brief` (chữ phụ "Bản tin chuyên đề
 - Sáu chỗ có sẵn lấy tọa độ từ chấm địa danh của bản đồ. Bảng giờ trong thân bài chép từ chính công cụ này: đổi dữ liệu độ cao hay tọa độ thì tính lại bảng, FAQ, bản EN, llms.
 - Luôn ghi: trời quang, theo địa hình, chưa tính mây, nhà, cây; làm tròn 5 phút. Không gắn giá, lô, không gọi chỗ nào "đẹp/xấu". `/demo-nang` đã gỡ, 301 về lớp này.
 - **Địa danh trên bản đồ theo Villas (cập nhật 1/1/2027, Chú: "mới cập nhật thêm nhiều vị trí ở Nam Ban Villas"):** lấy từ các nút `data-moc` (data-la, data-lo) trên `nambanvillas.vn/ban-do-dat-nam-ban/`;
-  đổi sang tọa độ bản đồ: x=(lon−108.3586)·108980, y=(lat−11.8479)·110620 (khớp đúng 23 mốc cũ). Thêm 7: thôn 1 Mê Linh, Chuồn Chuồn Coffee, đập Đạ Chomo (ngay ranh tây bắc Mê Linh, bên kia là Nam Hà),
+  đổi sang tọa độ bản đồ: x=(lon−108.3586)·108980, y=(lat−11.8479)·110620 (khớp đúng 21/21 mốc cũ có trên bản đồ Villas; Hồ Cam Ly Thượng và tam giác mạch không có bên đó, là điểm Panorama tự ghi). Thêm 7: thôn 1 Mê Linh, Chuồn Chuồn Coffee, đập Đạ Chomo (ngay ranh tây bắc Mê Linh, bên kia là Nam Hà),
   đường Ba Đình, cây xăng Dũng Luận, UP Base Camp (trại chó cũ), ngã 3 Ông Thống. KHÔNG lấy các khu biệt thự/dự án (An Sơn Villas, Gia Lâm Villas, Lâm Viên Villas, Thiên Vân Village, Colline, Ecohill…) và quán
   chỉ để quảng bá; không lấy lô, giá, số lô (`/api/ban-do/` là dữ liệu lô, không đụng).

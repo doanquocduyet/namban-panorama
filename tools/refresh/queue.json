@@ -1,21 +1,24 @@
 {
- "thang": "2026-12",
- "lap_ngay": "2026-12-26",
- "nguon": "GSC",
+ "thang": "2027-01",
+ "lap_ngay": "2027-01-01",
+ "nguon": "không có số GSC",
  "trang": [
   {
-   "slug": "du-lich-nong-nghiep-nam-ban",
-   "vi_sao": "sát trang 1",
-   "nghi_cu": []
+   "slug": "vung-ven-da-lat-nao-tot-nhat",
+   "vi_sao": "key quan trọng",
+   "nghi_cu": [
+    "g số đó, Tà Nung và phía Lang Biang, từ giữa năm 2025 đã nằm trong địa giới Đà Lạt; còn lại l",
+    "Nung có phải vùng ven Đà Lạt không? Từ giữa năm 2025, Tà Nung thuộc phường Cam Ly – Đà Lạt,"
+   ]
   },
   {
-   "slug": "fr/cascade-des-elephants-nam-ban",
-   "vi_sao": "đang hiện trên Google",
+   "slug": "mua-nha-xay-san-nam-ban",
+   "vi_sao": "key quan trọng",
    "nghi_cu": []
   },
   {
    "slug": "da-lat-di-nam-ban",
-   "vi_sao": "đang hiện trên Google",
+   "vi_sao": "lâu chưa kiểm",
    "nghi_cu": []
   },
   {
@@ -29,8 +32,13 @@
    ]
   },
   {
+   "slug": "khi-hau-nam-ban",
+   "vi_sao": "lâu chưa kiểm",
+   "nghi_cu": []
+  },
+  {
    "slug": "en",
-   "vi_sao": "đang hiện trên Google",
+   "vi_sao": "lâu chưa kiểm",
    "nghi_cu": []
   },
   {
@@ -48,7 +56,9 @@
   {
    "slug": "bang-gia-dat-nam-ban",
    "vi_sao": "key quan trọng",
-   "nghi_cu": []
+   "nghi_cu": [
+    "nh mỗi năm là hệ số điều chỉnh giá đất. Tới 30/10/2026, tỉnh đang soạn dự thảo sửa đổi, bổ sun"
+   ]
   },
   {
    "slug": "duong-di-nam-ban",
@@ -58,11 +68,14 @@
   {
    "slug": "san-bay-lien-khuong-mo-lai",
    "vi_sao": "key quan trọng",
-   "nghi_cu": []
+   "nghi_cu": [
+    "ay của Liên Khương thuộc 15 xã, phường. Tới 30/10/2026, theo Báo Lâm Đồng, bản đồ vùng cấm bay",
+    "ảng hàng không, đã có trên Google Earth tới 30/10/2026. Những câu hay được hỏi Sân bay Liên Kh"
+   ]
   },
   {
    "slug": "living-in-nam-ban",
-   "vi_sao": "đang hiện trên Google",
+   "vi_sao": "lâu chưa kiểm",
    "nghi_cu": []
   },
   {
@@ -79,18 +92,18 @@
    "nghi_cu": []
   },
   {
-   "slug": "thon-nam-ban",
-   "vi_sao": "đang hiện trên Google",
+   "slug": "quy-hoach-2050",
+   "vi_sao": "lâu chưa kiểm",
    "nghi_cu": []
   },
   {
-   "slug": "quy-hoach-2050",
-   "vi_sao": "đang hiện trên Google",
+   "slug": "thon-nam-ban",
+   "vi_sao": "lâu chưa kiểm",
    "nghi_cu": []
   },
   {
    "slug": "tam-giac-mach-nam-ban",
-   "vi_sao": "đang hiện trên Google",
+   "vi_sao": "lâu chưa kiểm",
    "nghi_cu": []
   },
   {
@@ -100,27 +113,29 @@
   },
   {
    "slug": "elephant-waterfall-nam-ban",
-   "vi_sao": "sát trang 1",
+   "vi_sao": "lâu chưa kiểm",
    "nghi_cu": []
   },
   {
    "slug": "nam-ban-thuoc-xa-nao",
-   "vi_sao": "đang hiện trên Google",
-   "nghi_cu": []
-  },
-  {
-   "slug": "tuyen-duong-dong-luc-nam-ban",
-   "vi_sao": "đang hiện trên Google",
+   "vi_sao": "lâu chưa kiểm",
    "nghi_cu": []
   },
   {
    "slug": "deo-ca-nam-ban",
-   "vi_sao": "đang hiện trên Google",
+   "vi_sao": "lâu chưa kiểm",
    "nghi_cu": []
   },
   {
+   "slug": "tuyen-duong-dong-luc-nam-ban",
+   "vi_sao": "lâu chưa kiểm",
+   "nghi_cu": [
+    ", có vốn, rồi mới tới chuyện khởi công. Tới tháng 10/2026, tôi chưa thấy bước nào trong số đó đượ"
+   ]
+  },
+  {
    "slug": "nam-ban-co-dang-song",
-   "vi_sao": "sát trang 1",
+   "vi_sao": "lâu chưa kiểm",
    "nghi_cu": []
   },
   {
@@ -133,7 +148,7 @@
   },
   {
    "slug": "so-sanh-nam-ban-bao-loc-da-lat",
-   "vi_sao": "đang hiện trên Google",
+   "vi_sao": "lâu chưa kiểm",
    "nghi_cu": []
   },
   {
@@ -147,35 +162,30 @@
    "nghi_cu": []
   },
   {
+   "slug": "do-cao-nam-ban",
+   "vi_sao": "lâu chưa kiểm",
+   "nghi_cu": []
+  },
+  {
+   "slug": "lam-ha-truoc-va-sau-sap-nhap",
+   "vi_sao": "lâu chưa kiểm",
+   "nghi_cu": []
+  },
+  {
    "slug": "mot-ngay-o-nam-ban",
-   "vi_sao": "sát trang 1",
+   "vi_sao": "lâu chưa kiểm",
    "nghi_cu": [
     "u lịch thác Voi đóng cửa từ năm 2021 và tới tháng 9/2026 chưa có mốc mở lại, nên đứng trên này n"
    ]
   },
   {
-   "slug": "lam-ha-truoc-va-sau-sap-nhap",
-   "vi_sao": "đang hiện trên Google",
-   "nghi_cu": []
-  },
-  {
-   "slug": "do-cao-nam-ban",
-   "vi_sao": "đang hiện trên Google",
+   "slug": "mua-bo-nam-ban",
+   "vi_sao": "lâu chưa kiểm",
    "nghi_cu": []
   },
   {
    "slug": "nam-ban-co-sap-nhap-da-lat",
-   "vi_sao": "đang hiện trên Google",
-   "nghi_cu": []
-  },
-  {
-   "slug": "mua-bo-nam-ban",
-   "vi_sao": "đang hiện trên Google",
-   "nghi_cu": []
-  },
-  {
-   "slug": "nam-ban-hay-duc-trong",
-   "vi_sao": "đang hiện trên Google",
+   "vi_sao": "lâu chưa kiểm",
    "nghi_cu": []
   }
  ]

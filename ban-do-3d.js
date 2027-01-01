@@ -45,7 +45,7 @@ bd.addEventListener('click',function(e){var t=e.target.closest('[data-l],[data-v
 document.addEventListener('keydown',function(e){if(e.key==='Escape'&&TT.vc)TT.vung('')});
 n3.addEventListener('click',function(){if(bd.classList.contains('co3d')){bd.classList.remove('co3d');n3.setAttribute('aria-pressed','false');n3.lastChild.textContent=n3.dataset.a;if(TT.dung)TT.dung();return}
  n3.lastChild.textContent=n3.dataset.t;n3.disabled=true;
- import('/ban-do-3d-xoay.js?v=3').then(function(m){return m.bat(bd,TT)}).then(function(){bd.classList.add('co3d');n3.setAttribute('aria-pressed','true');n3.lastChild.textContent=n3.dataset.b}).catch(function(e){n3.lastChild.textContent=n3.dataset.a;if(window.console)console.warn('ban-do-3d',e);n3.hidden=true}).then(function(){n3.disabled=false})});
+ import('/ban-do-3d-xoay.js?v=4').then(function(m){return m.bat(bd,TT)}).then(function(){bd.classList.add('co3d');n3.setAttribute('aria-pressed','true');n3.lastChild.textContent=n3.dataset.b}).catch(function(e){n3.lastChild.textContent=n3.dataset.a;if(window.console)console.warn('ban-do-3d',e);n3.hidden=true}).then(function(){n3.disabled=false})});
 var c=document.createElement('canvas');if(!c.getContext('webgl2')){n3.hidden=true;var bn=$('.bd-lop [data-l=nang]');if(bn)bn.hidden=true}
 new ResizeObserver(khung).observe(san);khung();requestAnimationFrame(function(){bd.classList.add('em')});
 var h=location.hash.slice(1);if(h==='nang')TT.lopMoi('nang');else if(h==='ranh'||h==='do-cao')TT.lopMoi(h==='ranh'?'ranh':'cao');else if(h&&$$('.bd-v').some(function(v){return v.dataset.v===h}))TT.vung(h);else setTimeout(function(){goi.classList.add('an')},9000);
