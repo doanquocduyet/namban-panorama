@@ -709,6 +709,18 @@
     <image:image><image:loc>https://nambanpanorama.com/images/thac-voi-og.jpg</image:loc></image:image>
   </url>
   <url>
+    <loc>https://nambanpanorama.com/khach-san-homestay-nam-ban</loc>
+    <image:image><image:loc>https://nambanpanorama.com/images/ban-cong-nhin-xuong-thung-lung-nam-ban.webp</image:loc></image:image>
+    <image:image><image:loc>https://nambanpanorama.com/images/dong-thanh-camping-san-go.webp</image:loc></image:image>
+    <image:image><image:loc>https://nambanpanorama.com/images/khach-san-homestay-nam-ban.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://nambanpanorama.com/kham-benh-o-nam-ban</loc>
+    <image:image><image:loc>https://nambanpanorama.com/images/tram-y-te-xa-nam-ban.webp</image:loc></image:image>
+    <image:image><image:loc>https://nambanpanorama.com/images/hieu-thuoc-cua-hang-nam-ban-toi.webp</image:loc></image:image>
+    <image:image><image:loc>https://nambanpanorama.com/images/kham-benh-o-nam-ban.jpg</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://nambanpanorama.com/khi-hau-nam-ban</loc>
     <image:image><image:loc>https://nambanpanorama.com/images/suong-mu-vuon-doi-21-9-2026.webp</image:loc></image:image>
     <image:image><image:loc>https://nambanpanorama.com/images/khi-hau-nam-ban.jpg</image:loc></image:image>
