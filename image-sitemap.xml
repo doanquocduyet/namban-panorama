@@ -812,6 +812,11 @@
     <image:image><image:loc>https://nambanpanorama.com/images/loi-di-chung-dat-nam-ban.jpg</image:loc></image:image>
   </url>
   <url>
+    <loc>https://nambanpanorama.com/luat-dat-dai-moi-nam-ban</loc>
+    <image:image><image:loc>https://nambanpanorama.com/images/dat-co-ram-ven-duong-nhua-dong-thanh.webp</image:loc></image:image>
+    <image:image><image:loc>https://nambanpanorama.com/images/luat-dat-dai-moi-nam-ban.jpg</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://nambanpanorama.com/mot-ngay-lam-vuon-nam-ban</loc>
     <image:image><image:loc>https://nambanpanorama.com/images/bi-do-xen-ca-phe.webp</image:loc></image:image>
     <image:image><image:loc>https://nambanpanorama.com/images/hoa-ca-phe-thung-lung.jpg</image:loc></image:image>
