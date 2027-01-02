@@ -447,3 +447,8 @@ Nhà mới: `/truong-hoc-nam-ban` (hub Về Nam Ban), `/du-an-nam-ban` (hub Đ�
 - **Hành lang suối** 5/10 m chỉ là mức giữ bờ; 15/20 m chống ô nhiễm; 30 m hệ sinh thái (Điều 24 NĐ 53/2024).
 - Đất nông nghiệp bỏ không: nay 18 tháng với cây lâu năm; từ 1/7/2027 là 24 tháng (Luật Đất đai 47/2026).
 - Ảnh `ban-do-quy-hoach-xa-nam-ban-gis.webp` thật ra chụp khu Hiệp Thạnh — không dùng cho bài Nam Ban.
+
+### Ảnh, clip Chú gửi 2/1/2027
+- Clip khu nhà trắng Đông Thanh (quay từ xe, 32 giây, khung gốc nằm ngang 90° nên đã xoay): `video/khu-nha-trang-dong-thanh.mp4` ở `/dat-dong-thanh-nam-ban`. Chữ "Khu nhà trắng Đông Thanh Nam Ban" có sẵn trên clip, giữ nguyên.
+- 7 ảnh ở gốc repo: 2 tấm trùng ảnh cũ (đêm khu nhà trắng, cổng thiền viện Linh Ẩn) đã gỡ; `thac-voi-nhin-tu-chua-linh-an` → `/chua-linh-an-nam-ban`; `ca-phe-latte-quan-nam-ban` → `/chuyen-len-nam-ban-song`.
+  Để kho, chưa gắn: `ba-ly-che-nam-ban`, `hoang-hon-duoi-may-tren-ruong-bap` (ảnh không có vị trí, chưa biết chụp ở đâu), `hanh-lang-nha-go-san-co` (chưa rõ nhà nào).
