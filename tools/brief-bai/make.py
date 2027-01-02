@@ -147,6 +147,8 @@ sub(r'<span class="cur">Số \d+</span>', f'<span class="cur">Số {so}</span>')
 sub(r'<span class="issue-date">.*?</time>', f'<span class="issue-date">{M["nhan"]}</span>')
 sub(r"<h1>.*?</h1>", "<h1>" + giu(nb(html.escape(M["h1"], quote=False))).replace(": ", ":<br> ", 1) + "</h1>")
 T = T.replace(OLD, s)
+if ".art-body>ul{" not in T:  # danh sách trong thân bài: thụt vào và cách đoạn dưới
+    T = T.replace("</style>", '.art-body>ul{margin:0 0 24px;padding-left:22px;}\n.art-body>ul li{margin-bottom:8px;}\n</style>', 1)
 m = re.search(r'<script type="application/ld\+json">(.*?)</script>', T, re.S)
 d = json.loads(m[1])
 assert d["@type"] == "Article"
