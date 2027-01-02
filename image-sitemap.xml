@@ -260,6 +260,12 @@
     <image:image><image:loc>https://nambanpanorama.com/images/dat-giap-suoi-nam-ban.jpg</image:loc></image:image>
   </url>
   <url>
+    <loc>https://nambanpanorama.com/dat-khu-nghi-duong-nam-ban</loc>
+    <image:image><image:loc>https://nambanpanorama.com/images/ht86-gia-lam.webp</image:loc></image:image>
+    <image:image><image:loc>https://nambanpanorama.com/images/pho-trung-tam-nam-ban-ban-ngay.webp</image:loc></image:image>
+    <image:image><image:loc>https://nambanpanorama.com/images/dat-khu-nghi-duong-nam-ban.jpg</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://nambanpanorama.com/dat-lam-farmstay-nam-ban</loc>
     <image:image><image:loc>https://nambanpanorama.com/images/ga-tha-vuon-dat-do-nam-ban.webp</image:loc></image:image>
     <image:image><image:loc>https://nambanpanorama.com/images/nha-vuon-ao-ca-hang-cau-nhin-tu-tren-cao.webp</image:loc></image:image>
