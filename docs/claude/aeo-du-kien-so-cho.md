@@ -466,3 +466,7 @@ Nhà mới: `/truong-hoc-nam-ban` (hub Về Nam Ban), `/du-an-nam-ban` (hub Đ�
 - CHƯA XÁC NHẬN, không viết như chắc: phòng khám đa khoa khu vực còn tách khỏi trạm không; xe cứu thương chạy từ đâu; nơi nào có huyết thanh rắn.
 - **`/khach-san-homestay-nam-ban` là nhà của cụm lưu trú cho khách** (khác `/homestay-nam-ban-co-lai-khong` cho người kinh doanh). Không nêu tên cơ sở, không xếp hạng. Giá theo ghi nhận 9/2026.
 - **Khai báo tạm trú người nước ngoài:** TT 87/2026/TT-BCA (từ 24/7/2026): khai trên mạng NGAY KHI khách đến; phiếu giấy 12 giờ (vùng xa 24 giờ). Không viết "trong 12 giờ" trống không. Khách Việt: trước 23 giờ, đến sau 23 giờ thì trước 8 giờ sáng hôm sau.
+
+### Bài `/nguoi-nam-ban-the-nao` (2/1/2027, Chú giao từ câu hỏi của một khách)
+- Nhà của nỗi lo "con người, hàng xóm Nam Ban". Ý gốc của Chú: Nam Ban là vùng kinh tế mới nên về con người, văn hóa, tranh chấp có nhiều sự phức tạp, **nhưng đó là chuyện rất nhiều năm về trước**. Giữ đúng hai vế, không bỏ vế nào.
+- Không có số liệu đo "lòng người" hay số vụ tranh chấp ở xã: không tự đưa số. Không dẫn vụ án xã khác gán cho Nam Ban. Không đưa tên, ảnh, tin nhắn khách lên web.
