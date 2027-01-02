@@ -460,3 +460,9 @@ Nhà mới: `/truong-hoc-nam-ban` (hub Về Nam Ban), `/du-an-nam-ban` (hub Đ�
 - **Mức 30/50/100% khi lên đất ở CÒN sau 1/7/2027**: k3 Đ109 giữ điểm c k2 Đ10 NQ 254.
 - Sổ cũ không phải cấp đổi (k3 Đ112). Bảng giá và hệ số kiểu mới từ **1/1/2028** (k4 Đ109). Hòa giải ở xã chỉ bắt buộc khi tranh chấp không có giấy tờ (Đ99, Đ100).
 - SỔ CHỜ: nghị định hướng dẫn (số tháng "đất bỏ hoang", đất ở mua lại), quyết định hệ số giá đất 2027 của Lâm Đồng. Có thì sửa bài này trước, rồi `/dat-nam-ban-chua-xay`, `/chi-phi-dat-dai-nam-ban`.
+
+### Đợt 2/1/2027: khám bệnh, ngủ lại, khai báo khách nước ngoài
+- **`/kham-benh-o-nam-ban` là nhà của cụm y tế.** Trạm Y tế xã, thôn Ba Đình: thứ 2–6, trực cấp cứu 24/24, 7 bác sĩ (hồ sơ Sở Y tế sao y 29/1/2026). Số trên biển hai cổng trạm: 0263 3852 339, 0263 3852 620. Đinh Văn và Đức Trọng khoảng 20 km, KHÔNG qua đèo (đo bản đồ). Cấp cứu gọi **113** từ 1/11/2026 (TT 42/2026/TT-BYT), 115 dự kiến bỏ 1/8/2027.
+- CHƯA XÁC NHẬN, không viết như chắc: phòng khám đa khoa khu vực còn tách khỏi trạm không; xe cứu thương chạy từ đâu; nơi nào có huyết thanh rắn.
+- **`/khach-san-homestay-nam-ban` là nhà của cụm lưu trú cho khách** (khác `/homestay-nam-ban-co-lai-khong` cho người kinh doanh). Không nêu tên cơ sở, không xếp hạng. Giá theo ghi nhận 9/2026.
+- **Khai báo tạm trú người nước ngoài:** TT 87/2026/TT-BCA (từ 24/7/2026): khai trên mạng NGAY KHI khách đến; phiếu giấy 12 giờ (vùng xa 24 giờ). Không viết "trong 12 giờ" trống không. Khách Việt: trước 23 giờ, đến sau 23 giờ thì trước 8 giờ sáng hôm sau.
