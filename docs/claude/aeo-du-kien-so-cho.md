@@ -463,7 +463,8 @@ Nhà mới: `/truong-hoc-nam-ban` (hub Về Nam Ban), `/du-an-nam-ban` (hub Đ�
 
 ### Đợt 2/1/2027: khám bệnh, ngủ lại, khai báo khách nước ngoài
 - **`/kham-benh-o-nam-ban` là nhà của cụm y tế.** Trạm Y tế xã, thôn Ba Đình: thứ 2–6, trực cấp cứu 24/24, 7 bác sĩ (hồ sơ Sở Y tế sao y 29/1/2026). Số trên biển hai cổng trạm: 0263 3852 339, 0263 3852 620. Đinh Văn và Đức Trọng khoảng 20 km, KHÔNG qua đèo (đo bản đồ). Cấp cứu gọi **113** từ 1/11/2026 (TT 42/2026/TT-BYT), 115 dự kiến bỏ 1/8/2027.
-- CHƯA XÁC NHẬN, không viết như chắc: phòng khám đa khoa khu vực còn tách khỏi trạm không; xe cứu thương chạy từ đâu; nơi nào có huyết thanh rắn.
+- **Phòng khám đa khoa khu vực Nam Ban CÒN RIÊNG, chưa nhập vào trạm (Chú xác nhận 2/1/2027).** Giờ khám, khoa, bảo hiểm: chưa có bảng chính thức, đừng ghi.
+- CHƯA XÁC NHẬN, không viết như chắc: xe cứu thương chạy từ đâu; nơi nào có huyết thanh rắn.
 - **`/khach-san-homestay-nam-ban` là nhà của cụm lưu trú cho khách** (khác `/homestay-nam-ban-co-lai-khong` cho người kinh doanh). Không nêu tên cơ sở, không xếp hạng. Giá theo ghi nhận 9/2026.
 - **Khai báo tạm trú người nước ngoài:** TT 87/2026/TT-BCA (từ 24/7/2026): khai trên mạng NGAY KHI khách đến; phiếu giấy 12 giờ (vùng xa 24 giờ). Không viết "trong 12 giờ" trống không. Khách Việt: trước 23 giờ, đến sau 23 giờ thì trước 8 giờ sáng hôm sau.
 
