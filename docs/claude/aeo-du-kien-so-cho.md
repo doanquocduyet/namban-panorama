@@ -452,3 +452,11 @@ Nhà mới: `/truong-hoc-nam-ban` (hub Về Nam Ban), `/du-an-nam-ban` (hub Đ�
 - Clip khu nhà trắng Đông Thanh (quay từ xe, 32 giây, khung gốc nằm ngang 90° nên đã xoay): `video/khu-nha-trang-dong-thanh.mp4` ở `/dat-dong-thanh-nam-ban`. Chữ "Khu nhà trắng Đông Thanh Nam Ban" có sẵn trên clip, giữ nguyên.
 - 7 ảnh ở gốc repo: 2 tấm trùng ảnh cũ (đêm khu nhà trắng, cổng thiền viện Linh Ẩn) đã gỡ; `thac-voi-nhin-tu-chua-linh-an` → `/chua-linh-an-nam-ban`; `ca-phe-latte-quan-nam-ban` → `/chuyen-len-nam-ban-song`.
   Để kho, chưa gắn: `ba-ly-che-nam-ban`, `hoang-hon-duoi-may-tren-ruong-bap` (ảnh không có vị trí, chưa biết chụp ở đâu), `hanh-lang-nha-go-san-co` (chưa rõ nhà nào).
+
+### Đợt 2/1/2027: luật đất đai mới (bài `/luat-dat-dai-moi-nam-ban`)
+Đối chiếu bản ký Luật 47/2026/QH16 (ảnh quét, OCR) và các bản hợp nhất 12/2026.
+- Thu hồi đất nông nghiệp bỏ không: **24 tháng liên tục + đã bị xử phạt + vẫn không dùng đúng hạn** (k7 Đ36). Không viết "đủ 24 tháng là mất đất".
+- Thuế 0,2% đất bỏ hoang (k8 Đ7 Luật Thuế SDĐ **phi nông nghiệp**, từ 1/7/2027): không áp đất nông nghiệp. Đất ở mua lại để trống: CHƯA RÕ, chờ nghị định (k9 Đ3 chỉ nói đất được giao, cho thuê).
+- **Mức 30/50/100% khi lên đất ở CÒN sau 1/7/2027**: k3 Đ109 giữ điểm c k2 Đ10 NQ 254.
+- Sổ cũ không phải cấp đổi (k3 Đ112). Bảng giá và hệ số kiểu mới từ **1/1/2028** (k4 Đ109). Hòa giải ở xã chỉ bắt buộc khi tranh chấp không có giấy tờ (Đ99, Đ100).
+- SỔ CHỜ: nghị định hướng dẫn (số tháng "đất bỏ hoang", đất ở mua lại), quyết định hệ số giá đất 2027 của Lâm Đồng. Có thì sửa bài này trước, rồi `/dat-nam-ban-chua-xay`, `/chi-phi-dat-dai-nam-ban`.
