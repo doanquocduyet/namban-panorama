@@ -481,4 +481,13 @@ Nhà mới: `/truong-hoc-nam-ban` (hub Về Nam Ban), `/du-an-nam-ban` (hub Đ�
 ### Bài `/dat-khu-nghi-duong-nam-ban` (2/1/2027, Chú gửi nhu cầu thật của một khách)
 - Nhà của cụm "đất khu nghỉ dưỡng / biệt thự vườn Nam Ban", "đất nền tầm 1–1,2 tỷ để dưỡng già". `/dat-phan-lo-nam-ban` giữ cơ chế tách thửa; `/mua-dat-nam-ban-500-trieu-1-ty` giữ tầm tiền; `/mua-dat-duong-gia-nam-ban` giữ cụm dưỡng già cho ba mẹ.
 - Giá trong bài là ảnh chụp tháng 12/2026 (Index đo tới 27/12/2026), ghi rõ ngày, không thuộc nhóm LIVE. Làm mới khi tới lượt.
-- Không viết điều kiện pháp lý của dự án phân lô bán nền: chưa đọc nguyên văn luật đang áp dụng. Không giới thiệu lô, không khen khu nào.
+- Điều kiện chủ đầu tư được bán nền: chưa đọc kỹ, đừng viết. Nghĩa vụ người MUA nền thì đã đọc (Đ34 Luật KDBĐS 2023, xem mục dưới). Không giới thiệu lô, không khen khu nào.
+
+### Bổ sung từ khóa theo nhu cầu khách 1–1,2 tỷ (2/1/2027, mỗi key một nhà)
+- "đất gần chợ Nam Ban", "gần chợ có ồn không" → `/dat-trung-tam-nam-ban`. Index chưa đo riêng quanh chợ: luôn nói giá cả xã, không ghi giá quanh chợ.
+- "xem đường trên sổ", "đường nhà nước hay lối đi chung", "DGT là đất gì" → `/loi-di-chung-dat-nam-ban` (k1 Đ39 TT 10/2024, VBHN 32/2025).
+- "mua đất nền có bắt buộc xây nhà không" → `/dat-nam-ban-chua-xay`. **k2 Đ34 Luật KDBĐS 29/2023/QH15: mua nền của chủ đầu tư dự án PHẢI xây bảo đảm tiến độ, đúng thiết kế, quy hoạch chi tiết, hợp đồng.** Đất ở tách thửa của dân: không tìm thấy hạn buộc xây, viết đúng như vậy, không viết "luật cho phép để bao lâu cũng được".
+- "1 tỷ mua đất dưỡng già", "gần chợ gần trạm y tế", "mua trước mười năm sau lên ở" → `/mua-dat-duong-gia-nam-ban`.
+- "đất bằng ở Nam Ban", "nền mới san" → `/doc-the-dat-nam-ban` (đã bỏ câu "đất bằng ở Nam Ban ít" vì trái với câu trả lời nhanh cùng trang).
+- "chuồng trại, phun thuốc" → mục trong `/dat-khu-nghi-duong-nam-ban`. SỔ CHỜ: nghị quyết HĐND tỉnh 30/12/2026 về khu vực không được phép chăn nuôi, chưa có số hiệu, ngày hiệu lực, danh sách xã. Có thì cập nhật bài này.
+- CSS chung: link chưa được tô màu trong li/td/th/p lấy `--clay-text` (trước đó hơn 80 trang ra xanh mặc định).

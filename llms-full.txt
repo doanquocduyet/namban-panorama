@@ -6876,6 +6876,35 @@ Rồi nhìn lên nhìn xuống một lượt: nước mưa chảy về đâu, c�
 
 Sổ cho biết đất tới đâu. Đi một vòng mới biết đường tới đâu.
 
+
+## Nhìn sổ sao biết đường nhà nước hay lối đi chung?
+
+Nhìn cái sơ đồ thửa đất. Trên đó, mỗi cạnh đất phải ghi nó giáp với cái gì: số thửa của người khác, hoặc tên công trình, như con đường.
+
+- Cạnh đất giáp "đường" hoặc tên một con đường: Đất mình chạm đường. Chưa nói đường đó của ai; Ra Một cửa xã hỏi: đường này xã có quản lý không?
+- Cạnh nào cũng giáp số thửa người khác: Muốn ra đường phải qua đất người ta; Mình đi bằng quyền gì, giấy đâu?
+- Trong thửa có nét đứt xen chấm, ghi phần sử dụng chung: Phần đó nhiều người cùng dùng, thường là lối đi chung; Ai chung, mỗi người bao nhiêu?
+
+Sổ cũ vẽ gọn hơn sổ bây giờ. Có tờ chỉ ghi đúng hai chữ "đường đi". Gặp vậy thì đừng đoán, cầm số thửa ra xã.
+
+Đường bê tông mới, có cột đèn, nhìn rất giống đường xã. Nhưng người bán đất cũng đổ bê tông được.
+
+Chắc nhất là xin trích lục bản đồ địa chính ở văn phòng đăng ký đất đai. Con đường do nhà nước quản lý nằm trên bản đồ như một con đường. Lối đi cắt từ đất nhà dân thì thường vẫn mang số thửa của nhà dân.
+
+## DGT là đất gì, thấy DGT trước đất thì yên tâm chưa?
+
+DGT là đất giao thông. Ký hiệu này hay gặp trên bản đồ quy hoạch.
+
+Thấy DGT nằm trước đất thì mừng được một nửa. Nửa còn lại phải hỏi: đường đó có rồi, hay mới nằm trên giấy?
+
+Thấy DGT nằm đè lên đất thì khác hẳn. Là sau này đường có thể đi ngang qua chỗ mình tính dựng nhà. Hỏi xã phần bị đè bao nhiêu mét rồi hẵng nói chuyện giá. Cách mở bản đồ coi, tôi viết ở bài tra cứu đất Nam Ban.
+
+Làm sao biết đường trước đất là đường nhà nước hay lối đi riêng?
+Xem sơ đồ thửa đất coi cạnh đất giáp đường hay giáp thửa của người khác, rồi mang số thửa hỏi Một cửa xã đường đó xã có quản lý không. Muốn chắc thì xin trích lục bản đồ địa chính: đường nhà nước là một con đường trên bản đồ, còn lối đi cắt từ đất nhà dân thường vẫn mang số thửa.
+
+DGT trên bản đồ quy hoạch là đất gì?
+DGT là đất giao thông. DGT nằm trước đất thì hỏi đường đã có hay mới quy hoạch. DGT đè lên đất thì phần đó có thể bị lấy làm đường, phải hỏi xã số mét trước khi trả giá.
+
 Câu hỏi thường gặp
 
 Lối đi có được ghi trên sổ đỏ không?
@@ -7956,7 +7985,7 @@ Máy laser dùng để đo độ dốc khi đi xem đất.
 
 Độ dốc 
 
-Đất bằng ở Nam Ban ít. Đây là vùng đồi. 
+Nam Ban là vùng đồi. Lô bằng có, lô dốc gắt cũng có. 
 
 Dốc không xấu. Nhiều lô dốc là lô đẹp nhất — nhà đặt trên cao, nhìn xuống thung lũng, sáng ra mở cửa thấy sương. Người ở đây xây nhà trên dốc từ lâu rồi. 
 
@@ -8035,6 +8064,36 @@ Phần lớn đất đồi ở Nam Ban vững. Người ta xây nhà, trồng v�
 Mỗi lô có một thế đất riêng. Thế đất đó quyết định bạn tốn thêm bao nhiêu để làm cho nó ở được. 
 
 Biết trước thì tính được. Đó là toàn bộ câu chuyện. 
+
+
+## Muốn đất bằng ở Nam Ban thì tìm khu nào?
+
+Khu trung tâm trước. Đó là khu dân cư cũ, bằng hơn mấy vùng chung quanh.
+
+- Trung tâm, quanh chợ: Bằng hơn cả, phần nhiều là thửa ở
+- Gia Lâm: Vườn, xen đồi thoải
+- Mê Linh: Đồi dốc thoải, nhiều chỗ nhìn xa
+- Đông Thanh: Cao thấp, nhiều đoạn dốc, nhìn xuống thung lũng
+
+Đó là nhìn chung. Vùng nào cũng có lô bằng, lô dốc.
+
+## Lô đất bằng sẵn thì hỏi gì?
+
+Hỏi: bằng từ hồi nào?
+
+Đất bằng tự nhiên thì yên. Đất bằng do xe múc san thì phải hỏi thêm: phần nào là đất đào, phần nào là đất đắp. Nhà đặt trên đất đào thì chắc. Đất đắp cần thời gian để lún cho xong.
+
+- San năm nào, qua mấy mùa mưa rồi?
+- Chỗ tính đặt nhà là đất đào hay đất đắp?
+- Bờ đất phía sau và phía trước đã kè chưa, kè bằng gì?
+
+San xong mới qua một mùa nắng thì đợi thêm một mùa mưa rồi hẵng tính móng. Nền mới, phẳng lì, đỏ au, chụp hình rất đẹp. Mùa mưa đầu tiên mới là lúc nó nói thật.
+
+Nam Ban có đất bằng không, tìm ở khu nào?
+Có. Khu trung tâm quanh chợ bằng hơn cả vì là khu dân cư cũ. Gia Lâm là vườn xen đồi thoải, Mê Linh dốc thoải, Đông Thanh nhiều đoạn dốc. Vùng nào cũng có lô bằng, phải xem từng lô.
+
+Mua nền đất mới san có xây nhà ngay được không?
+Nên hỏi chỗ đặt nhà là đất đào hay đất đắp và đã qua mấy mùa mưa. Đất đắp còn lún, nên để qua ít nhất một mùa mưa và hỏi thợ hoặc kỹ sư trước khi làm móng.
 
 Câu hỏi thường gặp 
 
@@ -9754,7 +9813,7 @@ Về Nam Ban Tháng 7, 2026
 Mua đất dưỡng già ở Nam Ban: nhà vườn cho vợ chồng về hưu 
 
 Trả lời nhanh 
-Nam Ban hợp làm nhà vườn dưỡng già: khí hậu mát (nhiệt độ trung bình năm khoảng 19–21°C), nhịp chậm, chi phí sống khoảng 200 nghìn một người một ngày. Đất còn rẻ — nông nghiệp 1,7–2,8 triệu/m², thổ cư 3–4,5 triệu. Nhưng tiêu chí chọn đất dưỡng già khác hẳn mua để đầu tư. Bốn thứ phải có: gần trung tâm xã (chợ, trạm y tế), đường ô tô vào tận nơi, thế đất cao không trũng, và có hàng xóm. Bệnh viện gần nhất ở Đinh Văn, khoảng 20 km, hoặc Đà Lạt, chừng 45 phút. Một lô view đẹp trên đỉnh dốc, xa mọi thứ, là lựa chọn tệ cho người lớn tuổi — dù nó chụp ảnh rất đẹp. 
+Nam Ban hợp làm nhà vườn dưỡng già: khí hậu mát (nhiệt độ trung bình năm khoảng 19–21°C), nhịp chậm, chi phí sống khoảng 200 nghìn một người một ngày. Đất còn rẻ — nông nghiệp 1,7–2,8 triệu/m², thổ cư 3–4,5 triệu (khoảng rao nửa đầu 2026). Nhưng tiêu chí chọn đất dưỡng già khác hẳn mua để đầu tư. Bốn thứ phải có: gần trung tâm xã (chợ, trạm y tế), đường ô tô vào tận nơi, thế đất cao không trũng, và có hàng xóm. Bệnh viện gần nhất ở Đinh Văn, khoảng 20 km, hoặc Đà Lạt, chừng 45 phút. Một lô view đẹp trên đỉnh dốc, xa mọi thứ, là lựa chọn tệ cho người lớn tuổi — dù nó chụp ảnh rất đẹp. 
 
 Người tìm đất dưỡng già thường không phải người sẽ ở. 
 
@@ -9774,7 +9833,7 @@ Bao nhiêu mét vuông là đủ
 
 Người tìm đất dưỡng già hay nhắm quanh 1.000m². Đủ để có nhà, có sân, vài luống rau, vài gốc cây ăn trái. Không quá lớn để phải trông coi mệt. 
 
-Ở Nam Ban, 1.000m² đất nông nghiệp tầm 1,7 đến 2,8 triệu một mét — khoảng 2 đến 3 tỷ. 
+Nửa đầu 2026, 1.000m² đất nông nghiệp ở Nam Ban hay được rao 1,7 đến 2,8 triệu một mét, khoảng 2 đến 3 tỷ. Tới tháng 12/2026, giá rao ở giữa của đất trên 1.000m² còn 1,49 triệu một mét, tức khoảng 1,5 tỷ. 
 
 Nhưng đất nông nghiệp không xây nhà kiên cố được. Phải lên thổ cư, và tiền lên thổ cư tính theo ba mức — chỉ phần trong hạn mức đất ở tại xã được giảm nhiều nhất. 
 
@@ -9852,6 +9911,49 @@ Có nhà thì mua đất trước, xây nhà nhỏ, ba mẹ lên ở dần. Vừ
 
 Nam Ban hợp với người về hưu. Chỉ là hợp với người muốn ở, không phải người bị đưa tới. 
 
+
+## 1 tỷ đến 1,2 tỷ mua đất dưỡng già ở Nam Ban được không?
+
+Được, nếu chịu nhỏ lại. Đừng nhìn vào con số 1.000 m².
+
+- Nền đã tách, có thổ cư: 300–360 m²; Muốn gần chợ, có hàng xóm, lên là xây được
+- Lô khoảng 500 m² có thổ cư: Rao ở giữa khoảng 1,24 tỷ, hơi quá; Muốn thêm vườn, chịu xa chợ một chút
+- Đất trên 1.000 m²: Khoảng 670–800 m²; Chưa nên, vì thường phải mua nguyên lô và chưa chắc có thổ cư
+
+Tính theo giá rao ở giữa tháng 12/2026 của Nam Ban Index: 3,30, 2,47 và 1,49 triệu/m².
+
+Ba trăm mét nghe ít. Dựng căn nhà một tầng chừng 80 m², còn hơn hai trăm mét sân với rau. Bảy mươi tuổi mà còn cuốc hết chỗ đó thì giỏi.
+
+Nhớ chừa tiền cho nhà. Dồn hết 1,2 tỷ vào đất thì lúc muốn lên ở lại chưa có chỗ ngủ.
+
+## Đất dưỡng già nên cách chợ, trạm y tế bao xa?
+
+Tôi tính bằng phút, và tính cho lúc mình yếu nhất.
+
+- Chợ: lúc còn khỏe thì chạy xe 10 phút cũng được. Lúc không chạy xe nữa, đi bộ được là sướng nhất.
+- Trạm y tế: gọi một cuốc xe là tới, không phải chờ ai rảnh.
+- Nhà gần nhất có người ở: gọi to là nghe.
+
+Khu trung tâm và quanh chợ Nam Ban hợp với ba dòng này nhất. Đổi lại đất nhỏ và không có đồi trước mặt.
+
+Trước khi cọc, làm một việc nhỏ. Đêm, đứng ở lô đất, mở điện thoại coi có sóng không, gọi được không. Già rồi, cái đó quan trọng hơn cảnh hoàng hôn.
+
+## Mua trước, mười năm nữa mới lên ở thì tính sao?
+
+Nhiều người mua cho chính mình, lúc còn đi làm. Vậy thì miếng đất phải chờ. Trong lúc nó chờ, có ba thứ thay đổi.
+
+- Cái xóm. Hôm nay vắng, mười năm sau có thể đông, hoặc vẫn vắng. Chọn chỗ hôm nay đã có người ở thì ít bất ngờ hơn.
+- Cái ranh. Cọc mất, cây mọc trùm. Mỗi năm lên một lần, chụp lại bốn góc. Không lên được thì nhờ người trông đất giùm khi ở xa.
+- Quy định. Nền trong dự án có hạn xây. Đất ở để trống có chuyện thuế từ giữa 2027. Tôi viết ở bài mua đất nền có bắt buộc xây nhà không.
+
+Còn một thứ nữa cũng thay đổi, là mình. Năm mươi tuổi thích đồi cao. Sáu lăm tuổi thích con đường bằng. Mua cho người sáu lăm tuổi đó.
+
+1 tỷ đến 1,2 tỷ mua đất dưỡng già ở Nam Ban được không?
+Được khoảng 300–360 m² đất nền đã tách, có thổ cư, tính theo giá rao ở giữa 3,30 triệu/m² (Nam Ban Index, đo tới 27/12/2026). Đủ cho căn nhà một tầng nhỏ và một khoảng vườn. Nên chừa tiền xây nhà.
+
+Mua đất trước, nhiều năm sau mới lên dưỡng già thì cần để ý gì?
+Chọn chỗ hiện đã có người ở, mỗi năm lên kiểm lại ranh hoặc nhờ người trông, và hỏi rõ nền có nằm trong dự án không, vì nền dự án buộc xây đúng tiến độ.
+
 Câu hỏi thường gặp 
 
 Nam Ban có hợp mua đất dưỡng già không? 
@@ -9860,7 +9962,7 @@ Hợp với người tìm khí hậu mát (nhiệt độ trung bình năm khoả
 
 Mua đất dưỡng già nên chọn bao nhiêu mét vuông? 
 
-Nhiều người nhắm quanh 1.000m² — đủ để có nhà, có sân, vài luống rau, vài gốc cây ăn trái, mà không quá lớn để trông coi mệt. Ở Nam Ban, 1.000m² đất nông nghiệp tầm 2–3 tỷ. Nhưng nên tìm lô đã có sẵn phần thổ cư — đỡ tốn tiền chuyển mục đích. 
+Nhiều người nhắm quanh 1.000m² — đủ để có nhà, có sân, vài luống rau, vài gốc cây ăn trái, mà không quá lớn để trông coi mệt. Ở Nam Ban, 1.000m² đất nông nghiệp nửa đầu 2026 hay rao 2–3 tỷ, tới tháng 12/2026 giá rao ở giữa khoảng 1,5 tỷ. Nhưng nên tìm lô đã có sẵn phần thổ cư — đỡ tốn tiền chuyển mục đích. 
 
 Mua đất cho ba mẹ ở Nam Ban cần lưu ý gì? 
 
@@ -12867,7 +12969,7 @@ Nguồn & lưu ý Cơ sở dữ liệu quốc gia về đất đai đã được
 
 URL: https://nambanpanorama.com/dat-trung-tam-nam-ban
 
-Tóm tắt: Trung tâm Nam Ban là khu thị trấn cũ — đông đúc nhất, có chợ, nhiều nhà phố và thổ cư. Khu hợp người muốn ở gần tiện ích hoặc kết hợp buôn bán.
+Tóm tắt: Trung tâm Nam Ban là khu thị trấn cũ — đông đúc nhất, có chợ, nhiều nhà phố và thổ cư. Đất gần chợ tầm 1 tỷ được bao nhiêu mét, ai hợp ở đây.
 
 Nếu hỏi nhanh: Trung tâm Nam Ban là khu thị trấn cũ — nơi đông đúc nhất, tập trung chợ, hàng quán, dịch vụ. Đất ở đây nhiều thổ cư và nhà phố hơn các vùng khác, nhà cửa san sát. Khu này hợp người muốn ở gần tiện ích hoặc kết hợp buôn bán. Còn tính chất và giá từng thửa thì tùy vị trí cụ thể, không nói chung cho cả khu được.
 
@@ -12914,6 +13016,37 @@ Hợp nhất với người muốn ở gần tiện ích, hoặc kết hợp bu�
 Nếu muốn một chỗ ở có chợ, có hàng quán, có dịch vụ ngay bên cạnh, đi lại thuận, thì trung tâm là khu như vậy. Người tính chuyện buôn bán nhỏ, mở hàng, cho thuê cũng thường nhắm khu này vì đông người qua lại. Còn nếu muốn đất vườn, không gian rộng, yên tĩnh giữa cây trái thì các vùng ngoài như Gia Lâm, Mê Linh hợp hơn — mỗi vùng một kiểu, tùy mình cần gì. Cách chọn vùng theo nhu cầu tôi để ở nên xem khu nào ở Nam Ban.
 
 Đã hiểu khu vực rồi thì có thể xem những lô đất đang bán ở trung tâm Nam Ban tại Nam Ban Villas.
+
+
+## Đất gần chợ Nam Ban tầm 1 tỷ được bao nhiêu mét?
+
+Khoảng 300 m² đất nền có thổ cư, nếu tính theo giá rao ở giữa của cả xã. Sát chợ, mặt đường thì ít hơn.
+
+Số lấy từ Nam Ban Index, đo tới 27/12/2026: nền đã tách 150–300 m² rao ở giữa 3,30 triệu/m². Chúng tôi chưa đo riêng quanh chợ, nên đừng lấy con số này ép giá một lô mặt tiền.
+
+- Đi bộ 5 phút: Khỏi chạy xe, bước ra là có hàng quán; Đất nhỏ, nhà sát nhà, sáng nghe tiếng chợ
+- Chạy xe 5 phút: Êm hơn, dễ tìm lô có sân; Trời mưa vẫn phải dắt xe
+- Chạy xe 10 phút trở lên: Rộng, có vườn, yên; Tối vắng, già rồi thì ngại đi
+
+Tin rao nào cũng ghi "gần chợ". Đừng hỏi bao nhiêu mét. Hỏi: đi bộ từ lô này ra chợ mất mấy phút, có phải leo dốc về không?
+
+Hoặc tự đi. Mua một bó rau ở chợ, xách về tới lô. Tay mỏi hay chưa mỏi, đó là câu trả lời.
+
+Tiền có 1 tỷ thì mua đất Nam Ban từ 500 triệu đến 1 tỷ tôi tính kỹ hơn từng loại.
+
+## Ở gần chợ Nam Ban có ồn không?
+
+Ồn theo giờ. Chợ họp từ sáng sớm, đông nhất khoảng 6 tới 8 giờ. Người bán dọn hàng còn sớm hơn vậy.
+
+Ai quen dậy sớm thì đó là tiếng vui. Ai ngủ tới 8 giờ thì nên lùi vào một hai con đường.
+
+Muốn biết chắc, lên trước một đêm. Năm giờ sáng ra đứng ngay lô đất. Mười phút là đủ.
+
+Đất gần chợ Nam Ban tầm 1 tỷ được bao nhiêu mét vuông?
+Khoảng 300 m² đất nền đã tách, có thổ cư, tính theo giá rao ở giữa 3,30 triệu/m² của cả xã (Nam Ban Index, đo tới 27/12/2026). Lô sát chợ hoặc mặt đường thường ít mét hơn.
+
+Ở gần chợ Nam Ban có ồn không?
+Có tiếng vào sáng sớm. Chợ Nam Ban (chợ Thăng Long) họp từ sớm, đông nhất khoảng 6 đến 8 giờ. Muốn yên thì chọn lô lùi vào một hai con đường, vẫn đi bộ ra chợ được.
 
 Câu hỏi thường gặp
 
@@ -19837,6 +19970,37 @@ Thời điểm: san đợi mùa khô, san xong nên để qua một mùa mưa m�
 
 Câu nằm dưới tất cả: mảnh đất này rồi dùng làm gì — ở hẳn, cuối tuần, để dành, hay bán lại. Bốn câu trả lời dẫn tới bốn căn nhà, bốn quy mô, bốn thời điểm khác nhau.
 
+## Mua đất nền có bắt buộc phải xây nhà không?
+
+Tùy miếng đất đó là đất tách thửa bình thường hay nền trong dự án. Hai loại này nhìn ngoài giống nhau, mà giấy khác nhau.
+
+- Nền trong dự án, mua của chủ đầu tư: Có. Phải xây đúng tiến độ, đúng thiết kế và quy hoạch chi tiết được duyệt; Hợp đồng và quy hoạch chi tiết của dự án
+- Đất ở tách thửa, sổ riêng, mua của người dân: Tôi không tìm thấy hạn nào buộc phải xây; Sổ, và hỏi xã
+- Đất vườn, đất rẫy: Không xây được khi chưa lên thổ cư. Nhưng bỏ hoang lâu thì có mốc xử phạt; Câu hỏi đầu tiên ở cuối bài
+
+Ai muốn mua để đó, mười năm sau mới dựng nhà, thì dòng đầu là dòng phải đọc kỹ. Nghe giới thiệu "xây lúc nào cũng được" thì xin coi câu đó nằm ở trang mấy trong hợp đồng.
+
+Mua lại nền dự án từ người thứ hai cũng vậy. Xin coi hợp đồng gốc của người ta. Còn điều gì chưa làm xong, mình dễ thành người làm tiếp.
+
+Đất ở để trống còn một chuyện nữa là thuế. Từ 1/7/2027, đất bị coi là bỏ hoang chịu thuế 0,2%. Lô của mình có bị tính hay không thì còn chờ hướng dẫn, tôi ghi ở cuối bài.
+
+## Sao biết lô mình định mua có nằm trong dự án không?
+
+Hỏi ba câu.
+
+- Bên bán ký tên là ai: một công ty, hay một người đứng tên trên sổ?
+- Khu này có quyết định duyệt quy hoạch chi tiết không, cho xem bản nào?
+- Có quy chế riêng về mẫu nhà, hàng rào, phí hằng tháng không?
+
+Ba câu đều không có giấy thì thường đó là một cụm đất phân lô ở Nam Ban, tách từ miếng lớn ra. Không xấu. Chỉ là cái nếp chung của khu không ai giữ, mình cũng không đòi ai được.
+
+Mua đất nền có bắt buộc phải xây nhà không?
+Nền trong dự án mua của chủ đầu tư thì có: Điều 34 Luật Kinh doanh bất động sản 2023 buộc người mua xây nhà bảo đảm tiến độ, đúng thiết kế, quy hoạch chi tiết và hợp đồng. Đất ở tách thửa mua của người dân thì chúng tôi không tìm thấy hạn buộc phải xây.
+
+Làm sao biết lô đất nằm trong dự án hay chỉ là đất tách thửa?
+Xem ai ký bán và có quyết định duyệt quy hoạch chi tiết hay không. Công ty bán kèm quy hoạch chi tiết là dự án. Một cá nhân đứng tên sổ, không có quy hoạch chi tiết của khu, thì thường là đất tách thửa.
+
+
 ---
 
 ## Đi xem đất Nam Ban nhiều lần mà chưa mua được
@@ -21127,11 +21291,13 @@ Thổ cư. Nhiều người dặn phải đúng chữ ONT, tức đất ở nôn
 
 Cái phải đọc là con số đứng sau chữ đó: bao nhiêu mét, nằm góc nào.
 
-Khu này là dự án hay đất tách thửa. Nghe giới thiệu "chủ đầu tư" thì xin coi giấy duyệt quy hoạch chi tiết của khu. Có thì đọc xem trong đó có mẫu nhà, hạn xây hay không. Không có thì đó là một cụm đất tách thửa làm đẹp. Mua vẫn được, chỉ là đừng trả tiền cho hai chữ dự án.
+Khu này là dự án hay đất tách thửa. Nghe giới thiệu "chủ đầu tư" thì xin coi giấy duyệt quy hoạch chi tiết của khu. Có giấy đó thì là dự án, và luật buộc người mua nền phải xây đúng tiến độ, đúng thiết kế được duyệt. Ai cần "xây lúc nào cũng được" thì đọc kỹ chỗ này, tôi viết riêng ở bài mua đất nền có bắt buộc xây nhà không. Không có giấy đó thì đây là một cụm đất tách thửa làm đẹp. Mua vẫn được, chỉ là đừng trả tiền cho hai chữ dự án.
 
 Có tránh được vườn phun thuốc với chuồng trại không?
 
 Chuồng trại thì tránh được. Đi ngang lúc trưa nắng, đứng lại năm phút, mũi sẽ trả lời.
+
+Luật cũng đang siết chỗ này. Chuồng nuôi trong nhà dân phải tách khỏi chỗ người ở. Ngày 30/12/2026, HĐND tỉnh Lâm Đồng vừa thông qua quy định về khu vực không được phép chăn nuôi, kèm hỗ trợ di dời. Khu nào ở Nam Ban nằm trong đó thì tôi chưa thấy công bố. Ra xã hỏi đúng câu này: chỗ lô đất này có thuộc khu vực không được chăn nuôi không?
 
 Vườn thì khó tránh hết. Nam Ban là vùng cà phê, mở cửa sổ ra là vườn. Nên hỏi kỹ hơn một chút: vườn bên cạnh trồng gì, phun vào tháng mấy, gió thổi về phía nào.
 
@@ -21171,7 +21337,7 @@ Không sao. ODT là đất ở đô thị, ONT là đất ở nông thôn, cả 
 Mua được nếu giấy tờ ghi rõ ai đứng tên con đường, mình có quyền đi lâu dài và ai trả tiền sửa. Chỉ hứa miệng thì nên dừng.
 
 Mua đất khu nghỉ dưỡng có bị ép tiến độ xây nhà không?
-Tùy khu. Khu có quy hoạch chi tiết hoặc quy chế riêng có thể quy định mẫu nhà, hạn xây và phí. Xin đọc hợp đồng và quy chế trước khi cọc.
+Nếu khu là dự án và mình mua nền của chủ đầu tư thì có: luật buộc xây đúng tiến độ, đúng thiết kế, quy hoạch chi tiết và hợp đồng. Nếu chỉ là đất tách thửa, sổ riêng thì không thấy hạn buộc xây. Xin coi quy hoạch chi tiết và hợp đồng trước khi cọc.
 
 Nguồn & lưu ý
 

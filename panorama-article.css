@@ -294,3 +294,7 @@ html.pm-has-toc #reading-progress{display:none}
 .pm-toc-rail .up{display:inline-block;margin-top:14px;font-size:12px;font-weight:500;color:var(--clay-text,#9a5b37);text-decoration:none}
 @media (min-width:1280px){.pm-toc-rail{display:block}.pm-toc-bar{display:none}html.pm-has-toc #reading-progress{display:block}}
 @media (prefers-reduced-motion:reduce){.pm-toc-bar,.pm-toc-rail{transition:none}.pm-toc-sheet[open]{animation:none}}
+
+/* Link trong danh sách, bảng, đoạn văn chưa trang nào tô màu thì ra màu đất, không để xanh mặc định của trình duyệt.
+   :where() = độ ưu tiên 0, nên trang nào đã có màu riêng giữ nguyên. */
+:where(li,td,th,p)>:where(a:not([class])){color:var(--clay-text,#9a5b37);text-underline-offset:3px}
