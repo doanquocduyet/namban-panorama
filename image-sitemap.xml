@@ -75,6 +75,7 @@
   </url>
   <url>
     <loc>https://nambanpanorama.com/brief</loc>
+    <image:image><image:loc>https://nambanpanorama.com/images/the-di-xem-dat-nam-ban-mua-kho.webp</image:loc></image:image>
     <image:image><image:loc>https://nambanpanorama.com/images/the-cao-toc-bao-loc-lien-khuong-nam-ban.webp</image:loc></image:image>
     <image:image><image:loc>https://nambanpanorama.com/images/the-vuon-ca-phe-nam-ban-tra-them-bao-nhieu.webp</image:loc></image:image>
     <image:image><image:loc>https://nambanpanorama.com/images/the-dat-rao-nam-ban-so-ghi-xa-khac.webp</image:loc></image:image>
@@ -407,6 +408,12 @@
     <loc>https://nambanpanorama.com/deo-ca-nam-ban</loc>
     <image:image><image:loc>https://nambanpanorama.com/images/may-tren-day-nui-nam-ban.webp</image:loc></image:image>
     <image:image><image:loc>https://nambanpanorama.com/images/nam-ban-aerial-og.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://nambanpanorama.com/di-xem-dat-nam-ban-mua-kho</loc>
+    <image:image><image:loc>https://nambanpanorama.com/images/flycam-lo-dat-xe-trang-duong-dat.webp</image:loc></image:image>
+    <image:image><image:loc>https://nambanpanorama.com/images/duong-dat-do-co-vang-nhin-ra-nui.webp</image:loc></image:image>
+    <image:image><image:loc>https://nambanpanorama.com/images/di-xem-dat-nam-ban-mua-kho.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://nambanpanorama.com/dieu-de-lai-cho-con</loc>

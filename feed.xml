@@ -5,14 +5,28 @@
 <link>https://nambanpanorama.com</link>
 <description>Phan tich doc lap ve bat dong san va doi song vung Nam Ban, Lam Ha, Lam Dong. Doc rui ro, khong ban giac mo.</description>
 <language>vi</language>
-<lastBuildDate>Wed, 30 Dec 2026 19:27:53 +0000</lastBuildDate>
+<lastBuildDate>Sat, 02 Jan 2027 00:43:25 +0000</lastBuildDate>
 <atom:link href="https://nambanpanorama.com/feed.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>Panorama Brief — bản tin về đất và vùng Nam Ban</title>
 <link>https://nambanpanorama.com/brief</link>
 <guid isPermaLink="true">https://nambanpanorama.com/brief</guid>
-<pubDate>Thu, 31 Dec 2026 02:25:00 +0700</pubDate>
+<pubDate>Sat, 02 Jan 2027 07:41:11 +0700</pubDate>
 <description>Bản tin không định kỳ về đất và vùng Nam Ban: đất rao mà sổ ghi xã khác, tiền cây khi mua vườn cà phê, cao tốc Bảo Lộc – Liên Khương, cách đọc từng kiểu lô.</description>
+</item>
+<item>
+<title>Đất Nam Ban — Nam Ban Panorama</title>
+<link>https://nambanpanorama.com/dat</link>
+<guid isPermaLink="true">https://nambanpanorama.com/dat</guid>
+<pubDate>Sat, 02 Jan 2027 07:41:11 +0700</pubDate>
+<description>Giá theo từng loại đất, pháp lý, đọc từng lô — mọi thứ về đất Nam Ban trước khi xuống tiền.</description>
+</item>
+<item>
+<title>Đi xem đất Nam Ban mùa khô: nắng đẹp che mất những gì?</title>
+<link>https://nambanpanorama.com/di-xem-dat-nam-ban-mua-kho</link>
+<guid isPermaLink="true">https://nambanpanorama.com/di-xem-dat-nam-ban-mua-kho</guid>
+<pubDate>Sat, 02 Jan 2027 07:40:41 +0700</pubDate>
+<description>Đầu năm đường khô, trời trong, xem đất Nam Ban rất sướng. Mùa khô cho thấy rõ chuyện nước tưới, còn nước mưa thì phải đọc từ dấu vết và hỏi người ở cạnh.</description>
 </item>
 <item>
 <title>Cao tốc Bảo Lộc – Liên Khương tới đâu rồi, đất Nam Ban được gì?</title>
@@ -27,13 +41,6 @@
 <guid isPermaLink="true">https://nambanpanorama.com/dat-rao-nam-ban-so-ghi-xa-khac</guid>
 <pubDate>Thu, 31 Dec 2026 02:25:00 +0700</pubDate>
 <description>Đất rao Nam Ban nhưng sổ ghi Mê Linh, Đông Thanh, Gia Lâm, Nam Hà hay Phi Tô: nay thuộc xã nào, khi nào là tên cũ, khi nào là xã khác thật.</description>
-</item>
-<item>
-<title>Đất Nam Ban — Nam Ban Panorama</title>
-<link>https://nambanpanorama.com/dat</link>
-<guid isPermaLink="true">https://nambanpanorama.com/dat</guid>
-<pubDate>Thu, 31 Dec 2026 02:25:00 +0700</pubDate>
-<description>Giá theo từng loại đất, pháp lý, đọc từng lô — mọi thứ về đất Nam Ban trước khi xuống tiền.</description>
 </item>
 <item>
 <title>Đầu tư Nam Ban: thị trường, quy hoạch, giá vốn và dòng tiền</title>
