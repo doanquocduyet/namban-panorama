@@ -8,7 +8,7 @@
   "css": "nền qua url() trong CSS",
   "unused": "chưa trỏ ở đâu — dự trữ trong kho"
  },
- "total_images": 752,
+ "total_images": 753,
  "unused_count": 136,
  "unused": [
   "anh-ve-tinh-thua-dat-nam-ban-gis.webp",
@@ -3992,6 +3992,19 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ]
+   }
+  },
+  "duong-ha-bac-nam-ban-me-linh-video.webp": {
+   "kb": 46,
+   "dims": [
+    576,
+    720
+   ],
+   "used_in": {
+    "duong-ha-bac-nam-ban.html": [
+     "display",
+     "schema"
     ]
    }
   },
