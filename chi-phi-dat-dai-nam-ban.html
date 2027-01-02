@@ -46,7 +46,7 @@
   "name": "Chi phí đất đai ở Nam Ban: những khoản tiền có thể phát sinh",
   "description": "Chi phí đất đai ở Nam Ban không phải một khoản. Thuế 2% người bán, trước bạ 0,5% người mua, cùng đo đạc, tách thửa, làm sổ, đường điện nước — tất cả neo vào bảng giá đất.",
   "datePublished": "2026-09-09",
-  "dateModified": "2027-01-02T12:00:00+07:00",
+  "dateModified": "2027-01-02T13:36:14+07:00",
   "image": "https://nambanpanorama.com/images/chi-phi-dat-dai-nam-ban.jpg",
   "inLanguage": "vi",
   "citation": [
@@ -234,6 +234,13 @@ a,button{touch-action:manipulation;}
   .fact-table{font-size:14.5px;}
   .fact-table th{width:44%;white-space:normal;padding-right:14px;}
 }
+.bs-tbl{overflow-x:auto;margin:22px 0 30px}
+.bs-tbl table{border-collapse:collapse;width:100%;font-size:15px;line-height:1.55}
+.bs-tbl :is(th,td){text-align:left;vertical-align:top;padding:11px 16px 11px 0;border-bottom:1px solid var(--line);font-weight:400}
+.bs-tbl :is(th,td):last-child{padding-right:0}
+.bs-tbl thead th{color:var(--muted);font-size:13.5px}
+.bs-tbl tbody th{font-weight:500;color:var(--ink)}
+.bs-list a{color:var(--clay-text,#9a5b37);text-decoration:underline;text-underline-offset:3px}
 </style>
 <link rel="alternate" type="application/rss+xml" title="Nam Ban Panorama" href="https://nambanpanorama.com/feed.xml">
 <script type="application/ld+json">
@@ -451,6 +458,30 @@ a,button{touch-action:manipulation;}
         "@type": "Answer",
         "text": "Không nhất thiết. Một lô rẻ hơn có thể cần san nền, làm đường vào, kéo điện xa hơn hoặc khoan giếng, và tổng các khoản đó có khi vượt phần chênh lệch giá. Cách so công bằng là lấy giá lô cộng với những gì phải làm để dùng được nó, rồi mới đem so giữa các lô."
       }
+    },
+    {
+      "@type": "Question",
+      "name": "Cha mẹ cho con đất có phải đóng thuế không?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Không phải đóng thuế thu nhập cá nhân; lệ phí trước bạ cũng được miễn nếu đất đã có giấy chứng nhận. Vẫn còn phí công chứng và chi phí làm giấy."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Cô chú cho cháu đất có phải đóng thuế không?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Có. Cháu gọi bằng cô, chú, bác, dì không nằm trong nhóm được miễn. Người nhận nộp 10% trên phần giá trị vượt 20 triệu đồng, tính theo bảng giá đất nhân hệ số nếu có, và lệ phí trước bạ 0,5%."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Nhận thừa kế đất bao lâu thì phải sang tên?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Trong 30 ngày kể từ ngày phân chia xong di sản, không tính từ ngày người thân mất. Trước đó phải công chứng văn bản phân chia di sản và chờ niêm yết 15 ngày."
+      }
     }
   ]
 }
@@ -507,7 +538,7 @@ var PM={get:function(k){try{return JSON.parse(localStorage.getItem('pm_'+k));}ca
 
 <div class="art-body">
 <nav class="pm-toc" aria-label="Trong bài này">
-  <div class="pm-toc-h"><span class="pm-toc-k">Trong bài này</span><span class="pm-toc-c">16 mục · 23 phút đọc</span></div>
+  <div class="pm-toc-h"><span class="pm-toc-k">Trong bài này</span><span class="pm-toc-c">19 mục · 27 phút đọc</span></div>
   <ol>
   <li><a href="#vi-sao-hoi-chi-phi-dat-nam-ban-thi-khong-ai-tra-loi-ngay-duo"><span class="tn">01</span><span class="tt">Vì sao hỏi chi phí đất Nam&nbsp;Ban thì không ai trả lời ngay&nbsp;được</span><span class="tm">1&nbsp;phút</span></a></li>
   <li><a href="#chi-phi-sang-ten-dat-nam-ban-gom-nhung-khoan-nao"><span class="tn">02</span><span class="tt">Chi phí sang tên đất Nam&nbsp;Ban gồm những khoản&nbsp;nào</span><span class="tm">1&nbsp;phút</span></a></li>
@@ -517,16 +548,19 @@ var PM={get:function(k){try{return JSON.parse(localStorage.getItem('pm_'+k));}ca
   <li><a href="#chi-phi-tach-thua-va-hop-thua-dat-nam-ban"><span class="tn">06</span><span class="tt">Chi phí tách thửa và hợp thửa đất Nam&nbsp;Ban</span><span class="tm">1&nbsp;phút</span></a></li>
   <li><a href="#dat-nam-ban-chua-co-so-hoac-so-can-cap-doi-cap-lai"><span class="tn">07</span><span class="tt">Đất Nam&nbsp;Ban chưa có sổ, hoặc sổ cần cấp đổi, cấp&nbsp;lại</span><span class="tm">1&nbsp;phút</span></a></li>
   <li><a href="#cho-tang-thua-ke-dat-trong-gia-dinh-phai-nop-nhung-khoan-gi"><span class="tn">08</span><span class="tt">Cho tặng, thừa kế đất trong gia đình phải nộp những khoản gì?</span><span class="tm">1&nbsp;phút</span></a></li>
-  <li><a href="#dem-so-di-vay-thi-phat-sinh-gi"><span class="tn">09</span><span class="tt">Đem sổ đi vay thì phát sinh&nbsp;gì</span><span class="tm">1&nbsp;phút</span></a></li>
-  <li><a href="#nhung-khoan-khong-co-trong-bang-nao-va-o-nam-ban-thuong-lon"><span class="tn">10</span><span class="tt">Những khoản không có trong bảng nào, và ở Nam&nbsp;Ban thường lớn&nbsp;nhất</span><span class="tm">1&nbsp;phút</span></a></li>
-  <li><a href="#neu-dinh-xay-thi-tinh-them-gi"><span class="tn">11</span><span class="tt">Nếu định xây thì tính thêm&nbsp;gì</span><span class="tm">1&nbsp;phút</span></a></li>
-  <li><a href="#nho-nguoi-lam-giup-thi-tra-cho-cai-gi"><span class="tn">12</span><span class="tt">Nhờ người làm giúp thì trả cho cái&nbsp;gì</span><span class="tm">1&nbsp;phút</span></a></li>
-  <li><a href="#nhung-khoan-chay-theo-nam-thang"><span class="tn">13</span><span class="tt">Những khoản chạy theo năm&nbsp;tháng</span><span class="tm">1&nbsp;phút</span></a></li>
-  <li><a href="#gia-re-hon-chua-chac-la-tong-tien-it-hon"><span class="tn">14</span><span class="tt">Giá rẻ hơn chưa chắc là tổng tiền ít&nbsp;hơn</span><span class="tm">1&nbsp;phút</span></a></li>
-  <li><a href="#hoi-the-nao-de-biet-dung-chi-phi-mot-lo-dat"><span class="tn">15</span><span class="tt">Hỏi thế nào để biết đúng chi phí một lô đất?</span><span class="tm">1&nbsp;phút</span></a></li>
-  <li><a href="#cau-hoi-thuong-gap"><span class="tn">Hỏi</span><span class="tt">Câu hỏi thường&nbsp;gặp</span><span class="tm">8&nbsp;phút</span></a></li>
+  <li><a href="#cha-me-cho-con-dat-co-phai-dong-thue-khong"><span class="tn">09</span><span class="tt">Cha mẹ cho con đất có phải đóng thuế&nbsp;không?</span><span class="tm">1&nbsp;phút</span></a></li>
+  <li><a href="#co-chu-cho-chau-dat-thi-tinh-thue-sao"><span class="tn">10</span><span class="tt">Cô chú cho cháu đất thì tính thuế&nbsp;sao?</span><span class="tm">1&nbsp;phút</span></a></li>
+  <li><a href="#nhan-thua-ke-dat-phai-lam-gi-co-han-khong"><span class="tn">11</span><span class="tt">Nhận thừa kế đất phải làm gì, có hạn&nbsp;không?</span><span class="tm">1&nbsp;phút</span></a></li>
+  <li><a href="#dem-so-di-vay-thi-phat-sinh-gi"><span class="tn">12</span><span class="tt">Đem sổ đi vay thì phát sinh&nbsp;gì</span><span class="tm">1&nbsp;phút</span></a></li>
+  <li><a href="#nhung-khoan-khong-co-trong-bang-nao-va-o-nam-ban-thuong-lon"><span class="tn">13</span><span class="tt">Những khoản không có trong bảng nào, và ở Nam&nbsp;Ban thường lớn&nbsp;nhất</span><span class="tm">1&nbsp;phút</span></a></li>
+  <li><a href="#neu-dinh-xay-thi-tinh-them-gi"><span class="tn">14</span><span class="tt">Nếu định xây thì tính thêm&nbsp;gì</span><span class="tm">1&nbsp;phút</span></a></li>
+  <li><a href="#nho-nguoi-lam-giup-thi-tra-cho-cai-gi"><span class="tn">15</span><span class="tt">Nhờ người làm giúp thì trả cho cái&nbsp;gì</span><span class="tm">1&nbsp;phút</span></a></li>
+  <li><a href="#nhung-khoan-chay-theo-nam-thang"><span class="tn">16</span><span class="tt">Những khoản chạy theo năm&nbsp;tháng</span><span class="tm">1&nbsp;phút</span></a></li>
+  <li><a href="#gia-re-hon-chua-chac-la-tong-tien-it-hon"><span class="tn">17</span><span class="tt">Giá rẻ hơn chưa chắc là tổng tiền ít&nbsp;hơn</span><span class="tm">1&nbsp;phút</span></a></li>
+  <li><a href="#hoi-the-nao-de-biet-dung-chi-phi-mot-lo-dat"><span class="tn">18</span><span class="tt">Hỏi thế nào để biết đúng chi phí một lô đất?</span><span class="tm">1&nbsp;phút</span></a></li>
+  <li><a href="#cau-hoi-thuong-gap"><span class="tn">Hỏi</span><span class="tt">Câu hỏi thường&nbsp;gặp</span><span class="tm">9&nbsp;phút</span></a></li>
   </ol>
-  <button type="button" class="pm-toc-more" hidden>Xem đủ 16 mục</button>
+  <button type="button" class="pm-toc-more" hidden>Xem đủ 19 mục</button>
 </nav>
 <div class="quick-answer"><strong>Nếu hỏi nhanh:</strong> không có một bảng phí chung cho đất Nam&nbsp;Ban. Nhưng gần như mọi khoản nộp nhà nước đều neo vào <strong><a href="/bang-gia-dat-nam-ban">bảng giá đất của tỉnh</a></strong> chứ không neo vào giá mình&nbsp;mua. Lúc chuyển nhượng, người bán chịu thuế thu nhập cá nhân <strong>2%</strong> giá chuyển nhượng, người mua chịu lệ phí trước bạ <strong>0,5%</strong>, trừ khi hai bên thỏa thuận&nbsp;khác. Ngoài ra tùy việc mình đang làm còn có công chứng, đo đạc, tách thửa, chuyển sang đất ở, làm đường vào, kéo điện&nbsp;nước — và nhóm sau này thường lớn hơn nhóm&nbsp;trước.</div>
 
@@ -566,7 +600,7 @@ var PM={get:function(k){try{return JSON.parse(localStorage.getItem('pm_'+k));}ca
 
 <p>Sáu thứ, một cái&nbsp;neo.</p>
 
-<p>Cái neo này vừa đổi tính&nbsp;nết. Trước đây bảng giá giữ nguyên năm năm, tra một lần là yên tâm khá&nbsp;lâu. Luật Đất đai 2024 định cập nhật bảng giá <strong>hằng năm</strong>; rồi Nghị quyết 254/2025/QH15, hiệu lực 1/1/2026, đổi lại: bảng giá chỉ điều chỉnh khi cần, còn hệ số điều chỉnh giá đất thì tỉnh ban hành mỗi năm. Lâm Đồng đang áp bảng mới hiệu lực từ đầu năm nay (Nghị quyết 82/2025/NQ-HĐND), và bảng này đã bãi bỏ toàn bộ bảng&nbsp;cũ. Ai còn tính theo con số tra hồi năm ngoái là tính sai từ&nbsp;gốc.</p>
+<p>Cái neo này vừa đổi tính&nbsp;nết. Trước đây bảng giá giữ nguyên năm năm, tra một lần là yên tâm khá&nbsp;lâu. Luật Đất đai 2024 định cập nhật bảng giá <strong>hằng năm</strong>; rồi Nghị quyết 254/2025/QH15, hiệu lực 1/1/2026, đổi lại: bảng giá chỉ điều chỉnh khi cần, còn hệ số điều chỉnh giá đất thì tỉnh ban hành mỗi năm. Lâm Đồng đang áp bảng mới hiệu lực từ 1/1/2026 (Nghị quyết 82/2025/NQ-HĐND), và bảng này đã bãi bỏ toàn bộ bảng&nbsp;cũ. Ai còn tính theo con số tra trước năm 2026 là tính sai từ&nbsp;gốc.</p>
 
 <p>Còn cách tính khoản lớn nhất trong nhóm này, tức tiền lên thổ cư, tôi để riêng ở <a href="/len-tho-cu-het-bao-nhieu-tien">lên thổ cư hết bao nhiêu tiền</a> — chỗ đó có ba mức và một cái bẫy hạn mức mà nhiều người&nbsp;vấp.</p>
 
@@ -625,6 +659,56 @@ var PM={get:function(k){try{return JSON.parse(localStorage.getItem('pm_'+k));}ca
 <p>Hồ sơ thừa kế còn nặng hơn tặng cho, vì trước khi sang tên thì phải khai nhận hoặc phân chia di sản&nbsp;đã. Nhà nào có nhiều người thừa kế mà không sống cùng chỗ thì chặng này thường dài hơn người ta&nbsp;tưởng.</p>
 
 <p>Nên "cho người nhà có mất phí không" và "cho người nhà tổng cộng hết bao nhiêu" là hai câu khác&nbsp;nhau.</p>
+
+<h2 id="cha-me-cho-con-dat-co-phai-dong-thue-khong">Cha mẹ cho con đất có phải đóng thuế&nbsp;không?</h2>
+
+<p>Không. Cho nhau trong những quan hệ này thì được miễn thuế thu nhập cá&nbsp;nhân:</p>
+
+<ul class="bs-list">
+<li>Vợ với&nbsp;chồng.</li>
+<li>Cha mẹ với con, kể cả con&nbsp;nuôi.</li>
+<li>Cha mẹ chồng với con dâu, cha mẹ vợ với con&nbsp;rể.</li>
+<li>Ông bà với&nbsp;cháu.</li>
+<li>Anh chị em&nbsp;ruột.</li>
+</ul>
+
+<p>Lệ phí trước bạ cũng miễn cho nhóm này, với điều kiện miếng đất đã có sổ. Còn lại tiền công chứng, tiền làm giấy, tiền đo nếu phải&nbsp;đo.</p>
+
+<p>Nhìn kỹ danh sách thì thấy thiếu mấy người mà ai cũng gọi là người nhà: cô chú bác dì, cháu gọi bằng cô bằng chú, anh em họ, anh rể, chị dâu. Mấy người này không được&nbsp;miễn.</p>
+
+<h2 id="co-chu-cho-chau-dat-thi-tinh-thue-sao">Cô chú cho cháu đất thì tính thuế&nbsp;sao?</h2>
+
+<p>Người nhận nộp 10% trên phần vượt 20 triệu đồng. Giá trị đất tính theo bảng giá của tỉnh, nhân hệ số nếu có, không theo giá thị&nbsp;trường.</p>
+
+<p>Ví dụ miếng đất tính theo bảng giá ra 200 triệu, chưa nhân hệ&nbsp;số:</p>
+
+<div class="bs-tbl"><table>
+<thead><tr><th scope="col"></th><th scope="col">Cho con ruột</th><th scope="col">Cho cháu gọi bằng cô, chú</th></tr></thead>
+<tbody>
+<tr><th scope="row">Thuế thu nhập cá nhân</th><td>0 đồng</td><td>(200 − 20) × 10% = 18 triệu</td></tr>
+<tr><th scope="row">Lệ phí trước bạ 0,5%</th><td>0 đồng, nếu đất đã có sổ</td><td>1 triệu</td></tr>
+</tbody></table></div>
+
+<p>Nhiều trang vẫn ghi mức 10 triệu. Đó là luật cũ, từ 1/7/2026 là 20&nbsp;triệu.</p>
+
+<h2 id="nhan-thua-ke-dat-phai-lam-gi-co-han-khong">Nhận thừa kế đất phải làm gì, có hạn&nbsp;không?</h2>
+
+<p>Chuyện này nhiều nhà để lâu. Cha mất mấy năm, sổ vẫn tên cha, anh em mỗi người một nơi. Không ai tranh giành gì, chỉ là chưa ai&nbsp;rảnh.</p>
+
+<p>Trình tự thì gọn hơn người ta&nbsp;tưởng:</p>
+
+<ol class="bs-list">
+<li>Gom giấy chứng tử, di chúc nếu có, giấy tờ chứng minh quan hệ, và sổ&nbsp;đất.</li>
+<li>Ra tổ chức công chứng làm văn bản phân chia di sản. Chỉ có một người thừa kế cũng phải làm bước&nbsp;này.</li>
+<li>Chờ niêm yết 15 ngày ở xã nơi người mất từng thường trú và xã có&nbsp;đất.</li>
+<li>Ký, rồi nộp hồ sơ sang&nbsp;tên.</li>
+</ol>
+
+<p>Hạn 30 ngày để đăng ký tính từ ngày <strong>chia xong</strong>, không phải từ ngày người thân mất. Quyền yêu cầu chia đất thì kéo dài 30 năm kể từ ngày&nbsp;mất.</p>
+
+<p>Nghe 30 năm thì thấy thong thả. Nhưng để càng lâu, người phải ký càng nhiều: một người anh mất đi thì tới lượt vợ con anh ấy ký thay. Mười chữ ký ở mười tỉnh khó hơn ba chữ ký ngồi chung một&nbsp;bàn.</p>
+
+<p>Mua đất mà sổ còn đứng tên người đã mất thì đợi họ làm xong bước này rồi hãy ký&nbsp;mua.</p>
 
 <h2 id="dem-so-di-vay-thi-phat-sinh-gi">Đem sổ đi vay thì phát sinh&nbsp;gì</h2>
 
@@ -743,10 +827,20 @@ var PM={get:function(k){try{return JSON.parse(localStorage.getItem('pm_'+k));}ca
 <h3>Đất Nam Ban giá rẻ hơn có phải tổng chi phí thấp hơn không?</h3>
 <p>Không nhất thiết. Một lô rẻ hơn có thể cần san nền, làm đường vào, kéo điện xa hơn hoặc khoan giếng, và tổng các khoản đó có khi vượt phần chênh lệch giá. Cách so công bằng là lấy giá lô cộng với những gì phải làm để dùng được nó, rồi mới đem so giữa các lô.</p>
 
+<h3>Cha mẹ cho con đất có phải đóng thuế không?</h3>
+<p>Không phải đóng thuế thu nhập cá nhân; lệ phí trước bạ cũng được miễn nếu đất đã có giấy chứng nhận. Vẫn còn phí công chứng và chi phí làm&nbsp;giấy.</p>
+
+<h3>Cô chú cho cháu đất có phải đóng thuế không?</h3>
+<p>Có. Cháu gọi bằng cô, chú, bác, dì không nằm trong nhóm được miễn. Người nhận nộp 10% trên phần giá trị vượt 20 triệu đồng, tính theo bảng giá đất nhân hệ số nếu có, và lệ phí trước bạ&nbsp;0,5%.</p>
+
+<h3>Nhận thừa kế đất bao lâu thì phải sang tên?</h3>
+<p>Trong 30 ngày kể từ ngày phân chia xong di sản, không tính từ ngày người thân mất. Trước đó phải công chứng văn bản phân chia di sản và chờ niêm yết 15&nbsp;ngày.</p>
+
 <div class="source-box">
 <h3>Nguồn &amp; lưu ý</h3>
 <p>Thuế suất 2% với thu nhập từ chuyển nhượng bất động sản của cá nhân cư trú: <strong>Luật Thuế thu nhập cá nhân 2025, Điều 14</strong> và <strong>Nghị định 253/2026/NĐ-CP</strong>, áp dụng từ 1/7/2026. Lệ phí trước bạ nhà đất 0,5% theo quy định hiện&nbsp;hành. Bảng giá đất theo <strong>Luật Đất đai 2024</strong>, từ 1/1/2026 điều chỉnh bởi <strong>Nghị quyết 254/2025/QH15</strong> (bảng giá chỉ sửa khi cần, hệ số điều chỉnh giá đất ban hành hằng năm); Lâm Đồng áp <strong>Nghị quyết 82/2025/NQ-HĐND</strong>, hiệu lực 1/1/2026. Điều kiện tách thửa, hợp thửa theo quy định của tỉnh Lâm Đồng hiệu lực từ 20/8/2026. Miễn thuế sử dụng đất nông nghiệp tới hết 31/12/2030: <strong>Nghị quyết 216/2025/QH15</strong> (hiệu lực 1/1/2026), đối tượng theo Nghị quyết 55/2010/QH12 sửa đổi bởi Nghị quyết 28/2016/QH14. Thuế suất đất ở 0,03% phần trong hạn mức: <strong>Luật Thuế sử dụng đất phi nông nghiệp 2010, Điều&nbsp;7</strong>. Thuế suất 0,2% với đất bỏ hoang, không áp hạn mức, từ 1/7/2027: <strong>Luật sửa đổi, bổ sung một số điều của Luật Thuế thu nhập doanh nghiệp, Luật Thuế sử dụng đất phi nông nghiệp và Luật Thuế thu nhập cá nhân</strong>, Quốc hội thông qua ngày 20/11/2026, hiệu lực chung từ 1/1/2027 (VietnamPlus, VTV, Tiền Phong, 20/11/2026); việc xác định đất bỏ hoang theo pháp luật đất&nbsp;đai.</p>
 <p>Bài ghi nhận các nhóm chi phí thường gặp và cái neo chung của chúng, <strong>không hướng dẫn thủ tục hồ sơ và không kết luận cho một thửa cụ thể</strong>. Mức thu cụ thể phụ thuộc bảng giá đất tại vị trí thửa, tình trạng hồ sơ và quy định địa phương tại thời điểm nộp; trường hợp cụ thể nên hỏi tại cơ quan có thẩm&nbsp;quyền. Khi quy định cập nhật, bài sẽ được sửa&nbsp;lại.</p>
+<p>Miễn thuế cho người thân: khoản 1 Điều 4 Luật Thuế thu nhập cá nhân 2025; thuế với đất được cho, thừa kế: Điều 61 Nghị định 253/2026/NĐ-CP. Miễn lệ phí trước bạ: Điều 10 Nghị định 10/2022/NĐ-CP, sửa đổi bởi Nghị định 175/2025/NĐ-CP. Phân chia di sản: Điều 59 Luật Công chứng, Điều 44 Nghị định 104/2025/NĐ-CP. Hạn đăng ký: Điều 133 Luật Đất đai 2024. Thời hiệu: Điều 623 Bộ luật Dân sự&nbsp;2015.</p>
 </div>
 
 <div class="share-row">

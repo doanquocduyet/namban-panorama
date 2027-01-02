@@ -8509,7 +8509,7 @@ Hai con số này khác nhau. Giá thị trường thường cao hơn bảng gi�
 
 Bảng giá thấp thì tiền lên thổ cư cũng thấp. Vấn đề nằm ở chỗ khác — ở diện tích nào được tính mức nào. 
 
-Và một điều quan trọng: Nghị quyết 82/2025 bãi bỏ toàn bộ các bảng giá cũ — Nghị quyết 167/2020, 227/2021 và 377/2024. Bảng giá bạn tra hồi năm ngoái đã hết hiệu lực. Ai còn tính theo bảng cũ là tính sai từ gốc. 
+Và một điều quan trọng: Nghị quyết 82/2025 bãi bỏ toàn bộ các bảng giá cũ — Nghị quyết 167/2020, 227/2021 và 377/2024. Bảng giá bạn tra trước năm 2026 đã hết hiệu lực. Ai còn tính theo bảng cũ là tính sai từ gốc. 
 
 Bảng giá đất dùng để làm gì 
 
@@ -14190,6 +14190,68 @@ Ghi ra giấy không phải vì nghi nhau, mà vì người ta nhớ khác nhau 
 
 Nên mua chung nếu mọi người cùng một mục đích, cùng cách nhìn về thời gian giữ đất, và mảnh đó chia được. Cân nhắc kỹ hơn nếu một người muốn xây, một người muốn giữ, một người muốn bán, hoặc nếu đã tính chia phần mà chưa kiểm điều kiện tách thửa. Nếu lý do duy nhất là mảnh này đẹp quá mà một mình chưa đủ tiền thì mảnh nhỏ hơn đứng tên một mình bán lại dễ hơn nhiều so với một phần trong sổ chung.
 
+## Sổ chung là gì, mỗi người có giữ một bản không?
+
+Sổ chung là một thửa đất có nhiều người cùng đứng tên. Nhiều người tưởng cả nhóm chỉ có một cuốn, ai cầm thì người đó nắm.
+
+Không hẳn vậy. Luật cho cấp mỗi người một giấy chứng nhận, trên đó ghi là cùng sử dụng đất với người khác. Cả nhóm muốn một cuốn chung, giao cho một người giữ, thì phải cùng yêu cầu.
+
+Tôi nghĩ nên lấy mỗi người một giấy. Đỡ cảnh bốn người mà ba người phải đi hỏi mượn sổ của mình.
+
+Giấy riêng không có nghĩa là đất riêng. Góc nào của ai, tờ giấy đó không nói.
+
+## Đất sổ chung, bán phần của mình có cần người kia ký không?
+
+Hai chuyện này hay bị nói lẫn vào nhau.
+
+Bán cả miếng thì mọi người đứng tên phải cùng ký. Bán phần của mình thì mình có quyền bán, nhưng phải hỏi người chung sổ trước.
+
+- Báo cho họ bằng giấy: bán bao nhiêu, điều kiện ra sao.
+- Họ có 3 tháng để mua trước, đúng với giá và điều kiện mình bán cho người ngoài.
+- Hết 3 tháng không ai mua thì mình được bán cho người khác.
+
+Bỏ qua bước đó, người chung sổ có thể nhờ Tòa cho họ thế chỗ người mua. Người lãnh đủ là người mới bỏ tiền vào.
+
+Vợ chồng hay sổ cấp cho hộ gia đình thì khác. Đất đó phải đủ người đồng ý mới bán được, không ai bán phần của riêng ai.
+
+## Chia đất sổ chung bằng vi bằng có được không?
+
+Vi bằng chỉ ghi lại một việc đã xảy ra. Nó không thay được hợp đồng công chứng, và không biến một góc đất thành sổ riêng.
+
+Từ 1/7/2026 quy định còn nói thẳng: không được lập vi bằng để xác nhận việc ký những hợp đồng thuộc diện phải công chứng.
+
+Nên ai chìa ra tờ vi bằng kèm bản vẽ phân lô rồi nói "phần của anh là ô này", thì đó là lời hứa có người làm chứng. Chưa phải đất của mình.
+
+## Một người mất, ly hôn hay mắc nợ thì phần đất chung ra sao?
+
+Người đó mất, phần của họ thành di sản. Mình đang chung đất với bạn, mai mốt chung với vợ con, cha mẹ của bạn.
+
+Ly hôn thì phần đó có thể đem ra chia.
+
+Mắc nợ mới là cái ít ai ngờ. Phần của người nợ có thể bị thi hành án. Miếng đất mà không chia ra được thì có khi bán cả miếng, rồi trả tiền phần của mình lại cho mình. Tiền thì có. Miếng đất mình thích thì không.
+
+Nên khi chọn người góp chung, ngoài chuyện hợp tính, hỏi luôn một câu hơi kỳ: anh có đang bảo lãnh vay cho ai không?
+
+## Gặp tin rao đất sổ chung ở Nam Ban thì hỏi gì?
+
+Sổ chung thường rẻ hơn. Trước khi thấy rẻ, hỏi cho ra mấy câu này.
+
+- Mấy người đang đứng tên, mỗi người bao nhiêu phần?
+- Họ là vợ chồng, hộ gia đình hay người góp tiền mua chung?
+- Người bán đã báo bằng giấy cho người chung sổ chưa, họ trả lời sao?
+- Góc đất đang chỉ cho mình có trên giấy không, hay chỉ cắm cọc?
+- Thửa này còn đủ điều kiện tách thành sổ riêng không?
+- Lối đi vào phần phía trong nằm ở đâu, ai chịu?
+
+Câu thứ năm mà trả lời "sau này tách được" thì cứ coi như không tách được. Mua mà vẫn thấy vui thì mua.
+
+Đất sổ chung có bán phần của mình được không?
+Được, nếu là sở hữu chung theo phần. Phải báo bằng văn bản cho người chung sổ; họ có 3 tháng ưu tiên mua với cùng điều kiện, hết hạn mới bán cho người ngoài. Đất của vợ chồng hoặc hộ gia đình thì phải đủ người đồng ý.
+
+Chia đất sổ chung bằng vi bằng có được không?
+Không. Vi bằng chỉ là nguồn chứng cứ ghi nhận sự việc, không thay thế văn bản công chứng, chứng thực và không tạo ra sổ riêng cho phần đất đã chia.
+
+
 ---
 
 ## Panorama Brief 02 — Ở Nam Ban, loại đất nào đang có người mua thật?
@@ -18679,6 +18741,33 @@ Mua đất Nam Ban chưa có nước máy có sao không?
 
 Không phải vấn đề nếu thửa đất có giếng khoan đủ nước, dùng ổn định mùa khô và chất lượng phù hợp. Nước máy giờ đã bắt đầu về một số tuyến, nhưng chưa khắp — nên cái cần kiểm vẫn là "miếng đất này lấy nước ở đâu", chứ không chỉ "có nước máy chưa".
 
+## Khoan giếng ở Nam Ban có phải xin phép không?
+
+Nhà khoan để ăn uống, tắm giặt thì không phải xin phép. Nhưng từ 1/7/2026 phải kê khai ở xã. Kê khai là khai cho biết: mấy cái giếng, sâu bao nhiêu, mỗi ngày bơm chừng bao nhiêu.
+
+Chỗ dễ vướng lại là giếng vườn. Khoan để tưới, dù ít, đã là chuyện khác.
+
+- Nhà dùng sinh hoạt: Kê khai ở xã
+- Tưới vườn, làm homestay, việc khác, tới 10 m³ một ngày đêm: Đăng ký ở xã trước khi khoan
+- Tưới vườn hoặc việc khác, trên 10 m³ một ngày đêm: Xin giấy phép: thăm dò trước, khai thác sau
+
+Mười mét khối là mười ngàn lít. Nghe nhiều, mà vườn cà phê vào đợt tưới mùa khô thì dễ vượt. Vườn bạn tưới bao nhiêu, hỏi người đang tưới, rồi mang con số đó ra xã hỏi.
+
+Còn hút nước hồ, nước suối để tưới với quy mô nhỏ thì luật không bắt kê khai hay xin phép. Hồ đó của ai, người ta có cho hút không, lại là chuyện khác.
+
+Thợ khoan phải có giấy phép hành nghề. Trước khi cho họ hạ mũi khoan, xin coi tờ giấy đó.
+
+Mua đất có giếng sẵn thì hỏi thêm một câu: giếng này kê khai hay đăng ký ở xã chưa? Chưa thì nhờ chủ cũ làm xong trước khi sang tên. Giếng khoan mà không kê khai, phạt 100.000 tới 200.000 đồng. Thuộc diện đăng ký mà không đăng ký, 1 tới 2 triệu. Không lớn, nhưng khỏi phải giải thích giùm người khác.
+
+Xã có chỗ nào hạn chế khoan hay không, tôi chưa tìm thấy danh mục công bố. Nên hỏi xã trước, rồi hẵng gọi thợ.
+
+Khoan giếng ở Nam Ban có phải xin phép không?
+Giếng dùng cho sinh hoạt gia đình không phải xin phép nhưng phải kê khai ở xã từ 1/7/2026. Giếng tưới vườn hoặc dùng việc khác tới 10 m³ một ngày đêm thì đăng ký ở xã; trên 10 m³ một ngày đêm phải có giấy phép.
+
+Khoan giếng không kê khai bị phạt bao nhiêu?
+Hộ gia đình khai thác bằng giếng khoan mà không kê khai bị phạt 100.000 đến 200.000 đồng. Trường hợp phải đăng ký mà không đăng ký bị phạt 1 đến 2 triệu đồng, theo Nghị định 290/2025/NĐ-CP.
+
+
 ---
 
 ## Ở thử Nam Ban trước khi mua đất
@@ -19304,6 +19393,58 @@ Bài không hướng dẫn thủ tục hồ sơ và không kết luận cho mộ
 Giữ đất ở Nam Ban mỗi năm đóng thuế bao nhiêu?
 
 Tùy loại đất. Đất nông nghiệp (vườn cà phê, đất trồng cây lâu năm) của hộ gia đình, cá nhân đang được miễn thuế sử dụng đất nông nghiệp tới hết 31/12/2030 theo Nghị quyết 216/2025/QH15; ai không tự canh tác mà cho người khác thuê đất thì nên hỏi lại cơ quan thuế xem có còn được miễn. Đất ở thì nộp thuế sử dụng đất phi nông nghiệp: phần trong hạn mức tính 0,03% nhân diện tích và giá trong bảng giá đất, phần vượt hạn mức chịu thuế suất cao hơn. Ví dụ giả định 200 m² đất ở, giá bảng 2 triệu đồng/m²: 200 × 2.000.000 × 0,03% = 120.000 đồng một năm. Vì tính theo bảng giá, khoản này thường nhỏ so với các chi phí khác. Riêng đất bỏ hoang: luật sửa đổi Luật Thuế sử dụng đất phi nông nghiệp, Quốc hội thông qua ngày 20/11/2026, đặt thuế suất 0,2%, không áp hạn mức, áp dụng từ 1/7/2027. Đất nào bị coi là bỏ hoang thì theo pháp luật đất đai; tới cuối tháng 11/2026 các trường hợp cụ thể còn chờ văn bản hướng dẫn.
+
+## Cha mẹ cho con đất có phải đóng thuế không?
+
+Không. Cho nhau trong những quan hệ này thì được miễn thuế thu nhập cá nhân:
+
+- Vợ với chồng.
+- Cha mẹ với con, kể cả con nuôi.
+- Cha mẹ chồng với con dâu, cha mẹ vợ với con rể.
+- Ông bà với cháu.
+- Anh chị em ruột.
+
+Lệ phí trước bạ cũng miễn cho nhóm này, với điều kiện miếng đất đã có sổ. Còn lại tiền công chứng, tiền làm giấy, tiền đo nếu phải đo.
+
+Nhìn kỹ danh sách thì thấy thiếu mấy người mà ai cũng gọi là người nhà: cô chú bác dì, cháu gọi bằng cô bằng chú, anh em họ, anh rể, chị dâu. Mấy người này không được miễn.
+
+## Cô chú cho cháu đất thì tính thuế sao?
+
+Người nhận nộp 10% trên phần vượt 20 triệu đồng. Giá trị đất tính theo bảng giá của tỉnh, nhân hệ số nếu có, không theo giá thị trường.
+
+Ví dụ miếng đất tính theo bảng giá ra 200 triệu, chưa nhân hệ số:
+
+- Thuế thu nhập cá nhân: 0 đồng; (200 − 20) × 10% = 18 triệu
+- Lệ phí trước bạ 0,5%: 0 đồng, nếu đất đã có sổ; 1 triệu
+
+Nhiều trang vẫn ghi mức 10 triệu. Đó là luật cũ, từ 1/7/2026 là 20 triệu.
+
+## Nhận thừa kế đất phải làm gì, có hạn không?
+
+Chuyện này nhiều nhà để lâu. Cha mất mấy năm, sổ vẫn tên cha, anh em mỗi người một nơi. Không ai tranh giành gì, chỉ là chưa ai rảnh.
+
+Trình tự thì gọn hơn người ta tưởng:
+
+- Gom giấy chứng tử, di chúc nếu có, giấy tờ chứng minh quan hệ, và sổ đất.
+- Ra tổ chức công chứng làm văn bản phân chia di sản. Chỉ có một người thừa kế cũng phải làm bước này.
+- Chờ niêm yết 15 ngày ở xã nơi người mất từng thường trú và xã có đất.
+- Ký, rồi nộp hồ sơ sang tên.
+
+Hạn 30 ngày để đăng ký tính từ ngày chia xong, không phải từ ngày người thân mất. Quyền yêu cầu chia đất thì kéo dài 30 năm kể từ ngày mất.
+
+Nghe 30 năm thì thấy thong thả. Nhưng để càng lâu, người phải ký càng nhiều: một người anh mất đi thì tới lượt vợ con anh ấy ký thay. Mười chữ ký ở mười tỉnh khó hơn ba chữ ký ngồi chung một bàn.
+
+Mua đất mà sổ còn đứng tên người đã mất thì đợi họ làm xong bước này rồi hãy ký mua.
+
+Cha mẹ cho con đất có phải đóng thuế không?
+Không phải đóng thuế thu nhập cá nhân; lệ phí trước bạ cũng được miễn nếu đất đã có giấy chứng nhận. Vẫn còn phí công chứng và chi phí làm giấy.
+
+Cô chú cho cháu đất có phải đóng thuế không?
+Có. Cháu gọi bằng cô, chú, bác, dì không nằm trong nhóm được miễn. Người nhận nộp 10% trên phần giá trị vượt 20 triệu đồng, tính theo bảng giá đất nhân hệ số nếu có, và lệ phí trước bạ 0,5%.
+
+Nhận thừa kế đất bao lâu thì phải sang tên?
+Trong 30 ngày kể từ ngày phân chia xong di sản, không tính từ ngày người thân mất. Trước đó phải công chứng văn bản phân chia di sản và chờ niêm yết 15 ngày.
+
 
 ---
 
@@ -21446,11 +21587,11 @@ Giá và những gì đang có trên đất: cây trồng, người đang canh t
 
 Kiểm giấy tờ: sổ, người bán, thế chấp
 
-Sổ. Xem sổ gốc, đừng dừng ở ảnh chụp. Đọc tên người đứng trên sổ, số thửa, số tờ, diện tích, loại đất, và mấy trang ghi thay đổi phía sau. Sổ chung nghĩa là nhiều người cùng đứng tên một thửa: muốn bán, tách hay thế chấp đều phải đủ người ký. Giấy tay và vi bằng không phải giấy chứng nhận. Sổ cũ ghi "thị trấn Nam Ban, huyện Lâm Hà" vẫn còn giá trị, tên xã mới được ghi khi làm chuyển nhượng hay đăng ký biến động; chuyện này nằm ở bài Nam Ban thuộc xã nào sau sáp nhập. Thửa chưa có sổ thì câu đầu tiên là vì sao tới giờ chưa làm được sổ, đọc thêm ở bài đất có sổ và chưa có sổ khác nhau thế nào.
+Sổ. Xem sổ gốc, đừng dừng ở ảnh chụp. Đọc tên người đứng trên sổ, số thửa, số tờ, diện tích, loại đất, và mấy trang ghi thay đổi phía sau. Sổ chung nghĩa là nhiều người cùng đứng tên một thửa: muốn bán cả thửa hay tách thửa thì phải đủ người ký; một người bán phần của mình thì phải báo cho người chung sổ trước. Giấy tay và vi bằng không phải giấy chứng nhận. Sổ cũ ghi "thị trấn Nam Ban, huyện Lâm Hà" vẫn còn giá trị, tên xã mới được ghi khi làm chuyển nhượng hay đăng ký biến động; chuyện này nằm ở bài Nam Ban thuộc xã nào sau sáp nhập. Thửa chưa có sổ thì câu đầu tiên là vì sao tới giờ chưa làm được sổ, đọc thêm ở bài đất có sổ và chưa có sổ khác nhau thế nào.
 
 Người bán. Người ký bán phải là người đứng tên trên sổ; thửa hai vợ chồng cùng đứng tên thì cả hai cùng ký. Sổ cấp cho hộ gia đình thì mọi thành viên có chung quyền sử dụng đất đều phải đồng ý bằng văn bản; thửa là tài sản chung của vợ chồng mà sổ chỉ ghi một người thì người kia cũng phải đồng ý bằng văn bản. Hỏi chuyện này trước khi cọc. Bên bán đưa hợp đồng ủy quyền thì hỏi rõ đó là ủy quyền để ký thay một giao dịch, hay ủy quyền thay cho việc sang tên, rồi đọc thời hạn và phạm vi ghi trong đó (mua đất bằng hợp đồng ủy quyền). Người nhận tiền cọc cũng phải là chủ trên sổ, không phải người quen hay người dẫn đi xem đất.
 
-Thế chấp, ngăn chặn, tranh chấp. Ngăn chặn và tranh chấp không ghi trên sổ, cũng thường không hiện trên trang tra quy hoạch. Thế chấp thì sổ mẫu cũ có ghi ở trang thay đổi phía sau, nhưng ảnh người bán gửi chưa chắc có trang đó, cũng chưa chắc chụp lúc nào; sổ đang thế chấp thì bản gốc thường nằm ở ngân hàng. Muốn biết thì xin thông tin ở nơi giữ hồ sơ thửa đất, nói ở mục ngay dưới. Thông tin về người sử dụng đất chỉ được cung cấp khi người đó đồng ý, nên cách gọn nhất là đi cùng người bán. Người bán né việc này thì đó cũng là một câu trả lời. Ứng dụng VNeID chỉ cho chính chủ xem sổ của mình, không phải chỗ mở sổ của thửa người khác (tra cứu đất Nam Ban được tới đâu).
+Thế chấp, ngăn chặn, tranh chấp. Ngăn chặn và tranh chấp không ghi trên sổ, cũng thường không hiện trên trang tra quy hoạch. Thế chấp thì trước đây có ghi lên sổ, nhưng từ 1/1/2026 không ghi nữa, chỉ cập nhật vào dữ liệu đất đai; lật sổ thấy sạch vẫn chưa nói được đất không thế chấp. Sổ đang thế chấp thì bản gốc thường nằm ở ngân hàng. Muốn biết thì xin thông tin ở nơi giữ hồ sơ thửa đất, nói ở mục ngay dưới. Thông tin về người sử dụng đất chỉ được cung cấp khi người đó đồng ý, nên cách gọn nhất là đi cùng người bán. Người bán né việc này thì đó cũng là một câu trả lời. Ứng dụng VNeID chỉ cho chính chủ xem sổ của mình, không phải chỗ mở sổ của thửa người khác (tra cứu đất Nam Ban được tới đâu).
 
 Không còn cấp huyện, kiểm thông tin đất Nam Ban ở đâu?
 
@@ -21494,6 +21635,26 @@ Giấy cọc ghi rõ khoản tiền là "đặt cọc", không phải "trả tr�
 
 Có lô kiểm tới việc thứ ba đã nên dừng. Dừng lúc đó nhẹ hơn nhiều so với dừng sau khi đã cọc. Còn lô nào đi qua đủ mười việc mà vẫn thấy ưng, thì đó là lô đáng để ngồi lại thương lượng tiếp.
 
+
+## Đất đang thế chấp ngân hàng có mua được không?
+
+Được, nếu ngân hàng đồng ý. Chủ đất vay tiền thì vẫn là chủ đất. Chỉ là họ không tự ý bán được khi chưa có cái gật đầu của bên cho vay.
+
+Nhiều người nghe chữ "thế chấp" là bỏ về. Tôi thấy không cần. Cái nên sợ là người bán giấu. Còn họ nói ra, dắt mình tới ngân hàng nói chuyện, thì làm theo thứ tự là được.
+
+- Ngân hàng cho biết bằng giấy: còn nợ bao nhiêu, trả xong thì bao lâu trả sổ.
+- Ba bên ngồi lại: người mua, người bán, ngân hàng. Tiền trả nợ chuyển thẳng vào khoản vay, không đi vòng qua túi người bán.
+- Trả xong, lấy sổ và giấy xác nhận giải chấp.
+- Xóa đăng ký thế chấp ở văn phòng đăng ký đất đai. Xóa xong hỏi lại một lần cho chắc.
+- Lúc đó mới công chứng, trả phần còn lại, sang tên.
+
+Không phải ngân hàng nào cũng chịu ký ba bên. Hỏi trước, đừng cọc rồi mới hỏi.
+
+Giấy cọc trong trường hợp này phải ghi rõ đất đang thế chấp ở đâu, ngày nào giải chấp xong, không xong thì trả cọc ra sao. Tiền cọc thì để ở mức mà lỡ kẹt vài tháng, mình vẫn ngủ được. Cách viết nằm ở bài giấy cọc đất Nam Ban.
+
+Đất đang thế chấp ngân hàng có mua được không?
+Được, nếu ngân hàng nhận thế chấp đồng ý. Nên để tiền trả nợ chuyển thẳng vào khoản vay, lấy sổ và giấy giải chấp, xóa đăng ký thế chấp rồi mới công chứng và trả phần còn lại.
+
 Câu hỏi thường gặp
 
 Mua đất Nam Ban cần kiểm tra gì?
@@ -21510,7 +21671,7 @@ Hỏi người bán bốn câu: ai đứng tên sổ, thửa đã có ai đặt 
 
 Mua đất Nam Ban, kiểm tới đâu thì nên dừng?
 
-Nên dừng khi giấy và người không khớp: người bán không phải người đứng tên mà ủy quyền không rõ ràng, thửa đang thế chấp hay bị ngăn chặn, lô chưa tách mà chuyện tách chỉ là lời hứa không có hồ sơ, hoặc ranh ngoài đất lệch sổ mà không ai giải thích được.
+Nên dừng khi giấy và người không khớp: người bán không phải người đứng tên mà ủy quyền không rõ ràng, thửa bị ngăn chặn, thửa đang thế chấp mà chưa có cách giải chấp viết ra giấy, lô chưa tách mà chuyện tách chỉ là lời hứa không có hồ sơ, hoặc ranh ngoài đất lệch sổ mà không ai giải thích được.
 
 Nguồn & lưu ý
 

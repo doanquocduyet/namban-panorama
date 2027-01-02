@@ -470,3 +470,10 @@ Nhà mới: `/truong-hoc-nam-ban` (hub Về Nam Ban), `/du-an-nam-ban` (hub Đ�
 ### Bài `/nguoi-nam-ban-the-nao` (2/1/2027, Chú giao từ câu hỏi của một khách)
 - Nhà của nỗi lo "con người, hàng xóm Nam Ban". Ý gốc của Chú: Nam Ban là vùng kinh tế mới nên về con người, văn hóa, tranh chấp có nhiều sự phức tạp, **nhưng đó là chuyện rất nhiều năm về trước**. Giữ đúng hai vế, không bỏ vế nào.
 - Không có số liệu đo "lòng người" hay số vụ tranh chấp ở xã: không tự đưa số. Không dẫn vụ án xã khác gán cho Nam Ban. Không đưa tên, ảnh, tin nhắn khách lên web.
+
+### Bốn bài viết dày thêm 2/1/2027 (đã đọc nguyên văn luật)
+- **Thế chấp KHÔNG còn ghi lên sổ từ 1/1/2026** (điểm b k2 Đ11 NQ 254/2025): cấm viết "xem trang sau sổ để biết đất có thế chấp không". Hỏi văn phòng đăng ký đất đai.
+- **Sổ chung:** mỗi người một giấy chứng nhận là mặc định (k2 Đ135 Luật Đất đai 2024). Bán cả thửa cần đủ người ký; bán phần của mình thì báo bằng văn bản, người chung sổ có 3 tháng ưu tiên (Đ218 BLDS). Vợ chồng, hộ gia đình: phải đủ người.
+- **Giếng khoan:** sinh hoạt = kê khai ở xã từ 1/7/2026; mục đích khác tới 10 m³/ngày đêm = đăng ký; trên 10 m³ = giấy phép (Đ52, Đ85 Luật TNN; Đ8 NĐ 54/2024). Phạt: Đ26 NĐ 290/2025. Chưa thấy danh mục vùng hạn chế của Lâm Đồng, đừng viết "không hạn chế".
+- **Tặng cho, thừa kế:** ngoài nhóm được miễn thì 10 % phần vượt **20 triệu** (NĐ 253/2026 Đ61), không phải 10 triệu. Cô chú bác dì với cháu KHÔNG được miễn. Hạn đăng ký thừa kế 30 ngày từ ngày chia xong.
+- Chưa kiểm, đừng ghi số: phí nộp giấy ở Lâm Đồng, hệ số giá đất 2027 của tỉnh, biểu phí công chứng hiện hành.

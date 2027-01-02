@@ -44,7 +44,7 @@
   "headline": "Mua đất Nam Ban cần kiểm tra gì? 10 việc nên làm trước khi đặt cọc",
   "description": "Mua đất Nam Ban cần kiểm tra gì? Mười việc theo thứ tự: sổ và người bán, thế chấp, quy hoạch, loại đất, nguồn gốc, tách thửa, ranh mốc, đường vào và nước, giá. Và từ khi bỏ cấp huyện, kiểm từng việc ở đâu.",
   "datePublished": "2026-10-12T21:30:00+07:00",
-  "dateModified": "2027-01-02T12:10:00+07:00",
+  "dateModified": "2027-01-02T13:36:14+07:00",
   "inLanguage": "vi",
   "author": {
     "@type": "Person",
@@ -152,6 +152,13 @@ p,li,figcaption{text-wrap:pretty;}
 body{text-rendering:optimizeLegibility;font-kerning:normal;-webkit-tap-highlight-color:transparent;}
 a,button{touch-action:manipulation;}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;}html{scroll-behavior:auto!important;}}
+.bs-tbl{overflow-x:auto;margin:22px 0 30px}
+.bs-tbl table{border-collapse:collapse;width:100%;font-size:15px;line-height:1.55}
+.bs-tbl :is(th,td){text-align:left;vertical-align:top;padding:11px 16px 11px 0;border-bottom:1px solid var(--line);font-weight:400}
+.bs-tbl :is(th,td):last-child{padding-right:0}
+.bs-tbl thead th{color:var(--muted);font-size:13.5px}
+.bs-tbl tbody th{font-weight:500;color:var(--ink)}
+.bs-list a{color:var(--clay-text,#9a5b37);text-decoration:underline;text-underline-offset:3px}
 </style>
 <script type="application/ld+json">
 {
@@ -206,7 +213,7 @@ a,button{touch-action:manipulation;}
       "name": "Mua đất Nam Ban, kiểm tới đâu thì nên dừng?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Nên dừng khi giấy và người không khớp: người bán không phải người đứng tên mà ủy quyền không rõ ràng, thửa đang thế chấp hay bị ngăn chặn, lô chưa tách mà chuyện tách chỉ là lời hứa không có hồ sơ, hoặc ranh ngoài đất lệch sổ mà không ai giải thích được."
+        "text": "Nên dừng khi giấy và người không khớp: người bán không phải người đứng tên mà ủy quyền không rõ ràng, thửa bị ngăn chặn, thửa đang thế chấp mà chưa có cách giải chấp viết ra giấy, lô chưa tách mà chuyện tách chỉ là lời hứa không có hồ sơ, hoặc ranh ngoài đất lệch sổ mà không ai giải thích được."
       }
     },
     {
@@ -215,6 +222,14 @@ a,button{touch-action:manipulation;}
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Kiểm phần thổ cư nằm ở đâu trong thửa, rộng bao nhiêu mét vuông, và hình thửa cho đặt nhà chỗ nào: có lô thổ cư nằm đúng góc khó xây, có lô đủ số mét nhưng nằm sát đường, muốn lùi nhà vào trong lại không được. Phần còn lại là đất nông nghiệp, xây gì trên đó theo quy định riêng; muốn lên thêm thổ cư thì phải tính chi phí và điều kiện chuyển mục đích. Và hỏi lại mình có định xây không: mua để dành nhiều năm thì trả thêm cho thổ cư là trả trước cho thứ chưa dùng."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Đất đang thế chấp ngân hàng có mua được không?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Được, nếu ngân hàng nhận thế chấp đồng ý. Nên để tiền trả nợ chuyển thẳng vào khoản vay, lấy sổ và giấy giải chấp, xóa đăng ký thế chấp rồi mới công chứng và trả phần còn lại."
       }
     }
   ]
@@ -303,18 +318,19 @@ var PM={get:function(k){try{return JSON.parse(localStorage.getItem('pm_'+k));}ca
 
 <div class="art-body">
 <nav class="pm-toc" aria-label="Trong bài này">
-  <div class="pm-toc-h"><span class="pm-toc-k">Trong bài này</span><span class="pm-toc-c">8 mục · 12 phút đọc</span></div>
+  <div class="pm-toc-h"><span class="pm-toc-k">Trong bài này</span><span class="pm-toc-c">9 mục · 14 phút đọc</span></div>
   <ol>
   <li><a href="#mua-dat-nam-ban-can-kiem-tra-nhung-gi"><span class="tn">01</span><span class="tt">Mua đất Nam&nbsp;Ban cần kiểm tra những&nbsp;gì?</span><span class="tm">1&nbsp;phút</span></a></li>
   <li><a href="#giay-to"><span class="tn">02</span><span class="tt">Kiểm giấy tờ: sổ, người bán, thế&nbsp;chấp</span><span class="tm">2&nbsp;phút</span></a></li>
   <li><a href="#o-dau"><span class="tn">03</span><span class="tt">Không còn cấp huyện, kiểm thông tin đất Nam&nbsp;Ban ở&nbsp;đâu?</span><span class="tm">1&nbsp;phút</span></a></li>
-  <li><a href="#thua-dat"><span class="tn">04</span><span class="tt">Kiểm thửa đất: quy hoạch, loại đất, nguồn gốc, tách&nbsp;thửa</span><span class="tm">2&nbsp;phút</span></a></li>
-  <li><a href="#thuc-dia"><span class="tn">05</span><span class="tt">Kiểm ngoài thực địa: ranh, đường vào, nước, mùa&nbsp;mưa</span><span class="tm">1&nbsp;phút</span></a></li>
-  <li><a href="#gia"><span class="tn">06</span><span class="tt">Kiểm giá và những gì đang có trên&nbsp;đất</span><span class="tm">1&nbsp;phút</span></a></li>
-  <li><a href="#dat-coc"><span class="tn">07</span><span class="tt">Kiểm xong rồi thì đặt cọc và công chứng thế&nbsp;nào?</span><span class="tm">1&nbsp;phút</span></a></li>
-  <li><a href="#cau-hoi-thuong-gap"><span class="tn">Hỏi</span><span class="tt">Câu hỏi thường gặp</span><span class="tm">3&nbsp;phút</span></a></li>
+  <li><a href="#dat-dang-the-chap-ngan-hang-co-mua-duoc-khong"><span class="tn">04</span><span class="tt">Đất đang thế chấp ngân hàng có mua được&nbsp;không?</span><span class="tm">1&nbsp;phút</span></a></li>
+  <li><a href="#thua-dat"><span class="tn">05</span><span class="tt">Kiểm thửa đất: quy hoạch, loại đất, nguồn gốc, tách&nbsp;thửa</span><span class="tm">2&nbsp;phút</span></a></li>
+  <li><a href="#thuc-dia"><span class="tn">06</span><span class="tt">Kiểm ngoài thực địa: ranh, đường vào, nước, mùa&nbsp;mưa</span><span class="tm">1&nbsp;phút</span></a></li>
+  <li><a href="#gia"><span class="tn">07</span><span class="tt">Kiểm giá và những gì đang có trên&nbsp;đất</span><span class="tm">1&nbsp;phút</span></a></li>
+  <li><a href="#dat-coc"><span class="tn">08</span><span class="tt">Kiểm xong rồi thì đặt cọc và công chứng thế&nbsp;nào?</span><span class="tm">1&nbsp;phút</span></a></li>
+  <li><a href="#cau-hoi-thuong-gap"><span class="tn">Hỏi</span><span class="tt">Câu hỏi thường gặp</span><span class="tm">4&nbsp;phút</span></a></li>
   </ol>
-  <button type="button" class="pm-toc-more" hidden>Xem đủ 8 mục</button>
+  <button type="button" class="pm-toc-more" hidden>Xem đủ 9 mục</button>
 </nav>
 <div class="tldr"><span class="tldr-label">Nếu hỏi nhanh</span><p>Mua đất ở Nam&nbsp;Ban nên kiểm mười việc. Giấy tờ trước: sổ riêng hay chung, người bán có đúng là người được bán, thửa có đang thế chấp hay bị ngăn chặn. Rồi tới thửa đất: quy hoạch, loại đất, nguồn gốc, đã tách xong chưa. Ngoài thực địa: ranh và diện tích có khớp sổ, đường vào và nước trong mùa mưa. Sau cùng là giá so với mặt bằng. Từ 1/7/2025 không còn cấp huyện, nên đừng tìm Phòng Tài nguyên và Môi trường huyện Lâm&nbsp;Hà: hồ sơ đất nộp ở xã Nam&nbsp;Ban Lâm&nbsp;Hà, thông tin về thửa đất xin ở Văn phòng đăng ký đất đai hoặc chi nhánh khu&nbsp;vực.</p></div>
 
@@ -341,11 +357,11 @@ var PM={get:function(k){try{return JSON.parse(localStorage.getItem('pm_'+k));}ca
 
 <h2 id="giay-to">Kiểm giấy tờ: sổ, người bán, thế&nbsp;chấp</h2>
 
-<p><strong>Sổ.</strong> Xem sổ gốc, đừng dừng ở ảnh chụp. Đọc tên người đứng trên sổ, số thửa, số tờ, diện tích, loại đất, và mấy trang ghi thay đổi phía sau. Sổ chung nghĩa là nhiều người cùng đứng tên một thửa: muốn bán, tách hay thế chấp đều phải đủ người ký. Giấy tay và vi bằng không phải giấy chứng nhận. Sổ cũ ghi "thị trấn Nam&nbsp;Ban, huyện Lâm&nbsp;Hà" vẫn còn giá trị, tên xã mới được ghi khi làm chuyển nhượng hay đăng ký biến động; chuyện này nằm ở bài <a href="/nam-ban-thuoc-xa-nao">Nam&nbsp;Ban thuộc xã nào sau sáp nhập</a>. Thửa chưa có sổ thì câu đầu tiên là vì sao tới giờ chưa làm được sổ, đọc thêm ở bài <a href="/nguoi-ngoai-tinh-mua-dat-nam-ban">đất có sổ và chưa có sổ khác nhau thế nào</a>.</p>
+<p><strong>Sổ.</strong> Xem sổ gốc, đừng dừng ở ảnh chụp. Đọc tên người đứng trên sổ, số thửa, số tờ, diện tích, loại đất, và mấy trang ghi thay đổi phía sau. Sổ chung nghĩa là nhiều người cùng đứng tên một thửa: muốn bán cả thửa hay tách thửa thì phải đủ người ký; một người bán phần của mình thì phải báo cho người chung sổ trước (<a href="/mua-chung-dat-nam-ban">đất sổ chung ở Nam&nbsp;Ban</a>). Giấy tay và vi bằng không phải giấy chứng nhận. Sổ cũ ghi "thị trấn Nam&nbsp;Ban, huyện Lâm&nbsp;Hà" vẫn còn giá trị, tên xã mới được ghi khi làm chuyển nhượng hay đăng ký biến động; chuyện này nằm ở bài <a href="/nam-ban-thuoc-xa-nao">Nam&nbsp;Ban thuộc xã nào sau sáp nhập</a>. Thửa chưa có sổ thì câu đầu tiên là vì sao tới giờ chưa làm được sổ, đọc thêm ở bài <a href="/nguoi-ngoai-tinh-mua-dat-nam-ban">đất có sổ và chưa có sổ khác nhau thế nào</a>.</p>
 
 <p><strong>Người bán.</strong> Người ký bán phải là người đứng tên trên sổ; thửa hai vợ chồng cùng đứng tên thì cả hai cùng ký. Sổ cấp cho hộ gia đình thì mọi thành viên có chung quyền sử dụng đất đều phải đồng ý bằng văn bản; thửa là tài sản chung của vợ chồng mà sổ chỉ ghi một người thì người kia cũng phải đồng ý bằng văn bản. Hỏi chuyện này trước khi&nbsp;cọc. Bên bán đưa hợp đồng ủy quyền thì hỏi rõ đó là ủy quyền để ký thay một giao dịch, hay ủy quyền thay cho việc sang tên, rồi đọc thời hạn và phạm vi ghi trong đó (<a href="/mua-dat-nam-ban-hop-dong-uy-quyen">mua đất bằng hợp đồng ủy quyền</a>). Người nhận tiền cọc cũng phải là chủ trên sổ, không phải người quen hay người dẫn đi xem&nbsp;đất.</p>
 
-<p><strong>Thế chấp, ngăn chặn, tranh chấp.</strong> Ngăn chặn và tranh chấp không ghi trên sổ, cũng thường không hiện trên trang tra quy hoạch. Thế chấp thì sổ mẫu cũ có ghi ở trang thay đổi phía sau, nhưng ảnh người bán gửi chưa chắc có trang đó, cũng chưa chắc chụp lúc nào; sổ đang thế chấp thì bản gốc thường nằm ở ngân hàng. Muốn biết thì xin thông tin ở nơi giữ hồ sơ thửa đất, nói ở mục ngay dưới. Thông tin về người sử dụng đất chỉ được cung cấp khi người đó đồng ý, nên cách gọn nhất là đi cùng người bán. Người bán né việc này thì đó cũng là một câu trả lời. Ứng dụng VNeID chỉ cho chính chủ xem sổ của mình, không phải chỗ mở sổ của thửa người khác (<a href="/tra-cuu-dat-nam-ban">tra cứu đất Nam&nbsp;Ban được tới đâu</a>).</p>
+<p><strong>Thế chấp, ngăn chặn, tranh chấp.</strong> Ngăn chặn và tranh chấp không ghi trên sổ, cũng thường không hiện trên trang tra quy hoạch. Thế chấp thì trước đây có ghi lên sổ, nhưng <strong>từ 1/1/2026 không ghi nữa</strong>, chỉ cập nhật vào dữ liệu đất đai. Nên lật sổ thấy sạch vẫn chưa nói được đất không thế chấp. Sổ đang thế chấp thì bản gốc thường nằm ở ngân hàng; người bán chỉ đưa bản chụp thì hỏi ngay bản gốc đang ở&nbsp;đâu. Muốn biết thì xin thông tin ở nơi giữ hồ sơ thửa đất, nói ở mục ngay dưới. Thông tin về người sử dụng đất chỉ được cung cấp khi người đó đồng ý, nên cách gọn nhất là đi cùng người bán. Người bán né việc này thì đó cũng là một câu trả lời. Ứng dụng VNeID chỉ cho chính chủ xem sổ của mình, không phải chỗ mở sổ của thửa người khác (<a href="/tra-cuu-dat-nam-ban">tra cứu đất Nam&nbsp;Ban được tới đâu</a>).</p>
 
 <h2 id="o-dau">Không còn cấp huyện, kiểm thông tin đất Nam&nbsp;Ban ở&nbsp;đâu?</h2>
 
@@ -359,6 +375,24 @@ var PM={get:function(k){try{return JSON.parse(localStorage.getItem('pm_'+k));}ca
 </ul>
 
 <p>Đầu năm 2026, mô hình này được giữ nguyên: văn phòng đăng ký đất đai trực thuộc cấp tỉnh, chi nhánh đặt tại các phường, xã, không chuyển về xã quản lý. Chi nhánh nào nhận hồ sơ của Nam&nbsp;Ban thì trước khi đi cứ hỏi bộ phận Một cửa của xã cho chắc. Mất vài phút, đỡ một chuyến&nbsp;xe.</p>
+
+<h2 id="dat-dang-the-chap-ngan-hang-co-mua-duoc-khong">Đất đang thế chấp ngân hàng có mua được&nbsp;không?</h2>
+
+<p>Được, nếu ngân hàng đồng ý. Chủ đất vay tiền thì vẫn là chủ đất. Chỉ là họ không tự ý bán được khi chưa có cái gật đầu của bên cho&nbsp;vay.</p>
+
+<p>Nhiều người nghe chữ "thế chấp" là bỏ về. Tôi thấy không cần. Cái nên sợ là người bán giấu. Còn họ nói ra, dắt mình tới ngân hàng nói chuyện, thì làm theo thứ tự là&nbsp;được.</p>
+
+<ol class="bs-list">
+<li>Ngân hàng cho biết bằng giấy: còn nợ bao nhiêu, trả xong thì bao lâu trả&nbsp;sổ.</li>
+<li>Ba bên ngồi lại: người mua, người bán, ngân hàng. Tiền trả nợ chuyển thẳng vào khoản vay, không đi vòng qua túi người&nbsp;bán.</li>
+<li>Trả xong, lấy sổ và giấy xác nhận giải&nbsp;chấp.</li>
+<li>Xóa đăng ký thế chấp ở văn phòng đăng ký đất đai. Xóa xong hỏi lại một lần cho&nbsp;chắc.</li>
+<li>Lúc đó mới công chứng, trả phần còn lại, sang&nbsp;tên.</li>
+</ol>
+
+<p>Không phải ngân hàng nào cũng chịu ký ba bên. Hỏi trước, đừng cọc rồi mới&nbsp;hỏi.</p>
+
+<p>Giấy cọc trong trường hợp này phải ghi rõ đất đang thế chấp ở đâu, ngày nào giải chấp xong, không xong thì trả cọc ra sao. Tiền cọc thì để ở mức mà lỡ kẹt vài tháng, mình vẫn ngủ được. Cách viết nằm ở bài <a href="/coc-dat-nam-ban">giấy cọc đất Nam&nbsp;Ban</a>.</p>
 
 <h2 id="thua-dat">Kiểm thửa đất: quy hoạch, loại đất, nguồn gốc, tách&nbsp;thửa</h2>
 
@@ -401,9 +435,12 @@ var PM={get:function(k){try{return JSON.parse(localStorage.getItem('pm_'+k));}ca
 <h3>Đi xem đất Nam Ban cần hỏi những gì?</h3>
 <p>Hỏi người bán bốn câu: ai đứng tên sổ, thửa đã có ai đặt cọc chưa, thửa đã tách xong hay đang tách, đường vào là đường chung hay đi nhờ. Hỏi hàng xóm ba chuyện: nước mùa mưa chảy qua đâu, ranh hai bên có ai nói gì không, nhà bên cạnh lấy nước ở&nbsp;đâu.</p>
 <h3>Mua đất Nam Ban, kiểm tới đâu thì nên dừng?</h3>
-<p>Nên dừng khi giấy và người không khớp: người bán không phải người đứng tên mà ủy quyền không rõ ràng, thửa đang thế chấp hay bị ngăn chặn, lô chưa tách mà chuyện tách chỉ là lời hứa không có hồ sơ, hoặc ranh ngoài đất lệch sổ mà không ai giải thích&nbsp;được.</p>
+<p>Nên dừng khi giấy và người không khớp: người bán không phải người đứng tên mà ủy quyền không rõ ràng, thửa bị ngăn chặn, thửa đang thế chấp mà chưa có cách giải chấp viết ra giấy, lô chưa tách mà chuyện tách chỉ là lời hứa không có hồ sơ, hoặc ranh ngoài đất lệch sổ mà không ai giải thích&nbsp;được.</p>
 <h3>Lô đất chỉ có một phần thổ cư thì cần kiểm tra gì?</h3>
 <p>Kiểm phần thổ cư nằm ở đâu trong thửa, rộng bao nhiêu mét vuông, và hình thửa cho đặt nhà chỗ nào: có lô thổ cư nằm đúng góc khó xây, có lô đủ số mét nhưng nằm sát đường, muốn lùi nhà vào trong lại không được. Phần còn lại là đất nông nghiệp, xây gì trên đó theo quy định riêng; muốn lên thêm thổ cư thì phải tính chi phí và điều kiện chuyển mục đích. Và hỏi lại mình có định xây không: mua để dành nhiều năm thì trả thêm cho thổ cư là trả trước cho thứ chưa&nbsp;dùng.</p>
+
+<h3>Đất đang thế chấp ngân hàng có mua được không?</h3>
+<p>Được, nếu ngân hàng nhận thế chấp đồng ý. Nên để tiền trả nợ chuyển thẳng vào khoản vay, lấy sổ và giấy giải chấp, xóa đăng ký thế chấp rồi mới công chứng và trả phần còn&nbsp;lại.</p>
 
 <div class="source-box">
   <h3>Nguồn &amp; lưu ý</h3>
@@ -416,6 +453,8 @@ var PM={get:function(k){try{return JSON.parse(localStorage.getItem('pm_'+k));}ca
   <li>Hợp đồng chuyển nhượng phải công chứng hoặc chứng thực: điểm a khoản 3 Điều 27 Luật Đất đai&nbsp;2024.</li>
   <li>Tách thửa, công trình trên đất nông nghiệp, chuyển mục đích, quy hoạch chung, nguồn gốc lâm nghiệp: theo các bài chuyên sâu dẫn trong bài, mỗi bài ghi văn bản&nbsp;gốc.</li>
   <li>Danh sách này không thay cho việc kiểm hồ sơ của chính thửa đất ở nơi nhận hồ&nbsp;sơ.</li>
+  <li>Không xác nhận thế chấp trên giấy chứng nhận từ 1/1/2026: điểm b khoản 2 Điều 11 Nghị quyết 254/2025/QH15. Bán đất đang thế chấp khi bên nhận thế chấp đồng ý: khoản 8 Điều 320, khoản 5 Điều 321 Bộ luật Dân sự 2015. Xóa đăng ký: Nghị định 99/2022/NĐ-CP. Trình tự năm bước là cách làm thường gặp, luật không bắt&nbsp;buộc.</li>
+  <li>Người chung sổ bán phần của mình: Điều 218 Bộ luật Dân sự&nbsp;2015.</li>
   </ul>
 </div>
 <hr>
