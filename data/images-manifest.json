@@ -8,13 +8,12 @@
   "css": "nền qua url() trong CSS",
   "unused": "chưa trỏ ở đâu — dự trữ trong kho"
  },
- "total_images": 738,
- "unused_count": 136,
+ "total_images": 741,
+ "unused_count": 134,
  "unused": [
   "anh-ve-tinh-thua-dat-nam-ban-gis.webp",
   "ban-an-trang-tri-giang-sinh.webp",
   "ban-do-cao-do-thua-dat-nam-ban.webp",
-  "ban-do-quy-hoach-nam-ban-mau-tren-man-hinh.webp",
   "ban-do-quy-hoach-xa-nam-ban-gis.webp",
   "ban-do-tuyen-me-linh-langbiang.webp",
   "ban-tiec-tra-kieu-co-dien.webp",
@@ -145,8 +144,7 @@
   "van-phong-dien-linh-nam-ban.webp",
   "vuon-ca-phe-nhin-qua-cua-so.webp",
   "xe-cau-trong-cay-thong-lon-tren-lo-dat.webp",
-  "xe-khach-nhin-ra-cua-nam-ban.webp",
-  "xe-lu-tham-nhua-duong-trung-tam-nam-ban.webp"
+  "xe-khach-nhin-ra-cua-nam-ban.webp"
  ],
  "images": {
   "10-10-1975-nam-ban.jpg": {
@@ -428,8 +426,11 @@
     1500,
     843
    ],
-   "used_in": {},
-   "status": "unused"
+   "used_in": {
+    "dat-nam-ban-dinh-quy-hoach.html": [
+     "display"
+    ]
+   }
   },
   "ban-do-quy-hoach-xa-nam-ban-gis.webp": {
    "kb": 271,
@@ -2404,6 +2405,20 @@
     ]
    }
   },
+  "dat-nam-ban-dinh-quy-hoach.jpg": {
+   "kb": 169,
+   "dims": [
+    1200,
+    630
+   ],
+   "used_in": {
+    "dat-nam-ban-dinh-quy-hoach.html": [
+     "og",
+     "schema",
+     "twitter"
+    ]
+   }
+  },
   "dat-nam-ban-duong-dat.jpg": {
    "kb": 228,
    "dims": [
@@ -2955,6 +2970,9 @@
      "og",
      "schema",
      "twitter"
+    ],
+    "image-sitemap.xml": [
+     "ref"
     ]
    }
   },
@@ -3402,6 +3420,20 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ]
+   }
+  },
+  "du-an-nam-ban.jpg": {
+   "kb": 193,
+   "dims": [
+    1200,
+    630
+   ],
+   "used_in": {
+    "du-an-nam-ban.html": [
+     "og",
+     "schema",
+     "twitter"
     ]
    }
   },
@@ -3995,6 +4027,9 @@
     "bang-gia-dat-nam-ban.html": [
      "display"
     ],
+    "truong-hoc-nam-ban.html": [
+     "display"
+    ],
     "image-sitemap.xml": [
      "ref"
     ]
@@ -4306,6 +4341,9 @@
    "used_in": {
     "di-xem-dat-nam-ban-mua-kho.html": [
      "display"
+    ],
+    "image-sitemap.xml": [
+     "ref"
     ]
    }
   },
@@ -5032,6 +5070,9 @@
     844
    ],
    "used_in": {
+    "du-an-nam-ban.html": [
+     "display"
+    ],
     "ho-tron-nam-ban.html": [
      "display"
     ],
@@ -9925,6 +9966,9 @@
    "used_in": {
     "brief.html": [
      "display"
+    ],
+    "image-sitemap.xml": [
+     "ref"
     ]
    }
   },
@@ -10701,6 +10745,20 @@
     ]
    }
   },
+  "truong-hoc-nam-ban.jpg": {
+   "kb": 213,
+   "dims": [
+    1200,
+    630
+   ],
+   "used_in": {
+    "truong-hoc-nam-ban.html": [
+     "og",
+     "schema",
+     "twitter"
+    ]
+   }
+  },
   "tu-banh-croissant-nam-ban.webp": {
    "kb": 135,
    "dims": [
@@ -11419,8 +11477,11 @@
     1280,
     960
    ],
-   "used_in": {},
-   "status": "unused"
+   "used_in": {
+    "du-an-nam-ban.html": [
+     "display"
+    ]
+   }
   },
   "xem-dat-nam-ban-chua-mua-duoc.jpg": {
    "kb": 179,

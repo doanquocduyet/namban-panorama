@@ -282,6 +282,11 @@
     <image:image><image:loc>https://nambanpanorama.com/images/dat-nam-ban-cuoi-tuan.jpg</image:loc></image:image>
   </url>
   <url>
+    <loc>https://nambanpanorama.com/dat-nam-ban-dinh-quy-hoach</loc>
+    <image:image><image:loc>https://nambanpanorama.com/images/ban-do-quy-hoach-nam-ban-mau-tren-man-hinh.webp</image:loc></image:image>
+    <image:image><image:loc>https://nambanpanorama.com/images/dat-nam-ban-dinh-quy-hoach.jpg</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://nambanpanorama.com/dat-nam-ban-duong-dat</loc>
     <image:image><image:loc>https://nambanpanorama.com/images/me-linh-rung-thong-duong-dat.webp</image:loc></image:image>
     <image:image><image:loc>https://nambanpanorama.com/images/dat-nam-ban-duong-dat.jpg</image:loc></image:image>
@@ -464,6 +469,12 @@
     <image:image><image:loc>https://nambanpanorama.com/images/flycam-khu-dan-cu-doc-duong-giua-vuon.webp</image:loc></image:image>
     <image:image><image:loc>https://nambanpanorama.com/images/duong-be-tong-hang-cau-dua.webp</image:loc></image:image>
     <image:image><image:loc>https://nambanpanorama.com/images/doc-tin-rao-dat-nam-ban.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://nambanpanorama.com/du-an-nam-ban</loc>
+    <image:image><image:loc>https://nambanpanorama.com/images/xe-lu-tham-nhua-duong-trung-tam-nam-ban.webp</image:loc></image:image>
+    <image:image><image:loc>https://nambanpanorama.com/images/ho-tron-nam-ban-cay-moi-trong-ven-ho.webp</image:loc></image:image>
+    <image:image><image:loc>https://nambanpanorama.com/images/du-an-nam-ban.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://nambanpanorama.com/du-lich-nong-nghiep-nam-ban</loc>
@@ -1363,6 +1374,11 @@
     <image:image><image:loc>https://nambanpanorama.com/images/dong-thanh-view-o-to.webp</image:loc></image:image>
     <image:image><image:loc>https://nambanpanorama.com/images/duong-be-tong-doi-nam-ban.webp</image:loc></image:image>
     <image:image><image:loc>https://nambanpanorama.com/images/truoc-khi-xuong-tien.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://nambanpanorama.com/truong-hoc-nam-ban</loc>
+    <image:image><image:loc>https://nambanpanorama.com/images/duong-nhua-khu-ba-dinh-nam-ban.webp</image:loc></image:image>
+    <image:image><image:loc>https://nambanpanorama.com/images/truong-hoc-nam-ban.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://nambanpanorama.com/tuyen-duong-dong-luc-nam-ban</loc>
