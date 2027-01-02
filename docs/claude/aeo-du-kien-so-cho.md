@@ -439,6 +439,7 @@ KHÔNG bịa điểm tin cậy dạng số (vd "98/100") vì đó là số tự 
 Nhà mới: `/truong-hoc-nam-ban` (hub Về Nam Ban), `/du-an-nam-ban` (hub Đầu tư, nhóm hạ tầng), `/dat-nam-ban-dinh-quy-hoach` (hub Về Đất, nhóm pháp lý).
 - **Trường:** từ phương án sắp xếp 21/8/2026 (QĐ 4279/QĐ-UBND) xã có **8 trường công, khoảng 6.800 học sinh**; số "14 trường, gần 6.000" là trước sắp xếp, không dùng nữa. Cấp 3 là "Trường THCS và THPT Thăng Long".
 - **Đường Hà Bắc:** cổng xã 29/12/2026 ghi hoàn thành thi công trước tiến độ 30 ngày; chưa thấy tin nghiệm thu/thông xe.
+  **Chú gửi clip 2/1/2027: đường nhựa đã hoàn thiện, đoạn qua đồi chè Mê Linh** → mọi bài ghi "đã trải nhựa xong", vẫn giữ "chưa thấy tin nghiệm thu". Clip `video/duong-ha-bac-nam-ban-me-linh.mp4` ở `/duong-ha-bac-nam-ban`. Các câu "chưa có mốc xong", "trước Tết 2027" là cũ.
 - **Cầu Tổng Đội** nằm trên đường liên xã Gia Lâm – Đông Thanh – Nam Ban, KHÔNG phải ĐT.725. **Thác Voi:** xã đặt mục tiêu hoạt động lại trong 2027, chưa có ngày mở.
 - **Bồi thường khi thu hồi** = bảng giá đất × hệ số điều chỉnh (NQ 254/2025), đừng viết "theo bảng giá" trơn. Báo trước 60 ngày (nông nghiệp), 120 ngày (phi nông nghiệp).
 - Từ 11/12/2025 **không lập kế hoạch sử dụng đất hằng năm cấp huyện, cấp xã**; đừng viết "phải nằm trong chỉ tiêu kế hoạch năm".
