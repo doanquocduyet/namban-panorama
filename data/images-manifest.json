@@ -7938,6 +7938,9 @@
      "og",
      "schema",
      "twitter"
+    ],
+    "image-sitemap.xml": [
+     "ref"
     ]
    }
   },
@@ -10788,6 +10791,9 @@
    "used_in": {
     "nguoi-nam-ban-the-nao.html": [
      "display"
+    ],
+    "image-sitemap.xml": [
+     "ref"
     ]
    }
   },
