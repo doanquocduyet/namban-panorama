@@ -8,10 +8,11 @@
   "css": "nền qua url() trong CSS",
   "unused": "chưa trỏ ở đâu — dự trữ trong kho"
  },
- "total_images": 741,
- "unused_count": 134,
+ "total_images": 747,
+ "unused_count": 137,
  "unused": [
   "anh-ve-tinh-thua-dat-nam-ban-gis.webp",
+  "ba-ly-che-nam-ban.webp",
   "ban-an-trang-tri-giang-sinh.webp",
   "ban-do-cao-do-thua-dat-nam-ban.webp",
   "ban-do-quy-hoach-xa-nam-ban-gis.webp",
@@ -68,6 +69,7 @@
   "giai-cau-long-xa-nam-ban-2026-poster-2.webp",
   "giai-cau-long-xa-nam-ban-2026-poster.webp",
   "hanh-lang-go-chua-linh-an-nam-ban.webp",
+  "hanh-lang-nha-go-san-co.webp",
   "hat-bo-tach-vo-nam-ban.webp",
   "ho-gia-nghia-nhin-tu-tren-cao.webp",
   "ho-giua-doi-bao-loc-nho.webp",
@@ -80,6 +82,7 @@
   "hoa-hong-leo-tuong-trang.webp",
   "hoa-vien-tiec-cuoi-ba-dinh-nam-ban.webp",
   "hoa-vuon-nam-ban-05.webp",
+  "hoang-hon-duoi-may-tren-ruong-bap.webp",
   "hoang-hon-suong-mu-doi-nui.webp",
   "hoang-hon-thung-lung-den-dien.webp",
   "hong-chin-trong-thung-dran.webp",
@@ -257,6 +260,15 @@
     ]
    }
   },
+  "ba-ly-che-nam-ban.webp": {
+   "kb": 61,
+   "dims": [
+    1600,
+    900
+   ],
+   "used_in": {},
+   "status": "unused"
+  },
   "ban-an-trang-tri-giang-sinh.webp": {
    "kb": 226,
    "dims": [
@@ -429,6 +441,9 @@
    "used_in": {
     "dat-nam-ban-dinh-quy-hoach.html": [
      "display"
+    ],
+    "image-sitemap.xml": [
+     "ref"
     ]
    }
   },
@@ -1018,6 +1033,18 @@
    "used_in": {
     "dau-tu.html": [
      "css"
+    ]
+   }
+  },
+  "ca-phe-latte-quan-nam-ban.webp": {
+   "kb": 75,
+   "dims": [
+    1050,
+    1400
+   ],
+   "used_in": {
+    "chuyen-len-nam-ban-song.html": [
+     "display"
     ]
    }
   },
@@ -2416,6 +2443,9 @@
      "og",
      "schema",
      "twitter"
+    ],
+    "image-sitemap.xml": [
+     "ref"
     ]
    }
   },
@@ -3434,6 +3464,9 @@
      "og",
      "schema",
      "twitter"
+    ],
+    "image-sitemap.xml": [
+     "ref"
     ]
    }
   },
@@ -4672,6 +4705,15 @@
    "used_in": {},
    "status": "unused"
   },
+  "hanh-lang-nha-go-san-co.webp": {
+   "kb": 127,
+   "dims": [
+    720,
+    960
+   ],
+   "used_in": {},
+   "status": "unused"
+  },
   "hat-bo-dong-bao-nam-ban.webp": {
    "kb": 288,
    "dims": [
@@ -5417,6 +5459,15 @@
    "used_in": {},
    "status": "unused"
   },
+  "hoang-hon-duoi-may-tren-ruong-bap.webp": {
+   "kb": 110,
+   "dims": [
+    1600,
+    1102
+   ],
+   "used_in": {},
+   "status": "unused"
+  },
   "hoang-hon-nhin-tu-dong-thanh-nam-ban.webp": {
    "kb": 209,
    "dims": [
@@ -5752,6 +5803,19 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ]
+   }
+  },
+  "khu-nha-trang-dong-thanh-video.webp": {
+   "kb": 72,
+   "dims": [
+    1024,
+    576
+   ],
+   "used_in": {
+    "dat-dong-thanh-nam-ban.html": [
+     "display",
+     "schema"
     ]
    }
   },
@@ -9794,6 +9858,18 @@
     ]
    }
   },
+  "thac-voi-nhin-tu-chua-linh-an.webp": {
+   "kb": 181,
+   "dims": [
+    900,
+    1600
+   ],
+   "used_in": {
+    "chua-linh-an-nam-ban.html": [
+     "display"
+    ]
+   }
+  },
   "thac-voi-og.jpg": {
    "kb": 210,
    "dims": [
@@ -10756,6 +10832,9 @@
      "og",
      "schema",
      "twitter"
+    ],
+    "image-sitemap.xml": [
+     "ref"
     ]
    }
   },
@@ -11480,6 +11559,9 @@
    "used_in": {
     "du-an-nam-ban.html": [
      "display"
+    ],
+    "image-sitemap.xml": [
+     "ref"
     ]
    }
   },
