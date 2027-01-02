@@ -477,3 +477,8 @@ Nhà mới: `/truong-hoc-nam-ban` (hub Về Nam Ban), `/du-an-nam-ban` (hub Đ�
 - **Giếng khoan:** sinh hoạt = kê khai ở xã từ 1/7/2026; mục đích khác tới 10 m³/ngày đêm = đăng ký; trên 10 m³ = giấy phép (Đ52, Đ85 Luật TNN; Đ8 NĐ 54/2024). Phạt: Đ26 NĐ 290/2025. Chưa thấy danh mục vùng hạn chế của Lâm Đồng, đừng viết "không hạn chế".
 - **Tặng cho, thừa kế:** ngoài nhóm được miễn thì 10 % phần vượt **20 triệu** (NĐ 253/2026 Đ61), không phải 10 triệu. Cô chú bác dì với cháu KHÔNG được miễn. Hạn đăng ký thừa kế 30 ngày từ ngày chia xong.
 - Chưa kiểm, đừng ghi số: phí nộp giấy ở Lâm Đồng, hệ số giá đất 2027 của tỉnh, biểu phí công chứng hiện hành.
+
+### Bài `/dat-khu-nghi-duong-nam-ban` (2/1/2027, Chú gửi nhu cầu thật của một khách)
+- Nhà của cụm "đất khu nghỉ dưỡng / biệt thự vườn Nam Ban", "đất nền tầm 1–1,2 tỷ để dưỡng già". `/dat-phan-lo-nam-ban` giữ cơ chế tách thửa; `/mua-dat-nam-ban-500-trieu-1-ty` giữ tầm tiền; `/mua-dat-duong-gia-nam-ban` giữ cụm dưỡng già cho ba mẹ.
+- Giá trong bài là ảnh chụp tháng 12/2026 (Index đo tới 27/12/2026), ghi rõ ngày, không thuộc nhóm LIVE. Làm mới khi tới lượt.
+- Không viết điều kiện pháp lý của dự án phân lô bán nền: chưa đọc nguyên văn luật đang áp dụng. Không giới thiệu lô, không khen khu nào.
