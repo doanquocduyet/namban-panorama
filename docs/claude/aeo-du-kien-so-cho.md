@@ -434,3 +434,16 @@ mốc/dữ kiện ghi `status`/nguồn thật ("đã ký" · "đang thi công" �
 KHÔNG bịa điểm tin cậy dạng số (vd "98/100") vì đó là số tự chấm, sai luật mục 6.
 
 ---
+
+## Dữ kiện đã kiểm 2/1/2027 — trường học, dự án, đất dính quy hoạch
+Nhà mới: `/truong-hoc-nam-ban` (hub Về Nam Ban), `/du-an-nam-ban` (hub Đầu tư, nhóm hạ tầng), `/dat-nam-ban-dinh-quy-hoach` (hub Về Đất, nhóm pháp lý).
+- **Trường:** từ phương án sắp xếp 21/8/2026 (QĐ 4279/QĐ-UBND) xã có **8 trường công, khoảng 6.800 học sinh**; số "14 trường, gần 6.000" là trước sắp xếp, không dùng nữa. Cấp 3 là "Trường THCS và THPT Thăng Long".
+- **Đường Hà Bắc:** cổng xã 29/12/2026 ghi hoàn thành thi công trước tiến độ 30 ngày; chưa thấy tin nghiệm thu/thông xe.
+- **Cầu Tổng Đội** nằm trên đường liên xã Gia Lâm – Đông Thanh – Nam Ban, KHÔNG phải ĐT.725. **Thác Voi:** xã đặt mục tiêu hoạt động lại trong 2027, chưa có ngày mở.
+- **Bồi thường khi thu hồi** = bảng giá đất × hệ số điều chỉnh (NQ 254/2025), đừng viết "theo bảng giá" trơn. Báo trước 60 ngày (nông nghiệp), 120 ngày (phi nông nghiệp).
+- Từ 11/12/2025 **không lập kế hoạch sử dụng đất hằng năm cấp huyện, cấp xã**; đừng viết "phải nằm trong chỉ tiêu kế hoạch năm".
+- **Xin thông tin quy hoạch:** Trung tâm Phục vụ hành chính công xã/tỉnh, 3 ngày làm việc, không phí (QĐ 898/QĐ-BXD). Văn phòng đăng ký đất đai chỉ trả lời dữ liệu thửa, có phí.
+- **Hành lang đường ngoài đô thị** tính từ mép ngoài đất bảo trì (3/2/1 m), cộng 17/13/9/4 m theo cấp (NĐ 165/2024), không từ tim đường. **Lộ giới ĐT.725 đoạn Nam Ban: chưa tìm thấy văn bản — không ghi số.**
+- **Hành lang suối** 5/10 m chỉ là mức giữ bờ; 15/20 m chống ô nhiễm; 30 m hệ sinh thái (Điều 24 NĐ 53/2024).
+- Đất nông nghiệp bỏ không: nay 18 tháng với cây lâu năm; từ 1/7/2027 là 24 tháng (Luật Đất đai 47/2026).
+- Ảnh `ban-do-quy-hoach-xa-nam-ban-gis.webp` thật ra chụp khu Hiệp Thạnh — không dùng cho bài Nam Ban.
