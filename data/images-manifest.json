@@ -8,8 +8,8 @@
   "css": "nền qua url() trong CSS",
   "unused": "chưa trỏ ở đâu — dự trữ trong kho"
  },
- "total_images": 750,
- "unused_count": 137,
+ "total_images": 751,
+ "unused_count": 136,
  "unused": [
   "anh-ve-tinh-thua-dat-nam-ban-gis.webp",
   "ba-ly-che-nam-ban.webp",
@@ -138,7 +138,6 @@
   "trai-cay-ban-ngoai-troi-nhin-doi.webp",
   "tram-sac-nam-ban-toan-canh.webp",
   "tram-sac-nam-ban-troi-chieu.webp",
-  "trang-banh-cuon-cho-gia-lam.webp",
   "troi-sao-dem-khu-nha-trang-dong-thanh.webp",
   "trong-xe-khach-len-nam-ban.webp",
   "tu-banh-croissant-nam-ban.webp",
@@ -5678,6 +5677,9 @@
      "og",
      "schema",
      "twitter"
+    ],
+    "image-sitemap.xml": [
+     "ref"
     ]
    }
   },
@@ -5692,6 +5694,9 @@
      "og",
      "schema",
      "twitter"
+    ],
+    "image-sitemap.xml": [
+     "ref"
     ]
    }
   },
@@ -5750,6 +5755,9 @@
    ],
    "used_in": {
     "nam-ban-50-nam.html": [
+     "display"
+    ],
+    "nguoi-nam-ban-the-nao.html": [
      "display"
     ],
     "image-sitemap.xml": [
@@ -7916,6 +7924,20 @@
     ],
     "image-sitemap.xml": [
      "ref"
+    ]
+   }
+  },
+  "nguoi-nam-ban-the-nao.jpg": {
+   "kb": 294,
+   "dims": [
+    1200,
+    630
+   ],
+   "used_in": {
+    "nguoi-nam-ban-the-nao.html": [
+     "og",
+     "schema",
+     "twitter"
     ]
    }
   },
@@ -10763,8 +10785,11 @@
     1600,
     1200
    ],
-   "used_in": {},
-   "status": "unused"
+   "used_in": {
+    "nguoi-nam-ban-the-nao.html": [
+     "display"
+    ]
+   }
   },
   "trao-doi.jpg": {
    "kb": 94,

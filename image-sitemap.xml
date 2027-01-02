@@ -1145,6 +1145,12 @@
     <image:image><image:loc>https://nambanpanorama.com/images/og-nguoi-nam-ban-chi-trang.jpg</image:loc></image:image>
   </url>
   <url>
+    <loc>https://nambanpanorama.com/nguoi-nam-ban-the-nao</loc>
+    <image:image><image:loc>https://nambanpanorama.com/images/khu-dan-cu-gia-lam-tu-tren-cao.webp</image:loc></image:image>
+    <image:image><image:loc>https://nambanpanorama.com/images/trang-banh-cuon-cho-gia-lam.webp</image:loc></image:image>
+    <image:image><image:loc>https://nambanpanorama.com/images/nguoi-nam-ban-the-nao.jpg</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://nambanpanorama.com/nguoi-ngoai-tinh-mua-dat-nam-ban</loc>
     <image:image><image:loc>https://nambanpanorama.com/images/duong-dat-giua-hang-cay-an-trai.webp</image:loc></image:image>
     <image:image><image:loc>https://nambanpanorama.com/images/duong-be-tong-giua-ruong-bap-nam-ban.webp</image:loc></image:image>
